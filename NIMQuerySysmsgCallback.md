@@ -1,0 +1,23 @@
+# Interface: NIMQuerySysmsgCallback
+
+## Callable
+
+### NIMQuerySysmsgCallback
+
+▸ **NIMQuerySysmsgCallback**(`count`, `unread_count`, `result`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `count` | `number` |
+| `unread_count` | `number` |
+| `result` | [`NIMSystemMsg`](../wiki/NIMSystemMsg)[] |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+ts/def/sysmsg_def.ts:70
