@@ -1,2 +1,3 @@
 ## node-nim
 
+* NIMClient
