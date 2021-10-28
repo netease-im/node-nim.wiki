@@ -1,0 +1,36 @@
+# Module: talkex\_def
+
+## Table of contents
+
+### Interfaces
+
+- [AddCollectCallback](../wiki/talkex_def.AddCollectCallback)
+- [AddPinMessageNotifyCallback](../wiki/talkex_def.AddPinMessageNotifyCallback)
+- [AddQuickCommentCallback](../wiki/talkex_def.AddQuickCommentCallback)
+- [AddQuickCommentNotifyCallback](../wiki/talkex_def.AddQuickCommentNotifyCallback)
+- [CollectInfo](../wiki/talkex_def.CollectInfo)
+- [CollectInfoList](../wiki/talkex_def.CollectInfoList)
+- [MatchCollectParm](../wiki/talkex_def.MatchCollectParm)
+- [ModifyPinMessageParam](../wiki/talkex_def.ModifyPinMessageParam)
+- [NIMTalkExAPI](../wiki/talkex_def.NIMTalkExAPI)
+- [PinMessageCallback](../wiki/talkex_def.PinMessageCallback)
+- [PinMessageInfo](../wiki/talkex_def.PinMessageInfo)
+- [QueryAllPinMessageResponse](../wiki/talkex_def.QueryAllPinMessageResponse)
+- [QueryCollectsCallback](../wiki/talkex_def.QueryCollectsCallback)
+- [QueryCollectsParm](../wiki/talkex_def.QueryCollectsParm)
+- [QueryPinMessageCallback](../wiki/talkex_def.QueryPinMessageCallback)
+- [QueryQuickCommentCallback](../wiki/talkex_def.QueryQuickCommentCallback)
+- [QueryQuickCommentsParam](../wiki/talkex_def.QueryQuickCommentsParam)
+- [QueryQuickCommentsResponse](../wiki/talkex_def.QueryQuickCommentsResponse)
+- [QueryQuickCommentsResponseItem](../wiki/talkex_def.QueryQuickCommentsResponseItem)
+- [QuickCommentInfo](../wiki/talkex_def.QuickCommentInfo)
+- [RemoveCollectsCallback](../wiki/talkex_def.RemoveCollectsCallback)
+- [RemoveCollectsParm](../wiki/talkex_def.RemoveCollectsParm)
+- [RemoveQuickCommentCallback](../wiki/talkex_def.RemoveQuickCommentCallback)
+- [RemoveQuickCommentNotifyCallback](../wiki/talkex_def.RemoveQuickCommentNotifyCallback)
+- [RemoveQuickCommentParam](../wiki/talkex_def.RemoveQuickCommentParam)
+- [UnPinMessageCallback](../wiki/talkex_def.UnPinMessageCallback)
+- [UnPinMessageNotifyCallback](../wiki/talkex_def.UnPinMessageNotifyCallback)
+- [UpdateCollectCallback](../wiki/talkex_def.UpdateCollectCallback)
+- [UpdatePinMessageCallback](../wiki/talkex_def.UpdatePinMessageCallback)
+- [UpdatePinMessageNotifyCallback](../wiki/talkex_def.UpdatePinMessageNotifyCallback)
