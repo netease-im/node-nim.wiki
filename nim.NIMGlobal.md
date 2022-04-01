@@ -1,58 +1,56 @@
-# Class: NIMUser
+# Class: NIMGlobal
 
-[api/user](../wiki/api.user).NIMUser
+[nim](../wiki/nim).NIMGlobal
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMUser`**
+  ↳ **`NIMGlobal`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.user.NIMUser#once)
-- [on](../wiki/api.user.NIMUser#on)
-- [listenerCount](../wiki/api.user.NIMUser#listenercount)
-- [getEventListeners](../wiki/api.user.NIMUser#geteventlisteners)
-- [addListener](../wiki/api.user.NIMUser#addlistener)
-- [removeListener](../wiki/api.user.NIMUser#removelistener)
-- [off](../wiki/api.user.NIMUser#off)
-- [removeAllListeners](../wiki/api.user.NIMUser#removealllisteners)
-- [setMaxListeners](../wiki/api.user.NIMUser#setmaxlisteners)
-- [getMaxListeners](../wiki/api.user.NIMUser#getmaxlisteners)
-- [listeners](../wiki/api.user.NIMUser#listeners)
-- [rawListeners](../wiki/api.user.NIMUser#rawlisteners)
-- [emit](../wiki/api.user.NIMUser#emit)
-- [listenerCount](../wiki/api.user.NIMUser#listenercount)
-- [prependListener](../wiki/api.user.NIMUser#prependlistener)
-- [prependOnceListener](../wiki/api.user.NIMUser#prependoncelistener)
-- [eventNames](../wiki/api.user.NIMUser#eventnames)
-- [on](../wiki/api.user.NIMUser#on)
-- [once](../wiki/api.user.NIMUser#once)
-- [initEventHandlers](../wiki/api.user.NIMUser#initeventhandlers)
-- [setBlack](../wiki/api.user.NIMUser#setblack)
-- [setMute](../wiki/api.user.NIMUser#setmute)
-- [getMutelist](../wiki/api.user.NIMUser#getmutelist)
-- [getBlacklist](../wiki/api.user.NIMUser#getblacklist)
-- [getUserNameCard](../wiki/api.user.NIMUser#getusernamecard)
-- [getUserNameCardOnline](../wiki/api.user.NIMUser#getusernamecardonline)
-- [updateMyUserNameCard](../wiki/api.user.NIMUser#updatemyusernamecard)
-- [queryUserListByKeyword](../wiki/api.user.NIMUser#queryuserlistbykeyword)
-- [updatePushToken](../wiki/api.user.NIMUser#updatepushtoken)
+- [once](../wiki/nim.NIMGlobal#once)
+- [on](../wiki/nim.NIMGlobal#on)
+- [listenerCount](../wiki/nim.NIMGlobal#listenercount)
+- [getEventListeners](../wiki/nim.NIMGlobal#geteventlisteners)
+- [addListener](../wiki/nim.NIMGlobal#addlistener)
+- [removeListener](../wiki/nim.NIMGlobal#removelistener)
+- [off](../wiki/nim.NIMGlobal#off)
+- [removeAllListeners](../wiki/nim.NIMGlobal#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMGlobal#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMGlobal#getmaxlisteners)
+- [listeners](../wiki/nim.NIMGlobal#listeners)
+- [rawListeners](../wiki/nim.NIMGlobal#rawlisteners)
+- [emit](../wiki/nim.NIMGlobal#emit)
+- [listenerCount](../wiki/nim.NIMGlobal#listenercount)
+- [prependListener](../wiki/nim.NIMGlobal#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMGlobal#prependoncelistener)
+- [eventNames](../wiki/nim.NIMGlobal#eventnames)
+- [on](../wiki/nim.NIMGlobal#on)
+- [once](../wiki/nim.NIMGlobal#once)
+- [initEventHandlers](../wiki/nim.NIMGlobal#initeventhandlers)
+- [setExceptionReportCallback](../wiki/nim.NIMGlobal#setexceptionreportcallback)
+- [setProxy](../wiki/nim.NIMGlobal#setproxy)
+- [detectProxy](../wiki/nim.NIMGlobal#detectproxy)
+- [getSDKCachedFileInfoAsync](../wiki/nim.NIMGlobal#getsdkcachedfileinfoasync)
+- [deleteSDKCachedFileAsync](../wiki/nim.NIMGlobal#deletesdkcachedfileasync)
+- [sdkFeedbackAsync](../wiki/nim.NIMGlobal#sdkfeedbackasync)
+- [uploadSDKLog](../wiki/nim.NIMGlobal#uploadsdklog)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.user.NIMUser#errormonitor)
-- [captureRejectionSymbol](../wiki/api.user.NIMUser#capturerejectionsymbol)
-- [captureRejections](../wiki/api.user.NIMUser#capturerejections)
-- [defaultMaxListeners](../wiki/api.user.NIMUser#defaultmaxlisteners)
-- [user](../wiki/api.user.NIMUser#user)
+- [errorMonitor](../wiki/nim.NIMGlobal#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMGlobal#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMGlobal#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMGlobal#defaultmaxlisteners)
+- [global](../wiki/nim.NIMGlobal#global)
 
 ### Constructors
 
-- [constructor](../wiki/api.user.NIMUser#constructor)
+- [constructor](../wiki/nim.NIMGlobal#constructor)
 
 ## Methods
 
@@ -344,7 +342,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **addListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -359,7 +357,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -369,7 +367,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **removeListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -459,7 +457,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -469,7 +467,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **off**(`eventName`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 Alias for `emitter.removeListener()`.
 
@@ -484,7 +482,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -494,7 +492,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **removeAllListeners**(`event?`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -514,7 +512,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -524,7 +522,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **setMaxListeners**(`n`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -543,7 +541,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -556,7 +554,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.user.NIMUser#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMGlobal#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -738,7 +736,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **prependListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -764,7 +762,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -774,7 +772,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -798,7 +796,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
@@ -840,77 +838,43 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **on**(`event`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"specialRelationChange"`` |
+| `event` | ``"dbError"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
-[ts/api/user.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L11)
-
-▸ **on**(`event`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"userNameCardChange"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMUser`](../wiki/api.user.NIMUser)
-
-#### Defined in
-
-[ts/api/user.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L12)
+[ts/api/global.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L7)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
+▸ **once**(`event`, `listener`): [`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"specialRelationChange"`` |
+| `event` | ``"dbError"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMUser`](../wiki/api.user.NIMUser)
+[`NIMGlobal`](../wiki/nim.NIMGlobal)
 
 #### Defined in
 
-[ts/api/user.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L13)
-
-▸ **once**(`event`, `listener`): [`NIMUser`](../wiki/api.user.NIMUser)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"userNameCardChange"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMUser`](../wiki/api.user.NIMUser)
-
-#### Defined in
-
-[ts/api/user.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L14)
+[ts/api/global.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L8)
 
 ___
 
@@ -926,118 +890,22 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L25)
+[ts/api/global.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L19)
 
 ___
 
-### setBlack
+### setExceptionReportCallback
 
-▸ **setBlack**(`accid`, `setBlack`, `cb`, `json_extension`): `boolean`
+▸ **setExceptionReportCallback**(`json_extension`, `cb`): `void`
 
-设置、取消设置黑名单
-
-**`note`**
-<pre>
-200:成功
-419:黑名单数量超过上限
-</pre>
+注册输出系统环境异常的回调
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `accid` | `string` | 好友id |
-| `setBlack` | `boolean` | - |
-| `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |  |
 | `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/user.ts:41](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L41)
-
-___
-
-### setMute
-
-▸ **setMute**(`accid`, `set_mute`, `cb`, `json_extension`): `boolean`
-
-设置、取消设置静音名单
-
-**`note`**
-<pre>
-200:成功
-419:静音列表数量超过上限
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `accid` | `string` | 好友id |
-| `set_mute` | `boolean` | 取消或设置 |
-| `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/user.ts:57](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L57)
-
-___
-
-### getMutelist
-
-▸ **getMutelist**(`cb`, `json_extension`): `void`
-
-获得静音名单列表
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`void`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/user.ts:70](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L70)
-
-___
-
-### getBlacklist
-
-▸ **getBlacklist**(`cb`, `json_extension`): `void`
-
-获得黑名单名单
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `cb` | [`ExceptionCallback`](../wiki/def.global_def#exceptioncallback) |  |
 
 #### Returns
 
@@ -1047,149 +915,25 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/user.ts:79](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L79)
+[ts/api/global.ts:28](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L28)
 
 ___
 
-### getUserNameCard
+### setProxy
 
-▸ **getUserNameCard**(`accids`, `cb`, `json_extension`): `boolean`
+▸ **setProxy**(`type`, `host`, `port`, `user`, `password`): `void`
 
-获取本地的指定帐号的用户名片
-
-**`note`**
-<pre>
-200:成功
-414:参数错误
-20000:还未初始化或初始化未正常完成
-20001:还未登陆或登录未完成
-</pre>
+设置SDK统一的网络代理。不需要代理时，type设置为kNIMProxyNone，其余参数都传空字符串（端口设为0）。有些代理不需要用户名和密码，相应参数也传空字符串。
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `accids` | `string`[] |  |
-| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/user.ts:96](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L96)
-
-___
-
-### getUserNameCardOnline
-
-▸ **getUserNameCardOnline**(`accids`, `cb`, `json_extension`): `boolean`
-
-在线查询指定帐号的用户名片
-
-**`note`**
-<pre>
-200:成功
-414:参数错误
-20000:还未初始化或初始化未正常完成
-20001:还未登陆或登录未完成
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `accids` | `string`[] |  |
-| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/user.ts:113](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L113)
-
-___
-
-### updateMyUserNameCard
-
-▸ **updateMyUserNameCard**(`nameCard`, `cb`, `json_extension`): `boolean`
-
-更新自己的用户名片
-
-**`note`**
-<pre>
-200:成功
-400:非法参数
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `nameCard` | [`UserNameCard`](../wiki/def.user_def.UserNameCard) | - |
-| `cb` | [`UpdateMyUserNameCardCallback`](../wiki/def.user_def#updatemyusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/user.ts:128](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L128)
-
-___
-
-### queryUserListByKeyword
-
-▸ **queryUserListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
-
-获取本地的指定帐号的用户名片
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `keyword` | `string` | 要查询的关键字 |
-| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/user.ts:138](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L138)
-
-___
-
-### updatePushToken
-
-▸ **updatePushToken**(`cerName`, `token`, `type`): `void`
-
-更新推送证书
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cerName` | `string` | - |
-| `token` | `string` | 设备token |
-| `type` | [`NINPushType`](../wiki/def.user_def.NINPushType) | 1： pushkit (仅iOS) 其他 apns 默认填0 |
+| `type` | [`NIMProxyType`](../wiki/def.global_def.NIMProxyType) | 代理类型，见NIMProxyType定义 |
+| `host` | `string` | 代理地址 |
+| `port` | `number` | 代理端口 |
+| `user` | `string` | 代理用户名 |
+| `password` | `string` | 代理密码 |
 
 #### Returns
 
@@ -1199,13 +943,149 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/user.ts:148](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L148)
+[ts/api/global.ts:40](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L40)
+
+___
+
+### detectProxy
+
+▸ **detectProxy**(`type`, `host`, `port`, `user`, `password`, `cb`): `void`
+
+测试代理
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `type` | [`NIMProxyType`](../wiki/def.global_def.NIMProxyType) | 代理类型，见NIMProxyType定义 |
+| `host` | `string` | 代理地址 |
+| `port` | `number` | 代理端口 |
+| `user` | `string` | 代理用户名 |
+| `password` | `string` | 代理密码 |
+| `cb` | [`DetectProxyCallback`](../wiki/def.global_def#detectproxycallback) | 回调函数 |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/global.ts:53](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L53)
+
+___
+
+### getSDKCachedFileInfoAsync
+
+▸ **getSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
+
+获取sdk缓存文件信息
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `loginId` | `string` | 查询的账号ID |
+| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
+| `endTimestamp` | `number` | 查询时间截止点（查询全部填0） |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `cb` | [`GetCachedFileInfoCallback`](../wiki/def.global_def#getcachedfileinfocallback) |  |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/global.ts:65](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L65)
+
+___
+
+### deleteSDKCachedFileAsync
+
+▸ **deleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
+
+删除sdk缓存文件
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `loginId` | `string` | 查询的账号ID |
+| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
+| `endTimestamp` | `number` | 删除时间截止点（查询全部填0） |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `cb` | [`DeleteCachedFileCallback`](../wiki/def.global_def#deletecachedfilecallback) |  |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/global.ts:78](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L78)
+
+___
+
+### sdkFeedbackAsync
+
+▸ **sdkFeedbackAsync**(`url`, `json_extension`, `cb`): `void`
+
+SDK 反馈
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `url` | `string` | 开发者需将所需要反馈的文件（dump，应用日志等）上传至nos。 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `cb` | [`SDKFeedbackCallback`](../wiki/def.global_def#sdkfeedbackcallback) |  |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/global.ts:89](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L89)
+
+___
+
+### uploadSDKLog
+
+▸ **uploadSDKLog**(`feedbackStr`, `cb`): `void`
+
+上传SDK日志到服务器
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `feedbackStr` | `string` | 反馈信息 |
+| `cb` | [`UploadSDKLogCallback`](../wiki/def.global_def#uploadsdklogcallback) | 操作结果的回调函数 |
+
+#### Returns
+
+`void`
+
+void
+
+#### Defined in
+
+[ts/api/global.ts:98](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L98)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1223,7 +1103,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1253,20 +1133,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### user
+### global
 
-• **user**: [`NIMUserAPI`](../wiki/def.user_def.NIMUserAPI)
+• **global**: [`NIMGlobalAPI`](../wiki/def.global_def.NIMGlobalAPI)
 
 #### Defined in
 
-[ts/api/user.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L18)
+[ts/api/global.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L12)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMUser**()
+• **new NIMGlobal**()
 
 #### Defined in
 
-[ts/api/user.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/user.ts#L19)
+[ts/api/global.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L13)

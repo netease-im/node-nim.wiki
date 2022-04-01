@@ -1,50 +1,54 @@
-# Class: NIMPassThroughProxy
+# Class: NIMSubscribeEvent
 
-[api/pass_through_proxy](../wiki/api.pass_through_proxy).NIMPassThroughProxy
+[nim](../wiki/nim).NIMSubscribeEvent
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMPassThroughProxy`**
+  ↳ **`NIMSubscribeEvent`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.pass_through_proxy.NIMPassThroughProxy#once)
-- [on](../wiki/api.pass_through_proxy.NIMPassThroughProxy#on)
-- [listenerCount](../wiki/api.pass_through_proxy.NIMPassThroughProxy#listenercount)
-- [getEventListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#geteventlisteners)
-- [addListener](../wiki/api.pass_through_proxy.NIMPassThroughProxy#addlistener)
-- [removeListener](../wiki/api.pass_through_proxy.NIMPassThroughProxy#removelistener)
-- [off](../wiki/api.pass_through_proxy.NIMPassThroughProxy#off)
-- [removeAllListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#removealllisteners)
-- [setMaxListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#setmaxlisteners)
-- [getMaxListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#getmaxlisteners)
-- [listeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#listeners)
-- [rawListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#rawlisteners)
-- [emit](../wiki/api.pass_through_proxy.NIMPassThroughProxy#emit)
-- [listenerCount](../wiki/api.pass_through_proxy.NIMPassThroughProxy#listenercount)
-- [prependListener](../wiki/api.pass_through_proxy.NIMPassThroughProxy#prependlistener)
-- [prependOnceListener](../wiki/api.pass_through_proxy.NIMPassThroughProxy#prependoncelistener)
-- [eventNames](../wiki/api.pass_through_proxy.NIMPassThroughProxy#eventnames)
-- [on](../wiki/api.pass_through_proxy.NIMPassThroughProxy#on)
-- [once](../wiki/api.pass_through_proxy.NIMPassThroughProxy#once)
-- [initEventHandlers](../wiki/api.pass_through_proxy.NIMPassThroughProxy#initeventhandlers)
-- [sendHttpRequest](../wiki/api.pass_through_proxy.NIMPassThroughProxy#sendhttprequest)
+- [once](../wiki/nim.NIMSubscribeEvent#once)
+- [on](../wiki/nim.NIMSubscribeEvent#on)
+- [listenerCount](../wiki/nim.NIMSubscribeEvent#listenercount)
+- [getEventListeners](../wiki/nim.NIMSubscribeEvent#geteventlisteners)
+- [addListener](../wiki/nim.NIMSubscribeEvent#addlistener)
+- [removeListener](../wiki/nim.NIMSubscribeEvent#removelistener)
+- [off](../wiki/nim.NIMSubscribeEvent#off)
+- [removeAllListeners](../wiki/nim.NIMSubscribeEvent#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMSubscribeEvent#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMSubscribeEvent#getmaxlisteners)
+- [listeners](../wiki/nim.NIMSubscribeEvent#listeners)
+- [rawListeners](../wiki/nim.NIMSubscribeEvent#rawlisteners)
+- [emit](../wiki/nim.NIMSubscribeEvent#emit)
+- [listenerCount](../wiki/nim.NIMSubscribeEvent#listenercount)
+- [prependListener](../wiki/nim.NIMSubscribeEvent#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMSubscribeEvent#prependoncelistener)
+- [eventNames](../wiki/nim.NIMSubscribeEvent#eventnames)
+- [on](../wiki/nim.NIMSubscribeEvent#on)
+- [once](../wiki/nim.NIMSubscribeEvent#once)
+- [initEventHandlers](../wiki/nim.NIMSubscribeEvent#initeventhandlers)
+- [publish](../wiki/nim.NIMSubscribeEvent#publish)
+- [subscribe](../wiki/nim.NIMSubscribeEvent#subscribe)
+- [unSubscribe](../wiki/nim.NIMSubscribeEvent#unsubscribe)
+- [batchUnSubscribe](../wiki/nim.NIMSubscribeEvent#batchunsubscribe)
+- [querySubscribe](../wiki/nim.NIMSubscribeEvent#querysubscribe)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.pass_through_proxy.NIMPassThroughProxy#errormonitor)
-- [captureRejectionSymbol](../wiki/api.pass_through_proxy.NIMPassThroughProxy#capturerejectionsymbol)
-- [captureRejections](../wiki/api.pass_through_proxy.NIMPassThroughProxy#capturerejections)
-- [defaultMaxListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#defaultmaxlisteners)
-- [proxy](../wiki/api.pass_through_proxy.NIMPassThroughProxy#proxy)
+- [errorMonitor](../wiki/nim.NIMSubscribeEvent#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMSubscribeEvent#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMSubscribeEvent#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMSubscribeEvent#defaultmaxlisteners)
+- [subscribeEvent](../wiki/nim.NIMSubscribeEvent#subscribeevent)
 
 ### Constructors
 
-- [constructor](../wiki/api.pass_through_proxy.NIMPassThroughProxy#constructor)
+- [constructor](../wiki/nim.NIMSubscribeEvent#constructor)
 
 ## Methods
 
@@ -336,7 +340,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **addListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -351,7 +355,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -361,7 +365,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **removeListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -451,7 +455,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -461,7 +465,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **off**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 Alias for `emitter.removeListener()`.
 
@@ -476,7 +480,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -486,7 +490,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **removeAllListeners**(`event?`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -506,7 +510,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -516,7 +520,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **setMaxListeners**(`n`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -535,7 +539,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -548,7 +552,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.pass_through_proxy.NIMPassThroughProxy#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMSubscribeEvent#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -730,7 +734,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **prependListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -756,7 +760,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -766,7 +770,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -790,7 +794,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
@@ -832,43 +836,77 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **on**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"receiveHttpMsg"`` |
+| `event` | ``"push"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/pass_through_proxy.ts#L7)
+[ts/api/subscribe_event.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L11)
+
+▸ **on**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"batchPush"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
+
+#### Defined in
+
+[ts/api/subscribe_event.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L12)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+▸ **once**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"receiveHttpMsg"`` |
+| `event` | ``"push"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMPassThroughProxy`](../wiki/api.pass_through_proxy.NIMPassThroughProxy)
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:8](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/pass_through_proxy.ts#L8)
+[ts/api/subscribe_event.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L13)
+
+▸ **once**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"batchPush"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
+
+#### Defined in
+
+[ts/api/subscribe_event.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L14)
 
 ___
 
@@ -884,43 +922,185 @@ ___
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/pass_through_proxy.ts#L19)
+[ts/api/subscribe_event.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L25)
 
 ___
 
-### sendHttpRequest
+### publish
 
-▸ **sendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `json_extension`, `cb`): `void`
+▸ **publish**(`data`, `cb`, `json_extension`): `boolean`
 
-发送一个透传 HTTP 请求
+发布事件
+
+**`note`**
+<pre>
+200:成功
+403:应用没开通事件服务
+404:禁用了特定事件
+414:参数错误
+500:未知错误
+</pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `host` | `string` | 要发送的 HTTP 请求 Host 地址 |
-| `path` | `string` | URL 中除了 Host 的 Path |
-| `method` | [`NIMSendHttpRequestMethods`](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods) | 要发送的 HTTP 请求方式 |
-| `headers` | `string` | - |
-| `body` | `string` | 要发送的 HTTP 请求 Body 内容 |
-| `json_extension` | `string` | 拓展字段，暂时无用 |
-| `cb` | [`SendHttpRequestCallback`](../wiki/def.pass_through_proxy_def#sendhttprequestcallback) | 发送请求后的数据回调函数 |
+| `data` | [`EventData`](../wiki/def.subscribe_event_def.EventData) | - |
+| `cb` | [`PublishEventCallback`](../wiki/def.subscribe_event_def#publisheventcallback) | 发布事件回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/subscribe_event.ts:43](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L43)
+
+___
+
+### subscribe
+
+▸ **subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `json_extension`): `boolean`
+
+订阅事件
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+500:未知错误
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
+| `ttl` | `number` | 订阅有效期，单位：秒，范围：60s到30天 |
+| `syncType` | [`NIMEventSubscribeSyncEventType`](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType) | - |
+| `accids` | `string`[] | - |
+| `cb` | [`SubscribeEventCallback`](../wiki/def.subscribe_event_def#subscribeeventcallback) | 订阅事件回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/subscribe_event.ts:62](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L62)
+
+___
+
+### unSubscribe
+
+▸ **unSubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `boolean`
+
+按账号取消指定事件的订阅关系
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+500:未知错误
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
+| `accids` | `string`[] | - |
+| `cb` | [`UnSubscribeEventCallback`](../wiki/def.subscribe_event_def#unsubscribeeventcallback) | 取消订阅事件回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/subscribe_event.ts:84](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L84)
+
+___
+
+### batchUnSubscribe
+
+▸ **batchUnSubscribe**(`eventType`, `cb`, `json_extension`): `boolean`
+
+取消指定事件的全部订阅关系
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+500:未知错误
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
+| `cb` | [`BatchUnSubscribeEventCallback`](../wiki/def.subscribe_event_def#batchunsubscribeeventcallback) | 取消订阅事件回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/subscribe_event.ts:103](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L103)
+
+___
+
+### querySubscribe
+
+▸ **querySubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `void`
+
+按账号查询指定事件订阅关系
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+500:未知错误
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
+| `accids` | `string`[] | - |
+| `cb` | [`QuerySubscribeEventCallback`](../wiki/def.subscribe_event_def#querysubscribeeventcallback) | 查询订阅关系回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
 `void`
 
-void 无返回值
+bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:34](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/pass_through_proxy.ts#L34)
+[ts/api/subscribe_event.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L122)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -938,7 +1118,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -968,20 +1148,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### proxy
+### subscribeEvent
 
-• **proxy**: [`NIMPassThroughProxyAPI`](../wiki/def.pass_through_proxy_def.NIMPassThroughProxyAPI)
+• **subscribeEvent**: [`NIMSubscribeEventAPI`](../wiki/def.subscribe_event_def.NIMSubscribeEventAPI)
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/pass_through_proxy.ts#L12)
+[ts/api/subscribe_event.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L18)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMPassThroughProxy**()
+• **new NIMSubscribeEvent**()
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/pass_through_proxy.ts#L13)
+[ts/api/subscribe_event.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L19)

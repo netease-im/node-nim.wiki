@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[ts/def/session_def.ts:104](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L104)
+[ts/def/session_def.ts:104](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L104)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:106](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L106)
+[ts/def/session_def.ts:106](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L106)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:108](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L108)
+[ts/def/session_def.ts:108](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L108)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:110](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L110)
+[ts/def/session_def.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L110)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:112](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L112)
+[ts/def/session_def.ts:112](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L112)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:114](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L114)
+[ts/def/session_def.ts:114](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L114)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:116](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L116)
+[ts/def/session_def.ts:116](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L116)
 
 ___
 
@@ -194,7 +194,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:118](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L118)
+[ts/def/session_def.ts:118](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L118)
 
 ___
 
@@ -215,7 +215,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:120](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L120)
+[ts/def/session_def.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L120)
 
 ___
 
@@ -238,7 +238,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:122](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L122)
+[ts/def/session_def.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L122)
 
 ___
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:124](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L124)
+[ts/def/session_def.ts:124](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L124)
 
 ___
 
@@ -283,7 +283,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:126](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L126)
+[ts/def/session_def.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L126)
 
 ___
 
@@ -307,7 +307,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:129](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L129)
+[ts/def/session_def.ts:129](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L129)
 
 ___
 
@@ -331,7 +331,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:131](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L131)
+[ts/def/session_def.ts:131](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L131)
 
 ___
 
@@ -352,7 +352,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:133](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L133)
+[ts/def/session_def.ts:133](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L133)
 
 ___
 
@@ -375,7 +375,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:135](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L135)
+[ts/def/session_def.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L135)
 
 ___
 
@@ -397,7 +397,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:137](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L137)
+[ts/def/session_def.ts:137](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L137)
 
 ___
 
@@ -417,7 +417,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:139](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L139)
+[ts/def/session_def.ts:139](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L139)
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:141](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L141)
+[ts/def/session_def.ts:141](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L141)
 
 ___
 
@@ -460,4 +460,4 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:143](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L143)
+[ts/def/session_def.ts:143](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L143)

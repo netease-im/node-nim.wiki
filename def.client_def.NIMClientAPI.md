@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[ts/def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L297)
+[ts/def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L297)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:302](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L302)
+[ts/def/client_def.ts:302](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L302)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:304](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L304)
+[ts/def/client_def.ts:304](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L304)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:310](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L310)
+[ts/def/client_def.ts:310](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L310)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:314](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L314)
+[ts/def/client_def.ts:314](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L314)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:316](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L316)
+[ts/def/client_def.ts:316](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L316)
 
 ___
 
@@ -157,7 +157,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:318](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L318)
+[ts/def/client_def.ts:318](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L318)
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:320](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L320)
+[ts/def/client_def.ts:320](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L320)
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:322](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L322)
+[ts/def/client_def.ts:322](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L322)
 
 ___
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:324](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L324)
+[ts/def/client_def.ts:324](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L324)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:326](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L326)
+[ts/def/client_def.ts:326](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L326)
 
 ___
 
@@ -260,7 +260,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:330](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L330)
+[ts/def/client_def.ts:330](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L330)
 
 ___
 
@@ -274,7 +274,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:332](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L332)
+[ts/def/client_def.ts:332](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L332)
 
 ___
 
@@ -295,7 +295,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:334](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L334)
+[ts/def/client_def.ts:334](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L334)
 
 ___
 
@@ -309,4 +309,4 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:336](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L336)
+[ts/def/client_def.ts:336](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L336)

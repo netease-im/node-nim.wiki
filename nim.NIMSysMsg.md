@@ -1,6 +1,6 @@
 # Class: NIMSysMsg
 
-[api/sysmsg](../wiki/api.sysmsg).NIMSysMsg
+[nim](../wiki/nim).NIMSysMsg
 
 ## Hierarchy
 
@@ -12,47 +12,47 @@
 
 ### Methods
 
-- [once](../wiki/api.sysmsg.NIMSysMsg#once)
-- [on](../wiki/api.sysmsg.NIMSysMsg#on)
-- [listenerCount](../wiki/api.sysmsg.NIMSysMsg#listenercount)
-- [getEventListeners](../wiki/api.sysmsg.NIMSysMsg#geteventlisteners)
-- [addListener](../wiki/api.sysmsg.NIMSysMsg#addlistener)
-- [removeListener](../wiki/api.sysmsg.NIMSysMsg#removelistener)
-- [off](../wiki/api.sysmsg.NIMSysMsg#off)
-- [removeAllListeners](../wiki/api.sysmsg.NIMSysMsg#removealllisteners)
-- [setMaxListeners](../wiki/api.sysmsg.NIMSysMsg#setmaxlisteners)
-- [getMaxListeners](../wiki/api.sysmsg.NIMSysMsg#getmaxlisteners)
-- [listeners](../wiki/api.sysmsg.NIMSysMsg#listeners)
-- [rawListeners](../wiki/api.sysmsg.NIMSysMsg#rawlisteners)
-- [emit](../wiki/api.sysmsg.NIMSysMsg#emit)
-- [listenerCount](../wiki/api.sysmsg.NIMSysMsg#listenercount)
-- [prependListener](../wiki/api.sysmsg.NIMSysMsg#prependlistener)
-- [prependOnceListener](../wiki/api.sysmsg.NIMSysMsg#prependoncelistener)
-- [eventNames](../wiki/api.sysmsg.NIMSysMsg#eventnames)
-- [on](../wiki/api.sysmsg.NIMSysMsg#on)
-- [once](../wiki/api.sysmsg.NIMSysMsg#once)
-- [initEventHandlers](../wiki/api.sysmsg.NIMSysMsg#initeventhandlers)
-- [sendCustomNotificationMsg](../wiki/api.sysmsg.NIMSysMsg#sendcustomnotificationmsg)
-- [queryMsgAsync](../wiki/api.sysmsg.NIMSysMsg#querymsgasync)
-- [queryUnreadCount](../wiki/api.sysmsg.NIMSysMsg#queryunreadcount)
-- [setStatusAsync](../wiki/api.sysmsg.NIMSysMsg#setstatusasync)
-- [readAllAsync](../wiki/api.sysmsg.NIMSysMsg#readallasync)
-- [deleteAsync](../wiki/api.sysmsg.NIMSysMsg#deleteasync)
-- [deleteAllAsync](../wiki/api.sysmsg.NIMSysMsg#deleteallasync)
-- [setStatusByTypeAsync](../wiki/api.sysmsg.NIMSysMsg#setstatusbytypeasync)
-- [deleteByTypeAsync](../wiki/api.sysmsg.NIMSysMsg#deletebytypeasync)
+- [once](../wiki/nim.NIMSysMsg#once)
+- [on](../wiki/nim.NIMSysMsg#on)
+- [listenerCount](../wiki/nim.NIMSysMsg#listenercount)
+- [getEventListeners](../wiki/nim.NIMSysMsg#geteventlisteners)
+- [addListener](../wiki/nim.NIMSysMsg#addlistener)
+- [removeListener](../wiki/nim.NIMSysMsg#removelistener)
+- [off](../wiki/nim.NIMSysMsg#off)
+- [removeAllListeners](../wiki/nim.NIMSysMsg#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMSysMsg#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMSysMsg#getmaxlisteners)
+- [listeners](../wiki/nim.NIMSysMsg#listeners)
+- [rawListeners](../wiki/nim.NIMSysMsg#rawlisteners)
+- [emit](../wiki/nim.NIMSysMsg#emit)
+- [listenerCount](../wiki/nim.NIMSysMsg#listenercount)
+- [prependListener](../wiki/nim.NIMSysMsg#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMSysMsg#prependoncelistener)
+- [eventNames](../wiki/nim.NIMSysMsg#eventnames)
+- [on](../wiki/nim.NIMSysMsg#on)
+- [once](../wiki/nim.NIMSysMsg#once)
+- [initEventHandlers](../wiki/nim.NIMSysMsg#initeventhandlers)
+- [sendCustomNotificationMsg](../wiki/nim.NIMSysMsg#sendcustomnotificationmsg)
+- [queryMsgAsync](../wiki/nim.NIMSysMsg#querymsgasync)
+- [queryUnreadCount](../wiki/nim.NIMSysMsg#queryunreadcount)
+- [setStatusAsync](../wiki/nim.NIMSysMsg#setstatusasync)
+- [readAllAsync](../wiki/nim.NIMSysMsg#readallasync)
+- [deleteAsync](../wiki/nim.NIMSysMsg#deleteasync)
+- [deleteAllAsync](../wiki/nim.NIMSysMsg#deleteallasync)
+- [setStatusByTypeAsync](../wiki/nim.NIMSysMsg#setstatusbytypeasync)
+- [deleteByTypeAsync](../wiki/nim.NIMSysMsg#deletebytypeasync)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.sysmsg.NIMSysMsg#errormonitor)
-- [captureRejectionSymbol](../wiki/api.sysmsg.NIMSysMsg#capturerejectionsymbol)
-- [captureRejections](../wiki/api.sysmsg.NIMSysMsg#capturerejections)
-- [defaultMaxListeners](../wiki/api.sysmsg.NIMSysMsg#defaultmaxlisteners)
-- [sysmsg](../wiki/api.sysmsg.NIMSysMsg#sysmsg)
+- [errorMonitor](../wiki/nim.NIMSysMsg#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMSysMsg#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMSysMsg#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMSysMsg#defaultmaxlisteners)
+- [sysmsg](../wiki/nim.NIMSysMsg#sysmsg)
 
 ### Constructors
 
-- [constructor](../wiki/api.sysmsg.NIMSysMsg#constructor)
+- [constructor](../wiki/nim.NIMSysMsg#constructor)
 
 ## Methods
 
@@ -344,7 +344,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **addListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -359,7 +359,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -369,7 +369,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **removeListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -459,7 +459,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -469,7 +469,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **off**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 Alias for `emitter.removeListener()`.
 
@@ -484,7 +484,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -494,7 +494,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **removeAllListeners**(`event?`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -514,7 +514,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -524,7 +524,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **setMaxListeners**(`n`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -543,7 +543,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -556,7 +556,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.sysmsg.NIMSysMsg#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMSysMsg#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -738,7 +738,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **prependListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -764,7 +764,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -774,7 +774,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -798,7 +798,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
@@ -840,7 +840,7 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **on**(`event`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Parameters
 
@@ -851,13 +851,13 @@ ___
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
-[ts/api/sysmsg.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L11)
+[ts/api/sysmsg.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L11)
 
-▸ **on**(`event`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **on**(`event`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Parameters
 
@@ -868,17 +868,17 @@ ___
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
-[ts/api/sysmsg.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L12)
+[ts/api/sysmsg.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L12)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **once**(`event`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Parameters
 
@@ -889,13 +889,13 @@ ___
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
-[ts/api/sysmsg.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L13)
+[ts/api/sysmsg.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L13)
 
-▸ **once**(`event`, `listener`): [`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+▸ **once**(`event`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Parameters
 
@@ -906,11 +906,11 @@ ___
 
 #### Returns
 
-[`NIMSysMsg`](../wiki/api.sysmsg.NIMSysMsg)
+[`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
 #### Defined in
 
-[ts/api/sysmsg.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L14)
+[ts/api/sysmsg.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L14)
 
 ___
 
@@ -926,7 +926,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L25)
+[ts/api/sysmsg.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L25)
 
 ___
 
@@ -950,7 +950,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:33](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L33)
+[ts/api/sysmsg.ts:33](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L33)
 
 ___
 
@@ -977,7 +977,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/sysmsg.ts:44](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L44)
+[ts/api/sysmsg.ts:44](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L44)
 
 ___
 
@@ -1007,7 +1007,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:60](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L60)
+[ts/api/sysmsg.ts:60](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L60)
 
 ___
 
@@ -1039,7 +1039,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:75](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L75)
+[ts/api/sysmsg.ts:75](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L75)
 
 ___
 
@@ -1069,7 +1069,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:91](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L91)
+[ts/api/sysmsg.ts:91](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L91)
 
 ___
 
@@ -1100,7 +1100,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/sysmsg.ts:105](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L105)
+[ts/api/sysmsg.ts:105](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L105)
 
 ___
 
@@ -1130,7 +1130,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:120](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L120)
+[ts/api/sysmsg.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L120)
 
 ___
 
@@ -1162,7 +1162,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:135](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L135)
+[ts/api/sysmsg.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L135)
 
 ___
 
@@ -1193,13 +1193,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:152](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L152)
+[ts/api/sysmsg.ts:152](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L152)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1217,7 +1217,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1253,7 +1253,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L18)
+[ts/api/sysmsg.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L18)
 
 ## Constructors
 
@@ -1263,4 +1263,4 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/sysmsg.ts#L19)
+[ts/api/sysmsg.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L19)

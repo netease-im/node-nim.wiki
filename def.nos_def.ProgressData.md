@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/def/nos_def.ts:56](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L56)
+[ts/def/nos_def.ts:56](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L56)

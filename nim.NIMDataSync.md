@@ -1,58 +1,49 @@
-# Class: NIMNOS
+# Class: NIMDataSync
 
-[api/nos](../wiki/api.nos).NIMNOS
+[nim](../wiki/nim).NIMDataSync
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMNOS`**
+  ↳ **`NIMDataSync`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.nos.NIMNOS#once)
-- [on](../wiki/api.nos.NIMNOS#on)
-- [listenerCount](../wiki/api.nos.NIMNOS#listenercount)
-- [getEventListeners](../wiki/api.nos.NIMNOS#geteventlisteners)
-- [addListener](../wiki/api.nos.NIMNOS#addlistener)
-- [removeListener](../wiki/api.nos.NIMNOS#removelistener)
-- [off](../wiki/api.nos.NIMNOS#off)
-- [removeAllListeners](../wiki/api.nos.NIMNOS#removealllisteners)
-- [setMaxListeners](../wiki/api.nos.NIMNOS#setmaxlisteners)
-- [getMaxListeners](../wiki/api.nos.NIMNOS#getmaxlisteners)
-- [listeners](../wiki/api.nos.NIMNOS#listeners)
-- [rawListeners](../wiki/api.nos.NIMNOS#rawlisteners)
-- [emit](../wiki/api.nos.NIMNOS#emit)
-- [listenerCount](../wiki/api.nos.NIMNOS#listenercount)
-- [prependListener](../wiki/api.nos.NIMNOS#prependlistener)
-- [prependOnceListener](../wiki/api.nos.NIMNOS#prependoncelistener)
-- [eventNames](../wiki/api.nos.NIMNOS#eventnames)
-- [on](../wiki/api.nos.NIMNOS#on)
-- [once](../wiki/api.nos.NIMNOS#once)
-- [initEventHandlers](../wiki/api.nos.NIMNOS#initeventhandlers)
-- [initConfig](../wiki/api.nos.NIMNOS#initconfig)
-- [fetchMedia](../wiki/api.nos.NIMNOS#fetchmedia)
-- [stopFetchMedia](../wiki/api.nos.NIMNOS#stopfetchmedia)
-- [uploadResource](../wiki/api.nos.NIMNOS#uploadresource)
-- [stopUploadResource](../wiki/api.nos.NIMNOS#stopuploadresource)
-- [downloadResource](../wiki/api.nos.NIMNOS#downloadresource)
-- [stopDownloadResource](../wiki/api.nos.NIMNOS#stopdownloadresource)
-- [safeURLToOriginURL](../wiki/api.nos.NIMNOS#safeurltooriginurl)
-- [setSupportQuickTrans](../wiki/api.nos.NIMNOS#setsupportquicktrans)
+- [once](../wiki/nim.NIMDataSync#once)
+- [on](../wiki/nim.NIMDataSync#on)
+- [listenerCount](../wiki/nim.NIMDataSync#listenercount)
+- [getEventListeners](../wiki/nim.NIMDataSync#geteventlisteners)
+- [addListener](../wiki/nim.NIMDataSync#addlistener)
+- [removeListener](../wiki/nim.NIMDataSync#removelistener)
+- [off](../wiki/nim.NIMDataSync#off)
+- [removeAllListeners](../wiki/nim.NIMDataSync#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMDataSync#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMDataSync#getmaxlisteners)
+- [listeners](../wiki/nim.NIMDataSync#listeners)
+- [rawListeners](../wiki/nim.NIMDataSync#rawlisteners)
+- [emit](../wiki/nim.NIMDataSync#emit)
+- [listenerCount](../wiki/nim.NIMDataSync#listenercount)
+- [prependListener](../wiki/nim.NIMDataSync#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMDataSync#prependoncelistener)
+- [eventNames](../wiki/nim.NIMDataSync#eventnames)
+- [on](../wiki/nim.NIMDataSync#on)
+- [once](../wiki/nim.NIMDataSync#once)
+- [initEventHandlers](../wiki/nim.NIMDataSync#initeventhandlers)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.nos.NIMNOS#errormonitor)
-- [captureRejectionSymbol](../wiki/api.nos.NIMNOS#capturerejectionsymbol)
-- [captureRejections](../wiki/api.nos.NIMNOS#capturerejections)
-- [defaultMaxListeners](../wiki/api.nos.NIMNOS#defaultmaxlisteners)
-- [nos](../wiki/api.nos.NIMNOS#nos)
+- [errorMonitor](../wiki/nim.NIMDataSync#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMDataSync#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMDataSync#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMDataSync#defaultmaxlisteners)
+- [dataSync](../wiki/nim.NIMDataSync#datasync)
 
 ### Constructors
 
-- [constructor](../wiki/api.nos.NIMNOS#constructor)
+- [constructor](../wiki/nim.NIMDataSync#constructor)
 
 ## Methods
 
@@ -344,7 +335,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **addListener**(`eventName`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -359,7 +350,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -369,7 +360,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **removeListener**(`eventName`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -459,7 +450,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -469,7 +460,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **off**(`eventName`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 Alias for `emitter.removeListener()`.
 
@@ -484,7 +475,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -494,7 +485,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **removeAllListeners**(`event?`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -514,7 +505,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -524,7 +515,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **setMaxListeners**(`n`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -543,7 +534,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -556,7 +547,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.nos.NIMNOS#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMDataSync#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -738,7 +729,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **prependListener**(`eventName`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -764,7 +755,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -774,7 +765,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -798,7 +789,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
@@ -840,77 +831,43 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **on**(`event`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"downloadComplete"`` |
+| `event` | ``"complete"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
-[ts/api/nos.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L12)
-
-▸ **on**(`event`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"uploadComplete"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
-
-#### Defined in
-
-[ts/api/nos.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L13)
+[ts/api/data_sync.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L7)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
+▸ **once**(`event`, `listener`): [`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"downloadComplete"`` |
+| `event` | ``"complete"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
+[`NIMDataSync`](../wiki/nim.NIMDataSync)
 
 #### Defined in
 
-[ts/api/nos.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L14)
-
-▸ **once**(`event`, `listener`): [`NIMNOS`](../wiki/api.nos.NIMNOS)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"uploadComplete"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMNOS`](../wiki/api.nos.NIMNOS)
-
-#### Defined in
-
-[ts/api/nos.ts:15](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L15)
+[ts/api/data_sync.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L8)
 
 ___
 
@@ -926,292 +883,13 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:26](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L26)
-
-___
-
-### initConfig
-
-▸ **initConfig**(`param`, `cb`): `void`
-
-Nos模块初始化接口，对上传资源时使用的各场景资源生命周期进行初始化，开发者最多可自定义10个场景，并指定场景资源的生命周期，并可以对缺省场景（kNIMNosDefaultTagResource、kNIMNosDefaultTagIM）进行覆盖（重新指定生命周期）
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `param` | [`InitNosConfigParam`](../wiki/def.nos_def.InitNosConfigParam) | 初始化参数 |
-| `cb` | [`InitNosResultCallback`](../wiki/def.nos_def#initnosresultcallback) | 结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/nos.ts:35](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L35)
-
-___
-
-### fetchMedia
-
-▸ **fetchMedia**(`msg`, `json_extension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
-
-获取资源
-
-**`note`**
-<pre>
-200:成功
-10206:下载暂停
-408:请求过程超时
-其他:参见HTTP协议或CURL错误码
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息内容 |
-| `json_extension` | `string` | json扩展参数 |
-| `res_cb` | [`DownloadMediaCallback`](../wiki/def.nos_def#downloadmediacallback) | 下载的回调函数 |
-| `prg_cb` | [`ProgressCallback`](../wiki/def.nos_def#progresscallback) | 下载进度的回调函数 |
-| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 下载速度的回调函数 |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/nos.ts:55](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L55)
-
-___
-
-### stopFetchMedia
-
-▸ **stopFetchMedia**(`msg`): `boolean`
-
-停止获取资源（目前仅对文件消息类型有效）
-
-**`note`** 错误码	10206:成功
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息内容 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/nos.ts:69](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L69)
-
-___
-
-### uploadResource
-
-▸ **uploadResource**(`local_file`, `tag`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
-
-上传资源
-
-**`note`**
-<pre>
-200:成功
-10200:上传暂停
-408:请求过程超时
-其他:参见HTTP协议或CURL错误码
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `local_file` | `string` | 本地文件的完整路径，路径名必须是utf-8 |
-| `tag` | `string` | 场景标签，主要用于确定文件的保存时间 |
-| `param` | [`NOSParams`](../wiki/def.nos_def.NOSParams) | NOS扩展上传\下载接口参数 nim_nos_download_ex" |
-| `res_cb` | [`UploadMediaExCallback`](../wiki/def.nos_def#uploadmediaexcallback) | 扩展上传的回调函数 |
-| `prg_cb` | [`ProgressExCallback`](../wiki/def.nos_def#progressexcallback) | 扩展上传进度的回调函数 |
-| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 上传速度的回调函数 |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) | 最终上传信息的回调函数 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/nos.ts:91](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L91)
-
-___
-
-### stopUploadResource
-
-▸ **stopUploadResource**(`task_id`, `json_extension`): `boolean`
-
-停止上传资源(只能用于调用了UploadResource接口的上传任务)
-
-**`note`**
-<pre>
-10200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `task_id` | `string` | 停止上传任务的ID |
-| `json_extension` | `string` | json扩展参数 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/nos.ts:110](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L110)
-
-___
-
-### downloadResource
-
-▸ **downloadResource**(`nosUrl`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
-
-下载资源
-
-**`note`**
-<pre>
-200:成功
-10200:上传暂停
-408:请求过程超时
-其他:参见HTTP协议或CURL错误码
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `nosUrl` | `string` | 下载资源的URL |
-| `param` | [`NOSParams`](../wiki/def.nos_def.NOSParams) | NOS扩展上传\下载接口参数 |
-| `res_cb` | [`DownloadMediaExCallback`](../wiki/def.nos_def#downloadmediaexcallback) | 扩展下载的回调函数 |
-| `prg_cb` | [`ProgressExCallback`](../wiki/def.nos_def#progressexcallback) | 扩展下载进度的回调函数 |
-| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 下载速度的回调函数 |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/nos.ts:130](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L130)
-
-___
-
-### stopDownloadResource
-
-▸ **stopDownloadResource**(`task_id`, `json_extension`): `boolean`
-
-停止下载资源(只能用于调用了DownloadResourceEx接口的下载任务)
-
-**`note`**
-<pre>
-10206:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `task_id` | `string` | 停止下载任务的ID |
-| `json_extension` | `string` | json扩展参数 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/nos.ts:148](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L148)
-
-___
-
-### safeURLToOriginURL
-
-▸ **safeURLToOriginURL**(`safe_url`, `cb`, `json_extension`): `void`
-
-根据安全链接(短链)换取源链接
-
-**`note`**
-<pre>
-200:成功
-414 不存在该短链或 safe_url 不是一个有效的短链
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `safe_url` | `string` | 安全链接(短链) |
-| `cb` | [`SafeURLToOriginURLCallback`](../wiki/def.nos_def#safeurltooriginurlcallback) | 结果回调 |
-| `json_extension` | `string` | json扩展参数 |
-
-#### Returns
-
-`void`
-
-void
-
-#### Defined in
-
-[ts/api/nos.ts:163](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L163)
-
-___
-
-### setSupportQuickTrans
-
-▸ **setSupportQuickTrans**(`quick`): `void`
-
-打开或关闭文件快传开关
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `quick` | `boolean` | 是否打开 true:打开 false:关闭 |
-
-#### Returns
-
-`void`
-
-void
-
-#### Defined in
-
-[ts/api/nos.ts:173](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L173)
+[ts/api/data_sync.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L19)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1229,7 +907,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1259,20 +937,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### nos
+### dataSync
 
-• **nos**: [`NIMNOSAPI`](../wiki/def.nos_def.NIMNOSAPI)
+• **dataSync**: [`NIMDataSyncAPI`](../wiki/def.data_sync_def.NIMDataSyncAPI)
 
 #### Defined in
 
-[ts/api/nos.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L19)
+[ts/api/data_sync.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L12)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMNOS**()
+• **new NIMDataSync**()
 
 #### Defined in
 
-[ts/api/nos.ts:20](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/nos.ts#L20)
+[ts/api/data_sync.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L13)

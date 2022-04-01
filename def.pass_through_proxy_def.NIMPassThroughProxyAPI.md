@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L12)
+[ts/def/pass_through_proxy_def.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L12)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L14)
+[ts/def/pass_through_proxy_def.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L14)

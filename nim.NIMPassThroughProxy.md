@@ -1,53 +1,50 @@
-# Class: NIMOnlineSession
+# Class: NIMPassThroughProxy
 
-[api/online_session](../wiki/api.online_session).NIMOnlineSession
+[nim](../wiki/nim).NIMPassThroughProxy
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMOnlineSession`**
+  ↳ **`NIMPassThroughProxy`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.online_session.NIMOnlineSession#once)
-- [on](../wiki/api.online_session.NIMOnlineSession#on)
-- [listenerCount](../wiki/api.online_session.NIMOnlineSession#listenercount)
-- [getEventListeners](../wiki/api.online_session.NIMOnlineSession#geteventlisteners)
-- [addListener](../wiki/api.online_session.NIMOnlineSession#addlistener)
-- [removeListener](../wiki/api.online_session.NIMOnlineSession#removelistener)
-- [off](../wiki/api.online_session.NIMOnlineSession#off)
-- [removeAllListeners](../wiki/api.online_session.NIMOnlineSession#removealllisteners)
-- [setMaxListeners](../wiki/api.online_session.NIMOnlineSession#setmaxlisteners)
-- [getMaxListeners](../wiki/api.online_session.NIMOnlineSession#getmaxlisteners)
-- [listeners](../wiki/api.online_session.NIMOnlineSession#listeners)
-- [rawListeners](../wiki/api.online_session.NIMOnlineSession#rawlisteners)
-- [emit](../wiki/api.online_session.NIMOnlineSession#emit)
-- [listenerCount](../wiki/api.online_session.NIMOnlineSession#listenercount)
-- [prependListener](../wiki/api.online_session.NIMOnlineSession#prependlistener)
-- [prependOnceListener](../wiki/api.online_session.NIMOnlineSession#prependoncelistener)
-- [eventNames](../wiki/api.online_session.NIMOnlineSession#eventnames)
-- [on](../wiki/api.online_session.NIMOnlineSession#on)
-- [once](../wiki/api.online_session.NIMOnlineSession#once)
-- [initEventHandlers](../wiki/api.online_session.NIMOnlineSession#initeventhandlers)
-- [querySessionList](../wiki/api.online_session.NIMOnlineSession#querysessionlist)
-- [querySession](../wiki/api.online_session.NIMOnlineSession#querysession)
-- [updateSession](../wiki/api.online_session.NIMOnlineSession#updatesession)
-- [deleteSession](../wiki/api.online_session.NIMOnlineSession#deletesession)
+- [once](../wiki/nim.NIMPassThroughProxy#once)
+- [on](../wiki/nim.NIMPassThroughProxy#on)
+- [listenerCount](../wiki/nim.NIMPassThroughProxy#listenercount)
+- [getEventListeners](../wiki/nim.NIMPassThroughProxy#geteventlisteners)
+- [addListener](../wiki/nim.NIMPassThroughProxy#addlistener)
+- [removeListener](../wiki/nim.NIMPassThroughProxy#removelistener)
+- [off](../wiki/nim.NIMPassThroughProxy#off)
+- [removeAllListeners](../wiki/nim.NIMPassThroughProxy#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMPassThroughProxy#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMPassThroughProxy#getmaxlisteners)
+- [listeners](../wiki/nim.NIMPassThroughProxy#listeners)
+- [rawListeners](../wiki/nim.NIMPassThroughProxy#rawlisteners)
+- [emit](../wiki/nim.NIMPassThroughProxy#emit)
+- [listenerCount](../wiki/nim.NIMPassThroughProxy#listenercount)
+- [prependListener](../wiki/nim.NIMPassThroughProxy#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMPassThroughProxy#prependoncelistener)
+- [eventNames](../wiki/nim.NIMPassThroughProxy#eventnames)
+- [on](../wiki/nim.NIMPassThroughProxy#on)
+- [once](../wiki/nim.NIMPassThroughProxy#once)
+- [initEventHandlers](../wiki/nim.NIMPassThroughProxy#initeventhandlers)
+- [sendHttpRequest](../wiki/nim.NIMPassThroughProxy#sendhttprequest)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.online_session.NIMOnlineSession#errormonitor)
-- [captureRejectionSymbol](../wiki/api.online_session.NIMOnlineSession#capturerejectionsymbol)
-- [captureRejections](../wiki/api.online_session.NIMOnlineSession#capturerejections)
-- [defaultMaxListeners](../wiki/api.online_session.NIMOnlineSession#defaultmaxlisteners)
-- [session](../wiki/api.online_session.NIMOnlineSession#session)
+- [errorMonitor](../wiki/nim.NIMPassThroughProxy#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMPassThroughProxy#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMPassThroughProxy#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMPassThroughProxy#defaultmaxlisteners)
+- [proxy](../wiki/nim.NIMPassThroughProxy#proxy)
 
 ### Constructors
 
-- [constructor](../wiki/api.online_session.NIMOnlineSession#constructor)
+- [constructor](../wiki/nim.NIMPassThroughProxy#constructor)
 
 ## Methods
 
@@ -339,7 +336,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **addListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -354,7 +351,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -364,7 +361,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **removeListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -454,7 +451,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -464,7 +461,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **off**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 Alias for `emitter.removeListener()`.
 
@@ -479,7 +476,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -489,7 +486,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **removeAllListeners**(`event?`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -509,7 +506,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -519,7 +516,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **setMaxListeners**(`n`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -538,7 +535,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -551,7 +548,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.online_session.NIMOnlineSession#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMPassThroughProxy#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -733,7 +730,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **prependListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -759,7 +756,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -769,7 +766,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -793,7 +790,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
@@ -835,43 +832,43 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **on**(`event`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"change"`` |
+| `event` | ``"receiveHttpMsg"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
-[ts/api/online_session.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L11)
+[ts/api/pass_through_proxy.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L7)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+▸ **once**(`event`, `listener`): [`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"change"`` |
+| `event` | ``"receiveHttpMsg"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMOnlineSession`](../wiki/api.online_session.NIMOnlineSession)
+[`NIMPassThroughProxy`](../wiki/nim.NIMPassThroughProxy)
 
 #### Defined in
 
-[ts/api/online_session.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L12)
+[ts/api/pass_through_proxy.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L8)
 
 ___
 
@@ -887,25 +884,27 @@ ___
 
 #### Defined in
 
-[ts/api/online_session.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L23)
+[ts/api/pass_through_proxy.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L19)
 
 ___
 
-### querySessionList
+### sendHttpRequest
 
-▸ **querySessionList**(`minTime`, `maxTime`, `needLastMsg`, `limit`, `cb`): `void`
+▸ **sendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `json_extension`, `cb`): `void`
 
-会话服务 查询会话列表
+发送一个透传 HTTP 请求
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `minTime` | `number` | 最小时间戳,未知可以填0,表示到最早时间 |
-| `maxTime` | `number` | 最大时间戳,未知可以填0,表示从当前时间 |
-| `needLastMsg` | `boolean` | 是否需要返回lastMsg，默认true |
-| `limit` | `number` | 结果集limit，最大100，缺省值100 |
-| `cb` | [`QueryOnlineSessionListCallback`](../wiki/def.online_session_def#queryonlinesessionlistcallback) | 结果回调  可查看NIMQueryOnlineSessionListCallback定义 |
+| `host` | `string` | 要发送的 HTTP 请求 Host 地址 |
+| `path` | `string` | URL 中除了 Host 的 Path |
+| `method` | [`NIMSendHttpRequestMethods`](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods) | 要发送的 HTTP 请求方式 |
+| `headers` | `string` | - |
+| `body` | `string` | 要发送的 HTTP 请求 Body 内容 |
+| `json_extension` | `string` | 拓展字段，暂时无用 |
+| `cb` | [`SendHttpRequestCallback`](../wiki/def.pass_through_proxy_def#sendhttprequestcallback) | 发送请求后的数据回调函数 |
 
 #### Returns
 
@@ -915,91 +914,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/online_session.ts:35](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L35)
-
-___
-
-### querySession
-
-▸ **querySession**(`to_type`, `session_id`, `cb`): `void`
-
-会话服务 查询会话
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
-| `session_id` | `string` | 会话ID |
-| `cb` | [`QueryOnlineSessionInfoCallback`](../wiki/def.online_session_def#queryonlinesessioninfocallback) | 结果回调  可查看NIMQuerySessionInfoCallback定义 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/online_session.ts:49](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L49)
-
-___
-
-### updateSession
-
-▸ **updateSession**(`to_type`, `session_id`, `ext`, `cb`): `void`
-
-会话服务 更新会话
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
-| `session_id` | `string` | 会话ID |
-| `ext` | `string` | 会话的扩展字段 |
-| `cb` | [`UpdateOnlineSessionInfoCallback`](../wiki/def.online_session_def#updateonlinesessioninfocallback) | 结果回调  可查看NIMUpdateSessionInfoCallback定义 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/online_session.ts:62](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L62)
-
-___
-
-### deleteSession
-
-▸ **deleteSession**(`param`, `cb`): `void`
-
-会话服务 删除会话
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `param` | [`DeleteSessionParam`](../wiki/def.online_session_def.DeleteSessionParam) | 要删除的会话列 |
-| `cb` | [`DeleteOnlineSessionInfoCallback`](../wiki/def.online_session_def#deleteonlinesessioninfocallback) | 结果回调  可查看DeleteSessionInfoCallback定义 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/online_session.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L74)
+[ts/api/pass_through_proxy.ts:34](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L34)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1017,7 +938,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1047,20 +968,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### session
+### proxy
 
-• **session**: [`NIMOnlineSessionAPI`](../wiki/def.online_session_def.NIMOnlineSessionAPI)
+• **proxy**: [`NIMPassThroughProxyAPI`](../wiki/def.pass_through_proxy_def.NIMPassThroughProxyAPI)
 
 #### Defined in
 
-[ts/api/online_session.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L16)
+[ts/api/pass_through_proxy.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L12)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMOnlineSession**()
+• **new NIMPassThroughProxy**()
 
 #### Defined in
 
-[ts/api/online_session.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/online_session.ts#L17)
+[ts/api/pass_through_proxy.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L13)

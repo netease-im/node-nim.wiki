@@ -1,68 +1,58 @@
-# Class: NIMSession
+# Class: NIMNOS
 
-[api/session](../wiki/api.session).NIMSession
+[nim](../wiki/nim).NIMNOS
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMSession`**
+  ↳ **`NIMNOS`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.session.NIMSession#once)
-- [on](../wiki/api.session.NIMSession#on)
-- [listenerCount](../wiki/api.session.NIMSession#listenercount)
-- [getEventListeners](../wiki/api.session.NIMSession#geteventlisteners)
-- [addListener](../wiki/api.session.NIMSession#addlistener)
-- [removeListener](../wiki/api.session.NIMSession#removelistener)
-- [off](../wiki/api.session.NIMSession#off)
-- [removeAllListeners](../wiki/api.session.NIMSession#removealllisteners)
-- [setMaxListeners](../wiki/api.session.NIMSession#setmaxlisteners)
-- [getMaxListeners](../wiki/api.session.NIMSession#getmaxlisteners)
-- [listeners](../wiki/api.session.NIMSession#listeners)
-- [rawListeners](../wiki/api.session.NIMSession#rawlisteners)
-- [emit](../wiki/api.session.NIMSession#emit)
-- [listenerCount](../wiki/api.session.NIMSession#listenercount)
-- [prependListener](../wiki/api.session.NIMSession#prependlistener)
-- [prependOnceListener](../wiki/api.session.NIMSession#prependoncelistener)
-- [eventNames](../wiki/api.session.NIMSession#eventnames)
-- [on](../wiki/api.session.NIMSession#on)
-- [once](../wiki/api.session.NIMSession#once)
-- [initEventHandlers](../wiki/api.session.NIMSession#initeventhandlers)
-- [queryStickTopSessionList](../wiki/api.session.NIMSession#querysticktopsessionlist)
-- [setToStickTopSession](../wiki/api.session.NIMSession#settosticktopsession)
-- [updateToStickTopSession](../wiki/api.session.NIMSession#updatetosticktopsession)
-- [cancelToStickTopSession](../wiki/api.session.NIMSession#canceltosticktopsession)
-- [queryLastFewSessionAsync](../wiki/api.session.NIMSession#querylastfewsessionasync)
-- [queryAllRecentSessionAsync](../wiki/api.session.NIMSession#queryallrecentsessionasync)
-- [deleteRecentSession](../wiki/api.session.NIMSession#deleterecentsession)
-- [deleteAllRecentSession](../wiki/api.session.NIMSession#deleteallrecentsession)
-- [deleteSessionRoamingMessage](../wiki/api.session.NIMSession#deletesessionroamingmessage)
-- [setUnreadCountZeroAsync](../wiki/api.session.NIMSession#setunreadcountzeroasync)
-- [setMultiUnreadCountZeroAsync](../wiki/api.session.NIMSession#setmultiunreadcountzeroasync)
-- [setSessionTop](../wiki/api.session.NIMSession#setsessiontop)
-- [setSessionExtendData](../wiki/api.session.NIMSession#setsessionextenddata)
-- [setAllUnreadCountZeroAsync](../wiki/api.session.NIMSession#setallunreadcountzeroasync)
-- [querySessionDataById](../wiki/api.session.NIMSession#querysessiondatabyid)
-- [queryHasmoreRoammsg](../wiki/api.session.NIMSession#queryhasmoreroammsg)
-- [queryAllHasmoreRoammsg](../wiki/api.session.NIMSession#queryallhasmoreroammsg)
-- [updateHasmoreRoammsg](../wiki/api.session.NIMSession#updatehasmoreroammsg)
-- [deleteHasmoreRoammsg](../wiki/api.session.NIMSession#deletehasmoreroammsg)
+- [once](../wiki/nim.NIMNOS#once)
+- [on](../wiki/nim.NIMNOS#on)
+- [listenerCount](../wiki/nim.NIMNOS#listenercount)
+- [getEventListeners](../wiki/nim.NIMNOS#geteventlisteners)
+- [addListener](../wiki/nim.NIMNOS#addlistener)
+- [removeListener](../wiki/nim.NIMNOS#removelistener)
+- [off](../wiki/nim.NIMNOS#off)
+- [removeAllListeners](../wiki/nim.NIMNOS#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMNOS#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMNOS#getmaxlisteners)
+- [listeners](../wiki/nim.NIMNOS#listeners)
+- [rawListeners](../wiki/nim.NIMNOS#rawlisteners)
+- [emit](../wiki/nim.NIMNOS#emit)
+- [listenerCount](../wiki/nim.NIMNOS#listenercount)
+- [prependListener](../wiki/nim.NIMNOS#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMNOS#prependoncelistener)
+- [eventNames](../wiki/nim.NIMNOS#eventnames)
+- [on](../wiki/nim.NIMNOS#on)
+- [once](../wiki/nim.NIMNOS#once)
+- [initEventHandlers](../wiki/nim.NIMNOS#initeventhandlers)
+- [initConfig](../wiki/nim.NIMNOS#initconfig)
+- [fetchMedia](../wiki/nim.NIMNOS#fetchmedia)
+- [stopFetchMedia](../wiki/nim.NIMNOS#stopfetchmedia)
+- [uploadResource](../wiki/nim.NIMNOS#uploadresource)
+- [stopUploadResource](../wiki/nim.NIMNOS#stopuploadresource)
+- [downloadResource](../wiki/nim.NIMNOS#downloadresource)
+- [stopDownloadResource](../wiki/nim.NIMNOS#stopdownloadresource)
+- [safeURLToOriginURL](../wiki/nim.NIMNOS#safeurltooriginurl)
+- [setSupportQuickTrans](../wiki/nim.NIMNOS#setsupportquicktrans)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.session.NIMSession#errormonitor)
-- [captureRejectionSymbol](../wiki/api.session.NIMSession#capturerejectionsymbol)
-- [captureRejections](../wiki/api.session.NIMSession#capturerejections)
-- [defaultMaxListeners](../wiki/api.session.NIMSession#defaultmaxlisteners)
-- [session](../wiki/api.session.NIMSession#session)
+- [errorMonitor](../wiki/nim.NIMNOS#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMNOS#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMNOS#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMNOS#defaultmaxlisteners)
+- [nos](../wiki/nim.NIMNOS#nos)
 
 ### Constructors
 
-- [constructor](../wiki/api.session.NIMSession#constructor)
+- [constructor](../wiki/nim.NIMNOS#constructor)
 
 ## Methods
 
@@ -354,7 +344,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **addListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -369,7 +359,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -379,7 +369,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **removeListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -469,7 +459,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -479,7 +469,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **off**(`eventName`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 Alias for `emitter.removeListener()`.
 
@@ -494,7 +484,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -504,7 +494,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **removeAllListeners**(`event?`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -524,7 +514,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -534,7 +524,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **setMaxListeners**(`n`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -553,7 +543,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -566,7 +556,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.session.NIMSession#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMNOS#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -748,7 +738,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **prependListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -774,7 +764,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -784,7 +774,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -808,7 +798,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
@@ -850,145 +840,77 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **on**(`event`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"change"`` |
+| `event` | ``"downloadComplete"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
-[ts/api/session.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L16)
+[ts/api/nos.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L12)
 
-▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **on**(`event`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"stickTop"`` |
+| `event` | ``"uploadComplete"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
-[ts/api/session.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L17)
-
-▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"cancelStickTop"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Defined in
-
-[ts/api/session.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L18)
-
-▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"updateTtickTop"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Defined in
-
-[ts/api/session.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L19)
+[ts/api/nos.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L13)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **once**(`event`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"change"`` |
+| `event` | ``"downloadComplete"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
-[ts/api/session.ts:20](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L20)
+[ts/api/nos.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L14)
 
-▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
+▸ **once**(`event`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"stickTop"`` |
+| `event` | ``"uploadComplete"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMSession`](../wiki/api.session.NIMSession)
+[`NIMNOS`](../wiki/nim.NIMNOS)
 
 #### Defined in
 
-[ts/api/session.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L21)
-
-▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"cancelStickTop"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Defined in
-
-[ts/api/session.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L22)
-
-▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"updateTtickTop"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMSession`](../wiki/api.session.NIMSession)
-
-#### Defined in
-
-[ts/api/session.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L23)
+[ts/api/nos.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L15)
 
 ___
 
@@ -1004,26 +926,22 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:34](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L34)
+[ts/api/nos.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L26)
 
 ___
 
-### queryStickTopSessionList
+### initConfig
 
-▸ **queryStickTopSessionList**(`cb`): `void`
+▸ **initConfig**(`param`, `cb`): `void`
 
-查询置顶会话列表
-
-**`note`**
-<pre>
-200:成功
-</pre>
+Nos模块初始化接口，对上传资源时使用的各场景资源生命周期进行初始化，开发者最多可自定义10个场景，并指定场景资源的生命周期，并可以对缺省场景（kNIMNosDefaultTagResource、kNIMNosDefaultTagIM）进行覆盖（重新指定生命周期）
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`QueryStickTopSessionListCallback`](../wiki/def.session_def#querysticktopsessionlistcallback) | 置顶会话列表查询结果的回调函数 |
+| `param` | [`InitNosConfigParam`](../wiki/def.nos_def.InitNosConfigParam) | 初始化参数 |
+| `cb` | [`InitNosResultCallback`](../wiki/def.nos_def#initnosresultcallback) | 结果回调函数 |
 
 #### Returns
 
@@ -1033,238 +951,34 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:46](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L46)
+[ts/api/nos.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L35)
 
 ___
 
-### setToStickTopSession
+### fetchMedia
 
-▸ **setToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `void`
+▸ **fetchMedia**(`msg`, `json_extension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
-设置置顶会话
+获取资源
 
 **`note`**
 <pre>
 200:成功
+10206:下载暂停
+408:请求过程超时
+其他:参见HTTP协议或CURL错误码
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `session_id` | `string` | 会话id |
-| `to_type` | `number` | 会话类型 |
-| `ext` | `string` | 扩展字段 |
-| `cb` | [`SetToStickTopSessionCallback`](../wiki/def.session_def#settosticktopsessioncallback) | 置顶会话设置结果的回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:61](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L61)
-
-___
-
-### updateToStickTopSession
-
-▸ **updateToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `void`
-
-更新置顶会话列表
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `session_id` | `string` | 会话id |
-| `to_type` | `number` | 会话类型 |
-| `ext` | `string` | 扩展字段 |
-| `cb` | [`UpdateStickTopSessionCallback`](../wiki/def.session_def#updatesticktopsessioncallback) | 更新置顶会话设置结果的回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L76)
-
-___
-
-### cancelToStickTopSession
-
-▸ **cancelToStickTopSession**(`session_id`, `to_type`, `cb`): `void`
-
-取消置顶会话列表
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `session_id` | `string` | 会话id |
-| `to_type` | `number` | 会话类型 |
-| `cb` | [`CancelToStickTopSessionCallback`](../wiki/def.session_def#canceltosticktopsessioncallback) | 取消置顶会话设置结果的回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:90](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L90)
-
-___
-
-### queryLastFewSessionAsync
-
-▸ **queryLastFewSessionAsync**(`limit`, `cb`, `json_extension`): `void`
-
-查询指定数量的最后会话数据
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `limit` | `number` | 要返回的最大数量 |
-| `cb` | [`QuerySessionListCallback`](../wiki/def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:100](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L100)
-
-___
-
-### queryAllRecentSessionAsync
-
-▸ **queryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `json_extension`): `void`
-
-查询会话列表,可指定最后一条会话消息要排除掉的类型(列表)
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg_excluded_type_list` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType)[] | 最后一条会话消息要排除掉的类型(列表),如果不排除任何消息,传入空列表 |
-| `cb` | [`QuerySessionListCallback`](../wiki/def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:110](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L110)
-
-___
-
-### deleteRecentSession
-
-▸ **deleteRecentSession**(`type`, `id`, `cb`, `delete_roaming`): `void`
-
-删除最近联系人
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
-| `id` | `string` | 对方的account id或者群组tid。 |
-| `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `delete_roaming` | `boolean` | 是否同时删除漫游消息 |
-
-#### Returns
-
-`void`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/session.ts:125](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L125)
-
-___
-
-### deleteAllRecentSession
-
-▸ **deleteAllRecentSession**(`cb`, `json_extension`): `void`
-
-删除全部最近联系人
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:138](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L138)
-
-___
-
-### deleteSessionRoamingMessage
-
-▸ **deleteSessionRoamingMessage**(`to_type`, `session_id`, `cb`, `ext`): `boolean`
-
-删除某会话的漫游消息
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `to_type` | `number` | 会话类型，双人0，群组1 (nim_msglog_def.h) |
-| `session_id` | `string` | - |
-| `cb` | [`DeleteSessionRoamingMessageCallback`](../wiki/def.session_def#deletesessionroamingmessagecallback) | 删除结果 回调回调函数 |
-| `ext` | `string` | - |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息内容 |
+| `json_extension` | `string` | json扩展参数 |
+| `res_cb` | [`DownloadMediaCallback`](../wiki/def.nos_def#downloadmediacallback) | 下载的回调函数 |
+| `prg_cb` | [`ProgressCallback`](../wiki/def.nos_def#progresscallback) | 下载进度的回调函数 |
+| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 下载速度的回调函数 |
+| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
 
 #### Returns
 
@@ -1274,29 +988,23 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:153](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L153)
+[ts/api/nos.ts:55](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L55)
 
 ___
 
-### setUnreadCountZeroAsync
+### stopFetchMedia
 
-▸ **setUnreadCountZeroAsync**(`type`, `id`, `cb`, `json_extension`): `boolean`
+▸ **stopFetchMedia**(`msg`): `boolean`
 
-最近联系人项未读数清零
+停止获取资源（目前仅对文件消息类型有效）
 
-**`note`**
-<pre>
-200:成功
-</pre>
+**`note`** 错误码	10206:成功
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
-| `id` | `string` | 对方的account id或者群组tid。 |
-| `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息内容 |
 
 #### Returns
 
@@ -1306,28 +1014,35 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:168](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L168)
+[ts/api/nos.ts:69](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L69)
 
 ___
 
-### setMultiUnreadCountZeroAsync
+### uploadResource
 
-▸ **setMultiUnreadCountZeroAsync**(`is_super_team`, `zero_list`, `cb`): `boolean`
+▸ **uploadResource**(`local_file`, `tag`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
-最近联系人项未读数清零
+上传资源
 
 **`note`**
 <pre>
 200:成功
+10200:上传暂停
+408:请求过程超时
+其他:参见HTTP协议或CURL错误码
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `is_super_team` | `boolean` | 会话列表中的会话是否是超大群会话 |
-| `zero_list` | [`MultiUnreadCountZeroInfo`](../wiki/def.session_def.MultiUnreadCountZeroInfo)[] | 清零的会话信息列表。 |
-| `cb` | [`SetMultiUnreadCountZeroAsyncCallback`](../wiki/def.session_def#setmultiunreadcountzeroasynccallback) | 最近会话列表项变更的回调函数 |
+| `local_file` | `string` | 本地文件的完整路径，路径名必须是utf-8 |
+| `tag` | `string` | 场景标签，主要用于确定文件的保存时间 |
+| `param` | [`NOSParams`](../wiki/def.nos_def.NOSParams) | NOS扩展上传\下载接口参数 nim_nos_download_ex" |
+| `res_cb` | [`UploadMediaExCallback`](../wiki/def.nos_def#uploadmediaexcallback) | 扩展上传的回调函数 |
+| `prg_cb` | [`ProgressExCallback`](../wiki/def.nos_def#progressexcallback) | 扩展上传进度的回调函数 |
+| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 上传速度的回调函数 |
+| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) | 最终上传信息的回调函数 |
 
 #### Returns
 
@@ -1337,30 +1052,27 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:182](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L182)
+[ts/api/nos.ts:91](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L91)
 
 ___
 
-### setSessionTop
+### stopUploadResource
 
-▸ **setSessionTop**(`type`, `id`, `top`, `cb`, `json_extension`): `boolean`
+▸ **stopUploadResource**(`task_id`, `json_extension`): `boolean`
 
-设置会话项是否置顶(置顶属性只保存在本地)
+停止上传资源(只能用于调用了UploadResource接口的上传任务)
 
 **`note`**
 <pre>
-200:成功
+10200:成功
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
-| `id` | `string` | 对方的account id或者群组tid。 |
-| `top` | `boolean` | true - 置顶 false - 取消置顶 |
-| `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `task_id` | `string` | 停止上传任务的ID |
+| `json_extension` | `string` | json扩展参数 |
 
 #### Returns
 
@@ -1370,30 +1082,34 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:199](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L199)
+[ts/api/nos.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L110)
 
 ___
 
-### setSessionExtendData
+### downloadResource
 
-▸ **setSessionExtendData**(`type`, `id`, `data`, `cb`, `json_extension`): `boolean`
+▸ **downloadResource**(`nosUrl`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
-设置会话项扩展数据(扩展数据只保存在本地)
+下载资源
 
 **`note`**
 <pre>
 200:成功
+10200:上传暂停
+408:请求过程超时
+其他:参见HTTP协议或CURL错误码
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
-| `id` | `string` | 对方的account id或者群组tid。 |
-| `data` | `string` | 扩展数据,建议使用灵活可扩展的数据结构,例如Json |
-| `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `nosUrl` | `string` | 下载资源的URL |
+| `param` | [`NOSParams`](../wiki/def.nos_def.NOSParams) | NOS扩展上传\下载接口参数 |
+| `res_cb` | [`DownloadMediaExCallback`](../wiki/def.nos_def#downloadmediaexcallback) | 扩展下载的回调函数 |
+| `prg_cb` | [`ProgressExCallback`](../wiki/def.nos_def#progressexcallback) | 扩展下载进度的回调函数 |
+| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 下载速度的回调函数 |
+| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
 
 #### Returns
 
@@ -1403,27 +1119,27 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:215](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L215)
+[ts/api/nos.ts:130](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L130)
 
 ___
 
-### setAllUnreadCountZeroAsync
+### stopDownloadResource
 
-▸ **setAllUnreadCountZeroAsync**(`cb`, `json_extension`): `boolean`
+▸ **stopDownloadResource**(`task_id`, `json_extension`): `boolean`
 
-最近联系人项全部未读数清零
+停止下载资源(只能用于调用了DownloadResourceEx接口的下载任务)
 
 **`note`**
 <pre>
-200:成功
+10206:成功
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `task_id` | `string` | 停止下载任务的ID |
+| `json_extension` | `string` | json扩展参数 |
 
 #### Returns
 
@@ -1433,151 +1149,69 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:228](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L228)
+[ts/api/nos.ts:148](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L148)
 
 ___
 
-### querySessionDataById
+### safeURLToOriginURL
 
-▸ **querySessionDataById**(`type`, `id`, `cb`, `json_extension`): `void`
+▸ **safeURLToOriginURL**(`safe_url`, `cb`, `json_extension`): `void`
 
-根据给定的id查询相应会话的信息
+根据安全链接(短链)换取源链接
 
 **`note`**
 <pre>
 200:成功
+414 不存在该短链或 safe_url 不是一个有效的短链
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
-| `id` | `string` | 对方的account id或者群组tid。 |
-| `cb` | [`QuerySessionDataCallback`](../wiki/def.session_def#querysessiondatacallback) | 会话信息查询结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `safe_url` | `string` | 安全链接(短链) |
+| `cb` | [`SafeURLToOriginURLCallback`](../wiki/def.nos_def#safeurltooriginurlcallback) | 结果回调 |
+| `json_extension` | `string` | json扩展参数 |
 
 #### Returns
 
 `void`
 
-void 无返回值
+void
 
 #### Defined in
 
-[ts/api/session.ts:243](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L243)
+[ts/api/nos.ts:163](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L163)
 
 ___
 
-### queryHasmoreRoammsg
+### setSupportQuickTrans
 
-▸ **queryHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `void`
+▸ **setSupportQuickTrans**(`quick`): `void`
 
-查询会话是漫游消息未拉取信息
-
-**`note`**
-<pre>
-200:成功
-</pre>
+打开或关闭文件快传开关
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `session_id` | `string` | 会话id |
-| `to_type` | `number` | 会话类型 |
-| `cb` | [`QueryHasmoreRoammsgCallback`](../wiki/def.session_def#queryhasmoreroammsgcallback) | 查询会话是漫游消息未拉取信息回调函数 |
+| `quick` | `boolean` | 是否打开 true:打开 false:关闭 |
 
 #### Returns
 
 `void`
 
-void 无返回值
+void
 
 #### Defined in
 
-[ts/api/session.ts:257](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L257)
-
-___
-
-### queryAllHasmoreRoammsg
-
-▸ **queryAllHasmoreRoammsg**(`cb`): `void`
-
-查询所有漫游消息未拉取完全的会话
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cb` | [`QueryAllHasmoreRoammsgCallback`](../wiki/def.session_def#queryallhasmoreroammsgcallback) | 结果回调 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:265](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L265)
-
-___
-
-### updateHasmoreRoammsg
-
-▸ **updateHasmoreRoammsg**(`msg`, `cb`): `void`
-
-更新会话是漫游消息未拉取信息
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 对应的消息内容 |
-| `cb` | [`UpdateHasmoreRoammsgCallback`](../wiki/def.session_def#updatehasmoreroammsgcallback) | 结果回调 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:274](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L274)
-
-___
-
-### deleteHasmoreRoammsg
-
-▸ **deleteHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `void`
-
-删除会话是漫游消息未拉取信息
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `session_id` | `string` | 会话id |
-| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
-| `cb` | [`DeleteHasmoreRoammsgCallback`](../wiki/def.session_def#deletehasmoreroammsgcallback) | 结果回调 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/session.ts:284](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L284)
+[ts/api/nos.ts:173](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L173)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1595,7 +1229,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1625,20 +1259,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### session
+### nos
 
-• **session**: [`NIMSessionAPI`](../wiki/def.session_def.NIMSessionAPI)
+• **nos**: [`NIMNOSAPI`](../wiki/def.nos_def.NIMNOSAPI)
 
 #### Defined in
 
-[ts/api/session.ts:27](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L27)
+[ts/api/nos.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L19)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMSession**()
+• **new NIMNOS**()
 
 #### Defined in
 
-[ts/api/session.ts:28](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/session.ts#L28)
+[ts/api/nos.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L20)

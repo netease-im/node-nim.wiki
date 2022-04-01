@@ -1,56 +1,54 @@
-# Class: NIMGlobal
+# Class: NIMTalk
 
-[api/global](../wiki/api.global).NIMGlobal
+[nim](../wiki/nim).NIMTalk
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMGlobal`**
+  ↳ **`NIMTalk`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.global.NIMGlobal#once)
-- [on](../wiki/api.global.NIMGlobal#on)
-- [listenerCount](../wiki/api.global.NIMGlobal#listenercount)
-- [getEventListeners](../wiki/api.global.NIMGlobal#geteventlisteners)
-- [addListener](../wiki/api.global.NIMGlobal#addlistener)
-- [removeListener](../wiki/api.global.NIMGlobal#removelistener)
-- [off](../wiki/api.global.NIMGlobal#off)
-- [removeAllListeners](../wiki/api.global.NIMGlobal#removealllisteners)
-- [setMaxListeners](../wiki/api.global.NIMGlobal#setmaxlisteners)
-- [getMaxListeners](../wiki/api.global.NIMGlobal#getmaxlisteners)
-- [listeners](../wiki/api.global.NIMGlobal#listeners)
-- [rawListeners](../wiki/api.global.NIMGlobal#rawlisteners)
-- [emit](../wiki/api.global.NIMGlobal#emit)
-- [listenerCount](../wiki/api.global.NIMGlobal#listenercount)
-- [prependListener](../wiki/api.global.NIMGlobal#prependlistener)
-- [prependOnceListener](../wiki/api.global.NIMGlobal#prependoncelistener)
-- [eventNames](../wiki/api.global.NIMGlobal#eventnames)
-- [on](../wiki/api.global.NIMGlobal#on)
-- [once](../wiki/api.global.NIMGlobal#once)
-- [initEventHandlers](../wiki/api.global.NIMGlobal#initeventhandlers)
-- [setExceptionReportCallback](../wiki/api.global.NIMGlobal#setexceptionreportcallback)
-- [setProxy](../wiki/api.global.NIMGlobal#setproxy)
-- [detectProxy](../wiki/api.global.NIMGlobal#detectproxy)
-- [getSDKCachedFileInfoAsync](../wiki/api.global.NIMGlobal#getsdkcachedfileinfoasync)
-- [deleteSDKCachedFileAsync](../wiki/api.global.NIMGlobal#deletesdkcachedfileasync)
-- [sdkFeedbackAsync](../wiki/api.global.NIMGlobal#sdkfeedbackasync)
-- [uploadSDKLog](../wiki/api.global.NIMGlobal#uploadsdklog)
+- [once](../wiki/nim.NIMTalk#once)
+- [on](../wiki/nim.NIMTalk#on)
+- [listenerCount](../wiki/nim.NIMTalk#listenercount)
+- [getEventListeners](../wiki/nim.NIMTalk#geteventlisteners)
+- [addListener](../wiki/nim.NIMTalk#addlistener)
+- [removeListener](../wiki/nim.NIMTalk#removelistener)
+- [off](../wiki/nim.NIMTalk#off)
+- [removeAllListeners](../wiki/nim.NIMTalk#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMTalk#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMTalk#getmaxlisteners)
+- [listeners](../wiki/nim.NIMTalk#listeners)
+- [rawListeners](../wiki/nim.NIMTalk#rawlisteners)
+- [emit](../wiki/nim.NIMTalk#emit)
+- [listenerCount](../wiki/nim.NIMTalk#listenercount)
+- [prependListener](../wiki/nim.NIMTalk#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMTalk#prependoncelistener)
+- [eventNames](../wiki/nim.NIMTalk#eventnames)
+- [on](../wiki/nim.NIMTalk#on)
+- [once](../wiki/nim.NIMTalk#once)
+- [initEventHandlers](../wiki/nim.NIMTalk#initeventhandlers)
+- [sendMsg](../wiki/nim.NIMTalk#sendmsg)
+- [stopSendMsg](../wiki/nim.NIMTalk#stopsendmsg)
+- [recallMsg](../wiki/nim.NIMTalk#recallmsg)
+- [getAttachmentPathFromMsg](../wiki/nim.NIMTalk#getattachmentpathfrommsg)
+- [replyMessage](../wiki/nim.NIMTalk#replymessage)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.global.NIMGlobal#errormonitor)
-- [captureRejectionSymbol](../wiki/api.global.NIMGlobal#capturerejectionsymbol)
-- [captureRejections](../wiki/api.global.NIMGlobal#capturerejections)
-- [defaultMaxListeners](../wiki/api.global.NIMGlobal#defaultmaxlisteners)
-- [global](../wiki/api.global.NIMGlobal#global)
+- [errorMonitor](../wiki/nim.NIMTalk#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMTalk#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMTalk#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMTalk#defaultmaxlisteners)
+- [talk](../wiki/nim.NIMTalk#talk)
 
 ### Constructors
 
-- [constructor](../wiki/api.global.NIMGlobal#constructor)
+- [constructor](../wiki/nim.NIMTalk#constructor)
 
 ## Methods
 
@@ -342,7 +340,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **addListener**(`eventName`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -357,7 +355,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -367,7 +365,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **removeListener**(`eventName`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -457,7 +455,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -467,7 +465,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **off**(`eventName`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 Alias for `emitter.removeListener()`.
 
@@ -482,7 +480,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -492,7 +490,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **removeAllListeners**(`event?`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -512,7 +510,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -522,7 +520,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **setMaxListeners**(`n`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -541,7 +539,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -554,7 +552,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.global.NIMGlobal#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMTalk#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -736,7 +734,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **prependListener**(`eventName`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -762,7 +760,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -772,7 +770,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -796,7 +794,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
@@ -838,43 +836,281 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"dbError"`` |
+| `event` | ``"sendMsg"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
-[ts/api/global.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L7)
+[ts/api/talk.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L15)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveMsg"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L16)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveMsgs"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L17)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"filterNotification"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L18)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"filterMsg"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L19)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"recallMsgs"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L20)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveBroadcastMsg"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L21)
+
+▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveBroadcastMsgs"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L22)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMGlobal`](../wiki/api.global.NIMGlobal)
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"dbError"`` |
+| `event` | ``"sendMsg"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMGlobal`](../wiki/api.global.NIMGlobal)
+[`NIMTalk`](../wiki/nim.NIMTalk)
 
 #### Defined in
 
-[ts/api/global.ts:8](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L8)
+[ts/api/talk.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L23)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveMsg"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L24)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveMsgs"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L25)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"filterNotification"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L26)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"filterMsg"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:27](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L27)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"recallMsgs"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:28](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L28)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveBroadcastMsg"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:29](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L29)
+
+▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"receiveBroadcastMsgs"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMTalk`](../wiki/nim.NIMTalk)
+
+#### Defined in
+
+[ts/api/talk.ts:30](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L30)
 
 ___
 
@@ -890,22 +1126,22 @@ ___
 
 #### Defined in
 
-[ts/api/global.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L19)
+[ts/api/talk.ts:41](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L41)
 
 ___
 
-### setExceptionReportCallback
+### sendMsg
 
-▸ **setExceptionReportCallback**(`json_extension`, `cb`): `void`
+▸ **sendMsg**(`msg`, `json_extension`): `void`
 
-注册输出系统环境异常的回调
+发送消息
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`ExceptionCallback`](../wiki/def.global_def#exceptioncallback) |  |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | - |
+| `json_extension` | `string` | json扩展参数（备用,目前不需要） |
 
 #### Returns
 
@@ -915,25 +1151,23 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:28](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L28)
+[ts/api/talk.ts:51](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L51)
 
 ___
 
-### setProxy
+### stopSendMsg
 
-▸ **setProxy**(`type`, `host`, `port`, `user`, `password`): `void`
+▸ **stopSendMsg**(`clientMsgId`, `type`, `json_extension`): `void`
 
-设置SDK统一的网络代理。不需要代理时，type设置为kNIMProxyNone，其余参数都传空字符串（端口设为0）。有些代理不需要用户名和密码，相应参数也传空字符串。
+停止正在发送中的消息（目前只支持发送文件消息时的终止）
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `type` | [`NIMProxyType`](../wiki/def.global_def.NIMProxyType) | 代理类型，见NIMProxyType定义 |
-| `host` | `string` | 代理地址 |
-| `port` | `number` | 代理端口 |
-| `user` | `string` | 代理用户名 |
-| `password` | `string` | 代理密码 |
+| `clientMsgId` | `string` | - |
+| `type` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType) | 停止发送的消息类型 |
+| `json_extension` | `string` | json扩展参数（备用,目前不需要） |
 
 #### Returns
 
@@ -943,26 +1177,82 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:40](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L40)
+[ts/api/talk.ts:62](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L62)
 
 ___
 
-### detectProxy
+### recallMsg
 
-▸ **detectProxy**(`type`, `host`, `port`, `user`, `password`, `cb`): `void`
+▸ **recallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `json_extension`): `void`
 
-测试代理
+撤回消息
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+508:撤回时间超过配制有效期，默认是2分钟
+10414:本地错误码，参数错误
+10508:本地错误码,超过配置有效期或者所需参数不存在
+</pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `type` | [`NIMProxyType`](../wiki/def.global_def.NIMProxyType) | 代理类型，见NIMProxyType定义 |
-| `host` | `string` | 代理地址 |
-| `port` | `number` | 代理端口 |
-| `user` | `string` | 代理用户名 |
-| `password` | `string` | 代理密码 |
-| `cb` | [`DetectProxyCallback`](../wiki/def.global_def#detectproxycallback) | 回调函数 |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息 |
+| `notify_msg` | `string` | 自定义通知消息 |
+| `cb` | [`RecallMsgsCallback`](../wiki/def.talk_def#recallmsgscallback) | 回调 |
+| `apnstext` | `string` | - |
+| `pushpayloadconst` | `string` | - |
+| `json_extension` | `string` | - |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/api/talk.ts:82](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L82)
+
+___
+
+### getAttachmentPathFromMsg
+
+▸ **getAttachmentPathFromMsg**(`msg`): `string`
+
+从消息体中获取附件（图片、语音、视频等）的本地路径
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息 |
+
+#### Returns
+
+`string`
+
+string	消息如果有附件，不管是否已下载，返回附件的本地路径；消息如果没有附件，返回空字符串。
+
+#### Defined in
+
+[ts/api/talk.ts:95](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L95)
+
+___
+
+### replyMessage
+
+▸ **replyMessage**(`msg`, `json_reply_msg`): `void`
+
+回复消息thread 聊天场景
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 被回复消息的消息体 |
+| `json_reply_msg` | `string` | 回复消息的消息体,可通过各种createxxxmessage接口创建 |
 
 #### Returns
 
@@ -972,120 +1262,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:53](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L53)
-
-___
-
-### getSDKCachedFileInfoAsync
-
-▸ **getSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
-
-获取sdk缓存文件信息
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `loginId` | `string` | 查询的账号ID |
-| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
-| `endTimestamp` | `number` | 查询时间截止点（查询全部填0） |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`GetCachedFileInfoCallback`](../wiki/def.global_def#getcachedfileinfocallback) |  |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/global.ts:65](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L65)
-
-___
-
-### deleteSDKCachedFileAsync
-
-▸ **deleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
-
-删除sdk缓存文件
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `loginId` | `string` | 查询的账号ID |
-| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
-| `endTimestamp` | `number` | 删除时间截止点（查询全部填0） |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`DeleteCachedFileCallback`](../wiki/def.global_def#deletecachedfilecallback) |  |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/global.ts:78](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L78)
-
-___
-
-### sdkFeedbackAsync
-
-▸ **sdkFeedbackAsync**(`url`, `json_extension`, `cb`): `void`
-
-SDK 反馈
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `url` | `string` | 开发者需将所需要反馈的文件（dump，应用日志等）上传至nos。 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`SDKFeedbackCallback`](../wiki/def.global_def#sdkfeedbackcallback) |  |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/global.ts:89](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L89)
-
-___
-
-### uploadSDKLog
-
-▸ **uploadSDKLog**(`feedbackStr`, `cb`): `void`
-
-上传SDK日志到服务器
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `feedbackStr` | `string` | 反馈信息 |
-| `cb` | [`UploadSDKLogCallback`](../wiki/def.global_def#uploadsdklogcallback) | 操作结果的回调函数 |
-
-#### Returns
-
-`void`
-
-void
-
-#### Defined in
-
-[ts/api/global.ts:98](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L98)
+[ts/api/talk.ts:105](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L105)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1103,7 +1286,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1133,20 +1316,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### global
+### talk
 
-• **global**: [`NIMGlobalAPI`](../wiki/def.global_def.NIMGlobalAPI)
+• **talk**: [`NIMTalkAPI`](../wiki/def.talk_def.NIMTalkAPI)
 
 #### Defined in
 
-[ts/api/global.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L12)
+[ts/api/talk.ts:34](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L34)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMGlobal**()
+• **new NIMTalk**()
 
 #### Defined in
 
-[ts/api/global.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/global.ts#L13)
+[ts/api/talk.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L35)

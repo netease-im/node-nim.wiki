@@ -1,58 +1,55 @@
-# Class: NIMTool
+# Class: NIMFriend
 
-[api/tool](../wiki/api.tool).NIMTool
+[nim](../wiki/nim).NIMFriend
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMTool`**
+  ↳ **`NIMFriend`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.tool.NIMTool#once)
-- [on](../wiki/api.tool.NIMTool#on)
-- [listenerCount](../wiki/api.tool.NIMTool#listenercount)
-- [getEventListeners](../wiki/api.tool.NIMTool#geteventlisteners)
-- [addListener](../wiki/api.tool.NIMTool#addlistener)
-- [on](../wiki/api.tool.NIMTool#on)
-- [once](../wiki/api.tool.NIMTool#once)
-- [removeListener](../wiki/api.tool.NIMTool#removelistener)
-- [off](../wiki/api.tool.NIMTool#off)
-- [removeAllListeners](../wiki/api.tool.NIMTool#removealllisteners)
-- [setMaxListeners](../wiki/api.tool.NIMTool#setmaxlisteners)
-- [getMaxListeners](../wiki/api.tool.NIMTool#getmaxlisteners)
-- [listeners](../wiki/api.tool.NIMTool#listeners)
-- [rawListeners](../wiki/api.tool.NIMTool#rawlisteners)
-- [emit](../wiki/api.tool.NIMTool#emit)
-- [listenerCount](../wiki/api.tool.NIMTool#listenercount)
-- [prependListener](../wiki/api.tool.NIMTool#prependlistener)
-- [prependOnceListener](../wiki/api.tool.NIMTool#prependoncelistener)
-- [eventNames](../wiki/api.tool.NIMTool#eventnames)
-- [initEventHandlers](../wiki/api.tool.NIMTool#initeventhandlers)
-- [getUserAppdataDir](../wiki/api.tool.NIMTool#getuserappdatadir)
-- [getSpecificAppdataDir](../wiki/api.tool.NIMTool#getspecificappdatadir)
-- [getLocalAppdataDir](../wiki/api.tool.NIMTool#getlocalappdatadir)
-- [getCurModuleDir](../wiki/api.tool.NIMTool#getcurmoduledir)
-- [getMd5](../wiki/api.tool.NIMTool#getmd5)
-- [getFileMd5](../wiki/api.tool.NIMTool#getfilemd5)
-- [getUuid](../wiki/api.tool.NIMTool#getuuid)
-- [getAudioTextAsync](../wiki/api.tool.NIMTool#getaudiotextasync)
-- [filterClientAntispam](../wiki/api.tool.NIMTool#filterclientantispam)
+- [once](../wiki/nim.NIMFriend#once)
+- [on](../wiki/nim.NIMFriend#on)
+- [listenerCount](../wiki/nim.NIMFriend#listenercount)
+- [getEventListeners](../wiki/nim.NIMFriend#geteventlisteners)
+- [addListener](../wiki/nim.NIMFriend#addlistener)
+- [removeListener](../wiki/nim.NIMFriend#removelistener)
+- [off](../wiki/nim.NIMFriend#off)
+- [removeAllListeners](../wiki/nim.NIMFriend#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMFriend#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMFriend#getmaxlisteners)
+- [listeners](../wiki/nim.NIMFriend#listeners)
+- [rawListeners](../wiki/nim.NIMFriend#rawlisteners)
+- [emit](../wiki/nim.NIMFriend#emit)
+- [listenerCount](../wiki/nim.NIMFriend#listenercount)
+- [prependListener](../wiki/nim.NIMFriend#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMFriend#prependoncelistener)
+- [eventNames](../wiki/nim.NIMFriend#eventnames)
+- [on](../wiki/nim.NIMFriend#on)
+- [once](../wiki/nim.NIMFriend#once)
+- [initEventHandlers](../wiki/nim.NIMFriend#initeventhandlers)
+- [request](../wiki/nim.NIMFriend#request)
+- [delete](../wiki/nim.NIMFriend#delete)
+- [update](../wiki/nim.NIMFriend#update)
+- [getList](../wiki/nim.NIMFriend#getlist)
+- [getFriendProfile](../wiki/nim.NIMFriend#getfriendprofile)
+- [queryFriendListByKeyword](../wiki/nim.NIMFriend#queryfriendlistbykeyword)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.tool.NIMTool#errormonitor)
-- [captureRejectionSymbol](../wiki/api.tool.NIMTool#capturerejectionsymbol)
-- [captureRejections](../wiki/api.tool.NIMTool#capturerejections)
-- [defaultMaxListeners](../wiki/api.tool.NIMTool#defaultmaxlisteners)
-- [tool](../wiki/api.tool.NIMTool#tool)
+- [errorMonitor](../wiki/nim.NIMFriend#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMFriend#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMFriend#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMFriend#defaultmaxlisteners)
+- [friend](../wiki/nim.NIMFriend#friend)
 
 ### Constructors
 
-- [constructor](../wiki/api.tool.NIMTool#constructor)
+- [constructor](../wiki/nim.NIMFriend#constructor)
 
 ## Methods
 
@@ -154,10 +151,6 @@ ee.emit('foo'); // Prints: Waiting for the event was canceled!
 
 `Promise`<`any`[]\>
 
-#### Inherited from
-
-ev.EventEmitter.once
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:157
@@ -175,10 +168,6 @@ node_modules/@types/node/events.d.ts:157
 #### Returns
 
 `Promise`<`any`[]\>
-
-#### Inherited from
-
-ev.EventEmitter.once
 
 #### Defined in
 
@@ -260,10 +249,6 @@ process.nextTick(() => ac.abort());
 
 that iterates `eventName` events emitted by the `emitter`
 
-#### Inherited from
-
-ev.EventEmitter.on
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:217
@@ -299,10 +284,6 @@ console.log(listenerCount(myEmitter, 'event'));
 #### Returns
 
 `number`
-
-#### Inherited from
-
-ev.EventEmitter.listenerCount
 
 #### Defined in
 
@@ -352,10 +333,6 @@ const { getEventListeners, EventEmitter } = require('events');
 
 `Function`[]
 
-#### Inherited from
-
-ev.EventEmitter.getEventListeners
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:262
@@ -364,7 +341,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **addListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -379,11 +356,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.addListener
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -391,113 +364,9 @@ node_modules/@types/node/events.d.ts:299
 
 ___
 
-### on
-
-▸ **on**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
-
-Adds the `listener` function to the end of the listeners array for the
-event named `eventName`. No checks are made to see if the `listener` has
-already been added. Multiple calls passing the same combination of `eventName`and `listener` will result in the `listener` being added, and called, multiple
-times.
-
-```js
-server.on('connection', (stream) => {
-  console.log('someone connected!');
-});
-```
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-By default, event listeners are invoked in the order they are added. The`emitter.prependListener()` method can be used as an alternative to add the
-event listener to the beginning of the listeners array.
-
-```js
-const myEE = new EventEmitter();
-myEE.on('foo', () => console.log('a'));
-myEE.prependListener('foo', () => console.log('b'));
-myEE.emit('foo');
-// Prints:
-//   b
-//   a
-```
-
-**`since`** v0.1.101
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventName` | `string` \| `symbol` | The name of the event. |
-| `listener` | (...`args`: `any`[]) => `void` | The callback function |
-
-#### Returns
-
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.on
-
-#### Defined in
-
-node_modules/@types/node/events.d.ts:330
-
-___
-
-### once
-
-▸ **once**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
-
-Adds a **one-time**`listener` function for the event named `eventName`. The
-next time `eventName` is triggered, this listener is removed and then invoked.
-
-```js
-server.once('connection', (stream) => {
-  console.log('Ah, we have our first user!');
-});
-```
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-By default, event listeners are invoked in the order they are added. The`emitter.prependOnceListener()` method can be used as an alternative to add the
-event listener to the beginning of the listeners array.
-
-```js
-const myEE = new EventEmitter();
-myEE.once('foo', () => console.log('a'));
-myEE.prependOnceListener('foo', () => console.log('b'));
-myEE.emit('foo');
-// Prints:
-//   b
-//   a
-```
-
-**`since`** v0.3.0
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventName` | `string` \| `symbol` | The name of the event. |
-| `listener` | (...`args`: `any`[]) => `void` | The callback function |
-
-#### Returns
-
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.once
-
-#### Defined in
-
-node_modules/@types/node/events.d.ts:359
-
-___
-
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **removeListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -587,11 +456,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.removeListener
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -601,7 +466,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **off**(`eventName`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 Alias for `emitter.removeListener()`.
 
@@ -616,11 +481,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.off
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -630,7 +491,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **removeAllListeners**(`event?`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -650,11 +511,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.removeAllListeners
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -664,7 +521,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **setMaxListeners**(`n`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -683,11 +540,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.setMaxListeners
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -700,17 +553,13 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.tool.NIMTool#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMFriend#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
 #### Returns
 
 `number`
-
-#### Inherited from
-
-ev.EventEmitter.getMaxListeners
 
 #### Defined in
 
@@ -743,10 +592,6 @@ console.log(util.inspect(server.listeners('connection')));
 #### Returns
 
 `Function`[]
-
-#### Inherited from
-
-ev.EventEmitter.listeners
 
 #### Defined in
 
@@ -796,10 +641,6 @@ emitter.emit('log');
 #### Returns
 
 `Function`[]
-
-#### Inherited from
-
-ev.EventEmitter.rawListeners
 
 #### Defined in
 
@@ -862,10 +703,6 @@ myEmitter.emit('event', 1, 2, 3, 4, 5);
 
 `boolean`
 
-#### Inherited from
-
-ev.EventEmitter.emit
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:555
@@ -890,10 +727,6 @@ Returns the number of listeners listening to the event named `eventName`.
 
 `number`
 
-#### Inherited from
-
-ev.EventEmitter.listenerCount
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:561
@@ -902,7 +735,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **prependListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -928,11 +761,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.prependListener
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -942,7 +771,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMTool`](../wiki/api.tool.NIMTool)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -966,11 +795,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTool`](../wiki/api.tool.NIMTool)
-
-#### Inherited from
-
-ev.EventEmitter.prependOnceListener
+[`NIMFriend`](../wiki/nim.NIMFriend)
 
 #### Defined in
 
@@ -1004,13 +829,51 @@ console.log(myEE.eventNames());
 
 (`string` \| `symbol`)[]
 
-#### Inherited from
-
-ev.EventEmitter.eventNames
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:614
+
+___
+
+### on
+
+▸ **on**(`event`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"change"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMFriend`](../wiki/nim.NIMFriend)
+
+#### Defined in
+
+[ts/api/friend.ts:10](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L10)
+
+___
+
+### once
+
+▸ **once**(`event`, `listener`): [`NIMFriend`](../wiki/nim.NIMFriend)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"change"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMFriend`](../wiki/nim.NIMFriend)
+
+#### Defined in
+
+[ts/api/friend.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L11)
 
 ___
 
@@ -1026,185 +889,31 @@ ___
 
 #### Defined in
 
-[ts/api/tool.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L13)
+[ts/api/friend.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L22)
 
 ___
 
-### getUserAppdataDir
+### request
 
-▸ **getUserAppdataDir**(`appAccount`): `string`
+▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `json_extension`): `boolean`
 
-获取SDK里app account对应的app data目录（各个帐号拥有独立的目录，其父目录相同）
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `appAccount` | `string` |
-
-#### Returns
-
-`string`
-
-std::string 返回的目录路径(UTF8)
-
-#### Defined in
-
-[ts/api/tool.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L21)
-
-___
-
-### getSpecificAppdataDir
-
-▸ **getSpecificAppdataDir**(`appAccount`, `appdataType`): `string`
-
-获取SDK里app account对应的具体类型的app data目录（如图片消息文件存放目录，语音消息文件存放目录等），需要调用nim_free_buf(void *data)释放内存
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `appAccount` | `string` |
-| `appdataType` | [`NIMAppDataType`](../wiki/def.tool_def.NIMAppDataType) |
-
-#### Returns
-
-`string`
-
-std::string返回的目录路径（目录可能未生成，需要app自行判断是否已生成）
-
-#### Defined in
-
-[ts/api/tool.ts:30](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L30)
-
-___
-
-### getLocalAppdataDir
-
-▸ **getLocalAppdataDir**(): `string`
-
-获取本地存储路径
-
-#### Returns
-
-`string`
-
-std::string 返回的目录路径(UTF8)
-
-#### Defined in
-
-[ts/api/tool.ts:37](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L37)
-
-___
-
-### getCurModuleDir
-
-▸ **getCurModuleDir**(): `string`
-
-获取安装目录（SDK DLL所在的当前目录）
-
-#### Returns
-
-`string`
-
-std::string 返回的目录路径(UTF8)
-
-#### Defined in
-
-[ts/api/tool.ts:44](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L44)
-
-___
-
-### getMd5
-
-▸ **getMd5**(`input`): `string`
-
-计算md5
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `input` | `string` | 需要计算md5的内容 |
-
-#### Returns
-
-`string`
-
-std::string 返回的md5
-
-#### Defined in
-
-[ts/api/tool.ts:52](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L52)
-
-___
-
-### getFileMd5
-
-▸ **getFileMd5**(`filePath`): `string`
-
-计算文件的md5
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `filePath` | `string` |
-
-#### Returns
-
-`string`
-
-std::string 返回的md5
-
-#### Defined in
-
-[ts/api/tool.ts:60](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L60)
-
-___
-
-### getUuid
-
-▸ **getUuid**(): `string`
-
-生成UUID
-
-#### Returns
-
-`string`
-
-std::string 返回的UUID
-
-#### Defined in
-
-[ts/api/tool.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L67)
-
-___
-
-### getAudioTextAsync
-
-▸ **getAudioTextAsync**(`audioInfo`, `cb`, `json_extension`): `boolean`
-
-语音转文字
+添加、验证好友
 
 **`note`**
 <pre>
 200:成功
-403:没有权限
-414:参数错误
+404:用户不存在
 500:未知错误
-6101:语音转码解析失败
-6102:语音时长过长（超过60s
-6103:服务不可用
-6104:audioUrl不合法
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `audioInfo` | [`AudioInfo`](../wiki/def.tool_def.AudioInfo) | - |
-| `cb` | [`GetAudioTextCallback`](../wiki/def.tool_def#getaudiotextcallback) | 语音转文字回调 |
+| `accid` | `string` | 对方帐号 |
+| `verify_type` | [`NIMVerifyType`](../wiki/def.friend_def.NIMVerifyType) | 好友验证类型 |
+| `msg` | `string` | 接口扩展字段 |
+| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 好友请求回调函数 |
 | `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1215,46 +924,166 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/tool.ts:88](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L88)
+[ts/api/friend.ts:40](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L40)
 
 ___
 
-### filterClientAntispam
+### delete
 
-▸ **filterClientAntispam**(`text`, `replaceString`, `libName`, `cb`): `void`
+▸ **delete**(`accid`, `option`, `cb`): `boolean`
 
-客户端本地反垃圾
+删除好友
 
 **`note`**
 <pre>
-回调函数ret
-1：敏感词已被替换；
-2：含有敏感词不允许发送；
-3：需要将内容设置在消息结构的反垃圾字段里，由服务器过滤
+200:成功
+404:用户不存在
+500:未知错误
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `text` | `string` | 文本内容，UTF-8 |
-| `replaceString` | `string` | - |
-| `libName` | `string` | - |
-| `cb` | [`FilterClientAntispamCallback`](../wiki/def.tool_def#filterclientantispamcallback) | - |
+| `accid` | `string` | 对方帐号 |
+| `option` | [`DeleteFriendOption`](../wiki/def.friend_def.DeleteFriendOption) | 删除好友选项，目前仅有是否删除备注信息选项 |
+| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 删除好友回调函数 |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/friend.ts:56](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L56)
+
+___
+
+### update
+
+▸ **update**(`profile`, `cb`, `json_extension`): `boolean`
+
+更新好友资料
+
+**`note`**
+<pre>
+200:成功
+404:用户不存在
+500:未知错误
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `profile` | [`FriendProfile`](../wiki/def.friend_def.FriendProfile) | 好友资料 |
+| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 更新好友资料回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/friend.ts:72](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L72)
+
+___
+
+### getList
+
+▸ **getList**(`cb`, `json_extension`): `void`
+
+增量获取好友列表
+
+**`note`**
+<pre>
+200:成功
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
 `void`
 
+void 无返回值
+
 #### Defined in
 
-[ts/api/tool.ts:106](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L106)
+[ts/api/friend.ts:85](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L85)
+
+___
+
+### getFriendProfile
+
+▸ **getFriendProfile**(`accid`, `cb`, `json_extension`): `void`
+
+获取好友信息
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `accid` | `string` | 对方帐号 |
+| `cb` | [`GetFriendProfileCallback`](../wiki/def.friend_def#getfriendprofilecallback) | 获取好友信息回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/friend.ts:95](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L95)
+
+___
+
+### queryFriendListByKeyword
+
+▸ **queryFriendListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+
+增量获取好友列表
+
+**`note`**
+<pre>
+200:成功
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `keyword` | `string` | 要查询的关键字 |
+| `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 返回 true 表示发送查询请求成功，返回 false 表示关键字为空
+
+#### Defined in
+
+[ts/api/friend.ts:109](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L109)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1264,10 +1093,6 @@ Installing a listener using this symbol does not change the behavior once an
 `'error'` event is emitted, therefore the process will still crash if no
 regular `'error'` listener is installed.
 
-#### Inherited from
-
-ev.EventEmitter.errorMonitor
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:272
@@ -1276,11 +1101,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
-
-#### Inherited from
-
-ev.EventEmitter.captureRejectionSymbol
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1294,10 +1115,6 @@ ___
 
 Sets or gets the default captureRejection value for all emitters.
 
-#### Inherited from
-
-ev.EventEmitter.captureRejections
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:278
@@ -1308,34 +1125,26 @@ ___
 
 ▪ `Static` **defaultMaxListeners**: `number`
 
-#### Inherited from
-
-ev.EventEmitter.defaultMaxListeners
-
 #### Defined in
 
 node_modules/@types/node/events.d.ts:279
 
 ___
 
-### tool
+### friend
 
-• **tool**: [`NIMToolAPI`](../wiki/def.tool_def.NIMToolAPI)
+• **friend**: [`NIMFriendAPI`](../wiki/def.friend_def.NIMFriendAPI)
 
 #### Defined in
 
-[ts/api/tool.ts:6](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L6)
+[ts/api/friend.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L15)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMTool**()
-
-#### Overrides
-
-ev.EventEmitter.constructor
+• **new NIMFriend**()
 
 #### Defined in
 
-[ts/api/tool.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/tool.ts#L7)
+[ts/api/friend.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L16)

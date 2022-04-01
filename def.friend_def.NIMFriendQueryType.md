@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/def/friend_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L22)
+[ts/def/friend_def.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L22)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L23)
+[ts/def/friend_def.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L23)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L24)
+[ts/def/friend_def.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L24)

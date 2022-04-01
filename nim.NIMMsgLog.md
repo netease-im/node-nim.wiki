@@ -1,6 +1,6 @@
 # Class: NIMMsgLog
 
-[api/msglog](../wiki/api.msglog).NIMMsgLog
+[nim](../wiki/nim).NIMMsgLog
 
 ## Hierarchy
 
@@ -12,71 +12,71 @@
 
 ### Methods
 
-- [once](../wiki/api.msglog.NIMMsgLog#once)
-- [on](../wiki/api.msglog.NIMMsgLog#on)
-- [listenerCount](../wiki/api.msglog.NIMMsgLog#listenercount)
-- [getEventListeners](../wiki/api.msglog.NIMMsgLog#geteventlisteners)
-- [addListener](../wiki/api.msglog.NIMMsgLog#addlistener)
-- [removeListener](../wiki/api.msglog.NIMMsgLog#removelistener)
-- [off](../wiki/api.msglog.NIMMsgLog#off)
-- [removeAllListeners](../wiki/api.msglog.NIMMsgLog#removealllisteners)
-- [setMaxListeners](../wiki/api.msglog.NIMMsgLog#setmaxlisteners)
-- [getMaxListeners](../wiki/api.msglog.NIMMsgLog#getmaxlisteners)
-- [listeners](../wiki/api.msglog.NIMMsgLog#listeners)
-- [rawListeners](../wiki/api.msglog.NIMMsgLog#rawlisteners)
-- [emit](../wiki/api.msglog.NIMMsgLog#emit)
-- [listenerCount](../wiki/api.msglog.NIMMsgLog#listenercount)
-- [prependListener](../wiki/api.msglog.NIMMsgLog#prependlistener)
-- [prependOnceListener](../wiki/api.msglog.NIMMsgLog#prependoncelistener)
-- [eventNames](../wiki/api.msglog.NIMMsgLog#eventnames)
-- [on](../wiki/api.msglog.NIMMsgLog#on)
-- [once](../wiki/api.msglog.NIMMsgLog#once)
-- [initEventHandlers](../wiki/api.msglog.NIMMsgLog#initeventhandlers)
-- [queryMsgByIDAysnc](../wiki/api.msglog.NIMMsgLog#querymsgbyidaysnc)
-- [queryMsgAsync](../wiki/api.msglog.NIMMsgLog#querymsgasync)
-- [queryMsgOnlineAsync](../wiki/api.msglog.NIMMsgLog#querymsgonlineasync)
-- [queryMsgByKeywordOnlineAsync](../wiki/api.msglog.NIMMsgLog#querymsgbykeywordonlineasync)
-- [queryMsgOfSpecifiedTypeInASessionAsync](../wiki/api.msglog.NIMMsgLog#querymsgofspecifiedtypeinasessionasync)
-- [queryMsgByOptionsAsync](../wiki/api.msglog.NIMMsgLog#querymsgbyoptionsasync)
-- [batchStatusReadAsync](../wiki/api.msglog.NIMMsgLog#batchstatusreadasync)
-- [batchStatusDeleteAsync](../wiki/api.msglog.NIMMsgLog#batchstatusdeleteasync)
-- [setStatusAsync](../wiki/api.msglog.NIMMsgLog#setstatusasync)
-- [setSubStatusAsync](../wiki/api.msglog.NIMMsgLog#setsubstatusasync)
-- [writeMsglogToLocalAsync](../wiki/api.msglog.NIMMsgLog#writemsglogtolocalasync)
-- [deleteBySessionTypeAsync](../wiki/api.msglog.NIMMsgLog#deletebysessiontypeasync)
-- [deleteAsync](../wiki/api.msglog.NIMMsgLog#deleteasync)
-- [deleteAllAsync](../wiki/api.msglog.NIMMsgLog#deleteallasync)
-- [deleteMsgByTimeAsync](../wiki/api.msglog.NIMMsgLog#deletemsgbytimeasync)
-- [exportDbAsync](../wiki/api.msglog.NIMMsgLog#exportdbasync)
-- [importDbAsync](../wiki/api.msglog.NIMMsgLog#importdbasync)
-- [sendReceiptAsync](../wiki/api.msglog.NIMMsgLog#sendreceiptasync)
-- [querySentMessageBeReaded](../wiki/api.msglog.NIMMsgLog#querysentmessagebereaded)
-- [queryReceivedMsgReceiptSent](../wiki/api.msglog.NIMMsgLog#queryreceivedmsgreceiptsent)
-- [updateLocalExtAsync](../wiki/api.msglog.NIMMsgLog#updatelocalextasync)
-- [readAllAsync](../wiki/api.msglog.NIMMsgLog#readallasync)
-- [exportBackupToRemote](../wiki/api.msglog.NIMMsgLog#exportbackuptoremote)
-- [importBackupToRemote](../wiki/api.msglog.NIMMsgLog#importbackuptoremote)
-- [cancelImportBackupFromRemote](../wiki/api.msglog.NIMMsgLog#cancelimportbackupfromremote)
-- [cancelExportBackupToRemote](../wiki/api.msglog.NIMMsgLog#cancelexportbackuptoremote)
-- [deleteHistoryOnlineAsync](../wiki/api.msglog.NIMMsgLog#deletehistoryonlineasync)
-- [deleteHistoryOnlineAsyncEx](../wiki/api.msglog.NIMMsgLog#deletehistoryonlineasyncex)
-- [deleteMessageSelfAsync](../wiki/api.msglog.NIMMsgLog#deletemessageselfasync)
-- [queryMessageIsThreadRoot](../wiki/api.msglog.NIMMsgLog#querymessageisthreadroot)
-- [queryMessageOnline](../wiki/api.msglog.NIMMsgLog#querymessageonline)
-- [queryThreadHistoryMsg](../wiki/api.msglog.NIMMsgLog#querythreadhistorymsg)
-- [fullTextSearchOnlineAsync](../wiki/api.msglog.NIMMsgLog#fulltextsearchonlineasync)
+- [once](../wiki/nim.NIMMsgLog#once)
+- [on](../wiki/nim.NIMMsgLog#on)
+- [listenerCount](../wiki/nim.NIMMsgLog#listenercount)
+- [getEventListeners](../wiki/nim.NIMMsgLog#geteventlisteners)
+- [addListener](../wiki/nim.NIMMsgLog#addlistener)
+- [removeListener](../wiki/nim.NIMMsgLog#removelistener)
+- [off](../wiki/nim.NIMMsgLog#off)
+- [removeAllListeners](../wiki/nim.NIMMsgLog#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMMsgLog#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMMsgLog#getmaxlisteners)
+- [listeners](../wiki/nim.NIMMsgLog#listeners)
+- [rawListeners](../wiki/nim.NIMMsgLog#rawlisteners)
+- [emit](../wiki/nim.NIMMsgLog#emit)
+- [listenerCount](../wiki/nim.NIMMsgLog#listenercount)
+- [prependListener](../wiki/nim.NIMMsgLog#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMMsgLog#prependoncelistener)
+- [eventNames](../wiki/nim.NIMMsgLog#eventnames)
+- [on](../wiki/nim.NIMMsgLog#on)
+- [once](../wiki/nim.NIMMsgLog#once)
+- [initEventHandlers](../wiki/nim.NIMMsgLog#initeventhandlers)
+- [queryMsgByIDAysnc](../wiki/nim.NIMMsgLog#querymsgbyidaysnc)
+- [queryMsgAsync](../wiki/nim.NIMMsgLog#querymsgasync)
+- [queryMsgOnlineAsync](../wiki/nim.NIMMsgLog#querymsgonlineasync)
+- [queryMsgByKeywordOnlineAsync](../wiki/nim.NIMMsgLog#querymsgbykeywordonlineasync)
+- [queryMsgOfSpecifiedTypeInASessionAsync](../wiki/nim.NIMMsgLog#querymsgofspecifiedtypeinasessionasync)
+- [queryMsgByOptionsAsync](../wiki/nim.NIMMsgLog#querymsgbyoptionsasync)
+- [batchStatusReadAsync](../wiki/nim.NIMMsgLog#batchstatusreadasync)
+- [batchStatusDeleteAsync](../wiki/nim.NIMMsgLog#batchstatusdeleteasync)
+- [setStatusAsync](../wiki/nim.NIMMsgLog#setstatusasync)
+- [setSubStatusAsync](../wiki/nim.NIMMsgLog#setsubstatusasync)
+- [writeMsglogToLocalAsync](../wiki/nim.NIMMsgLog#writemsglogtolocalasync)
+- [deleteBySessionTypeAsync](../wiki/nim.NIMMsgLog#deletebysessiontypeasync)
+- [deleteAsync](../wiki/nim.NIMMsgLog#deleteasync)
+- [deleteAllAsync](../wiki/nim.NIMMsgLog#deleteallasync)
+- [deleteMsgByTimeAsync](../wiki/nim.NIMMsgLog#deletemsgbytimeasync)
+- [exportDbAsync](../wiki/nim.NIMMsgLog#exportdbasync)
+- [importDbAsync](../wiki/nim.NIMMsgLog#importdbasync)
+- [sendReceiptAsync](../wiki/nim.NIMMsgLog#sendreceiptasync)
+- [querySentMessageBeReaded](../wiki/nim.NIMMsgLog#querysentmessagebereaded)
+- [queryReceivedMsgReceiptSent](../wiki/nim.NIMMsgLog#queryreceivedmsgreceiptsent)
+- [updateLocalExtAsync](../wiki/nim.NIMMsgLog#updatelocalextasync)
+- [readAllAsync](../wiki/nim.NIMMsgLog#readallasync)
+- [exportBackupToRemote](../wiki/nim.NIMMsgLog#exportbackuptoremote)
+- [importBackupToRemote](../wiki/nim.NIMMsgLog#importbackuptoremote)
+- [cancelImportBackupFromRemote](../wiki/nim.NIMMsgLog#cancelimportbackupfromremote)
+- [cancelExportBackupToRemote](../wiki/nim.NIMMsgLog#cancelexportbackuptoremote)
+- [deleteHistoryOnlineAsync](../wiki/nim.NIMMsgLog#deletehistoryonlineasync)
+- [deleteHistoryOnlineAsyncEx](../wiki/nim.NIMMsgLog#deletehistoryonlineasyncex)
+- [deleteMessageSelfAsync](../wiki/nim.NIMMsgLog#deletemessageselfasync)
+- [queryMessageIsThreadRoot](../wiki/nim.NIMMsgLog#querymessageisthreadroot)
+- [queryMessageOnline](../wiki/nim.NIMMsgLog#querymessageonline)
+- [queryThreadHistoryMsg](../wiki/nim.NIMMsgLog#querythreadhistorymsg)
+- [fullTextSearchOnlineAsync](../wiki/nim.NIMMsgLog#fulltextsearchonlineasync)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.msglog.NIMMsgLog#errormonitor)
-- [captureRejectionSymbol](../wiki/api.msglog.NIMMsgLog#capturerejectionsymbol)
-- [captureRejections](../wiki/api.msglog.NIMMsgLog#capturerejections)
-- [defaultMaxListeners](../wiki/api.msglog.NIMMsgLog#defaultmaxlisteners)
-- [msglog](../wiki/api.msglog.NIMMsgLog#msglog)
+- [errorMonitor](../wiki/nim.NIMMsgLog#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMMsgLog#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMMsgLog#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMMsgLog#defaultmaxlisteners)
+- [msglog](../wiki/nim.NIMMsgLog#msglog)
 
 ### Constructors
 
-- [constructor](../wiki/api.msglog.NIMMsgLog#constructor)
+- [constructor](../wiki/nim.NIMMsgLog#constructor)
 
 ## Methods
 
@@ -368,7 +368,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **addListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -383,7 +383,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -393,7 +393,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **removeListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -483,7 +483,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -493,7 +493,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **off**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 Alias for `emitter.removeListener()`.
 
@@ -508,7 +508,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -518,7 +518,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **removeAllListeners**(`event?`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -538,7 +538,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -548,7 +548,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **setMaxListeners**(`n`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -567,7 +567,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -580,7 +580,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.msglog.NIMMsgLog#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMMsgLog#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -762,7 +762,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **prependListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -788,7 +788,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -798,7 +798,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -822,7 +822,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
@@ -864,7 +864,7 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Parameters
 
@@ -875,13 +875,13 @@ ___
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
-[ts/api/msglog.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L17)
+[ts/api/msglog.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L17)
 
-▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Parameters
 
@@ -892,13 +892,13 @@ ___
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
-[ts/api/msglog.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L18)
+[ts/api/msglog.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L18)
 
-▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Parameters
 
@@ -909,17 +909,17 @@ ___
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
-[ts/api/msglog.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L19)
+[ts/api/msglog.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L19)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Parameters
 
@@ -930,13 +930,13 @@ ___
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
-[ts/api/msglog.ts:20](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L20)
+[ts/api/msglog.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L20)
 
-▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Parameters
 
@@ -947,13 +947,13 @@ ___
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
-[ts/api/msglog.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L21)
+[ts/api/msglog.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L21)
 
-▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Parameters
 
@@ -964,11 +964,11 @@ ___
 
 #### Returns
 
-[`NIMMsgLog`](../wiki/api.msglog.NIMMsgLog)
+[`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
 #### Defined in
 
-[ts/api/msglog.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L22)
+[ts/api/msglog.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L22)
 
 ___
 
@@ -984,7 +984,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:33](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L33)
+[ts/api/msglog.ts:33](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L33)
 
 ___
 
@@ -1015,7 +1015,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:47](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L47)
+[ts/api/msglog.ts:47](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L47)
 
 ___
 
@@ -1049,7 +1049,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L67)
+[ts/api/msglog.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L67)
 
 ___
 
@@ -1081,7 +1081,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:87](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L87)
+[ts/api/msglog.ts:87](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L87)
 
 ___
 
@@ -1113,7 +1113,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:103](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L103)
+[ts/api/msglog.ts:103](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L103)
 
 ___
 
@@ -1151,7 +1151,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:125](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L125)
+[ts/api/msglog.ts:125](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L125)
 
 ___
 
@@ -1190,7 +1190,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:158](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L158)
+[ts/api/msglog.ts:158](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L158)
 
 ___
 
@@ -1222,7 +1222,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:184](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L184)
+[ts/api/msglog.ts:184](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L184)
 
 ___
 
@@ -1255,7 +1255,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:203](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L203)
+[ts/api/msglog.ts:203](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L203)
 
 ___
 
@@ -1287,7 +1287,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:222](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L222)
+[ts/api/msglog.ts:222](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L222)
 
 ___
 
@@ -1319,7 +1319,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:240](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L240)
+[ts/api/msglog.ts:240](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L240)
 
 ___
 
@@ -1353,7 +1353,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:260](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L260)
+[ts/api/msglog.ts:260](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L260)
 
 ___
 
@@ -1386,7 +1386,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:281](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L281)
+[ts/api/msglog.ts:281](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L281)
 
 ___
 
@@ -1419,7 +1419,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:301](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L301)
+[ts/api/msglog.ts:301](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L301)
 
 ___
 
@@ -1451,7 +1451,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:323](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L323)
+[ts/api/msglog.ts:323](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L323)
 
 ___
 
@@ -1486,7 +1486,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:344](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L344)
+[ts/api/msglog.ts:344](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L344)
 
 ___
 
@@ -1517,7 +1517,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:364](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L364)
+[ts/api/msglog.ts:364](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L364)
 
 ___
 
@@ -1551,7 +1551,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:383](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L383)
+[ts/api/msglog.ts:383](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L383)
 
 ___
 
@@ -1584,7 +1584,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:402](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L402)
+[ts/api/msglog.ts:402](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L402)
 
 ___
 
@@ -1608,7 +1608,7 @@ bool 是否被已读
 
 #### Defined in
 
-[ts/api/msglog.ts:411](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L411)
+[ts/api/msglog.ts:411](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L411)
 
 ___
 
@@ -1632,7 +1632,7 @@ bool 是否已发送过
 
 #### Defined in
 
-[ts/api/msglog.ts:419](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L419)
+[ts/api/msglog.ts:419](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L419)
 
 ___
 
@@ -1664,7 +1664,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:434](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L434)
+[ts/api/msglog.ts:434](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L434)
 
 ___
 
@@ -1694,7 +1694,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:450](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L450)
+[ts/api/msglog.ts:450](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L450)
 
 ___
 
@@ -1718,7 +1718,7 @@ bool false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-[ts/api/msglog.ts:458](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L458)
+[ts/api/msglog.ts:458](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L458)
 
 ___
 
@@ -1742,7 +1742,7 @@ bool false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-[ts/api/msglog.ts:466](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L466)
+[ts/api/msglog.ts:466](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L466)
 
 ___
 
@@ -1760,7 +1760,7 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:473](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L473)
+[ts/api/msglog.ts:473](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L473)
 
 ___
 
@@ -1778,7 +1778,7 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:480](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L480)
+[ts/api/msglog.ts:480](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L480)
 
 ___
 
@@ -1810,7 +1810,7 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:495](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L495)
+[ts/api/msglog.ts:495](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L495)
 
 ___
 
@@ -1840,7 +1840,7 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:511](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L511)
+[ts/api/msglog.ts:511](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L511)
 
 ___
 
@@ -1871,7 +1871,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:529](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L529)
+[ts/api/msglog.ts:529](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L529)
 
 ___
 
@@ -1901,7 +1901,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:542](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L542)
+[ts/api/msglog.ts:542](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L542)
 
 ___
 
@@ -1931,7 +1931,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:555](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L555)
+[ts/api/msglog.ts:555](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L555)
 
 ___
 
@@ -1962,7 +1962,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:569](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L569)
+[ts/api/msglog.ts:569](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L569)
 
 ___
 
@@ -1992,13 +1992,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:582](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L582)
+[ts/api/msglog.ts:582](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L582)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -2016,7 +2016,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -2052,7 +2052,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:26](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L26)
+[ts/api/msglog.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L26)
 
 ## Constructors
 
@@ -2062,4 +2062,4 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:27](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/msglog.ts#L27)
+[ts/api/msglog.ts:27](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L27)

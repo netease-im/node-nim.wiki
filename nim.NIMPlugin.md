@@ -1,6 +1,6 @@
 # Class: NIMPlugin
 
-[api/plugin](../wiki/api.plugin).NIMPlugin
+[nim](../wiki/nim).NIMPlugin
 
 ## Hierarchy
 
@@ -12,40 +12,40 @@
 
 ### Methods
 
-- [once](../wiki/api.plugin.NIMPlugin#once)
-- [on](../wiki/api.plugin.NIMPlugin#on)
-- [listenerCount](../wiki/api.plugin.NIMPlugin#listenercount)
-- [getEventListeners](../wiki/api.plugin.NIMPlugin#geteventlisteners)
-- [addListener](../wiki/api.plugin.NIMPlugin#addlistener)
-- [on](../wiki/api.plugin.NIMPlugin#on)
-- [once](../wiki/api.plugin.NIMPlugin#once)
-- [removeListener](../wiki/api.plugin.NIMPlugin#removelistener)
-- [off](../wiki/api.plugin.NIMPlugin#off)
-- [removeAllListeners](../wiki/api.plugin.NIMPlugin#removealllisteners)
-- [setMaxListeners](../wiki/api.plugin.NIMPlugin#setmaxlisteners)
-- [getMaxListeners](../wiki/api.plugin.NIMPlugin#getmaxlisteners)
-- [listeners](../wiki/api.plugin.NIMPlugin#listeners)
-- [rawListeners](../wiki/api.plugin.NIMPlugin#rawlisteners)
-- [emit](../wiki/api.plugin.NIMPlugin#emit)
-- [listenerCount](../wiki/api.plugin.NIMPlugin#listenercount)
-- [prependListener](../wiki/api.plugin.NIMPlugin#prependlistener)
-- [prependOnceListener](../wiki/api.plugin.NIMPlugin#prependoncelistener)
-- [eventNames](../wiki/api.plugin.NIMPlugin#eventnames)
-- [initEventHandlers](../wiki/api.plugin.NIMPlugin#initeventhandlers)
-- [chatRoomRequestEnterAsync](../wiki/api.plugin.NIMPlugin#chatroomrequestenterasync)
-- [qchatRequestLinkAddress](../wiki/api.plugin.NIMPlugin#qchatrequestlinkaddress)
+- [once](../wiki/nim.NIMPlugin#once)
+- [on](../wiki/nim.NIMPlugin#on)
+- [listenerCount](../wiki/nim.NIMPlugin#listenercount)
+- [getEventListeners](../wiki/nim.NIMPlugin#geteventlisteners)
+- [addListener](../wiki/nim.NIMPlugin#addlistener)
+- [on](../wiki/nim.NIMPlugin#on)
+- [once](../wiki/nim.NIMPlugin#once)
+- [removeListener](../wiki/nim.NIMPlugin#removelistener)
+- [off](../wiki/nim.NIMPlugin#off)
+- [removeAllListeners](../wiki/nim.NIMPlugin#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMPlugin#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMPlugin#getmaxlisteners)
+- [listeners](../wiki/nim.NIMPlugin#listeners)
+- [rawListeners](../wiki/nim.NIMPlugin#rawlisteners)
+- [emit](../wiki/nim.NIMPlugin#emit)
+- [listenerCount](../wiki/nim.NIMPlugin#listenercount)
+- [prependListener](../wiki/nim.NIMPlugin#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMPlugin#prependoncelistener)
+- [eventNames](../wiki/nim.NIMPlugin#eventnames)
+- [initEventHandlers](../wiki/nim.NIMPlugin#initeventhandlers)
+- [chatRoomRequestEnterAsync](../wiki/nim.NIMPlugin#chatroomrequestenterasync)
+- [qchatRequestLinkAddress](../wiki/nim.NIMPlugin#qchatrequestlinkaddress)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.plugin.NIMPlugin#errormonitor)
-- [captureRejectionSymbol](../wiki/api.plugin.NIMPlugin#capturerejectionsymbol)
-- [captureRejections](../wiki/api.plugin.NIMPlugin#capturerejections)
-- [defaultMaxListeners](../wiki/api.plugin.NIMPlugin#defaultmaxlisteners)
-- [plugin](../wiki/api.plugin.NIMPlugin#plugin)
+- [errorMonitor](../wiki/nim.NIMPlugin#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMPlugin#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMPlugin#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMPlugin#defaultmaxlisteners)
+- [plugin](../wiki/nim.NIMPlugin#plugin)
 
 ### Constructors
 
-- [constructor](../wiki/api.plugin.NIMPlugin#constructor)
+- [constructor](../wiki/nim.NIMPlugin#constructor)
 
 ## Methods
 
@@ -357,7 +357,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **addListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -372,7 +372,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -386,7 +386,7 @@ ___
 
 ### on
 
-▸ **on**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **on**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Adds the `listener` function to the end of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -425,7 +425,7 @@ myEE.emit('foo');
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -439,7 +439,7 @@ ___
 
 ### once
 
-▸ **once**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **once**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Adds a **one-time**`listener` function for the event named `eventName`. The
 next time `eventName` is triggered, this listener is removed and then invoked.
@@ -476,7 +476,7 @@ myEE.emit('foo');
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -490,7 +490,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **removeListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -580,7 +580,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -594,7 +594,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **off**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Alias for `emitter.removeListener()`.
 
@@ -609,7 +609,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -623,7 +623,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **removeAllListeners**(`event?`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -643,7 +643,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -657,7 +657,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **setMaxListeners**(`n`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -676,7 +676,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -693,7 +693,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.plugin.NIMPlugin#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMPlugin#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -895,7 +895,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **prependListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -921,7 +921,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -935,7 +935,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -959,7 +959,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMPlugin`](../wiki/api.plugin.NIMPlugin)
+[`NIMPlugin`](../wiki/nim.NIMPlugin)
 
 #### Inherited from
 
@@ -1019,7 +1019,7 @@ ___
 
 #### Defined in
 
-[ts/api/plugin.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/plugin.ts#L13)
+[ts/api/plugin.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L13)
 
 ___
 
@@ -1055,7 +1055,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/plugin.ts:32](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/plugin.ts#L32)
+[ts/api/plugin.ts:32](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L32)
 
 ___
 
@@ -1093,13 +1093,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/plugin.ts:47](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/plugin.ts#L47)
+[ts/api/plugin.ts:47](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L47)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1121,7 +1121,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Inherited from
 
@@ -1169,7 +1169,7 @@ ___
 
 #### Defined in
 
-[ts/api/plugin.ts:6](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/plugin.ts#L6)
+[ts/api/plugin.ts:6](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L6)
 
 ## Constructors
 
@@ -1183,4 +1183,4 @@ ev.EventEmitter.constructor
 
 #### Defined in
 
-[ts/api/plugin.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/plugin.ts#L7)
+[ts/api/plugin.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L7)

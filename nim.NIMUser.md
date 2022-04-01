@@ -1,60 +1,58 @@
-# Class: NIMTalkEx
+# Class: NIMUser
 
-[api/talkex](../wiki/api.talkex).NIMTalkEx
+[nim](../wiki/nim).NIMUser
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMTalkEx`**
+  ↳ **`NIMUser`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.talkex.NIMTalkEx#once)
-- [on](../wiki/api.talkex.NIMTalkEx#on)
-- [listenerCount](../wiki/api.talkex.NIMTalkEx#listenercount)
-- [getEventListeners](../wiki/api.talkex.NIMTalkEx#geteventlisteners)
-- [addListener](../wiki/api.talkex.NIMTalkEx#addlistener)
-- [removeListener](../wiki/api.talkex.NIMTalkEx#removelistener)
-- [off](../wiki/api.talkex.NIMTalkEx#off)
-- [removeAllListeners](../wiki/api.talkex.NIMTalkEx#removealllisteners)
-- [setMaxListeners](../wiki/api.talkex.NIMTalkEx#setmaxlisteners)
-- [getMaxListeners](../wiki/api.talkex.NIMTalkEx#getmaxlisteners)
-- [listeners](../wiki/api.talkex.NIMTalkEx#listeners)
-- [rawListeners](../wiki/api.talkex.NIMTalkEx#rawlisteners)
-- [emit](../wiki/api.talkex.NIMTalkEx#emit)
-- [listenerCount](../wiki/api.talkex.NIMTalkEx#listenercount)
-- [prependListener](../wiki/api.talkex.NIMTalkEx#prependlistener)
-- [prependOnceListener](../wiki/api.talkex.NIMTalkEx#prependoncelistener)
-- [eventNames](../wiki/api.talkex.NIMTalkEx#eventnames)
-- [on](../wiki/api.talkex.NIMTalkEx#on)
-- [once](../wiki/api.talkex.NIMTalkEx#once)
-- [initEventHandlers](../wiki/api.talkex.NIMTalkEx#initeventhandlers)
-- [addCollect](../wiki/api.talkex.NIMTalkEx#addcollect)
-- [removeCollects](../wiki/api.talkex.NIMTalkEx#removecollects)
-- [updateCollectExt](../wiki/api.talkex.NIMTalkEx#updatecollectext)
-- [queryCollectList](../wiki/api.talkex.NIMTalkEx#querycollectlist)
-- [addQuickComment](../wiki/api.talkex.NIMTalkEx#addquickcomment)
-- [removeQuickComment](../wiki/api.talkex.NIMTalkEx#removequickcomment)
-- [queryQuickCommentList](../wiki/api.talkex.NIMTalkEx#queryquickcommentlist)
-- [addPinMessage](../wiki/api.talkex.NIMTalkEx#addpinmessage)
-- [unPinMessage](../wiki/api.talkex.NIMTalkEx#unpinmessage)
-- [updatePinMessage](../wiki/api.talkex.NIMTalkEx#updatepinmessage)
-- [queryAllPinMessage](../wiki/api.talkex.NIMTalkEx#queryallpinmessage)
+- [once](../wiki/nim.NIMUser#once)
+- [on](../wiki/nim.NIMUser#on)
+- [listenerCount](../wiki/nim.NIMUser#listenercount)
+- [getEventListeners](../wiki/nim.NIMUser#geteventlisteners)
+- [addListener](../wiki/nim.NIMUser#addlistener)
+- [removeListener](../wiki/nim.NIMUser#removelistener)
+- [off](../wiki/nim.NIMUser#off)
+- [removeAllListeners](../wiki/nim.NIMUser#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMUser#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMUser#getmaxlisteners)
+- [listeners](../wiki/nim.NIMUser#listeners)
+- [rawListeners](../wiki/nim.NIMUser#rawlisteners)
+- [emit](../wiki/nim.NIMUser#emit)
+- [listenerCount](../wiki/nim.NIMUser#listenercount)
+- [prependListener](../wiki/nim.NIMUser#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMUser#prependoncelistener)
+- [eventNames](../wiki/nim.NIMUser#eventnames)
+- [on](../wiki/nim.NIMUser#on)
+- [once](../wiki/nim.NIMUser#once)
+- [initEventHandlers](../wiki/nim.NIMUser#initeventhandlers)
+- [setBlack](../wiki/nim.NIMUser#setblack)
+- [setMute](../wiki/nim.NIMUser#setmute)
+- [getMutelist](../wiki/nim.NIMUser#getmutelist)
+- [getBlacklist](../wiki/nim.NIMUser#getblacklist)
+- [getUserNameCard](../wiki/nim.NIMUser#getusernamecard)
+- [getUserNameCardOnline](../wiki/nim.NIMUser#getusernamecardonline)
+- [updateMyUserNameCard](../wiki/nim.NIMUser#updatemyusernamecard)
+- [queryUserListByKeyword](../wiki/nim.NIMUser#queryuserlistbykeyword)
+- [updatePushToken](../wiki/nim.NIMUser#updatepushtoken)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.talkex.NIMTalkEx#errormonitor)
-- [captureRejectionSymbol](../wiki/api.talkex.NIMTalkEx#capturerejectionsymbol)
-- [captureRejections](../wiki/api.talkex.NIMTalkEx#capturerejections)
-- [defaultMaxListeners](../wiki/api.talkex.NIMTalkEx#defaultmaxlisteners)
-- [talkex](../wiki/api.talkex.NIMTalkEx#talkex)
+- [errorMonitor](../wiki/nim.NIMUser#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMUser#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMUser#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMUser#defaultmaxlisteners)
+- [user](../wiki/nim.NIMUser#user)
 
 ### Constructors
 
-- [constructor](../wiki/api.talkex.NIMTalkEx#constructor)
+- [constructor](../wiki/nim.NIMUser#constructor)
 
 ## Methods
 
@@ -346,7 +344,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **addListener**(`eventName`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -361,7 +359,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -371,7 +369,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **removeListener**(`eventName`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -461,7 +459,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -471,7 +469,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **off**(`eventName`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 Alias for `emitter.removeListener()`.
 
@@ -486,7 +484,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -496,7 +494,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **removeAllListeners**(`event?`): [`NIMUser`](../wiki/nim.NIMUser)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -516,7 +514,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -526,7 +524,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **setMaxListeners**(`n`): [`NIMUser`](../wiki/nim.NIMUser)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -545,7 +543,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -558,7 +556,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.talkex.NIMTalkEx#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMUser#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -740,7 +738,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **prependListener**(`eventName`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -766,7 +764,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -776,7 +774,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -800,7 +798,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
@@ -842,179 +840,77 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **on**(`event`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"addQuickComment"`` |
+| `event` | ``"specialRelationChange"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
-[ts/api/talkex.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L18)
+[ts/api/user.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L11)
 
-▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **on**(`event`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"removeQuickComment"`` |
+| `event` | ``"userNameCardChange"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
-[ts/api/talkex.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L19)
-
-▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"pin"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Defined in
-
-[ts/api/talkex.ts:20](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L20)
-
-▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"unpin"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Defined in
-
-[ts/api/talkex.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L21)
-
-▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"updatePin"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Defined in
-
-[ts/api/talkex.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L22)
+[ts/api/user.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L12)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **once**(`event`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"addQuickComment"`` |
+| `event` | ``"specialRelationChange"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
-[ts/api/talkex.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L23)
+[ts/api/user.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L13)
 
-▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+▸ **once**(`event`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"removeQuickComment"`` |
+| `event` | ``"userNameCardChange"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
+[`NIMUser`](../wiki/nim.NIMUser)
 
 #### Defined in
 
-[ts/api/talkex.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L24)
-
-▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"pin"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Defined in
-
-[ts/api/talkex.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L25)
-
-▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"unpin"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Defined in
-
-[ts/api/talkex.ts:26](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L26)
-
-▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"updatePin"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMTalkEx`](../wiki/api.talkex.NIMTalkEx)
-
-#### Defined in
-
-[ts/api/talkex.ts:27](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L27)
+[ts/api/user.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L14)
 
 ___
 
@@ -1030,22 +926,118 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:38](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L38)
+[ts/api/user.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L25)
 
 ___
 
-### addCollect
+### setBlack
 
-▸ **addCollect**(`collect_info`, `cb`): `void`
+▸ **setBlack**(`accid`, `setBlack`, `cb`, `json_extension`): `boolean`
 
-添加收藏
+设置、取消设置黑名单
+
+**`note`**
+<pre>
+200:成功
+419:黑名单数量超过上限
+</pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `collect_info` | [`CollectInfo`](../wiki/def.talkex_def.CollectInfo) | 收藏内容 |
-| `cb` | [`AddCollectCallback`](../wiki/def.talkex_def#addcollectcallback) | 执行结果回调函数 |
+| `accid` | `string` | 好友id |
+| `setBlack` | `boolean` | - |
+| `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |  |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/user.ts:41](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L41)
+
+___
+
+### setMute
+
+▸ **setMute**(`accid`, `set_mute`, `cb`, `json_extension`): `boolean`
+
+设置、取消设置静音名单
+
+**`note`**
+<pre>
+200:成功
+419:静音列表数量超过上限
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `accid` | `string` | 好友id |
+| `set_mute` | `boolean` | 取消或设置 |
+| `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |  |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/user.ts:57](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L57)
+
+___
+
+### getMutelist
+
+▸ **getMutelist**(`cb`, `json_extension`): `void`
+
+获得静音名单列表
+
+**`note`**
+<pre>
+200:成功
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |  |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`void`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/user.ts:70](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L70)
+
+___
+
+### getBlacklist
+
+▸ **getBlacklist**(`cb`, `json_extension`): `void`
+
+获得黑名单名单
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |  |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1055,22 +1047,149 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:48](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L48)
+[ts/api/user.ts:79](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L79)
 
 ___
 
-### removeCollects
+### getUserNameCard
 
-▸ **removeCollects**(`collect_list`, `cb`): `void`
+▸ **getUserNameCard**(`accids`, `cb`, `json_extension`): `boolean`
 
-批量删除收藏
+获取本地的指定帐号的用户名片
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+20000:还未初始化或初始化未正常完成
+20001:还未登陆或登录未完成
+</pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `collect_list` | [`RemoveCollectsParm`](../wiki/def.talkex_def.RemoveCollectsParm) | 要删除的收藏列表 |
-| `cb` | [`RemoveCollectsCallback`](../wiki/def.talkex_def#removecollectscallback) | 执行结果回调函数 |
+| `accids` | `string`[] |  |
+| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/user.ts:96](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L96)
+
+___
+
+### getUserNameCardOnline
+
+▸ **getUserNameCardOnline**(`accids`, `cb`, `json_extension`): `boolean`
+
+在线查询指定帐号的用户名片
+
+**`note`**
+<pre>
+200:成功
+414:参数错误
+20000:还未初始化或初始化未正常完成
+20001:还未登陆或登录未完成
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `accids` | `string`[] |  |
+| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/user.ts:113](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L113)
+
+___
+
+### updateMyUserNameCard
+
+▸ **updateMyUserNameCard**(`nameCard`, `cb`, `json_extension`): `boolean`
+
+更新自己的用户名片
+
+**`note`**
+<pre>
+200:成功
+400:非法参数
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `nameCard` | [`UserNameCard`](../wiki/def.user_def.UserNameCard) | - |
+| `cb` | [`UpdateMyUserNameCardCallback`](../wiki/def.user_def#updatemyusernamecardcallback) | 操作结果回调 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/user.ts:128](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L128)
+
+___
+
+### queryUserListByKeyword
+
+▸ **queryUserListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+
+获取本地的指定帐号的用户名片
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `keyword` | `string` | 要查询的关键字 |
+| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`boolean`
+
+bool 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+[ts/api/user.ts:138](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L138)
+
+___
+
+### updatePushToken
+
+▸ **updatePushToken**(`cerName`, `token`, `type`): `void`
+
+更新推送证书
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cerName` | `string` | - |
+| `token` | `string` | 设备token |
+| `type` | [`NINPushType`](../wiki/def.user_def.NINPushType) | 1： pushkit (仅iOS) 其他 apns 默认填0 |
 
 #### Returns
 
@@ -1080,243 +1199,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:57](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L57)
-
-___
-
-### updateCollectExt
-
-▸ **updateCollectExt**(`collect_match_param`, `ext`, `cb`): `void`
-
-更新收藏扩展字段
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `collect_match_param` | [`MatchCollectParm`](../wiki/def.talkex_def.MatchCollectParm) | 根据收藏的id 与 create time去匹配收藏内容 |
-| `ext` | `string` | 收藏的扩展字段内容 |
-| `cb` | [`UpdateCollectCallback`](../wiki/def.talkex_def#updatecollectcallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L67)
-
-___
-
-### queryCollectList
-
-▸ **queryCollectList**(`query_collect_list_param`, `cb`): `void`
-
-分页查询收藏列表
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `query_collect_list_param` | [`QueryCollectsParm`](../wiki/def.talkex_def.QueryCollectsParm) | 查询参数 |
-| `cb` | [`QueryCollectsCallback`](../wiki/def.talkex_def#querycollectscallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L76)
-
-___
-
-### addQuickComment
-
-▸ **addQuickComment**(`msg`, `info`, `cb`): `void`
-
-添加快捷回复
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 被回复的消息 |
-| `info` | [`QuickCommentInfo`](../wiki/def.talkex_def.QuickCommentInfo) | 回复的内容及设置 |
-| `cb` | [`AddQuickCommentCallback`](../wiki/def.talkex_def#addquickcommentcallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:86](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L86)
-
-___
-
-### removeQuickComment
-
-▸ **removeQuickComment**(`msg`, `param`, `cb`): `void`
-
-删除快捷回复
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 被删除的消息 |
-| `param` | [`RemoveQuickCommentParam`](../wiki/def.talkex_def.RemoveQuickCommentParam) | 删除设置 |
-| `cb` | [`RemoveQuickCommentCallback`](../wiki/def.talkex_def#removequickcommentcallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:96](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L96)
-
-___
-
-### queryQuickCommentList
-
-▸ **queryQuickCommentList**(`query_param`, `cb`): `void`
-
-查询快捷回复
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `query_param` | [`QueryQuickCommentsParam`](../wiki/def.talkex_def.QueryQuickCommentsParam) | 查询参数，一次最多只能查询20条消息的快捷回复 |
-| `cb` | [`QueryQuickCommentCallback`](../wiki/def.talkex_def#queryquickcommentcallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:105](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L105)
-
-___
-
-### addPinMessage
-
-▸ **addPinMessage**(`msg`, `info`, `cb`): `void`
-
-Pin某条消息
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 要Pin的消息 |
-| `info` | [`PinMessageInfo`](../wiki/def.talkex_def.PinMessageInfo) | - |
-| `cb` | [`PinMessageCallback`](../wiki/def.talkex_def#pinmessagecallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:116](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L116)
-
-___
-
-### unPinMessage
-
-▸ **unPinMessage**(`modify_param`, `cb`): `void`
-
-取消Pin某条消息
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `modify_param` | [`ModifyPinMessageParam`](../wiki/def.talkex_def.ModifyPinMessageParam) | UnPin Message 参数 |
-| `cb` | [`UnPinMessageCallback`](../wiki/def.talkex_def#unpinmessagecallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:125](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L125)
-
-___
-
-### updatePinMessage
-
-▸ **updatePinMessage**(`modify_param`, `cb`): `void`
-
-更新 Pin Message ext字段
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `modify_param` | [`ModifyPinMessageParam`](../wiki/def.talkex_def.ModifyPinMessageParam) | 更新 Pin Message 参数 |
-| `cb` | [`UpdatePinMessageCallback`](../wiki/def.talkex_def#updatepinmessagecallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:134](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L134)
-
-___
-
-### queryAllPinMessage
-
-▸ **queryAllPinMessage**(`session`, `to_type`, `cb`): `void`
-
-查询会话的所有 Pin Message
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `session` | `string` | 会话ID |
-| `to_type` | `number` | 会话类型 |
-| `cb` | [`QueryPinMessageCallback`](../wiki/def.talkex_def#querypinmessagecallback) | 执行结果回调函数 |
-
-#### Returns
-
-`void`
-
-void 无返回值
-
-#### Defined in
-
-[ts/api/talkex.ts:144](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L144)
+[ts/api/user.ts:148](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L148)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1334,7 +1223,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1364,20 +1253,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### talkex
+### user
 
-• **talkex**: [`NIMTalkExAPI`](../wiki/def.talkex_def.NIMTalkExAPI)
+• **user**: [`NIMUserAPI`](../wiki/def.user_def.NIMUserAPI)
 
 #### Defined in
 
-[ts/api/talkex.ts:31](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L31)
+[ts/api/user.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L18)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMTalkEx**()
+• **new NIMUser**()
 
 #### Defined in
 
-[ts/api/talkex.ts:32](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/talkex.ts#L32)
+[ts/api/user.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L19)

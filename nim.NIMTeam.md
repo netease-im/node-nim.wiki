@@ -1,6 +1,6 @@
 # Class: NIMTeam
 
-[api/team](../wiki/api.team).NIMTeam
+[nim](../wiki/nim).NIMTeam
 
 ## Hierarchy
 
@@ -12,71 +12,71 @@
 
 ### Methods
 
-- [once](../wiki/api.team.NIMTeam#once)
-- [on](../wiki/api.team.NIMTeam#on)
-- [listenerCount](../wiki/api.team.NIMTeam#listenercount)
-- [getEventListeners](../wiki/api.team.NIMTeam#geteventlisteners)
-- [addListener](../wiki/api.team.NIMTeam#addlistener)
-- [removeListener](../wiki/api.team.NIMTeam#removelistener)
-- [off](../wiki/api.team.NIMTeam#off)
-- [removeAllListeners](../wiki/api.team.NIMTeam#removealllisteners)
-- [setMaxListeners](../wiki/api.team.NIMTeam#setmaxlisteners)
-- [getMaxListeners](../wiki/api.team.NIMTeam#getmaxlisteners)
-- [listeners](../wiki/api.team.NIMTeam#listeners)
-- [rawListeners](../wiki/api.team.NIMTeam#rawlisteners)
-- [emit](../wiki/api.team.NIMTeam#emit)
-- [listenerCount](../wiki/api.team.NIMTeam#listenercount)
-- [prependListener](../wiki/api.team.NIMTeam#prependlistener)
-- [prependOnceListener](../wiki/api.team.NIMTeam#prependoncelistener)
-- [eventNames](../wiki/api.team.NIMTeam#eventnames)
-- [on](../wiki/api.team.NIMTeam#on)
-- [once](../wiki/api.team.NIMTeam#once)
-- [initEventHandlers](../wiki/api.team.NIMTeam#initeventhandlers)
-- [createTeamAsync](../wiki/api.team.NIMTeam#createteamasync)
-- [inviteAsync](../wiki/api.team.NIMTeam#inviteasync)
-- [kickAsync](../wiki/api.team.NIMTeam#kickasync)
-- [leaveAsync](../wiki/api.team.NIMTeam#leaveasync)
-- [dismissAsync](../wiki/api.team.NIMTeam#dismissasync)
-- [updateTeamInfoAsync](../wiki/api.team.NIMTeam#updateteaminfoasync)
-- [applyJoinAsync](../wiki/api.team.NIMTeam#applyjoinasync)
-- [passJoinApplyAsync](../wiki/api.team.NIMTeam#passjoinapplyasync)
-- [rejectJoinApplyAsync](../wiki/api.team.NIMTeam#rejectjoinapplyasync)
-- [addManagersAsync](../wiki/api.team.NIMTeam#addmanagersasync)
-- [removeManagersAsync](../wiki/api.team.NIMTeam#removemanagersasync)
-- [transferTeamAsync](../wiki/api.team.NIMTeam#transferteamasync)
-- [updateMyPropertyAsync](../wiki/api.team.NIMTeam#updatemypropertyasync)
-- [updateOtherNickAsync](../wiki/api.team.NIMTeam#updateothernickasync)
-- [acceptInvitationAsync](../wiki/api.team.NIMTeam#acceptinvitationasync)
-- [rejectInvitationAsync](../wiki/api.team.NIMTeam#rejectinvitationasync)
-- [queryAllMyTeamsAsync](../wiki/api.team.NIMTeam#queryallmyteamsasync)
-- [queryAllMyTeamsInfoAsync](../wiki/api.team.NIMTeam#queryallmyteamsinfoasync)
-- [queryMyAllMemberInfosAsync](../wiki/api.team.NIMTeam#querymyallmemberinfosasync)
-- [queryTeamMembersAsync](../wiki/api.team.NIMTeam#queryteammembersasync)
-- [queryTeamMemberAsync](../wiki/api.team.NIMTeam#queryteammemberasync)
-- [queryTeamInfoAsync](../wiki/api.team.NIMTeam#queryteaminfoasync)
-- [queryTeamInfoOnlineAsync](../wiki/api.team.NIMTeam#queryteaminfoonlineasync)
-- [muteMemberAsync](../wiki/api.team.NIMTeam#mutememberasync)
-- [queryMuteListOnlineAsync](../wiki/api.team.NIMTeam#querymutelistonlineasync)
-- [muteAsync](../wiki/api.team.NIMTeam#muteasync)
-- [teamMsgAckRead](../wiki/api.team.NIMTeam#teammsgackread)
-- [teamMsgQueryUnreadList](../wiki/api.team.NIMTeam#teammsgqueryunreadlist)
-- [queryTeamMembersInvitor](../wiki/api.team.NIMTeam#queryteammembersinvitor)
-- [queryTeamInfoByKeywordAsync](../wiki/api.team.NIMTeam#queryteaminfobykeywordasync)
-- [updateTInfoLocal](../wiki/api.team.NIMTeam#updatetinfolocal)
-- [getTeamInfoBatchTrans](../wiki/api.team.NIMTeam#getteaminfobatchtrans)
-- [getTeaminfoList](../wiki/api.team.NIMTeam#getteaminfolist)
+- [once](../wiki/nim.NIMTeam#once)
+- [on](../wiki/nim.NIMTeam#on)
+- [listenerCount](../wiki/nim.NIMTeam#listenercount)
+- [getEventListeners](../wiki/nim.NIMTeam#geteventlisteners)
+- [addListener](../wiki/nim.NIMTeam#addlistener)
+- [removeListener](../wiki/nim.NIMTeam#removelistener)
+- [off](../wiki/nim.NIMTeam#off)
+- [removeAllListeners](../wiki/nim.NIMTeam#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMTeam#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMTeam#getmaxlisteners)
+- [listeners](../wiki/nim.NIMTeam#listeners)
+- [rawListeners](../wiki/nim.NIMTeam#rawlisteners)
+- [emit](../wiki/nim.NIMTeam#emit)
+- [listenerCount](../wiki/nim.NIMTeam#listenercount)
+- [prependListener](../wiki/nim.NIMTeam#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMTeam#prependoncelistener)
+- [eventNames](../wiki/nim.NIMTeam#eventnames)
+- [on](../wiki/nim.NIMTeam#on)
+- [once](../wiki/nim.NIMTeam#once)
+- [initEventHandlers](../wiki/nim.NIMTeam#initeventhandlers)
+- [createTeamAsync](../wiki/nim.NIMTeam#createteamasync)
+- [inviteAsync](../wiki/nim.NIMTeam#inviteasync)
+- [kickAsync](../wiki/nim.NIMTeam#kickasync)
+- [leaveAsync](../wiki/nim.NIMTeam#leaveasync)
+- [dismissAsync](../wiki/nim.NIMTeam#dismissasync)
+- [updateTeamInfoAsync](../wiki/nim.NIMTeam#updateteaminfoasync)
+- [applyJoinAsync](../wiki/nim.NIMTeam#applyjoinasync)
+- [passJoinApplyAsync](../wiki/nim.NIMTeam#passjoinapplyasync)
+- [rejectJoinApplyAsync](../wiki/nim.NIMTeam#rejectjoinapplyasync)
+- [addManagersAsync](../wiki/nim.NIMTeam#addmanagersasync)
+- [removeManagersAsync](../wiki/nim.NIMTeam#removemanagersasync)
+- [transferTeamAsync](../wiki/nim.NIMTeam#transferteamasync)
+- [updateMyPropertyAsync](../wiki/nim.NIMTeam#updatemypropertyasync)
+- [updateOtherNickAsync](../wiki/nim.NIMTeam#updateothernickasync)
+- [acceptInvitationAsync](../wiki/nim.NIMTeam#acceptinvitationasync)
+- [rejectInvitationAsync](../wiki/nim.NIMTeam#rejectinvitationasync)
+- [queryAllMyTeamsAsync](../wiki/nim.NIMTeam#queryallmyteamsasync)
+- [queryAllMyTeamsInfoAsync](../wiki/nim.NIMTeam#queryallmyteamsinfoasync)
+- [queryMyAllMemberInfosAsync](../wiki/nim.NIMTeam#querymyallmemberinfosasync)
+- [queryTeamMembersAsync](../wiki/nim.NIMTeam#queryteammembersasync)
+- [queryTeamMemberAsync](../wiki/nim.NIMTeam#queryteammemberasync)
+- [queryTeamInfoAsync](../wiki/nim.NIMTeam#queryteaminfoasync)
+- [queryTeamInfoOnlineAsync](../wiki/nim.NIMTeam#queryteaminfoonlineasync)
+- [muteMemberAsync](../wiki/nim.NIMTeam#mutememberasync)
+- [queryMuteListOnlineAsync](../wiki/nim.NIMTeam#querymutelistonlineasync)
+- [muteAsync](../wiki/nim.NIMTeam#muteasync)
+- [teamMsgAckRead](../wiki/nim.NIMTeam#teammsgackread)
+- [teamMsgQueryUnreadList](../wiki/nim.NIMTeam#teammsgqueryunreadlist)
+- [queryTeamMembersInvitor](../wiki/nim.NIMTeam#queryteammembersinvitor)
+- [queryTeamInfoByKeywordAsync](../wiki/nim.NIMTeam#queryteaminfobykeywordasync)
+- [updateTInfoLocal](../wiki/nim.NIMTeam#updatetinfolocal)
+- [getTeamInfoBatchTrans](../wiki/nim.NIMTeam#getteaminfobatchtrans)
+- [getTeaminfoList](../wiki/nim.NIMTeam#getteaminfolist)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.team.NIMTeam#errormonitor)
-- [captureRejectionSymbol](../wiki/api.team.NIMTeam#capturerejectionsymbol)
-- [captureRejections](../wiki/api.team.NIMTeam#capturerejections)
-- [defaultMaxListeners](../wiki/api.team.NIMTeam#defaultmaxlisteners)
-- [team](../wiki/api.team.NIMTeam#team)
+- [errorMonitor](../wiki/nim.NIMTeam#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMTeam#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMTeam#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMTeam#defaultmaxlisteners)
+- [team](../wiki/nim.NIMTeam#team)
 
 ### Constructors
 
-- [constructor](../wiki/api.team.NIMTeam#constructor)
+- [constructor](../wiki/nim.NIMTeam#constructor)
 
 ## Methods
 
@@ -368,7 +368,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **addListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -383,7 +383,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -393,7 +393,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **removeListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -483,7 +483,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -493,7 +493,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **off**(`eventName`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 Alias for `emitter.removeListener()`.
 
@@ -508,7 +508,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -518,7 +518,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **removeAllListeners**(`event?`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -538,7 +538,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -548,7 +548,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **setMaxListeners**(`n`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -567,7 +567,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -580,7 +580,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.team.NIMTeam#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMTeam#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -762,7 +762,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **prependListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -788,7 +788,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -798,7 +798,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -822,7 +822,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
@@ -864,7 +864,7 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **on**(`event`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Parameters
 
@@ -875,17 +875,17 @@ ___
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
-[ts/api/team.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L13)
+[ts/api/team.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L13)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMTeam`](../wiki/api.team.NIMTeam)
+▸ **once**(`event`, `listener`): [`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Parameters
 
@@ -896,11 +896,11 @@ ___
 
 #### Returns
 
-[`NIMTeam`](../wiki/api.team.NIMTeam)
+[`NIMTeam`](../wiki/nim.NIMTeam)
 
 #### Defined in
 
-[ts/api/team.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L14)
+[ts/api/team.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L14)
 
 ___
 
@@ -916,7 +916,7 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L25)
+[ts/api/team.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L25)
 
 ___
 
@@ -953,7 +953,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:45](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L45)
+[ts/api/team.ts:45](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L45)
 
 ___
 
@@ -992,7 +992,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L71)
+[ts/api/team.ts:71](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L71)
 
 ___
 
@@ -1029,7 +1029,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:96](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L96)
+[ts/api/team.ts:96](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L96)
 
 ___
 
@@ -1064,7 +1064,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:117](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L117)
+[ts/api/team.ts:117](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L117)
 
 ___
 
@@ -1097,7 +1097,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:135](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L135)
+[ts/api/team.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L135)
 
 ___
 
@@ -1131,7 +1131,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:154](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L154)
+[ts/api/team.ts:154](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L154)
 
 ___
 
@@ -1169,7 +1169,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:178](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L178)
+[ts/api/team.ts:178](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L178)
 
 ___
 
@@ -1207,7 +1207,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:202](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L202)
+[ts/api/team.ts:202](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L202)
 
 ___
 
@@ -1244,7 +1244,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:225](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L225)
+[ts/api/team.ts:225](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L225)
 
 ___
 
@@ -1279,7 +1279,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:247](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L247)
+[ts/api/team.ts:247](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L247)
 
 ___
 
@@ -1314,7 +1314,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:268](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L268)
+[ts/api/team.ts:268](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L268)
 
 ___
 
@@ -1351,7 +1351,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:291](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L291)
+[ts/api/team.ts:291](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L291)
 
 ___
 
@@ -1385,7 +1385,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:312](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L312)
+[ts/api/team.ts:312](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L312)
 
 ___
 
@@ -1419,7 +1419,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:331](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L331)
+[ts/api/team.ts:331](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L331)
 
 ___
 
@@ -1454,7 +1454,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:351](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L351)
+[ts/api/team.ts:351](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L351)
 
 ___
 
@@ -1490,7 +1490,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:373](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L373)
+[ts/api/team.ts:373](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L373)
 
 ___
 
@@ -1515,7 +1515,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:386](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L386)
+[ts/api/team.ts:386](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L386)
 
 ___
 
@@ -1540,7 +1540,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:395](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L395)
+[ts/api/team.ts:395](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L395)
 
 ___
 
@@ -1565,7 +1565,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:404](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L404)
+[ts/api/team.ts:404](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L404)
 
 ___
 
@@ -1598,7 +1598,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:420](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L420)
+[ts/api/team.ts:420](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L420)
 
 ___
 
@@ -1625,7 +1625,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:431](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L431)
+[ts/api/team.ts:431](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L431)
 
 ___
 
@@ -1651,7 +1651,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:444](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L444)
+[ts/api/team.ts:444](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L444)
 
 ___
 
@@ -1683,7 +1683,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:459](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L459)
+[ts/api/team.ts:459](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L459)
 
 ___
 
@@ -1720,7 +1720,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:479](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L479)
+[ts/api/team.ts:479](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L479)
 
 ___
 
@@ -1753,7 +1753,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:499](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L499)
+[ts/api/team.ts:499](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L499)
 
 ___
 
@@ -1786,7 +1786,7 @@ bool 检查参数如果不符合要求则返回失败.
 
 #### Defined in
 
-[ts/api/team.ts:515](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L515)
+[ts/api/team.ts:515](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L515)
 
 ___
 
@@ -1819,7 +1819,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:534](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L534)
+[ts/api/team.ts:534](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L534)
 
 ___
 
@@ -1863,7 +1863,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:554](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L554)
+[ts/api/team.ts:554](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L554)
 
 ___
 
@@ -1894,7 +1894,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:572](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L572)
+[ts/api/team.ts:572](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L572)
 
 ___
 
@@ -1920,7 +1920,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:584](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L584)
+[ts/api/team.ts:584](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L584)
 
 ___
 
@@ -1946,7 +1946,7 @@ void
 
 #### Defined in
 
-[ts/api/team.ts:598](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L598)
+[ts/api/team.ts:598](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L598)
 
 ___
 
@@ -1972,7 +1972,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:608](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L608)
+[ts/api/team.ts:608](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L608)
 
 ___
 
@@ -2004,13 +2004,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:623](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L623)
+[ts/api/team.ts:623](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L623)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -2028,7 +2028,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -2064,7 +2064,7 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L18)
+[ts/api/team.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L18)
 
 ## Constructors
 
@@ -2074,4 +2074,4 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/team.ts#L19)
+[ts/api/team.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L19)

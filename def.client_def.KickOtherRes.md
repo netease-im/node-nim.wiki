@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/def/client_def.ts:283](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L283)
+[ts/def/client_def.ts:283](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L283)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:284](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L284)
+[ts/def/client_def.ts:284](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L284)

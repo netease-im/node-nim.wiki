@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[ts/def/global_def.ts:70](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L70)
+[ts/def/global_def.ts:70](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L70)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L72)
+[ts/def/global_def.ts:72](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L72)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L74)
+[ts/def/global_def.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L74)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L76)
+[ts/def/global_def.ts:76](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L76)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:78](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L78)
+[ts/def/global_def.ts:78](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L78)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:80](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L80)
+[ts/def/global_def.ts:80](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L80)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:82](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L82)
+[ts/def/global_def.ts:82](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L82)
 
 ___
 
@@ -188,4 +188,4 @@ ___
 
 #### Defined in
 
-[ts/def/global_def.ts:84](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L84)
+[ts/def/global_def.ts:84](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L84)

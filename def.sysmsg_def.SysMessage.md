@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:38](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L38)
+[ts/def/sysmsg_def.ts:38](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L38)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:39](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L39)
+[ts/def/sysmsg_def.ts:39](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L39)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:40](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L40)
+[ts/def/sysmsg_def.ts:40](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L40)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:41](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L41)
+[ts/def/sysmsg_def.ts:41](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L41)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:42](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L42)
+[ts/def/sysmsg_def.ts:42](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L42)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:43](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L43)
+[ts/def/sysmsg_def.ts:43](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L43)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:44](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L44)
+[ts/def/sysmsg_def.ts:44](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L44)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:45](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L45)
+[ts/def/sysmsg_def.ts:45](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L45)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:46](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L46)
+[ts/def/sysmsg_def.ts:46](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L46)
 
 ___
 
@@ -119,17 +119,17 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:48](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L48)
+[ts/def/sysmsg_def.ts:48](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L48)
 
 ___
 
 ### feature\_
 
-• **feature\_**: `NIMMessageFeature`
+• **feature\_**: [`NIMMessageFeature`](../wiki/def.sysmsg_def.NIMMessageFeature)
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:49](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L49)
+[ts/def/sysmsg_def.ts:49](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L49)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:50](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L50)
+[ts/def/sysmsg_def.ts:50](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L50)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:51](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L51)
+[ts/def/sysmsg_def.ts:51](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L51)
 
 ___
 
@@ -159,4 +159,4 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:52](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/sysmsg_def.ts#L52)
+[ts/def/sysmsg_def.ts:52](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L52)

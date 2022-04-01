@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/def/tool_def.ts:10](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L10)
+[ts/def/tool_def.ts:10](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/tool_def.ts#L10)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[ts/def/tool_def.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L11)
+[ts/def/tool_def.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/tool_def.ts#L11)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/def/tool_def.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L12)
+[ts/def/tool_def.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/tool_def.ts#L12)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[ts/def/tool_def.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L13)
+[ts/def/tool_def.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/tool_def.ts#L13)

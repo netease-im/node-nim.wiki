@@ -1,54 +1,53 @@
-# Class: NIMSubscribeEvent
+# Class: NIMOnlineSession
 
-[api/subscribe_event](../wiki/api.subscribe_event).NIMSubscribeEvent
+[nim](../wiki/nim).NIMOnlineSession
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMSubscribeEvent`**
+  ↳ **`NIMOnlineSession`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.subscribe_event.NIMSubscribeEvent#once)
-- [on](../wiki/api.subscribe_event.NIMSubscribeEvent#on)
-- [listenerCount](../wiki/api.subscribe_event.NIMSubscribeEvent#listenercount)
-- [getEventListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#geteventlisteners)
-- [addListener](../wiki/api.subscribe_event.NIMSubscribeEvent#addlistener)
-- [removeListener](../wiki/api.subscribe_event.NIMSubscribeEvent#removelistener)
-- [off](../wiki/api.subscribe_event.NIMSubscribeEvent#off)
-- [removeAllListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#removealllisteners)
-- [setMaxListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#setmaxlisteners)
-- [getMaxListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#getmaxlisteners)
-- [listeners](../wiki/api.subscribe_event.NIMSubscribeEvent#listeners)
-- [rawListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#rawlisteners)
-- [emit](../wiki/api.subscribe_event.NIMSubscribeEvent#emit)
-- [listenerCount](../wiki/api.subscribe_event.NIMSubscribeEvent#listenercount)
-- [prependListener](../wiki/api.subscribe_event.NIMSubscribeEvent#prependlistener)
-- [prependOnceListener](../wiki/api.subscribe_event.NIMSubscribeEvent#prependoncelistener)
-- [eventNames](../wiki/api.subscribe_event.NIMSubscribeEvent#eventnames)
-- [on](../wiki/api.subscribe_event.NIMSubscribeEvent#on)
-- [once](../wiki/api.subscribe_event.NIMSubscribeEvent#once)
-- [initEventHandlers](../wiki/api.subscribe_event.NIMSubscribeEvent#initeventhandlers)
-- [publish](../wiki/api.subscribe_event.NIMSubscribeEvent#publish)
-- [subscribe](../wiki/api.subscribe_event.NIMSubscribeEvent#subscribe)
-- [unSubscribe](../wiki/api.subscribe_event.NIMSubscribeEvent#unsubscribe)
-- [batchUnSubscribe](../wiki/api.subscribe_event.NIMSubscribeEvent#batchunsubscribe)
-- [querySubscribe](../wiki/api.subscribe_event.NIMSubscribeEvent#querysubscribe)
+- [once](../wiki/nim.NIMOnlineSession#once)
+- [on](../wiki/nim.NIMOnlineSession#on)
+- [listenerCount](../wiki/nim.NIMOnlineSession#listenercount)
+- [getEventListeners](../wiki/nim.NIMOnlineSession#geteventlisteners)
+- [addListener](../wiki/nim.NIMOnlineSession#addlistener)
+- [removeListener](../wiki/nim.NIMOnlineSession#removelistener)
+- [off](../wiki/nim.NIMOnlineSession#off)
+- [removeAllListeners](../wiki/nim.NIMOnlineSession#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMOnlineSession#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMOnlineSession#getmaxlisteners)
+- [listeners](../wiki/nim.NIMOnlineSession#listeners)
+- [rawListeners](../wiki/nim.NIMOnlineSession#rawlisteners)
+- [emit](../wiki/nim.NIMOnlineSession#emit)
+- [listenerCount](../wiki/nim.NIMOnlineSession#listenercount)
+- [prependListener](../wiki/nim.NIMOnlineSession#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMOnlineSession#prependoncelistener)
+- [eventNames](../wiki/nim.NIMOnlineSession#eventnames)
+- [on](../wiki/nim.NIMOnlineSession#on)
+- [once](../wiki/nim.NIMOnlineSession#once)
+- [initEventHandlers](../wiki/nim.NIMOnlineSession#initeventhandlers)
+- [querySessionList](../wiki/nim.NIMOnlineSession#querysessionlist)
+- [querySession](../wiki/nim.NIMOnlineSession#querysession)
+- [updateSession](../wiki/nim.NIMOnlineSession#updatesession)
+- [deleteSession](../wiki/nim.NIMOnlineSession#deletesession)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.subscribe_event.NIMSubscribeEvent#errormonitor)
-- [captureRejectionSymbol](../wiki/api.subscribe_event.NIMSubscribeEvent#capturerejectionsymbol)
-- [captureRejections](../wiki/api.subscribe_event.NIMSubscribeEvent#capturerejections)
-- [defaultMaxListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#defaultmaxlisteners)
-- [subscribeEvent](../wiki/api.subscribe_event.NIMSubscribeEvent#subscribeevent)
+- [errorMonitor](../wiki/nim.NIMOnlineSession#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMOnlineSession#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMOnlineSession#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMOnlineSession#defaultmaxlisteners)
+- [session](../wiki/nim.NIMOnlineSession#session)
 
 ### Constructors
 
-- [constructor](../wiki/api.subscribe_event.NIMSubscribeEvent#constructor)
+- [constructor](../wiki/nim.NIMOnlineSession#constructor)
 
 ## Methods
 
@@ -340,7 +339,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **addListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -355,7 +354,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -365,7 +364,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **removeListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -455,7 +454,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -465,7 +464,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **off**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 Alias for `emitter.removeListener()`.
 
@@ -480,7 +479,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -490,7 +489,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **removeAllListeners**(`event?`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -510,7 +509,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -520,7 +519,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **setMaxListeners**(`n`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -539,7 +538,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -552,7 +551,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.subscribe_event.NIMSubscribeEvent#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMOnlineSession#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -734,7 +733,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **prependListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -760,7 +759,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -770,7 +769,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -794,7 +793,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
@@ -836,77 +835,43 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **on**(`event`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"push"`` |
+| `event` | ``"change"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L11)
-
-▸ **on**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"batchPush"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
-
-#### Defined in
-
-[ts/api/subscribe_event.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L12)
+[ts/api/online_session.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L11)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+▸ **once**(`event`, `listener`): [`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"push"`` |
+| `event` | ``"change"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
+[`NIMOnlineSession`](../wiki/nim.NIMOnlineSession)
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L13)
-
-▸ **once**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"batchPush"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMSubscribeEvent`](../wiki/api.subscribe_event.NIMSubscribeEvent)
-
-#### Defined in
-
-[ts/api/subscribe_event.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L14)
+[ts/api/online_session.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L12)
 
 ___
 
@@ -922,185 +887,119 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L25)
+[ts/api/online_session.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L23)
 
 ___
 
-### publish
+### querySessionList
 
-▸ **publish**(`data`, `cb`, `json_extension`): `boolean`
+▸ **querySessionList**(`minTime`, `maxTime`, `needLastMsg`, `limit`, `cb`): `void`
 
-发布事件
-
-**`note`**
-<pre>
-200:成功
-403:应用没开通事件服务
-404:禁用了特定事件
-414:参数错误
-500:未知错误
-</pre>
+会话服务 查询会话列表
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `data` | [`EventData`](../wiki/def.subscribe_event_def.EventData) | - |
-| `cb` | [`PublishEventCallback`](../wiki/def.subscribe_event_def#publisheventcallback) | 发布事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/subscribe_event.ts:43](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L43)
-
-___
-
-### subscribe
-
-▸ **subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `json_extension`): `boolean`
-
-订阅事件
-
-**`note`**
-<pre>
-200:成功
-414:参数错误
-500:未知错误
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
-| `ttl` | `number` | 订阅有效期，单位：秒，范围：60s到30天 |
-| `syncType` | [`NIMEventSubscribeSyncEventType`](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType) | - |
-| `accids` | `string`[] | - |
-| `cb` | [`SubscribeEventCallback`](../wiki/def.subscribe_event_def#subscribeeventcallback) | 订阅事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/subscribe_event.ts:62](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L62)
-
-___
-
-### unSubscribe
-
-▸ **unSubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `boolean`
-
-按账号取消指定事件的订阅关系
-
-**`note`**
-<pre>
-200:成功
-414:参数错误
-500:未知错误
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
-| `accids` | `string`[] | - |
-| `cb` | [`UnSubscribeEventCallback`](../wiki/def.subscribe_event_def#unsubscribeeventcallback) | 取消订阅事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/subscribe_event.ts:84](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L84)
-
-___
-
-### batchUnSubscribe
-
-▸ **batchUnSubscribe**(`eventType`, `cb`, `json_extension`): `boolean`
-
-取消指定事件的全部订阅关系
-
-**`note`**
-<pre>
-200:成功
-414:参数错误
-500:未知错误
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
-| `cb` | [`BatchUnSubscribeEventCallback`](../wiki/def.subscribe_event_def#batchunsubscribeeventcallback) | 取消订阅事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/subscribe_event.ts:103](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L103)
-
-___
-
-### querySubscribe
-
-▸ **querySubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `void`
-
-按账号查询指定事件订阅关系
-
-**`note`**
-<pre>
-200:成功
-414:参数错误
-500:未知错误
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
-| `accids` | `string`[] | - |
-| `cb` | [`QuerySubscribeEventCallback`](../wiki/def.subscribe_event_def#querysubscribeeventcallback) | 查询订阅关系回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `minTime` | `number` | 最小时间戳,未知可以填0,表示到最早时间 |
+| `maxTime` | `number` | 最大时间戳,未知可以填0,表示从当前时间 |
+| `needLastMsg` | `boolean` | 是否需要返回lastMsg，默认true |
+| `limit` | `number` | 结果集limit，最大100，缺省值100 |
+| `cb` | [`QueryOnlineSessionListCallback`](../wiki/def.online_session_def#queryonlinesessionlistcallback) | 结果回调  可查看NIMQueryOnlineSessionListCallback定义 |
 
 #### Returns
 
 `void`
 
-bool 检查参数如果不符合要求则返回失败
+void 无返回值
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:122](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L122)
+[ts/api/online_session.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L35)
+
+___
+
+### querySession
+
+▸ **querySession**(`to_type`, `session_id`, `cb`): `void`
+
+会话服务 查询会话
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
+| `session_id` | `string` | 会话ID |
+| `cb` | [`QueryOnlineSessionInfoCallback`](../wiki/def.online_session_def#queryonlinesessioninfocallback) | 结果回调  可查看NIMQuerySessionInfoCallback定义 |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/online_session.ts:49](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L49)
+
+___
+
+### updateSession
+
+▸ **updateSession**(`to_type`, `session_id`, `ext`, `cb`): `void`
+
+会话服务 更新会话
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
+| `session_id` | `string` | 会话ID |
+| `ext` | `string` | 会话的扩展字段 |
+| `cb` | [`UpdateOnlineSessionInfoCallback`](../wiki/def.online_session_def#updateonlinesessioninfocallback) | 结果回调  可查看NIMUpdateSessionInfoCallback定义 |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/online_session.ts:62](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L62)
+
+___
+
+### deleteSession
+
+▸ **deleteSession**(`param`, `cb`): `void`
+
+会话服务 删除会话
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `param` | [`DeleteSessionParam`](../wiki/def.online_session_def.DeleteSessionParam) | 要删除的会话列 |
+| `cb` | [`DeleteOnlineSessionInfoCallback`](../wiki/def.online_session_def#deleteonlinesessioninfocallback) | 结果回调  可查看DeleteSessionInfoCallback定义 |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/online_session.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L74)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1118,7 +1017,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1148,20 +1047,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### subscribeEvent
+### session
 
-• **subscribeEvent**: [`NIMSubscribeEventAPI`](../wiki/def.subscribe_event_def.NIMSubscribeEventAPI)
+• **session**: [`NIMOnlineSessionAPI`](../wiki/def.online_session_def.NIMOnlineSessionAPI)
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L18)
+[ts/api/online_session.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L16)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMSubscribeEvent**()
+• **new NIMOnlineSession**()
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/subscribe_event.ts#L19)
+[ts/api/online_session.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L17)

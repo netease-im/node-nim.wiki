@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/def/friend_def.ts:9](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L9)
+[ts/def/friend_def.ts:9](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L9)

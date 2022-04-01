@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:2](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L2)
+[ts/def/pass_through_proxy_def.ts:2](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L2)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:3](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L3)
+[ts/def/pass_through_proxy_def.ts:3](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L3)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:4](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L4)
+[ts/def/pass_through_proxy_def.ts:4](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L4)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:5](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L5)
+[ts/def/pass_through_proxy_def.ts:5](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L5)

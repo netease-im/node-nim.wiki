@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/def/global_def.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L17)
+[ts/def/global_def.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/global_def.ts#L17)

@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/def/team_def.ts:59](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L59)
+[ts/def/team_def.ts:59](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L59)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:60](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L60)
+[ts/def/team_def.ts:60](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L60)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:61](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L61)
+[ts/def/team_def.ts:61](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L61)

@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/def/talkex_def.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L23)
+[ts/def/talkex_def.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L23)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L24)
+[ts/def/talkex_def.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L24)

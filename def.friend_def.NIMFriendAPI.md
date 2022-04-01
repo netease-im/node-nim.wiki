@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[ts/def/friend_def.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L67)
+[ts/def/friend_def.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L67)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:69](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L69)
+[ts/def/friend_def.ts:69](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L69)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L71)
+[ts/def/friend_def.ts:71](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L71)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:73](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L73)
+[ts/def/friend_def.ts:73](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L73)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:75](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L75)
+[ts/def/friend_def.ts:75](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L75)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:77](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L77)
+[ts/def/friend_def.ts:77](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L77)
 
 ___
 
@@ -159,4 +159,4 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:79](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L79)
+[ts/def/friend_def.ts:79](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L79)

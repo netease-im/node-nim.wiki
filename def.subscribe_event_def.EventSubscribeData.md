@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L71)
+[ts/def/subscribe_event_def.ts:71](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L71)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L72)
+[ts/def/subscribe_event_def.ts:72](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L72)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:73](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L73)
+[ts/def/subscribe_event_def.ts:73](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L73)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L74)
+[ts/def/subscribe_event_def.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L74)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:75](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L75)
+[ts/def/subscribe_event_def.ts:75](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L75)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L76)
+[ts/def/subscribe_event_def.ts:76](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L76)

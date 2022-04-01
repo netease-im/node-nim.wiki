@@ -53,7 +53,7 @@
 
 #### Defined in
 
-[ts/def/msglog_def.ts:354](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L354)
+[ts/def/msglog_def.ts:354](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L354)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:356](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L356)
+[ts/def/msglog_def.ts:356](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L356)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:360](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L360)
+[ts/def/msglog_def.ts:360](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L360)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:367](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L367)
+[ts/def/msglog_def.ts:367](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L367)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:370](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L370)
+[ts/def/msglog_def.ts:370](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L370)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:373](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L373)
+[ts/def/msglog_def.ts:373](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L373)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:384](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L384)
+[ts/def/msglog_def.ts:384](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L384)
 
 ___
 
@@ -224,7 +224,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:396](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L396)
+[ts/def/msglog_def.ts:396](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L396)
 
 ___
 
@@ -248,7 +248,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:401](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L401)
+[ts/def/msglog_def.ts:401](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L401)
 
 ___
 
@@ -271,7 +271,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:407](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L407)
+[ts/def/msglog_def.ts:407](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L407)
 
 ___
 
@@ -294,7 +294,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:412](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L412)
+[ts/def/msglog_def.ts:412](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L412)
 
 ___
 
@@ -319,7 +319,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:417](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L417)
+[ts/def/msglog_def.ts:417](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L417)
 
 ___
 
@@ -343,7 +343,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:424](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L424)
+[ts/def/msglog_def.ts:424](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L424)
 
 ___
 
@@ -367,7 +367,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:430](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L430)
+[ts/def/msglog_def.ts:430](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L430)
 
 ___
 
@@ -390,7 +390,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:436](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L436)
+[ts/def/msglog_def.ts:436](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L436)
 
 ___
 
@@ -416,7 +416,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:441](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L441)
+[ts/def/msglog_def.ts:441](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L441)
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:449](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L449)
+[ts/def/msglog_def.ts:449](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L449)
 
 ___
 
@@ -461,7 +461,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:453](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L453)
+[ts/def/msglog_def.ts:453](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L453)
 
 ___
 
@@ -482,7 +482,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:458](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L458)
+[ts/def/msglog_def.ts:458](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L458)
 
 ___
 
@@ -502,7 +502,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:461](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L461)
+[ts/def/msglog_def.ts:461](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L461)
 
 ___
 
@@ -522,7 +522,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:463](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L463)
+[ts/def/msglog_def.ts:463](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L463)
 
 ___
 
@@ -545,7 +545,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:465](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L465)
+[ts/def/msglog_def.ts:465](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L465)
 
 ___
 
@@ -566,7 +566,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:470](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L470)
+[ts/def/msglog_def.ts:470](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L470)
 
 ___
 
@@ -586,7 +586,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:472](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L472)
+[ts/def/msglog_def.ts:472](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L472)
 
 ___
 
@@ -606,7 +606,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:474](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L474)
+[ts/def/msglog_def.ts:474](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L474)
 
 ___
 
@@ -620,7 +620,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:476](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L476)
+[ts/def/msglog_def.ts:476](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L476)
 
 ___
 
@@ -634,7 +634,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:478](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L478)
+[ts/def/msglog_def.ts:478](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L478)
 
 ___
 
@@ -657,7 +657,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:480](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L480)
+[ts/def/msglog_def.ts:480](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L480)
 
 ___
 
@@ -681,7 +681,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:485](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L485)
+[ts/def/msglog_def.ts:485](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L485)
 
 ___
 
@@ -703,7 +703,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:491](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L491)
+[ts/def/msglog_def.ts:491](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L491)
 
 ___
 
@@ -724,7 +724,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:493](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L493)
+[ts/def/msglog_def.ts:493](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L493)
 
 ___
 
@@ -745,7 +745,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:495](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L495)
+[ts/def/msglog_def.ts:495](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L495)
 
 ___
 
@@ -767,7 +767,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:497](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L497)
+[ts/def/msglog_def.ts:497](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L497)
 
 ___
 
@@ -788,4 +788,4 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:499](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L499)
+[ts/def/msglog_def.ts:499](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L499)

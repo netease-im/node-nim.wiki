@@ -1,55 +1,62 @@
-# Class: NIMFriend
+# Class: NIMClient
 
-[api/friend](../wiki/api.friend).NIMFriend
+[nim](../wiki/nim).NIMClient
 
 ## Hierarchy
 
 - `EventEmitter`
 
-  ↳ **`NIMFriend`**
+  ↳ **`NIMClient`**
 
 ## Table of contents
 
 ### Methods
 
-- [once](../wiki/api.friend.NIMFriend#once)
-- [on](../wiki/api.friend.NIMFriend#on)
-- [listenerCount](../wiki/api.friend.NIMFriend#listenercount)
-- [getEventListeners](../wiki/api.friend.NIMFriend#geteventlisteners)
-- [addListener](../wiki/api.friend.NIMFriend#addlistener)
-- [removeListener](../wiki/api.friend.NIMFriend#removelistener)
-- [off](../wiki/api.friend.NIMFriend#off)
-- [removeAllListeners](../wiki/api.friend.NIMFriend#removealllisteners)
-- [setMaxListeners](../wiki/api.friend.NIMFriend#setmaxlisteners)
-- [getMaxListeners](../wiki/api.friend.NIMFriend#getmaxlisteners)
-- [listeners](../wiki/api.friend.NIMFriend#listeners)
-- [rawListeners](../wiki/api.friend.NIMFriend#rawlisteners)
-- [emit](../wiki/api.friend.NIMFriend#emit)
-- [listenerCount](../wiki/api.friend.NIMFriend#listenercount)
-- [prependListener](../wiki/api.friend.NIMFriend#prependlistener)
-- [prependOnceListener](../wiki/api.friend.NIMFriend#prependoncelistener)
-- [eventNames](../wiki/api.friend.NIMFriend#eventnames)
-- [on](../wiki/api.friend.NIMFriend#on)
-- [once](../wiki/api.friend.NIMFriend#once)
-- [initEventHandlers](../wiki/api.friend.NIMFriend#initeventhandlers)
-- [request](../wiki/api.friend.NIMFriend#request)
-- [delete](../wiki/api.friend.NIMFriend#delete)
-- [update](../wiki/api.friend.NIMFriend#update)
-- [getList](../wiki/api.friend.NIMFriend#getlist)
-- [getFriendProfile](../wiki/api.friend.NIMFriend#getfriendprofile)
-- [queryFriendListByKeyword](../wiki/api.friend.NIMFriend#queryfriendlistbykeyword)
+- [once](../wiki/nim.NIMClient#once)
+- [on](../wiki/nim.NIMClient#on)
+- [listenerCount](../wiki/nim.NIMClient#listenercount)
+- [getEventListeners](../wiki/nim.NIMClient#geteventlisteners)
+- [addListener](../wiki/nim.NIMClient#addlistener)
+- [removeListener](../wiki/nim.NIMClient#removelistener)
+- [off](../wiki/nim.NIMClient#off)
+- [removeAllListeners](../wiki/nim.NIMClient#removealllisteners)
+- [setMaxListeners](../wiki/nim.NIMClient#setmaxlisteners)
+- [getMaxListeners](../wiki/nim.NIMClient#getmaxlisteners)
+- [listeners](../wiki/nim.NIMClient#listeners)
+- [rawListeners](../wiki/nim.NIMClient#rawlisteners)
+- [emit](../wiki/nim.NIMClient#emit)
+- [listenerCount](../wiki/nim.NIMClient#listenercount)
+- [prependListener](../wiki/nim.NIMClient#prependlistener)
+- [prependOnceListener](../wiki/nim.NIMClient#prependoncelistener)
+- [eventNames](../wiki/nim.NIMClient#eventnames)
+- [on](../wiki/nim.NIMClient#on)
+- [once](../wiki/nim.NIMClient#once)
+- [init](../wiki/nim.NIMClient#init)
+- [initEventHandlers](../wiki/nim.NIMClient#initeventhandlers)
+- [login](../wiki/nim.NIMClient#login)
+- [logout](../wiki/nim.NIMClient#logout)
+- [cleanup](../wiki/nim.NIMClient#cleanup)
+- [getSDKConfig](../wiki/nim.NIMClient#getsdkconfig)
+- [getLoginState](../wiki/nim.NIMClient#getloginstate)
+- [relogin](../wiki/nim.NIMClient#relogin)
+- [kickOtherClient](../wiki/nim.NIMClient#kickotherclient)
+- [setMultiportPushConfigAsync](../wiki/nim.NIMClient#setmultiportpushconfigasync)
+- [getMultiportPushConfigAsync](../wiki/nim.NIMClient#getmultiportpushconfigasync)
+- [getSDKVersion](../wiki/nim.NIMClient#getsdkversion)
+- [getServerCurrentTime](../wiki/nim.NIMClient#getservercurrenttime)
+- [getCurrentUserAccount](../wiki/nim.NIMClient#getcurrentuseraccount)
 
 ### Properties
 
-- [errorMonitor](../wiki/api.friend.NIMFriend#errormonitor)
-- [captureRejectionSymbol](../wiki/api.friend.NIMFriend#capturerejectionsymbol)
-- [captureRejections](../wiki/api.friend.NIMFriend#capturerejections)
-- [defaultMaxListeners](../wiki/api.friend.NIMFriend#defaultmaxlisteners)
-- [friend](../wiki/api.friend.NIMFriend#friend)
+- [errorMonitor](../wiki/nim.NIMClient#errormonitor)
+- [captureRejectionSymbol](../wiki/nim.NIMClient#capturerejectionsymbol)
+- [captureRejections](../wiki/nim.NIMClient#capturerejections)
+- [defaultMaxListeners](../wiki/nim.NIMClient#defaultmaxlisteners)
+- [client](../wiki/nim.NIMClient#client)
 
 ### Constructors
 
-- [constructor](../wiki/api.friend.NIMFriend#constructor)
+- [constructor](../wiki/nim.NIMClient#constructor)
 
 ## Methods
 
@@ -341,7 +348,7 @@ ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **addListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -356,7 +363,7 @@ Alias for `emitter.on(eventName, listener)`.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -366,7 +373,7 @@ ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **removeListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 Removes the specified `listener` from the listener array for the event named`eventName`.
 
@@ -456,7 +463,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -466,7 +473,7 @@ ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **off**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 Alias for `emitter.removeListener()`.
 
@@ -481,7 +488,7 @@ Alias for `emitter.removeListener()`.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -491,7 +498,7 @@ ___
 
 ### removeAllListeners
 
-▸ **removeAllListeners**(`event?`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **removeAllListeners**(`event?`): [`NIMClient`](../wiki/nim.NIMClient)
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -511,7 +518,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -521,7 +528,7 @@ ___
 
 ### setMaxListeners
 
-▸ **setMaxListeners**(`n`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **setMaxListeners**(`n`): [`NIMClient`](../wiki/nim.NIMClient)
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -540,7 +547,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -553,7 +560,7 @@ ___
 ▸ **getMaxListeners**(): `number`
 
 Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/api.friend.NIMFriend#defaultmaxlisteners).
+set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.NIMClient#defaultmaxlisteners).
 
 **`since`** v1.0.0
 
@@ -735,7 +742,7 @@ ___
 
 ### prependListener
 
-▸ **prependListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **prependListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -761,7 +768,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -771,7 +778,7 @@ ___
 
 ### prependOnceListener
 
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **prependOnceListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -795,7 +802,7 @@ Returns a reference to the `EventEmitter`, so that calls can be chained.
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
@@ -837,43 +844,240 @@ ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"change"`` |
+| `event` | ``"disconnect"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
-[ts/api/friend.ts:10](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L10)
+[ts/api/client.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L15)
+
+▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"multispotLogin"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L16)
+
+▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"syncMultiportPushConfig"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L17)
+
+▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"kickout"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L18)
+
+▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"kickOtherClient"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L19)
+
+▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"relogin"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L20)
 
 ___
 
 ### once
 
-▸ **once**(`event`, `listener`): [`NIMFriend`](../wiki/api.friend.NIMFriend)
+▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event` | ``"change"`` |
+| `event` | ``"disconnect"`` |
 | `listener` | () => `void` |
 
 #### Returns
 
-[`NIMFriend`](../wiki/api.friend.NIMFriend)
+[`NIMClient`](../wiki/nim.NIMClient)
 
 #### Defined in
 
-[ts/api/friend.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L11)
+[ts/api/client.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L21)
+
+▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"multispotLogin"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L22)
+
+▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"syncMultiportPushConfig"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L23)
+
+▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"kickout"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L24)
+
+▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"kickOtherClient"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L25)
+
+▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | ``"relogin"`` |
+| `listener` | () => `void` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.NIMClient)
+
+#### Defined in
+
+[ts/api/client.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L26)
+
+___
+
+### init
+
+▸ **init**(`appKey`, `appDataDir`, `appInstallDir`, `config`): `boolean`
+
+NIM SDK初始化
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `appKey` | `string` | 应用注册的APP KEY |
+| `appDataDir` | `string` | 推荐用户目录放置在系统目录{AppData\Local}，默认只需要传入目录名，SDK会默认在系统目录下创建该级用户目录。如果要使用其他自定义路径，需传入绝对路径路径，并确保该目录有正确的读写权限。 |
+| `appInstallDir` | `string` | SDK动态库所在的目录全路径（如果传入为空，则按照默认规则搜索该动态库） |
+| `config` | [`SDKConfig`](../wiki/def.client_def.SDKConfig) | 初始化参数 |
+
+#### Returns
+
+`boolean`
+
+bool 返回值true: 成功， false: 失败
+
+#### Defined in
+
+[ts/api/client.ts:43](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L43)
 
 ___
 
@@ -889,32 +1093,37 @@ ___
 
 #### Defined in
 
-[ts/api/friend.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L22)
+[ts/api/client.ts:51](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L51)
 
 ___
 
-### request
+### login
 
-▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `json_extension`): `boolean`
+▸ **login**(`appKey`, `account`, `password`, `cb`, `json_extension`): `boolean`
 
-添加、验证好友
+NIM客户端登录
 
 **`note`**
 <pre>
 200:成功
-404:用户不存在
-500:未知错误
+302:账号或密码错误
+403:禁止操作
+408:请求超时
+414:参数错误
+415:网络连接出现错误
+416:频率超限
+422:账号被禁用
 </pre>
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `accid` | `string` | 对方帐号 |
-| `verify_type` | [`NIMVerifyType`](../wiki/def.friend_def.NIMVerifyType) | 好友验证类型 |
-| `msg` | `string` | 接口扩展字段 |
-| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 好友请求回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `appKey` | `string` |  |
+| `account` | `string` | 帐号 |
+| `password` | `string` | 密码 |
+| `cb` | [`LoginCallback`](../wiki/def.client_def#logincallback) | 登录流程的回调函数 |
+| `json_extension` | `string` | json扩展参数（v5.7.0 项目增加自定义参数字段） |
 
 #### Returns
 
@@ -924,20 +1133,19 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/friend.ts:40](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L40)
+[ts/api/client.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L74)
 
 ___
 
-### delete
+### logout
 
-▸ **delete**(`accid`, `option`, `cb`): `boolean`
+▸ **logout**(`logoutType`, `cb`, `json_extension`): `void`
 
-删除好友
+NIM客户端注销/退出
 
 **`note`**
 <pre>
 200:成功
-404:用户不存在
 500:未知错误
 </pre>
 
@@ -945,71 +1153,8 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `accid` | `string` | 对方帐号 |
-| `option` | [`DeleteFriendOption`](../wiki/def.friend_def.DeleteFriendOption) | 删除好友选项，目前仅有是否删除备注信息选项 |
-| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 删除好友回调函数 |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/friend.ts:56](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L56)
-
-___
-
-### update
-
-▸ **update**(`profile`, `cb`, `json_extension`): `boolean`
-
-更新好友资料
-
-**`note`**
-<pre>
-200:成功
-404:用户不存在
-500:未知错误
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `profile` | [`FriendProfile`](../wiki/def.friend_def.FriendProfile) | 好友资料 |
-| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 更新好友资料回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
-
-bool 检查参数如果不符合要求则返回失败
-
-#### Defined in
-
-[ts/api/friend.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L72)
-
-___
-
-### getList
-
-▸ **getList**(`cb`, `json_extension`): `void`
-
-增量获取好友列表
-
-**`note`**
-<pre>
-200:成功
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
+| `logoutType` | [`NIMLogoutType`](../wiki/def.client_def.NIMLogoutType) | Logout操作类型，其定义见nim_client_def.h |
+| `cb` | [`LogoutCallback`](../wiki/def.client_def#logoutcallback) | 注销/退出的回调函数 |
 | `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1020,22 +1165,20 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/friend.ts:85](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L85)
+[ts/api/client.ts:93](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L93)
 
 ___
 
-### getFriendProfile
+### cleanup
 
-▸ **getFriendProfile**(`accid`, `cb`, `json_extension`): `void`
+▸ **cleanup**(`json_extension`): `void`
 
-获取好友信息
+NIM SDK清理
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `accid` | `string` | 对方帐号 |
-| `cb` | [`GetFriendProfileCallback`](../wiki/def.friend_def#getfriendprofilecallback) | 获取好友信息回调函数 |
 | `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1046,15 +1189,105 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/friend.ts:95](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L95)
+[ts/api/client.ts:103](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L103)
 
 ___
 
-### queryFriendListByKeyword
+### getSDKConfig
 
-▸ **queryFriendListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **getSDKConfig**(): [`SDKConfig`](../wiki/def.client_def.SDKConfig)
 
-增量获取好友列表
+获取SDK配置
+
+#### Returns
+
+[`SDKConfig`](../wiki/def.client_def.SDKConfig)
+
+SDKConfig 返回值SDKConfig的引用 const类型，不可试图修改
+
+#### Defined in
+
+[ts/api/client.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L110)
+
+___
+
+### getLoginState
+
+▸ **getLoginState**(`json_extension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
+
+获取客户端登录状态
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+[`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
+
+NIMLoginState 登录状态
+
+#### Defined in
+
+[ts/api/client.ts:118](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L118)
+
+___
+
+### relogin
+
+▸ **relogin**(`json_extension`): `void`
+
+NIM客户端手动重连（注意 APP需要统一处理自动重连/手动重连的回调，因为如果处于某次自动重连的过程中调用手动重连接口，不起作用！）
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`void`
+
+void 无返回值
+
+#### Defined in
+
+[ts/api/client.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L126)
+
+___
+
+### kickOtherClient
+
+▸ **kickOtherClient**(`clients`): `void`
+
+将本帐号的其他端踢下线
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `clients` | `string`[] | 设备标识 |
+
+#### Returns
+
+`void`
+
+bool 检查参数如果不符合要求则返回失败, 接口调用成功后的结果通过注册RegKickOtherClientCb回调得到
+
+#### Defined in
+
+[ts/api/client.ts:134](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L134)
+
+___
+
+### setMultiportPushConfigAsync
+
+▸ **setMultiportPushConfigAsync**(`switch_on`, `cb`, `json_extension`): `void`
+
+(全局回调)设置多端推送
 
 **`note`**
 <pre>
@@ -1065,25 +1298,120 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `keyword` | `string` | 要查询的关键字 |
-| `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
+| `switch_on` | `boolean` | 开关 |
+| `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) | 回调函数 |
 | `json_extension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
-`boolean`
+`void`
 
-bool 返回 true 表示发送查询请求成功，返回 false 表示关键字为空
+void
 
 #### Defined in
 
-[ts/api/friend.ts:109](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L109)
+[ts/api/client.ts:148](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L148)
+
+___
+
+### getMultiportPushConfigAsync
+
+▸ **getMultiportPushConfigAsync**(`cb`, `json_extension`): `void`
+
+获得多端推送设置
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) | 回调函数 |
+| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`void`
+
+void
+
+#### Defined in
+
+[ts/api/client.ts:159](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L159)
+
+___
+
+### getSDKVersion
+
+▸ **getSDKVersion**(): `string`
+
+获取SDK版本号
+
+#### Returns
+
+`string`
+
+string 版本号
+
+#### Defined in
+
+[ts/api/client.ts:166](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L166)
+
+___
+
+### getServerCurrentTime
+
+▸ **getServerCurrentTime**(`cb`, `calcLocal`): `void`
+
+获取当前服务器时间
+
+**`note`**
+<pre>
+由于网络上/下行的原因，返回的时间会存在一定误差，
+当 calc_local == false 时,如果跟上次调用该方法的时间间隔小于1000ms，SDK会采用 calc_local == true
+时的方案以减少服务端的压力，并会在回调中指明返回的时间是由本地计算的。 如果返回 code != 200,同样会返回一个本地计算结果
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cb` | [`GetCurrentServerTimeCallback`](../wiki/def.client_def#getcurrentservertimecallback) | 操作结果的回调函数 |
+| `calcLocal` | `boolean` | - |
+
+#### Returns
+
+`void`
+
+void
+
+#### Defined in
+
+[ts/api/client.ts:181](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L181)
+
+___
+
+### getCurrentUserAccount
+
+▸ **getCurrentUserAccount**(): `string`
+
+获取当前登录的用户账号(accid)
+
+**`note`** 没有登录时将返回空字符串
+
+#### Returns
+
+`string`
+
+string 当前登录的用户账号(accid)
+
+#### Defined in
+
+[ts/api/client.ts:188](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L188)
 
 ## Properties
 
 ### errorMonitor
 
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/api.client.NIMClient#errormonitor)
+▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/nim.NIMClient#errormonitor)
 
 This symbol shall be used to install a listener for only monitoring `'error'`
 events. Listeners installed using this symbol are called before the regular
@@ -1101,7 +1429,7 @@ ___
 
 ### captureRejectionSymbol
 
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/api.client.NIMClient#capturerejectionsymbol)
+▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/nim.NIMClient#capturerejectionsymbol)
 
 #### Defined in
 
@@ -1131,20 +1459,20 @@ node_modules/@types/node/events.d.ts:279
 
 ___
 
-### friend
+### client
 
-• **friend**: [`NIMFriendAPI`](../wiki/def.friend_def.NIMFriendAPI)
+• **client**: [`NIMClientAPI`](../wiki/def.client_def.NIMClientAPI)
 
 #### Defined in
 
-[ts/api/friend.ts:15](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L15)
+[ts/api/client.ts:30](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L30)
 
 ## Constructors
 
 ### constructor
 
-• **new NIMFriend**()
+• **new NIMClient**()
 
 #### Defined in
 
-[ts/api/friend.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/api/friend.ts#L16)
+[ts/api/client.ts:31](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L31)
