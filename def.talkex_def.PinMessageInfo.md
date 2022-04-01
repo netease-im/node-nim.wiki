@@ -6,60 +6,20 @@
 
 ### Properties
 
-- [client\_id](../wiki/def.talkex_def.PinMessageInfo#client_id)
-- [create\_time](../wiki/def.talkex_def.PinMessageInfo#create_time)
-- [ext](../wiki/def.talkex_def.PinMessageInfo#ext)
-- [from\_account](../wiki/def.talkex_def.PinMessageInfo#from_account)
 - [id](../wiki/def.talkex_def.PinMessageInfo#id)
+- [session\_id](../wiki/def.talkex_def.PinMessageInfo#session_id)
+- [server\_id](../wiki/def.talkex_def.PinMessageInfo#server_id)
+- [client\_id](../wiki/def.talkex_def.PinMessageInfo#client_id)
+- [to\_type](../wiki/def.talkex_def.PinMessageInfo#to_type)
+- [from\_account](../wiki/def.talkex_def.PinMessageInfo#from_account)
+- [to\_account](../wiki/def.talkex_def.PinMessageInfo#to_account)
 - [message\_time](../wiki/def.talkex_def.PinMessageInfo#message_time)
 - [operator\_account](../wiki/def.talkex_def.PinMessageInfo#operator_account)
-- [server\_id](../wiki/def.talkex_def.PinMessageInfo#server_id)
-- [session\_id](../wiki/def.talkex_def.PinMessageInfo#session_id)
-- [to\_account](../wiki/def.talkex_def.PinMessageInfo#to_account)
-- [to\_type](../wiki/def.talkex_def.PinMessageInfo#to_type)
+- [ext](../wiki/def.talkex_def.PinMessageInfo#ext)
+- [create\_time](../wiki/def.talkex_def.PinMessageInfo#create_time)
 - [update\_time](../wiki/def.talkex_def.PinMessageInfo#update_time)
 
 ## Properties
-
-### client\_id
-
-• **client\_id**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:63
-
-___
-
-### create\_time
-
-• **create\_time**: `number`
-
-#### Defined in
-
-ts/def/talkex_def.ts:70
-
-___
-
-### ext
-
-• **ext**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:69
-
-___
-
-### from\_account
-
-• **from\_account**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:65
-
-___
 
 ### id
 
@@ -67,37 +27,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:60
-
-___
-
-### message\_time
-
-• **message\_time**: `number`
-
-#### Defined in
-
-ts/def/talkex_def.ts:67
-
-___
-
-### operator\_account
-
-• **operator\_account**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:68
-
-___
-
-### server\_id
-
-• **server\_id**: `number`
-
-#### Defined in
-
-ts/def/talkex_def.ts:62
+[ts/def/talkex_def.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L71)
 
 ___
 
@@ -107,17 +37,27 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:61
+[ts/def/talkex_def.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L72)
 
 ___
 
-### to\_account
+### server\_id
 
-• **to\_account**: `string`
+• **server\_id**: `number`
 
 #### Defined in
 
-ts/def/talkex_def.ts:66
+[ts/def/talkex_def.ts:73](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L73)
+
+___
+
+### client\_id
+
+• **client\_id**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L74)
 
 ___
 
@@ -127,7 +67,67 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:64
+[ts/def/talkex_def.ts:75](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L75)
+
+___
+
+### from\_account
+
+• **from\_account**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L76)
+
+___
+
+### to\_account
+
+• **to\_account**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:77](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L77)
+
+___
+
+### message\_time
+
+• **message\_time**: `number`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:78](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L78)
+
+___
+
+### operator\_account
+
+• **operator\_account**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:79](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L79)
+
+___
+
+### ext
+
+• **ext**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:80](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L80)
+
+___
+
+### create\_time
+
+• **create\_time**: `number`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:81](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L81)
 
 ___
 
@@ -137,4 +137,4 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:71
+[ts/def/talkex_def.ts:82](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L82)

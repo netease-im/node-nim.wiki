@@ -6,64 +6,24 @@
 
 ### Enumeration members
 
-- [kNIMDataSyncTypeAllSuperTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeallsuperteamuserlist)
-- [kNIMDataSyncTypeAllTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeallteamuserlist)
+- [kNIMDataSyncTypeUnreadMsg](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeunreadmsg)
+- [kNIMDataSyncTypeTeamInfo](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeteaminfo)
 - [kNIMDataSyncTypeRoamMsg](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctyperoammsg)
 - [kNIMDataSyncTypeSuperTeamInfo](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypesuperteaminfo)
-- [kNIMDataSyncTypeSuperTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypesuperteamuserlist)
-- [kNIMDataSyncTypeTeamInfo](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeteaminfo)
 - [kNIMDataSyncTypeTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeteamuserlist)
-- [kNIMDataSyncTypeUnreadMsg](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeunreadmsg)
+- [kNIMDataSyncTypeAllTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeallteamuserlist)
+- [kNIMDataSyncTypeSuperTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypesuperteamuserlist)
+- [kNIMDataSyncTypeAllSuperTeamUserList](../wiki/def.data_sync_def.NIMDataSyncType#knimdatasynctypeallsuperteamuserlist)
 
 ## Enumeration members
 
-### kNIMDataSyncTypeAllSuperTeamUserList
+### kNIMDataSyncTypeUnreadMsg
 
-• **kNIMDataSyncTypeAllSuperTeamUserList** = `1011`
-
-#### Defined in
-
-ts/def/data_sync_def.ts:10
-
-___
-
-### kNIMDataSyncTypeAllTeamUserList
-
-• **kNIMDataSyncTypeAllTeamUserList** = `1001`
+• **kNIMDataSyncTypeUnreadMsg** = `2`
 
 #### Defined in
 
-ts/def/data_sync_def.ts:8
-
-___
-
-### kNIMDataSyncTypeRoamMsg
-
-• **kNIMDataSyncTypeRoamMsg** = `7`
-
-#### Defined in
-
-ts/def/data_sync_def.ts:5
-
-___
-
-### kNIMDataSyncTypeSuperTeamInfo
-
-• **kNIMDataSyncTypeSuperTeamInfo** = `22`
-
-#### Defined in
-
-ts/def/data_sync_def.ts:6
-
-___
-
-### kNIMDataSyncTypeSuperTeamUserList
-
-• **kNIMDataSyncTypeSuperTeamUserList** = `1010`
-
-#### Defined in
-
-ts/def/data_sync_def.ts:9
+[ts/def/data_sync_def.ts:3](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L3)
 
 ___
 
@@ -73,7 +33,27 @@ ___
 
 #### Defined in
 
-ts/def/data_sync_def.ts:4
+[ts/def/data_sync_def.ts:4](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L4)
+
+___
+
+### kNIMDataSyncTypeRoamMsg
+
+• **kNIMDataSyncTypeRoamMsg** = `7`
+
+#### Defined in
+
+[ts/def/data_sync_def.ts:5](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L5)
+
+___
+
+### kNIMDataSyncTypeSuperTeamInfo
+
+• **kNIMDataSyncTypeSuperTeamInfo** = `22`
+
+#### Defined in
+
+[ts/def/data_sync_def.ts:6](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L6)
 
 ___
 
@@ -83,14 +63,34 @@ ___
 
 #### Defined in
 
-ts/def/data_sync_def.ts:7
+[ts/def/data_sync_def.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L7)
 
 ___
 
-### kNIMDataSyncTypeUnreadMsg
+### kNIMDataSyncTypeAllTeamUserList
 
-• **kNIMDataSyncTypeUnreadMsg** = `2`
+• **kNIMDataSyncTypeAllTeamUserList** = `1001`
 
 #### Defined in
 
-ts/def/data_sync_def.ts:3
+[ts/def/data_sync_def.ts:8](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L8)
+
+___
+
+### kNIMDataSyncTypeSuperTeamUserList
+
+• **kNIMDataSyncTypeSuperTeamUserList** = `1010`
+
+#### Defined in
+
+[ts/def/data_sync_def.ts:9](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L9)
+
+___
+
+### kNIMDataSyncTypeAllSuperTeamUserList
+
+• **kNIMDataSyncTypeAllSuperTeamUserList** = `1011`
+
+#### Defined in
+
+[ts/def/data_sync_def.ts:10](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L10)

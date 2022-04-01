@@ -6,67 +6,30 @@
 
 ### Methods
 
-- [DownloadResource](../wiki/def.nos_def.NIMNOSAPI#downloadresource)
-- [FetchMedia](../wiki/def.nos_def.NIMNOSAPI#fetchmedia)
+- [InitEventHandlers](../wiki/def.nos_def.NIMNOSAPI#initeventhandlers)
 - [InitConfig](../wiki/def.nos_def.NIMNOSAPI#initconfig)
-- [RegDownloadCb](../wiki/def.nos_def.NIMNOSAPI#regdownloadcb)
-- [RegUploadCb](../wiki/def.nos_def.NIMNOSAPI#reguploadcb)
+- [FetchMedia](../wiki/def.nos_def.NIMNOSAPI#fetchmedia)
+- [StopFetchMedia](../wiki/def.nos_def.NIMNOSAPI#stopfetchmedia)
+- [UploadResource](../wiki/def.nos_def.NIMNOSAPI#uploadresource)
+- [StopUploadResource](../wiki/def.nos_def.NIMNOSAPI#stopuploadresource)
+- [DownloadResource](../wiki/def.nos_def.NIMNOSAPI#downloadresource)
+- [StopDownloadResource](../wiki/def.nos_def.NIMNOSAPI#stopdownloadresource)
 - [SafeURLToOriginURL](../wiki/def.nos_def.NIMNOSAPI#safeurltooriginurl)
 - [SetSupportQuickTrans](../wiki/def.nos_def.NIMNOSAPI#setsupportquicktrans)
-- [StopDownloadResource](../wiki/def.nos_def.NIMNOSAPI#stopdownloadresource)
-- [StopFetchMedia](../wiki/def.nos_def.NIMNOSAPI#stopfetchmedia)
-- [StopUploadResource](../wiki/def.nos_def.NIMNOSAPI#stopuploadresource)
-- [UploadResource](../wiki/def.nos_def.NIMNOSAPI#uploadresource)
 
 ## Methods
 
-### DownloadResource
+### InitEventHandlers
 
-▸ **DownloadResource**(`nosUrl`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `nosUrl` | `string` |
-| `param` | [`NIMNOSParams`](../wiki/def.nos_def.NIMNOSParams) |
-| `res_cb` | [`NIMDownloadMediaExCallback`](../wiki/def.nos_def.NIMDownloadMediaExCallback) |
-| `prg_cb` | [`NIMProgressExCallback`](../wiki/def.nos_def.NIMProgressExCallback) |
-| `speed_cb` | [`NIMSpeedCallback`](../wiki/def.nos_def.NIMSpeedCallback) |
-| `transfer_cb` | [`NIMTransferInfoCallback`](../wiki/def.nos_def.NIMTransferInfoCallback) |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
-`boolean`
+`void`
 
 #### Defined in
 
-ts/def/nos_def.ts:122
-
-___
-
-### FetchMedia
-
-▸ **FetchMedia**(`msg`, `json_extension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-| `json_extension` | `string` |
-| `res_cb` | [`NIMDownloadMediaCallback`](../wiki/def.nos_def.NIMDownloadMediaCallback) |
-| `prg_cb` | [`NIMProgressCallback`](../wiki/def.nos_def.NIMProgressCallback) |
-| `speed_cb` | [`NIMSpeedCallback`](../wiki/def.nos_def.NIMSpeedCallback) |
-| `transfer_cb` | [`NIMTransferInfoCallback`](../wiki/def.nos_def.NIMTransferInfoCallback) |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/nos_def.ts:103
+[ts/def/nos_def.ts:70](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L70)
 
 ___
 
@@ -78,8 +41,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `param` | [`NIMInitConfigParam`](../wiki/def.nos_def.NIMInitConfigParam) |
-| `cb` | [`NIMInitNosResultCallback`](../wiki/def.nos_def.NIMInitNosResultCallback) |
+| `param` | [`InitNosConfigParam`](../wiki/def.nos_def.InitNosConfigParam) |
+| `cb` | [`InitNosResultCallback`](../wiki/def.nos_def#initnosresultcallback) |
 
 #### Returns
 
@@ -87,102 +50,24 @@ ___
 
 #### Defined in
 
-ts/def/nos_def.ts:97
+[ts/def/nos_def.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L72)
 
 ___
 
-### RegDownloadCb
+### FetchMedia
 
-▸ **RegDownloadCb**(`cb`): `void`
+▸ **FetchMedia**(`msg`, `json_extension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`NIMDownloadMediaCallback`](../wiki/def.nos_def.NIMDownloadMediaCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/nos_def.ts:99
-
-___
-
-### RegUploadCb
-
-▸ **RegUploadCb**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMUploadMediaExCallback`](../wiki/def.nos_def.NIMUploadMediaExCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/nos_def.ts:101
-
-___
-
-### SafeURLToOriginURL
-
-▸ **SafeURLToOriginURL**(`safe_url`, `cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `safe_url` | `string` |
-| `cb` | [`NIMsafe_urlToOriginURLCallback`](../wiki/def.nos_def.NIMsafe_urlToOriginURLCallback) |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
 | `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/nos_def.ts:131
-
-___
-
-### SetSupportQuickTrans
-
-▸ **SetSupportQuickTrans**(`quick`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `quick` | `boolean` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/nos_def.ts:135
-
-___
-
-### StopDownloadResource
-
-▸ **StopDownloadResource**(`task_id`, `json_extension`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `task_id` | `string` |
-| `json_extension` | `string` |
+| `res_cb` | [`DownloadMediaCallback`](../wiki/def.nos_def#downloadmediacallback) |
+| `prg_cb` | [`ProgressCallback`](../wiki/def.nos_def#progresscallback) |
+| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) |
+| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) |
 
 #### Returns
 
@@ -190,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/def/nos_def.ts:129
+[ts/def/nos_def.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L74)
 
 ___
 
@@ -202,7 +87,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
 
 #### Returns
 
@@ -210,7 +95,33 @@ ___
 
 #### Defined in
 
-ts/def/nos_def.ts:110
+[ts/def/nos_def.ts:81](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L81)
+
+___
+
+### UploadResource
+
+▸ **UploadResource**(`local_file`, `tag`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `local_file` | `string` |
+| `tag` | `string` |
+| `param` | [`NOSParams`](../wiki/def.nos_def.NOSParams) |
+| `res_cb` | [`UploadMediaExCallback`](../wiki/def.nos_def#uploadmediaexcallback) |
+| `prg_cb` | [`ProgressExCallback`](../wiki/def.nos_def#progressexcallback) |
+| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) |
+| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/nos_def.ts:83](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L83)
 
 ___
 
@@ -231,25 +142,24 @@ ___
 
 #### Defined in
 
-ts/def/nos_def.ts:120
+[ts/def/nos_def.ts:91](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L91)
 
 ___
 
-### UploadResource
+### DownloadResource
 
-▸ **UploadResource**(`local_file`, `tag`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+▸ **DownloadResource**(`nosUrl`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `local_file` | `string` |
-| `tag` | `string` |
-| `param` | [`NIMNOSParams`](../wiki/def.nos_def.NIMNOSParams) |
-| `res_cb` | [`NIMUploadMediaExCallback`](../wiki/def.nos_def.NIMUploadMediaExCallback) |
-| `prg_cb` | [`NIMProgressExCallback`](../wiki/def.nos_def.NIMProgressExCallback) |
-| `speed_cb` | [`NIMSpeedCallback`](../wiki/def.nos_def.NIMSpeedCallback) |
-| `transfer_cb` | [`NIMTransferInfoCallback`](../wiki/def.nos_def.NIMTransferInfoCallback) |
+| `nosUrl` | `string` |
+| `param` | [`NOSParams`](../wiki/def.nos_def.NOSParams) |
+| `res_cb` | [`DownloadMediaExCallback`](../wiki/def.nos_def#downloadmediaexcallback) |
+| `prg_cb` | [`ProgressExCallback`](../wiki/def.nos_def#progressexcallback) |
+| `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) |
+| `transfer_cb` | [`TransferInfoCallback`](../wiki/def.nos_def#transferinfocallback) |
 
 #### Returns
 
@@ -257,4 +167,67 @@ ___
 
 #### Defined in
 
-ts/def/nos_def.ts:112
+[ts/def/nos_def.ts:93](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L93)
+
+___
+
+### StopDownloadResource
+
+▸ **StopDownloadResource**(`task_id`, `json_extension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `task_id` | `string` |
+| `json_extension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/nos_def.ts:100](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L100)
+
+___
+
+### SafeURLToOriginURL
+
+▸ **SafeURLToOriginURL**(`safe_url`, `cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `safe_url` | `string` |
+| `cb` | [`SafeURLToOriginURLCallback`](../wiki/def.nos_def#safeurltooriginurlcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/nos_def.ts:102](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L102)
+
+___
+
+### SetSupportQuickTrans
+
+▸ **SetSupportQuickTrans**(`quick`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `quick` | `boolean` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/nos_def.ts:106](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L106)

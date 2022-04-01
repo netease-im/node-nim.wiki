@@ -6,22 +6,12 @@
 
 ### Enumeration members
 
-- [kNIMHttpDelete](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods#knimhttpdelete)
 - [kNIMHttpGet](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods#knimhttpget)
 - [kNIMHttpPost](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods#knimhttppost)
 - [kNIMHttpPut](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods#knimhttpput)
+- [kNIMHttpDelete](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods#knimhttpdelete)
 
 ## Enumeration members
-
-### kNIMHttpDelete
-
-• **kNIMHttpDelete** = `4`
-
-#### Defined in
-
-ts/def/pass_through_proxy_def.ts:5
-
-___
 
 ### kNIMHttpGet
 
@@ -29,7 +19,7 @@ ___
 
 #### Defined in
 
-ts/def/pass_through_proxy_def.ts:2
+[ts/def/pass_through_proxy_def.ts:2](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L2)
 
 ___
 
@@ -39,7 +29,7 @@ ___
 
 #### Defined in
 
-ts/def/pass_through_proxy_def.ts:3
+[ts/def/pass_through_proxy_def.ts:3](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L3)
 
 ___
 
@@ -49,4 +39,14 @@ ___
 
 #### Defined in
 
-ts/def/pass_through_proxy_def.ts:4
+[ts/def/pass_through_proxy_def.ts:4](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L4)
+
+___
+
+### kNIMHttpDelete
+
+• **kNIMHttpDelete** = `4`
+
+#### Defined in
+
+[ts/def/pass_through_proxy_def.ts:5](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L5)

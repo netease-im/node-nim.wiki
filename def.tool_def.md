@@ -8,7 +8,61 @@
 
 ### Interfaces
 
-- [NIMAudioInfo](../wiki/def.tool_def.NIMAudioInfo)
-- [NIMFilterClientAntispamCallback](../wiki/def.tool_def.NIMFilterClientAntispamCallback)
-- [NIMGetAudioTextCallback](../wiki/def.tool_def.NIMGetAudioTextCallback)
+- [AudioInfo](../wiki/def.tool_def.AudioInfo)
 - [NIMToolAPI](../wiki/def.tool_def.NIMToolAPI)
+
+### Type aliases
+
+- [GetAudioTextCallback](../wiki/def.tool_def#getaudiotextcallback)
+- [FilterClientAntispamCallback](../wiki/def.tool_def#filterclientantispamcallback)
+
+## Type aliases
+
+### GetAudioTextCallback
+
+Ƭ **GetAudioTextCallback**: (`rescode`: `number`, `text`: `string`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `text`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `text` | `string` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/tool_def.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L16)
+
+___
+
+### FilterClientAntispamCallback
+
+Ƭ **FilterClientAntispamCallback**: (`succeed`: `boolean`, `rescode`: `number`, `text`: `string`) => `void`
+
+#### Type declaration
+
+▸ (`succeed`, `rescode`, `text`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `succeed` | `boolean` |
+| `rescode` | `number` |
+| `text` | `string` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/tool_def.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L17)

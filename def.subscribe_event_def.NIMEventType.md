@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kNIMEventTypeCustom](../wiki/def.subscribe_event_def.NIMEventType#knimeventtypecustom)
 - [kNIMEventTypeOnlineState](../wiki/def.subscribe_event_def.NIMEventType#knimeventtypeonlinestate)
+- [kNIMEventTypeCustom](../wiki/def.subscribe_event_def.NIMEventType#knimeventtypecustom)
 
 ## Enumeration members
-
-### kNIMEventTypeCustom
-
-• **kNIMEventTypeCustom** = `100000`
-
-#### Defined in
-
-ts/def/subscribe_event_def.ts:26
-
-___
 
 ### kNIMEventTypeOnlineState
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/subscribe_event_def.ts:24
+[ts/def/subscribe_event_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L22)
+
+___
+
+### kNIMEventTypeCustom
+
+• **kNIMEventTypeCustom** = `100000`
+
+#### Defined in
+
+[ts/def/subscribe_event_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L24)

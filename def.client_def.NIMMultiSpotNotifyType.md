@@ -17,7 +17,7 @@
 
 #### Defined in
 
-ts/def/client_def.ts:97
+[ts/def/client_def.ts:140](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L140)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:98
+[ts/def/client_def.ts:141](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L141)

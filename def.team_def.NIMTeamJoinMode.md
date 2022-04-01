@@ -6,21 +6,11 @@
 
 ### Enumeration members
 
-- [kNIMTeamJoinModeNeedAuth](../wiki/def.team_def.NIMTeamJoinMode#knimteamjoinmodeneedauth)
 - [kNIMTeamJoinModeNoAuth](../wiki/def.team_def.NIMTeamJoinMode#knimteamjoinmodenoauth)
+- [kNIMTeamJoinModeNeedAuth](../wiki/def.team_def.NIMTeamJoinMode#knimteamjoinmodeneedauth)
 - [kNIMTeamJoinModeRejectAll](../wiki/def.team_def.NIMTeamJoinMode#knimteamjoinmoderejectall)
 
 ## Enumeration members
-
-### kNIMTeamJoinModeNeedAuth
-
-• **kNIMTeamJoinModeNeedAuth** = `1`
-
-#### Defined in
-
-ts/def/team_def.ts:63
-
-___
 
 ### kNIMTeamJoinModeNoAuth
 
@@ -28,7 +18,17 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:62
+[ts/def/team_def.ts:59](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L59)
+
+___
+
+### kNIMTeamJoinModeNeedAuth
+
+• **kNIMTeamJoinModeNeedAuth** = `1`
+
+#### Defined in
+
+[ts/def/team_def.ts:60](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L60)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:64
+[ts/def/team_def.ts:61](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L61)

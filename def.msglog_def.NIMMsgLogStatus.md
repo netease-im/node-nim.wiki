@@ -6,39 +6,19 @@
 
 ### Enumeration members
 
-- [kNIMMsgLogStatusDeleted](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusdeleted)
-- [kNIMMsgLogStatusDraft](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusdraft)
 - [kNIMMsgLogStatusNone](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusnone)
-- [kNIMMsgLogStatusRead](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusread)
-- [kNIMMsgLogStatusReceipt](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusreceipt)
-- [kNIMMsgLogStatusRefused](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusrefused)
-- [kNIMMsgLogStatusSendCancel](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussendcancel)
-- [kNIMMsgLogStatusSendFailed](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussendfailed)
-- [kNIMMsgLogStatusSending](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussending)
-- [kNIMMsgLogStatusSent](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussent)
 - [kNIMMsgLogStatusUnread](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusunread)
+- [kNIMMsgLogStatusRead](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusread)
+- [kNIMMsgLogStatusDeleted](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusdeleted)
+- [kNIMMsgLogStatusSending](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussending)
+- [kNIMMsgLogStatusSendFailed](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussendfailed)
+- [kNIMMsgLogStatusSent](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussent)
+- [kNIMMsgLogStatusReceipt](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusreceipt)
+- [kNIMMsgLogStatusDraft](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusdraft)
+- [kNIMMsgLogStatusSendCancel](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatussendcancel)
+- [kNIMMsgLogStatusRefused](../wiki/def.msglog_def.NIMMsgLogStatus#knimmsglogstatusrefused)
 
 ## Enumeration members
-
-### kNIMMsgLogStatusDeleted
-
-• **kNIMMsgLogStatusDeleted** = `3`
-
-#### Defined in
-
-ts/def/msglog_def.ts:88
-
-___
-
-### kNIMMsgLogStatusDraft
-
-• **kNIMMsgLogStatusDraft** = `8`
-
-#### Defined in
-
-ts/def/msglog_def.ts:93
-
-___
 
 ### kNIMMsgLogStatusNone
 
@@ -46,77 +26,7 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:85
-
-___
-
-### kNIMMsgLogStatusRead
-
-• **kNIMMsgLogStatusRead** = `2`
-
-#### Defined in
-
-ts/def/msglog_def.ts:87
-
-___
-
-### kNIMMsgLogStatusReceipt
-
-• **kNIMMsgLogStatusReceipt** = `7`
-
-#### Defined in
-
-ts/def/msglog_def.ts:92
-
-___
-
-### kNIMMsgLogStatusRefused
-
-• **kNIMMsgLogStatusRefused** = `10`
-
-#### Defined in
-
-ts/def/msglog_def.ts:95
-
-___
-
-### kNIMMsgLogStatusSendCancel
-
-• **kNIMMsgLogStatusSendCancel** = `9`
-
-#### Defined in
-
-ts/def/msglog_def.ts:94
-
-___
-
-### kNIMMsgLogStatusSendFailed
-
-• **kNIMMsgLogStatusSendFailed** = `5`
-
-#### Defined in
-
-ts/def/msglog_def.ts:90
-
-___
-
-### kNIMMsgLogStatusSending
-
-• **kNIMMsgLogStatusSending** = `4`
-
-#### Defined in
-
-ts/def/msglog_def.ts:89
-
-___
-
-### kNIMMsgLogStatusSent
-
-• **kNIMMsgLogStatusSent** = `6`
-
-#### Defined in
-
-ts/def/msglog_def.ts:91
+[ts/def/msglog_def.ts:96](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L96)
 
 ___
 
@@ -126,4 +36,94 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:86
+[ts/def/msglog_def.ts:97](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L97)
+
+___
+
+### kNIMMsgLogStatusRead
+
+• **kNIMMsgLogStatusRead** = `2`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:98](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L98)
+
+___
+
+### kNIMMsgLogStatusDeleted
+
+• **kNIMMsgLogStatusDeleted** = `3`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:99](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L99)
+
+___
+
+### kNIMMsgLogStatusSending
+
+• **kNIMMsgLogStatusSending** = `4`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:100](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L100)
+
+___
+
+### kNIMMsgLogStatusSendFailed
+
+• **kNIMMsgLogStatusSendFailed** = `5`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:101](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L101)
+
+___
+
+### kNIMMsgLogStatusSent
+
+• **kNIMMsgLogStatusSent** = `6`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:102](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L102)
+
+___
+
+### kNIMMsgLogStatusReceipt
+
+• **kNIMMsgLogStatusReceipt** = `7`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:103](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L103)
+
+___
+
+### kNIMMsgLogStatusDraft
+
+• **kNIMMsgLogStatusDraft** = `8`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:104](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L104)
+
+___
+
+### kNIMMsgLogStatusSendCancel
+
+• **kNIMMsgLogStatusSendCancel** = `9`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:105](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L105)
+
+___
+
+### kNIMMsgLogStatusRefused
+
+• **kNIMMsgLogStatusRefused** = `10`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:106](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L106)

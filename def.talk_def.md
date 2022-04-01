@@ -4,18 +4,211 @@
 
 ### Interfaces
 
-- [NIMBroadcastMessage](../wiki/def.talk_def.NIMBroadcastMessage)
-- [NIMFileUpPrgCallback](../wiki/def.talk_def.NIMFileUpPrgCallback)
-- [NIMMessage](../wiki/def.talk_def.NIMMessage)
-- [NIMMessageFilterCallback](../wiki/def.talk_def.NIMMessageFilterCallback)
-- [NIMRecallMsgNotify](../wiki/def.talk_def.NIMRecallMsgNotify)
-- [NIMRecallMsgParam](../wiki/def.talk_def.NIMRecallMsgParam)
-- [NIMRecallMsgsCallback](../wiki/def.talk_def.NIMRecallMsgsCallback)
-- [NIMReceiveBroadcastMsgCallback](../wiki/def.talk_def.NIMReceiveBroadcastMsgCallback)
-- [NIMReceiveBroadcastMsgsCallback](../wiki/def.talk_def.NIMReceiveBroadcastMsgsCallback)
-- [NIMReceiveMsgCallback](../wiki/def.talk_def.NIMReceiveMsgCallback)
-- [NIMReceiveMsgsCallback](../wiki/def.talk_def.NIMReceiveMsgsCallback)
-- [NIMSendMessageArc](../wiki/def.talk_def.NIMSendMessageArc)
-- [NIMSendMsgAckCallback](../wiki/def.talk_def.NIMSendMsgAckCallback)
+- [SendMessageArc](../wiki/def.talk_def.SendMessageArc)
+- [BroadcastMessage](../wiki/def.talk_def.BroadcastMessage)
+- [RecallMsgNotify](../wiki/def.talk_def.RecallMsgNotify)
 - [NIMTalkAPI](../wiki/def.talk_def.NIMTalkAPI)
-- [NIMTeamNotificationFilterCallback](../wiki/def.talk_def.NIMTeamNotificationFilterCallback)
+
+### Type aliases
+
+- [SendMsgAckCallback](../wiki/def.talk_def#sendmsgackcallback)
+- [ReceiveMsgCallback](../wiki/def.talk_def#receivemsgcallback)
+- [ReceiveMsgsCallback](../wiki/def.talk_def#receivemsgscallback)
+- [RecallMsgsCallback](../wiki/def.talk_def#recallmsgscallback)
+- [ReceiveBroadcastMsgCallback](../wiki/def.talk_def#receivebroadcastmsgcallback)
+- [ReceiveBroadcastMsgsCallback](../wiki/def.talk_def#receivebroadcastmsgscallback)
+- [TeamNotificationFilterCallback](../wiki/def.talk_def#teamnotificationfiltercallback)
+- [MessageFilterCallback](../wiki/def.talk_def#messagefiltercallback)
+
+## Type aliases
+
+### SendMsgAckCallback
+
+Ƭ **SendMsgAckCallback**: (`result`: [`SendMessageArc`](../wiki/def.talk_def.SendMessageArc)) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`SendMessageArc`](../wiki/def.talk_def.SendMessageArc) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:37](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L37)
+
+___
+
+### ReceiveMsgCallback
+
+Ƭ **ReceiveMsgCallback**: (`result`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:38](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L38)
+
+___
+
+### ReceiveMsgsCallback
+
+Ƭ **ReceiveMsgsCallback**: (`result`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)[]) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`IMMessage`](../wiki/def.msglog_def.IMMessage)[] |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:39](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L39)
+
+___
+
+### RecallMsgsCallback
+
+Ƭ **RecallMsgsCallback**: (`rescode`: `number`, `result`: [`RecallMsgNotify`](../wiki/def.talk_def.RecallMsgNotify)[]) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `result` | [`RecallMsgNotify`](../wiki/def.talk_def.RecallMsgNotify)[] |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:40](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L40)
+
+___
+
+### ReceiveBroadcastMsgCallback
+
+Ƭ **ReceiveBroadcastMsgCallback**: (`result`: [`BroadcastMessage`](../wiki/def.talk_def.BroadcastMessage)) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`BroadcastMessage`](../wiki/def.talk_def.BroadcastMessage) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:41](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L41)
+
+___
+
+### ReceiveBroadcastMsgsCallback
+
+Ƭ **ReceiveBroadcastMsgsCallback**: (`result`: [`BroadcastMessage`](../wiki/def.talk_def.BroadcastMessage)[]) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`BroadcastMessage`](../wiki/def.talk_def.BroadcastMessage)[] |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:42](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L42)
+
+___
+
+### TeamNotificationFilterCallback
+
+Ƭ **TeamNotificationFilterCallback**: (`result`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:43](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L43)
+
+___
+
+### MessageFilterCallback
+
+Ƭ **MessageFilterCallback**: (`result`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)) => `boolean`
+
+#### Type declaration
+
+▸ (`result`): `boolean`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+
+##### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/talk_def.ts:44](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L44)

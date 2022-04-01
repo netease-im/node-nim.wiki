@@ -6,11 +6,21 @@
 
 ### Enumeration members
 
+- [kNIMUserQueryDefault](../wiki/def.user_def.NIMUserQueryType#knimuserquerydefault)
 - [kNIMUserQueryByAccId](../wiki/def.user_def.NIMUserQueryType#knimuserquerybyaccid)
 - [kNIMUserQueryByNickname](../wiki/def.user_def.NIMUserQueryType#knimuserquerybynickname)
-- [kNIMUserQueryDefault](../wiki/def.user_def.NIMUserQueryType#knimuserquerydefault)
 
 ## Enumeration members
+
+### kNIMUserQueryDefault
+
+• **kNIMUserQueryDefault** = `0`
+
+#### Defined in
+
+[ts/def/user_def.ts:10](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L10)
+
+___
 
 ### kNIMUserQueryByAccId
 
@@ -18,7 +28,7 @@
 
 #### Defined in
 
-ts/def/user_def.ts:11
+[ts/def/user_def.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L11)
 
 ___
 
@@ -28,14 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/user_def.ts:12
-
-___
-
-### kNIMUserQueryDefault
-
-• **kNIMUserQueryDefault** = `0`
-
-#### Defined in
-
-ts/def/user_def.ts:10
+[ts/def/user_def.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L12)

@@ -6,11 +6,21 @@
 
 ### Enumeration members
 
+- [kNIMTeamQueryDefault](../wiki/def.team_def.NIMTeamQueryType#knimteamquerydefault)
 - [kNIMTeamQueryByTeamId](../wiki/def.team_def.NIMTeamQueryType#knimteamquerybyteamid)
 - [kNIMTeamQueryByTeamName](../wiki/def.team_def.NIMTeamQueryType#knimteamquerybyteamname)
-- [kNIMTeamQueryDefault](../wiki/def.team_def.NIMTeamQueryType#knimteamquerydefault)
 
 ## Enumeration members
+
+### kNIMTeamQueryDefault
+
+• **kNIMTeamQueryDefault** = `0`
+
+#### Defined in
+
+[ts/def/team_def.ts:65](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L65)
+
+___
 
 ### kNIMTeamQueryByTeamId
 
@@ -18,7 +28,7 @@
 
 #### Defined in
 
-ts/def/team_def.ts:69
+[ts/def/team_def.ts:66](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L66)
 
 ___
 
@@ -28,14 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:70
-
-___
-
-### kNIMTeamQueryDefault
-
-• **kNIMTeamQueryDefault** = `0`
-
-#### Defined in
-
-ts/def/team_def.ts:68
+[ts/def/team_def.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L67)

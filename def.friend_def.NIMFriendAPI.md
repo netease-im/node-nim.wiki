@@ -6,49 +6,19 @@
 
 ### Methods
 
-- [Delete](../wiki/def.friend_def.NIMFriendAPI#delete)
-- [GetFriendProfile](../wiki/def.friend_def.NIMFriendAPI#getfriendprofile)
-- [GetList](../wiki/def.friend_def.NIMFriendAPI#getlist)
-- [QueryFriendListByKeyword](../wiki/def.friend_def.NIMFriendAPI#queryfriendlistbykeyword)
-- [RegChangeCb](../wiki/def.friend_def.NIMFriendAPI#regchangecb)
+- [InitEventHandlers](../wiki/def.friend_def.NIMFriendAPI#initeventhandlers)
 - [Request](../wiki/def.friend_def.NIMFriendAPI#request)
+- [Delete](../wiki/def.friend_def.NIMFriendAPI#delete)
 - [Update](../wiki/def.friend_def.NIMFriendAPI#update)
+- [GetList](../wiki/def.friend_def.NIMFriendAPI#getlist)
+- [GetFriendProfile](../wiki/def.friend_def.NIMFriendAPI#getfriendprofile)
+- [QueryFriendListByKeyword](../wiki/def.friend_def.NIMFriendAPI#queryfriendlistbykeyword)
 
 ## Methods
 
-### Delete
+### InitEventHandlers
 
-▸ **Delete**(`accid`, `option`, `cb`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `accid` | `string` |
-| `option` | [`NIMDeleteFriendOption`](../wiki/def.friend_def.NIMDeleteFriendOption) |
-| `cb` | [`NIMFriendOptCallback`](../wiki/def.friend_def.NIMFriendOptCallback) |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/friend_def.ts:86
-
-___
-
-### GetFriendProfile
-
-▸ **GetFriendProfile**(`accid`, `cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `accid` | `string` |
-| `cb` | [`NIMGetFriendProfileCallback`](../wiki/def.friend_def.NIMGetFriendProfileCallback) |
-| `json_extension` | `string` |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -56,71 +26,7 @@ ___
 
 #### Defined in
 
-ts/def/friend_def.ts:92
-
-___
-
-### GetList
-
-▸ **GetList**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMGetFriendsListCallback`](../wiki/def.friend_def.NIMGetFriendsListCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/friend_def.ts:90
-
-___
-
-### QueryFriendListByKeyword
-
-▸ **QueryFriendListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `keyword` | `string` |
-| `cb` | [`NIMGetFriendsListCallback`](../wiki/def.friend_def.NIMGetFriendsListCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/friend_def.ts:94
-
-___
-
-### RegChangeCb
-
-▸ **RegChangeCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMFriendChangeCallback`](../wiki/def.friend_def.NIMFriendChangeCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/friend_def.ts:82
+[ts/def/friend_def.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L67)
 
 ___
 
@@ -133,9 +39,9 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `accid` | `string` |
-| `verify_type` | [`NIMverify_type`](../wiki/def.friend_def.NIMverify_type) |
+| `verify_type` | [`NIMVerifyType`](../wiki/def.friend_def.NIMVerifyType) |
 | `msg` | `string` |
-| `cb` | [`NIMFriendOptCallback`](../wiki/def.friend_def.NIMFriendOptCallback) |
+| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -144,7 +50,29 @@ ___
 
 #### Defined in
 
-ts/def/friend_def.ts:84
+[ts/def/friend_def.ts:69](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L69)
+
+___
+
+### Delete
+
+▸ **Delete**(`accid`, `option`, `cb`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accid` | `string` |
+| `option` | [`DeleteFriendOption`](../wiki/def.friend_def.DeleteFriendOption) |
+| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/friend_def.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L71)
 
 ___
 
@@ -156,8 +84,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `profile` | [`NIMFriendProfile`](../wiki/def.friend_def.NIMFriendProfile) |
-| `cb` | [`NIMFriendOptCallback`](../wiki/def.friend_def.NIMFriendOptCallback) |
+| `profile` | [`FriendProfile`](../wiki/def.friend_def.FriendProfile) |
+| `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -166,4 +94,69 @@ ___
 
 #### Defined in
 
-ts/def/friend_def.ts:88
+[ts/def/friend_def.ts:73](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L73)
+
+___
+
+### GetList
+
+▸ **GetList**(`cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/friend_def.ts:75](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L75)
+
+___
+
+### GetFriendProfile
+
+▸ **GetFriendProfile**(`accid`, `cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accid` | `string` |
+| `cb` | [`GetFriendProfileCallback`](../wiki/def.friend_def#getfriendprofilecallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/friend_def.ts:77](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L77)
+
+___
+
+### QueryFriendListByKeyword
+
+▸ **QueryFriendListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `keyword` | `string` |
+| `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/friend_def.ts:79](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L79)

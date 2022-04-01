@@ -6,19 +6,19 @@
 
 ### Enumeration members
 
-- [kNIMTeamMuteTypeAllMute](../wiki/def.team_def.NIMTeamMuteType#knimteammutetypeallmute)
-- [kNIMTeamMuteTypeNomalMute](../wiki/def.team_def.NIMTeamMuteType#knimteammutetypenomalmute)
 - [kNIMTeamMuteTypeNone](../wiki/def.team_def.NIMTeamMuteType#knimteammutetypenone)
+- [kNIMTeamMuteTypeNomalMute](../wiki/def.team_def.NIMTeamMuteType#knimteammutetypenomalmute)
+- [kNIMTeamMuteTypeAllMute](../wiki/def.team_def.NIMTeamMuteType#knimteammutetypeallmute)
 
 ## Enumeration members
 
-### kNIMTeamMuteTypeAllMute
+### kNIMTeamMuteTypeNone
 
-• **kNIMTeamMuteTypeAllMute** = `3`
+• **kNIMTeamMuteTypeNone** = `0`
 
 #### Defined in
 
-ts/def/team_def.ts:35
+[ts/def/team_def.ts:30](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L30)
 
 ___
 
@@ -28,14 +28,14 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:34
+[ts/def/team_def.ts:31](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L31)
 
 ___
 
-### kNIMTeamMuteTypeNone
+### kNIMTeamMuteTypeAllMute
 
-• **kNIMTeamMuteTypeNone** = `0`
+• **kNIMTeamMuteTypeAllMute** = `3`
 
 #### Defined in
 
-ts/def/team_def.ts:33
+[ts/def/team_def.ts:32](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L32)

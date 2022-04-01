@@ -6,22 +6,12 @@
 
 ### Enumeration members
 
-- [kNIMDBOperationDelete](../wiki/def.global_def.NIMDBOperation#knimdboperationdelete)
 - [kNIMDBOperationInsert](../wiki/def.global_def.NIMDBOperation#knimdboperationinsert)
 - [kNIMDBOperationRead](../wiki/def.global_def.NIMDBOperation#knimdboperationread)
 - [kNIMDBOperationUpdate](../wiki/def.global_def.NIMDBOperation#knimdboperationupdate)
+- [kNIMDBOperationDelete](../wiki/def.global_def.NIMDBOperation#knimdboperationdelete)
 
 ## Enumeration members
-
-### kNIMDBOperationDelete
-
-• **kNIMDBOperationDelete** = `8`
-
-#### Defined in
-
-ts/def/global_def.ts:43
-
-___
 
 ### kNIMDBOperationInsert
 
@@ -29,7 +19,7 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:40
+[ts/def/global_def.ts:40](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L40)
 
 ___
 
@@ -39,7 +29,7 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:41
+[ts/def/global_def.ts:41](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L41)
 
 ___
 
@@ -49,4 +39,14 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:42
+[ts/def/global_def.ts:42](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L42)
+
+___
+
+### kNIMDBOperationDelete
+
+• **kNIMDBOperationDelete** = `8`
+
+#### Defined in
+
+[ts/def/global_def.ts:43](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L43)

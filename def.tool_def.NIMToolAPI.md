@@ -6,30 +6,22 @@
 
 ### Methods
 
-- [FilterClientAntispam](../wiki/def.tool_def.NIMToolAPI#filterclientantispam)
-- [GetAudioTextAsync](../wiki/def.tool_def.NIMToolAPI#getaudiotextasync)
-- [GetCurModuleDir](../wiki/def.tool_def.NIMToolAPI#getcurmoduledir)
-- [GetFileMD5](../wiki/def.tool_def.NIMToolAPI#getfilemd5)
-- [GetLocalAppdataDir](../wiki/def.tool_def.NIMToolAPI#getlocalappdatadir)
-- [GetMD5](../wiki/def.tool_def.NIMToolAPI#getmd5)
-- [GetSpecificAppdataDir](../wiki/def.tool_def.NIMToolAPI#getspecificappdatadir)
-- [GetUUID](../wiki/def.tool_def.NIMToolAPI#getuuid)
+- [InitEventHandlers](../wiki/def.tool_def.NIMToolAPI#initeventhandlers)
 - [GetUserAppdataDir](../wiki/def.tool_def.NIMToolAPI#getuserappdatadir)
+- [GetSpecificAppdataDir](../wiki/def.tool_def.NIMToolAPI#getspecificappdatadir)
+- [GetLocalAppdataDir](../wiki/def.tool_def.NIMToolAPI#getlocalappdatadir)
+- [GetCurModuleDir](../wiki/def.tool_def.NIMToolAPI#getcurmoduledir)
+- [GetMd5](../wiki/def.tool_def.NIMToolAPI#getmd5)
+- [GetFileMd5](../wiki/def.tool_def.NIMToolAPI#getfilemd5)
+- [GetUuid](../wiki/def.tool_def.NIMToolAPI#getuuid)
+- [GetAudioTextAsync](../wiki/def.tool_def.NIMToolAPI#getaudiotextasync)
+- [FilterClientAntispam](../wiki/def.tool_def.NIMToolAPI#filterclientantispam)
 
 ## Methods
 
-### FilterClientAntispam
+### InitEventHandlers
 
-▸ **FilterClientAntispam**(`text`, `replaceString`, `libName`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `text` | `string` |
-| `replaceString` | `string` |
-| `libName` | `string` |
-| `cb` | [`NIMFilterClientAntispamCallback`](../wiki/def.tool_def.NIMFilterClientAntispamCallback) |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -37,35 +29,19 @@
 
 #### Defined in
 
-ts/def/tool_def.ts:41
+[ts/def/tool_def.ts:20](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L20)
 
 ___
 
-### GetAudioTextAsync
+### GetUserAppdataDir
 
-▸ **GetAudioTextAsync**(`audioInfo`, `cb`, `json_extension`): `boolean`
+▸ **GetUserAppdataDir**(`appAccount`): `string`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `audioInfo` | [`NIMAudioInfo`](../wiki/def.tool_def.NIMAudioInfo) |
-| `cb` | [`NIMGetAudioTextCallback`](../wiki/def.tool_def.NIMGetAudioTextCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/tool_def.ts:39
-
-___
-
-### GetCurModuleDir
-
-▸ **GetCurModuleDir**(): `string`
+| `appAccount` | `string` |
 
 #### Returns
 
@@ -73,61 +49,7 @@ ___
 
 #### Defined in
 
-ts/def/tool_def.ts:31
-
-___
-
-### GetFileMD5
-
-▸ **GetFileMD5**(`filePath`): `string`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `filePath` | `string` |
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-ts/def/tool_def.ts:35
-
-___
-
-### GetLocalAppdataDir
-
-▸ **GetLocalAppdataDir**(): `string`
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-ts/def/tool_def.ts:29
-
-___
-
-### GetMD5
-
-▸ **GetMD5**(`input`): `string`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `input` | `string` |
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-ts/def/tool_def.ts:33
+[ts/def/tool_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L22)
 
 ___
 
@@ -148,13 +70,13 @@ ___
 
 #### Defined in
 
-ts/def/tool_def.ts:27
+[ts/def/tool_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L24)
 
 ___
 
-### GetUUID
+### GetLocalAppdataDir
 
-▸ **GetUUID**(): `string`
+▸ **GetLocalAppdataDir**(): `string`
 
 #### Returns
 
@@ -162,19 +84,33 @@ ___
 
 #### Defined in
 
-ts/def/tool_def.ts:37
+[ts/def/tool_def.ts:26](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L26)
 
 ___
 
-### GetUserAppdataDir
+### GetCurModuleDir
 
-▸ **GetUserAppdataDir**(`appAccount`): `string`
+▸ **GetCurModuleDir**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[ts/def/tool_def.ts:28](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L28)
+
+___
+
+### GetMd5
+
+▸ **GetMd5**(`input`): `string`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `appAccount` | `string` |
+| `input` | `string` |
 
 #### Returns
 
@@ -182,4 +118,83 @@ ___
 
 #### Defined in
 
-ts/def/tool_def.ts:25
+[ts/def/tool_def.ts:30](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L30)
+
+___
+
+### GetFileMd5
+
+▸ **GetFileMd5**(`filePath`): `string`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `filePath` | `string` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[ts/def/tool_def.ts:32](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L32)
+
+___
+
+### GetUuid
+
+▸ **GetUuid**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[ts/def/tool_def.ts:34](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L34)
+
+___
+
+### GetAudioTextAsync
+
+▸ **GetAudioTextAsync**(`audioInfo`, `cb`, `json_extension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `audioInfo` | [`AudioInfo`](../wiki/def.tool_def.AudioInfo) |
+| `cb` | [`GetAudioTextCallback`](../wiki/def.tool_def#getaudiotextcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/tool_def.ts:36](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L36)
+
+___
+
+### FilterClientAntispam
+
+▸ **FilterClientAntispam**(`text`, `replaceString`, `libName`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `text` | `string` |
+| `replaceString` | `string` |
+| `libName` | `string` |
+| `cb` | [`FilterClientAntispamCallback`](../wiki/def.tool_def#filterclientantispamcallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/tool_def.ts:38](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L38)

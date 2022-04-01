@@ -6,32 +6,12 @@
 
 ### Properties
 
-- [ext](../wiki/def.talkex_def.ModifyPinMessageParam#ext)
-- [id](../wiki/def.talkex_def.ModifyPinMessageParam#id)
 - [session](../wiki/def.talkex_def.ModifyPinMessageParam#session)
 - [to\_type](../wiki/def.talkex_def.ModifyPinMessageParam#to_type)
+- [id](../wiki/def.talkex_def.ModifyPinMessageParam#id)
+- [ext](../wiki/def.talkex_def.ModifyPinMessageParam#ext)
 
 ## Properties
-
-### ext
-
-• **ext**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:77
-
-___
-
-### id
-
-• **id**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:76
-
-___
 
 ### session
 
@@ -39,7 +19,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:74
+[ts/def/talkex_def.ts:86](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L86)
 
 ___
 
@@ -49,4 +29,24 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:75
+[ts/def/talkex_def.ts:87](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L87)
+
+___
+
+### id
+
+• **id**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:88](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L88)
+
+___
+
+### ext
+
+• **ext**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:89](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L89)

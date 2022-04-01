@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kNIMEventSubscribeSyncTypeSync](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType#knimeventsubscribesynctypesync)
 - [kNIMEventSubscribeSyncTypeUnSync](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType#knimeventsubscribesynctypeunsync)
+- [kNIMEventSubscribeSyncTypeSync](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType#knimeventsubscribesynctypesync)
 
 ## Enumeration members
-
-### kNIMEventSubscribeSyncTypeSync
-
-• **kNIMEventSubscribeSyncTypeSync** = `1`
-
-#### Defined in
-
-ts/def/subscribe_event_def.ts:19
-
-___
 
 ### kNIMEventSubscribeSyncTypeUnSync
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/subscribe_event_def.ts:18
+[ts/def/subscribe_event_def.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L16)
+
+___
+
+### kNIMEventSubscribeSyncTypeSync
+
+• **kNIMEventSubscribeSyncTypeSync** = `1`
+
+#### Defined in
+
+[ts/def/subscribe_event_def.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L17)

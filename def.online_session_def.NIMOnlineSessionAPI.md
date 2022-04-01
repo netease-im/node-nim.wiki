@@ -6,24 +6,17 @@
 
 ### Methods
 
-- [DeleteSession](../wiki/def.online_session_def.NIMOnlineSessionAPI#deletesession)
-- [QuerySession](../wiki/def.online_session_def.NIMOnlineSessionAPI#querysession)
+- [InitEventHandlers](../wiki/def.online_session_def.NIMOnlineSessionAPI#initeventhandlers)
 - [QuerySessionList](../wiki/def.online_session_def.NIMOnlineSessionAPI#querysessionlist)
-- [RegSessionChanged](../wiki/def.online_session_def.NIMOnlineSessionAPI#regsessionchanged)
+- [QuerySession](../wiki/def.online_session_def.NIMOnlineSessionAPI#querysession)
 - [UpdateSession](../wiki/def.online_session_def.NIMOnlineSessionAPI#updatesession)
+- [DeleteSession](../wiki/def.online_session_def.NIMOnlineSessionAPI#deletesession)
 
 ## Methods
 
-### DeleteSession
+### InitEventHandlers
 
-▸ **DeleteSession**(`param`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `param` | [`NIMDeleteOnlineSession`](../wiki/def.online_session_def.NIMDeleteOnlineSession)[] |
-| `cb` | [`NIMDeleteOnlineSessionInfoCallback`](../wiki/def.online_session_def.NIMDeleteOnlineSessionInfoCallback) |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -31,29 +24,7 @@
 
 #### Defined in
 
-ts/def/online_session_def.ts:58
-
-___
-
-### QuerySession
-
-▸ **QuerySession**(`to_type`, `session_id`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
-| `session_id` | `string` |
-| `cb` | [`NIMQueryOnlineSessionInfoCallback`](../wiki/def.online_session_def.NIMQueryOnlineSessionInfoCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/online_session_def.ts:49
+[ts/def/online_session_def.ts:35](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/online_session_def.ts#L35)
 
 ___
 
@@ -69,7 +40,7 @@ ___
 | `maxTime` | `number` |
 | `needLastMsg` | `boolean` |
 | `limit` | `number` |
-| `cb` | [`NIMQueryOnlineSessionListCallback`](../wiki/def.online_session_def.NIMQueryOnlineSessionListCallback) |
+| `cb` | [`QueryOnlineSessionListCallback`](../wiki/def.online_session_def#queryonlinesessionlistcallback) |
 
 #### Returns
 
@@ -77,19 +48,21 @@ ___
 
 #### Defined in
 
-ts/def/online_session_def.ts:43
+[ts/def/online_session_def.ts:37](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/online_session_def.ts#L37)
 
 ___
 
-### RegSessionChanged
+### QuerySession
 
-▸ **RegSessionChanged**(`cb`): `void`
+▸ **QuerySession**(`to_type`, `session_id`, `cb`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`NIMOnlineSessionChangedCallback`](../wiki/def.online_session_def.NIMOnlineSessionChangedCallback) |
+| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
+| `session_id` | `string` |
+| `cb` | [`QueryOnlineSessionInfoCallback`](../wiki/def.online_session_def#queryonlinesessioninfocallback) |
 
 #### Returns
 
@@ -97,7 +70,7 @@ ___
 
 #### Defined in
 
-ts/def/online_session_def.ts:60
+[ts/def/online_session_def.ts:43](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/online_session_def.ts#L43)
 
 ___
 
@@ -112,7 +85,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `session_id` | `string` |
 | `ext` | `string` |
-| `cb` | [`NIMUpdateOnlineSessionInfoCallback`](../wiki/def.online_session_def.NIMUpdateOnlineSessionInfoCallback) |
+| `cb` | [`UpdateOnlineSessionInfoCallback`](../wiki/def.online_session_def#updateonlinesessioninfocallback) |
 
 #### Returns
 
@@ -120,4 +93,25 @@ ___
 
 #### Defined in
 
-ts/def/online_session_def.ts:53
+[ts/def/online_session_def.ts:47](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/online_session_def.ts#L47)
+
+___
+
+### DeleteSession
+
+▸ **DeleteSession**(`param`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`DeleteSessionParam`](../wiki/def.online_session_def.DeleteSessionParam) |
+| `cb` | [`DeleteOnlineSessionInfoCallback`](../wiki/def.online_session_def#deleteonlinesessioninfocallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/online_session_def.ts:52](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/online_session_def.ts#L52)

@@ -6,21 +6,21 @@
 
 ### Enumeration members
 
-- [kNIMTeamUserTypeApply](../wiki/def.team_def.NIMTeamUserType#knimteamusertypeapply)
-- [kNIMTeamUserTypeCreator](../wiki/def.team_def.NIMTeamUserType#knimteamusertypecreator)
-- [kNIMTeamUserTypeLocalWaitAccept](../wiki/def.team_def.NIMTeamUserType#knimteamusertypelocalwaitaccept)
-- [kNIMTeamUserTypeManager](../wiki/def.team_def.NIMTeamUserType#knimteamusertypemanager)
 - [kNIMTeamUserTypeNomal](../wiki/def.team_def.NIMTeamUserType#knimteamusertypenomal)
+- [kNIMTeamUserTypeCreator](../wiki/def.team_def.NIMTeamUserType#knimteamusertypecreator)
+- [kNIMTeamUserTypeManager](../wiki/def.team_def.NIMTeamUserType#knimteamusertypemanager)
+- [kNIMTeamUserTypeApply](../wiki/def.team_def.NIMTeamUserType#knimteamusertypeapply)
+- [kNIMTeamUserTypeLocalWaitAccept](../wiki/def.team_def.NIMTeamUserType#knimteamusertypelocalwaitaccept)
 
 ## Enumeration members
 
-### kNIMTeamUserTypeApply
+### kNIMTeamUserTypeNomal
 
-• **kNIMTeamUserTypeApply** = `3`
+• **kNIMTeamUserTypeNomal** = `0`
 
 #### Defined in
 
-ts/def/team_def.ts:56
+[ts/def/team_def.ts:50](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L50)
 
 ___
 
@@ -30,17 +30,7 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:54
-
-___
-
-### kNIMTeamUserTypeLocalWaitAccept
-
-• **kNIMTeamUserTypeLocalWaitAccept** = `100`
-
-#### Defined in
-
-ts/def/team_def.ts:57
+[ts/def/team_def.ts:51](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L51)
 
 ___
 
@@ -50,14 +40,24 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:55
+[ts/def/team_def.ts:52](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L52)
 
 ___
 
-### kNIMTeamUserTypeNomal
+### kNIMTeamUserTypeApply
 
-• **kNIMTeamUserTypeNomal** = `0`
+• **kNIMTeamUserTypeApply** = `3`
 
 #### Defined in
 
-ts/def/team_def.ts:53
+[ts/def/team_def.ts:53](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L53)
+
+___
+
+### kNIMTeamUserTypeLocalWaitAccept
+
+• **kNIMTeamUserTypeLocalWaitAccept** = `100`
+
+#### Defined in
+
+[ts/def/team_def.ts:54](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L54)

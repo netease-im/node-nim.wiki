@@ -6,47 +6,27 @@
 
 ### Enumeration members
 
-- [kNIMMessageTypeAudio](../wiki/def.msglog_def.NIMMessageType#knimmessagetypeaudio)
-- [kNIMMessageTypeCustom](../wiki/def.msglog_def.NIMMessageType#knimmessagetypecustom)
-- [kNIMMessageTypeFile](../wiki/def.msglog_def.NIMMessageType#knimmessagetypefile)
+- [kNIMMessageTypeText](../wiki/def.msglog_def.NIMMessageType#knimmessagetypetext)
 - [kNIMMessageTypeImage](../wiki/def.msglog_def.NIMMessageType#knimmessagetypeimage)
+- [kNIMMessageTypeAudio](../wiki/def.msglog_def.NIMMessageType#knimmessagetypeaudio)
+- [kNIMMessageTypeVideo](../wiki/def.msglog_def.NIMMessageType#knimmessagetypevideo)
 - [kNIMMessageTypeLocation](../wiki/def.msglog_def.NIMMessageType#knimmessagetypelocation)
 - [kNIMMessageTypeNotification](../wiki/def.msglog_def.NIMMessageType#knimmessagetypenotification)
-- [kNIMMessageTypeRobot](../wiki/def.msglog_def.NIMMessageType#knimmessagetyperobot)
-- [kNIMMessageTypeText](../wiki/def.msglog_def.NIMMessageType#knimmessagetypetext)
+- [kNIMMessageTypeFile](../wiki/def.msglog_def.NIMMessageType#knimmessagetypefile)
 - [kNIMMessageTypeTips](../wiki/def.msglog_def.NIMMessageType#knimmessagetypetips)
+- [kNIMMessageTypeRobot](../wiki/def.msglog_def.NIMMessageType#knimmessagetyperobot)
+- [kNIMMessageTypeCustom](../wiki/def.msglog_def.NIMMessageType#knimmessagetypecustom)
 - [kNIMMessageTypeUnknown](../wiki/def.msglog_def.NIMMessageType#knimmessagetypeunknown)
-- [kNIMMessageTypeVideo](../wiki/def.msglog_def.NIMMessageType#knimmessagetypevideo)
 
 ## Enumeration members
 
-### kNIMMessageTypeAudio
+### kNIMMessageTypeText
 
-• **kNIMMessageTypeAudio** = `2`
-
-#### Defined in
-
-ts/def/msglog_def.ts:62
-
-___
-
-### kNIMMessageTypeCustom
-
-• **kNIMMessageTypeCustom** = `100`
+• **kNIMMessageTypeText** = `0`
 
 #### Defined in
 
-ts/def/msglog_def.ts:69
-
-___
-
-### kNIMMessageTypeFile
-
-• **kNIMMessageTypeFile** = `6`
-
-#### Defined in
-
-ts/def/msglog_def.ts:66
+[ts/def/msglog_def.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L71)
 
 ___
 
@@ -56,67 +36,17 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:61
+[ts/def/msglog_def.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L72)
 
 ___
 
-### kNIMMessageTypeLocation
+### kNIMMessageTypeAudio
 
-• **kNIMMessageTypeLocation** = `4`
-
-#### Defined in
-
-ts/def/msglog_def.ts:64
-
-___
-
-### kNIMMessageTypeNotification
-
-• **kNIMMessageTypeNotification** = `5`
+• **kNIMMessageTypeAudio** = `2`
 
 #### Defined in
 
-ts/def/msglog_def.ts:65
-
-___
-
-### kNIMMessageTypeRobot
-
-• **kNIMMessageTypeRobot** = `11`
-
-#### Defined in
-
-ts/def/msglog_def.ts:68
-
-___
-
-### kNIMMessageTypeText
-
-• **kNIMMessageTypeText** = `0`
-
-#### Defined in
-
-ts/def/msglog_def.ts:60
-
-___
-
-### kNIMMessageTypeTips
-
-• **kNIMMessageTypeTips** = `10`
-
-#### Defined in
-
-ts/def/msglog_def.ts:67
-
-___
-
-### kNIMMessageTypeUnknown
-
-• **kNIMMessageTypeUnknown** = `1000`
-
-#### Defined in
-
-ts/def/msglog_def.ts:71
+[ts/def/msglog_def.ts:73](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L73)
 
 ___
 
@@ -126,4 +56,74 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:63
+[ts/def/msglog_def.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L74)
+
+___
+
+### kNIMMessageTypeLocation
+
+• **kNIMMessageTypeLocation** = `4`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:75](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L75)
+
+___
+
+### kNIMMessageTypeNotification
+
+• **kNIMMessageTypeNotification** = `5`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L76)
+
+___
+
+### kNIMMessageTypeFile
+
+• **kNIMMessageTypeFile** = `6`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:77](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L77)
+
+___
+
+### kNIMMessageTypeTips
+
+• **kNIMMessageTypeTips** = `10`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:78](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L78)
+
+___
+
+### kNIMMessageTypeRobot
+
+• **kNIMMessageTypeRobot** = `11`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:79](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L79)
+
+___
+
+### kNIMMessageTypeCustom
+
+• **kNIMMessageTypeCustom** = `100`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:80](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L80)
+
+___
+
+### kNIMMessageTypeUnknown
+
+• **kNIMMessageTypeUnknown** = `1000`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:82](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L82)

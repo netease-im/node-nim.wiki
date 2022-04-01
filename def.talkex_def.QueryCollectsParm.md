@@ -6,24 +6,14 @@
 
 ### Properties
 
-- [exclude\_id](../wiki/def.talkex_def.QueryCollectsParm#exclude_id)
 - [from\_time](../wiki/def.talkex_def.QueryCollectsParm#from_time)
+- [to\_time](../wiki/def.talkex_def.QueryCollectsParm#to_time)
+- [exclude\_id](../wiki/def.talkex_def.QueryCollectsParm#exclude_id)
 - [limit](../wiki/def.talkex_def.QueryCollectsParm#limit)
 - [reverse](../wiki/def.talkex_def.QueryCollectsParm#reverse)
-- [to\_time](../wiki/def.talkex_def.QueryCollectsParm#to_time)
 - [type](../wiki/def.talkex_def.QueryCollectsParm#type)
 
 ## Properties
-
-### exclude\_id
-
-• **exclude\_id**: `number`
-
-#### Defined in
-
-ts/def/talkex_def.ts:25
-
-___
 
 ### from\_time
 
@@ -31,27 +21,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:23
-
-___
-
-### limit
-
-• **limit**: `number`
-
-#### Defined in
-
-ts/def/talkex_def.ts:26
-
-___
-
-### reverse
-
-• **reverse**: `boolean`
-
-#### Defined in
-
-ts/def/talkex_def.ts:27
+[ts/def/talkex_def.ts:28](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L28)
 
 ___
 
@@ -61,7 +31,37 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:24
+[ts/def/talkex_def.ts:29](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L29)
+
+___
+
+### exclude\_id
+
+• **exclude\_id**: `number`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:30](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L30)
+
+___
+
+### limit
+
+• **limit**: `number`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:31](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L31)
+
+___
+
+### reverse
+
+• **reverse**: `boolean`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:32](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L32)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:28
+[ts/def/talkex_def.ts:33](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L33)

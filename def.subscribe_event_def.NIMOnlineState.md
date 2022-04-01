@@ -6,11 +6,21 @@
 
 ### Enumeration members
 
+- [kOnlineStateOnline](../wiki/def.subscribe_event_def.NIMOnlineState#konlinestateonline)
 - [kOnlineStateBusy](../wiki/def.subscribe_event_def.NIMOnlineState#konlinestatebusy)
 - [kOnlineStateLeave](../wiki/def.subscribe_event_def.NIMOnlineState#konlinestateleave)
-- [kOnlineStateOnline](../wiki/def.subscribe_event_def.NIMOnlineState#konlinestateonline)
 
 ## Enumeration members
+
+### kOnlineStateOnline
+
+• **kOnlineStateOnline** = `0`
+
+#### Defined in
+
+[ts/def/subscribe_event_def.ts:37](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L37)
+
+___
 
 ### kOnlineStateBusy
 
@@ -18,7 +28,7 @@
 
 #### Defined in
 
-ts/def/subscribe_event_def.ts:40
+[ts/def/subscribe_event_def.ts:38](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L38)
 
 ___
 
@@ -28,14 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/subscribe_event_def.ts:41
-
-___
-
-### kOnlineStateOnline
-
-• **kOnlineStateOnline** = `0`
-
-#### Defined in
-
-ts/def/subscribe_event_def.ts:39
+[ts/def/subscribe_event_def.ts:39](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/subscribe_event_def.ts#L39)

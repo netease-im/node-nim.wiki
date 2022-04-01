@@ -6,21 +6,11 @@
 
 ### Properties
 
-- [ext](../wiki/def.talkex_def.RemoveQuickCommentParam#ext)
 - [id](../wiki/def.talkex_def.RemoveQuickCommentParam#id)
 - [reply\_type](../wiki/def.talkex_def.RemoveQuickCommentParam#reply_type)
+- [ext](../wiki/def.talkex_def.RemoveQuickCommentParam#ext)
 
 ## Properties
-
-### ext
-
-• **ext**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:47
-
-___
 
 ### id
 
@@ -28,7 +18,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:45
+[ts/def/talkex_def.ts:52](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L52)
 
 ___
 
@@ -38,4 +28,14 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:46
+[ts/def/talkex_def.ts:53](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L53)
+
+___
+
+### ext
+
+• **ext**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:54](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L54)

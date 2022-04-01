@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kBackward](../wiki/def.msglog_def.NIMMsglogSearchDirection#kbackward)
 - [kForward](../wiki/def.msglog_def.NIMMsglogSearchDirection#kforward)
+- [kBackward](../wiki/def.msglog_def.NIMMsglogSearchDirection#kbackward)
 
 ## Enumeration members
-
-### kBackward
-
-• **kBackward** = `1`
-
-#### Defined in
-
-ts/def/msglog_def.ts:147
-
-___
 
 ### kForward
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:146
+[ts/def/msglog_def.ts:133](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L133)
+
+___
+
+### kBackward
+
+• **kBackward** = `1`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:134](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L134)

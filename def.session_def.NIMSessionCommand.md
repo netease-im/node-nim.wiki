@@ -7,17 +7,17 @@
 ### Enumeration members
 
 - [kNIMSessionCommandAdd](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandadd)
-- [kNIMSessionCommandAllMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallmsgdeleted)
-- [kNIMSessionCommandAllP2PMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallp2pmsgdeleted)
-- [kNIMSessionCommandAllSuperTeamMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallsuperteammsgdeleted)
-- [kNIMSessionCommandAllTeamMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallteammsgdeleted)
-- [kNIMSessionCommandMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandmsgdeleted)
 - [kNIMSessionCommandRemove](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandremove)
 - [kNIMSessionCommandRemoveAll](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandremoveall)
 - [kNIMSessionCommandRemoveAllP2P](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandremoveallp2p)
-- [kNIMSessionCommandRemoveAllSuperTeam](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandremoveallsuperteam)
 - [kNIMSessionCommandRemoveAllTeam](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandremoveallteam)
+- [kNIMSessionCommandMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandmsgdeleted)
+- [kNIMSessionCommandAllMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallmsgdeleted)
+- [kNIMSessionCommandAllP2PMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallp2pmsgdeleted)
+- [kNIMSessionCommandAllTeamMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallteammsgdeleted)
 - [kNIMSessionCommandUpdate](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandupdate)
+- [kNIMSessionCommandRemoveAllSuperTeam](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandremoveallsuperteam)
+- [kNIMSessionCommandAllSuperTeamMsgDeleted](../wiki/def.session_def.NIMSessionCommand#knimsessioncommandallsuperteammsgdeleted)
 
 ## Enumeration members
 
@@ -27,57 +27,7 @@
 
 #### Defined in
 
-ts/def/session_def.ts:13
-
-___
-
-### kNIMSessionCommandAllMsgDeleted
-
-• **kNIMSessionCommandAllMsgDeleted** = `6`
-
-#### Defined in
-
-ts/def/session_def.ts:19
-
-___
-
-### kNIMSessionCommandAllP2PMsgDeleted
-
-• **kNIMSessionCommandAllP2PMsgDeleted** = `7`
-
-#### Defined in
-
-ts/def/session_def.ts:20
-
-___
-
-### kNIMSessionCommandAllSuperTeamMsgDeleted
-
-• **kNIMSessionCommandAllSuperTeamMsgDeleted** = `11`
-
-#### Defined in
-
-ts/def/session_def.ts:24
-
-___
-
-### kNIMSessionCommandAllTeamMsgDeleted
-
-• **kNIMSessionCommandAllTeamMsgDeleted** = `8`
-
-#### Defined in
-
-ts/def/session_def.ts:21
-
-___
-
-### kNIMSessionCommandMsgDeleted
-
-• **kNIMSessionCommandMsgDeleted** = `5`
-
-#### Defined in
-
-ts/def/session_def.ts:18
+[ts/def/session_def.ts:11](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L11)
 
 ___
 
@@ -87,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/def/session_def.ts:14
+[ts/def/session_def.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L12)
 
 ___
 
@@ -97,7 +47,7 @@ ___
 
 #### Defined in
 
-ts/def/session_def.ts:15
+[ts/def/session_def.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L13)
 
 ___
 
@@ -107,17 +57,7 @@ ___
 
 #### Defined in
 
-ts/def/session_def.ts:16
-
-___
-
-### kNIMSessionCommandRemoveAllSuperTeam
-
-• **kNIMSessionCommandRemoveAllSuperTeam** = `10`
-
-#### Defined in
-
-ts/def/session_def.ts:23
+[ts/def/session_def.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L14)
 
 ___
 
@@ -127,7 +67,47 @@ ___
 
 #### Defined in
 
-ts/def/session_def.ts:17
+[ts/def/session_def.ts:15](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L15)
+
+___
+
+### kNIMSessionCommandMsgDeleted
+
+• **kNIMSessionCommandMsgDeleted** = `5`
+
+#### Defined in
+
+[ts/def/session_def.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L16)
+
+___
+
+### kNIMSessionCommandAllMsgDeleted
+
+• **kNIMSessionCommandAllMsgDeleted** = `6`
+
+#### Defined in
+
+[ts/def/session_def.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L17)
+
+___
+
+### kNIMSessionCommandAllP2PMsgDeleted
+
+• **kNIMSessionCommandAllP2PMsgDeleted** = `7`
+
+#### Defined in
+
+[ts/def/session_def.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L18)
+
+___
+
+### kNIMSessionCommandAllTeamMsgDeleted
+
+• **kNIMSessionCommandAllTeamMsgDeleted** = `8`
+
+#### Defined in
+
+[ts/def/session_def.ts:19](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L19)
 
 ___
 
@@ -137,4 +117,24 @@ ___
 
 #### Defined in
 
-ts/def/session_def.ts:22
+[ts/def/session_def.ts:20](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L20)
+
+___
+
+### kNIMSessionCommandRemoveAllSuperTeam
+
+• **kNIMSessionCommandRemoveAllSuperTeam** = `10`
+
+#### Defined in
+
+[ts/def/session_def.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L21)
+
+___
+
+### kNIMSessionCommandAllSuperTeamMsgDeleted
+
+• **kNIMSessionCommandAllSuperTeamMsgDeleted** = `11`
+
+#### Defined in
+
+[ts/def/session_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/session_def.ts#L22)

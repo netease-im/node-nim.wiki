@@ -6,25 +6,15 @@
 
 ### Enumeration members
 
-- [kNIMClientTypeAndroid](../wiki/def.client_def.NIMClientType#knimclienttypeandroid)
 - [kNIMClientTypeDefault](../wiki/def.client_def.NIMClientType#knimclienttypedefault)
-- [kNIMClientTypeMacOS](../wiki/def.client_def.NIMClientType#knimclienttypemacos)
-- [kNIMClientTypePCWindows](../wiki/def.client_def.NIMClientType#knimclienttypepcwindows)
-- [kNIMClientTypeRestAPI](../wiki/def.client_def.NIMClientType#knimclienttyperestapi)
-- [kNIMClientTypeWeb](../wiki/def.client_def.NIMClientType#knimclienttypeweb)
+- [kNIMClientTypeAndroid](../wiki/def.client_def.NIMClientType#knimclienttypeandroid)
 - [kNIMClientTypeiOS](../wiki/def.client_def.NIMClientType#knimclienttypeios)
+- [kNIMClientTypePCWindows](../wiki/def.client_def.NIMClientType#knimclienttypepcwindows)
+- [kNIMClientTypeWeb](../wiki/def.client_def.NIMClientType#knimclienttypeweb)
+- [kNIMClientTypeRestAPI](../wiki/def.client_def.NIMClientType#knimclienttyperestapi)
+- [kNIMClientTypeMacOS](../wiki/def.client_def.NIMClientType#knimclienttypemacos)
 
 ## Enumeration members
-
-### kNIMClientTypeAndroid
-
-• **kNIMClientTypeAndroid** = `1`
-
-#### Defined in
-
-ts/def/client_def.ts:72
-
-___
 
 ### kNIMClientTypeDefault
 
@@ -32,47 +22,17 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:71
+[ts/def/client_def.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L21)
 
 ___
 
-### kNIMClientTypeMacOS
+### kNIMClientTypeAndroid
 
-• **kNIMClientTypeMacOS** = `64`
-
-#### Defined in
-
-ts/def/client_def.ts:77
-
-___
-
-### kNIMClientTypePCWindows
-
-• **kNIMClientTypePCWindows** = `4`
+• **kNIMClientTypeAndroid** = `1`
 
 #### Defined in
 
-ts/def/client_def.ts:74
-
-___
-
-### kNIMClientTypeRestAPI
-
-• **kNIMClientTypeRestAPI** = `32`
-
-#### Defined in
-
-ts/def/client_def.ts:76
-
-___
-
-### kNIMClientTypeWeb
-
-• **kNIMClientTypeWeb** = `16`
-
-#### Defined in
-
-ts/def/client_def.ts:75
+[ts/def/client_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L22)
 
 ___
 
@@ -82,4 +42,44 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:73
+[ts/def/client_def.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L23)
+
+___
+
+### kNIMClientTypePCWindows
+
+• **kNIMClientTypePCWindows** = `4`
+
+#### Defined in
+
+[ts/def/client_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L24)
+
+___
+
+### kNIMClientTypeWeb
+
+• **kNIMClientTypeWeb** = `16`
+
+#### Defined in
+
+[ts/def/client_def.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L25)
+
+___
+
+### kNIMClientTypeRestAPI
+
+• **kNIMClientTypeRestAPI** = `32`
+
+#### Defined in
+
+[ts/def/client_def.ts:26](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L26)
+
+___
+
+### kNIMClientTypeMacOS
+
+• **kNIMClientTypeMacOS** = `64`
+
+#### Defined in
+
+[ts/def/client_def.ts:27](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L27)

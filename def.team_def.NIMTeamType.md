@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kNIMTeamTypeAdvanced](../wiki/def.team_def.NIMTeamType#knimteamtypeadvanced)
 - [kNIMTeamTypeNormal](../wiki/def.team_def.NIMTeamType#knimteamtypenormal)
+- [kNIMTeamTypeAdvanced](../wiki/def.team_def.NIMTeamType#knimteamtypeadvanced)
 
 ## Enumeration members
-
-### kNIMTeamTypeAdvanced
-
-• **kNIMTeamTypeAdvanced** = `1`
-
-#### Defined in
-
-ts/def/team_def.ts:48
-
-___
 
 ### kNIMTeamTypeNormal
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:47
+[ts/def/team_def.ts:44](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L44)
+
+___
+
+### kNIMTeamTypeAdvanced
+
+• **kNIMTeamTypeAdvanced** = `1`
+
+#### Defined in
+
+[ts/def/team_def.ts:45](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L45)

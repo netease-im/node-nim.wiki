@@ -6,21 +6,14 @@
 
 ### Methods
 
-- [RegReceivedHttpMsgCb](../wiki/def.pass_through_proxy_def.NIMPassThroughProxyAPI#regreceivedhttpmsgcb)
+- [InitEventHandlers](../wiki/def.pass_through_proxy_def.NIMPassThroughProxyAPI#initeventhandlers)
 - [SendHttpRequest](../wiki/def.pass_through_proxy_def.NIMPassThroughProxyAPI#sendhttprequest)
 
 ## Methods
 
-### RegReceivedHttpMsgCb
+### InitEventHandlers
 
-▸ **RegReceivedHttpMsgCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMReceivedHttpMsgCallback`](../wiki/def.pass_through_proxy_def.NIMReceivedHttpMsgCallback) |
-| `json_extension` | `string` |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -28,7 +21,7 @@
 
 #### Defined in
 
-ts/def/pass_through_proxy_def.ts:18
+[ts/def/pass_through_proxy_def.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L12)
 
 ___
 
@@ -46,7 +39,7 @@ ___
 | `headers` | `string` |
 | `body` | `string` |
 | `json_extension` | `string` |
-| `cb` | [`NIMSendHttpRequestCallback`](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestCallback) |
+| `cb` | [`SendHttpRequestCallback`](../wiki/def.pass_through_proxy_def#sendhttprequestcallback) |
 
 #### Returns
 
@@ -54,4 +47,4 @@ ___
 
 #### Defined in
 
-ts/def/pass_through_proxy_def.ts:20
+[ts/def/pass_through_proxy_def.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/pass_through_proxy_def.ts#L14)

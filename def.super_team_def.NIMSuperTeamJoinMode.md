@@ -6,21 +6,11 @@
 
 ### Enumeration members
 
-- [kNIMSuperTeamJoinModeNeedAuth](../wiki/def.super_team_def.NIMSuperTeamJoinMode#knimsuperteamjoinmodeneedauth)
 - [kNIMSuperTeamJoinModeNoAuth](../wiki/def.super_team_def.NIMSuperTeamJoinMode#knimsuperteamjoinmodenoauth)
+- [kNIMSuperTeamJoinModeNeedAuth](../wiki/def.super_team_def.NIMSuperTeamJoinMode#knimsuperteamjoinmodeneedauth)
 - [kNIMSuperTeamJoinModeRejectAll](../wiki/def.super_team_def.NIMSuperTeamJoinMode#knimsuperteamjoinmoderejectall)
 
 ## Enumeration members
-
-### kNIMSuperTeamJoinModeNeedAuth
-
-• **kNIMSuperTeamJoinModeNeedAuth** = `1`
-
-#### Defined in
-
-ts/def/super_team_def.ts:47
-
-___
 
 ### kNIMSuperTeamJoinModeNoAuth
 
@@ -28,7 +18,17 @@ ___
 
 #### Defined in
 
-ts/def/super_team_def.ts:46
+[ts/def/super_team_def.ts:48](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L48)
+
+___
+
+### kNIMSuperTeamJoinModeNeedAuth
+
+• **kNIMSuperTeamJoinModeNeedAuth** = `1`
+
+#### Defined in
+
+[ts/def/super_team_def.ts:49](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L49)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/super_team_def.ts:48
+[ts/def/super_team_def.ts:50](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L50)

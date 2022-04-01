@@ -17,7 +17,7 @@
 
 #### Defined in
 
-ts/def/team_def.ts:9
+[ts/def/team_def.ts:6](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L6)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:10
+[ts/def/team_def.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L7)

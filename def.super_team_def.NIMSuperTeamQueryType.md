@@ -6,11 +6,21 @@
 
 ### Enumeration members
 
+- [kNIMQuerySuperTeamDefault](../wiki/def.super_team_def.NIMSuperTeamQueryType#knimquerysuperteamdefault)
 - [kNIMQuerySuperTeamByTeamId](../wiki/def.super_team_def.NIMSuperTeamQueryType#knimquerysuperteambyteamid)
 - [kNIMQuerySuperTeamByTeamName](../wiki/def.super_team_def.NIMSuperTeamQueryType#knimquerysuperteambyteamname)
-- [kNIMQuerySuperTeamDefault](../wiki/def.super_team_def.NIMSuperTeamQueryType#knimquerysuperteamdefault)
 
 ## Enumeration members
+
+### kNIMQuerySuperTeamDefault
+
+• **kNIMQuerySuperTeamDefault** = `1`
+
+#### Defined in
+
+[ts/def/super_team_def.ts:55](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L55)
+
+___
 
 ### kNIMQuerySuperTeamByTeamId
 
@@ -18,7 +28,7 @@
 
 #### Defined in
 
-ts/def/super_team_def.ts:54
+[ts/def/super_team_def.ts:56](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L56)
 
 ___
 
@@ -28,14 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/super_team_def.ts:55
-
-___
-
-### kNIMQuerySuperTeamDefault
-
-• **kNIMQuerySuperTeamDefault** = `1`
-
-#### Defined in
-
-ts/def/super_team_def.ts:53
+[ts/def/super_team_def.ts:57](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L57)

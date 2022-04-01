@@ -6,153 +6,23 @@
 
 ### Methods
 
-- [CleanUp](../wiki/def.client_def.NIMClientAPI#cleanup)
-- [GetCurrentUserAccount](../wiki/def.client_def.NIMClientAPI#getcurrentuseraccount)
-- [GetLoginState](../wiki/def.client_def.NIMClientAPI#getloginstate)
-- [GetMultiportPushConfigAsync](../wiki/def.client_def.NIMClientAPI#getmultiportpushconfigasync)
+- [Init](../wiki/def.client_def.NIMClientAPI#init)
+- [InitEventHandlers](../wiki/def.client_def.NIMClientAPI#initeventhandlers)
+- [Login](../wiki/def.client_def.NIMClientAPI#login)
+- [Logout](../wiki/def.client_def.NIMClientAPI#logout)
+- [Cleanup](../wiki/def.client_def.NIMClientAPI#cleanup)
 - [GetSDKConfig](../wiki/def.client_def.NIMClientAPI#getsdkconfig)
+- [LoginCustomDataToJson](../wiki/def.client_def.NIMClientAPI#logincustomdatatojson)
+- [GetLoginState](../wiki/def.client_def.NIMClientAPI#getloginstate)
+- [Relogin](../wiki/def.client_def.NIMClientAPI#relogin)
+- [KickOtherClient](../wiki/def.client_def.NIMClientAPI#kickotherclient)
+- [SetMultiportPushConfigAsync](../wiki/def.client_def.NIMClientAPI#setmultiportpushconfigasync)
+- [GetMultiportPushConfigAsync](../wiki/def.client_def.NIMClientAPI#getmultiportpushconfigasync)
 - [GetSDKVersion](../wiki/def.client_def.NIMClientAPI#getsdkversion)
 - [GetServerCurrentTime](../wiki/def.client_def.NIMClientAPI#getservercurrenttime)
-- [Init](../wiki/def.client_def.NIMClientAPI#init)
-- [KickOtherClient](../wiki/def.client_def.NIMClientAPI#kickotherclient)
-- [Login](../wiki/def.client_def.NIMClientAPI#login)
-- [LoginCustomDataToJson](../wiki/def.client_def.NIMClientAPI#logincustomdatatojson)
-- [Logout](../wiki/def.client_def.NIMClientAPI#logout)
-- [RegDisconnectCb](../wiki/def.client_def.NIMClientAPI#regdisconnectcb)
-- [RegKickOtherClientCb](../wiki/def.client_def.NIMClientAPI#regkickotherclientcb)
-- [RegKickoutCb](../wiki/def.client_def.NIMClientAPI#regkickoutcb)
-- [RegMultispotLoginCb](../wiki/def.client_def.NIMClientAPI#regmultispotlogincb)
-- [RegReloginCb](../wiki/def.client_def.NIMClientAPI#regrelogincb)
-- [RegReloginRequestTokenCb](../wiki/def.client_def.NIMClientAPI#regreloginrequesttokencb)
-- [RegSyncMultiportPushConfigCb](../wiki/def.client_def.NIMClientAPI#regsyncmultiportpushconfigcb)
-- [Relogin](../wiki/def.client_def.NIMClientAPI#relogin)
-- [SetMultiportPushConfigAsync](../wiki/def.client_def.NIMClientAPI#setmultiportpushconfigasync)
+- [GetCurrentUserAccount](../wiki/def.client_def.NIMClientAPI#getcurrentuseraccount)
 
 ## Methods
-
-### CleanUp
-
-▸ **CleanUp**(`json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:182
-
-___
-
-### GetCurrentUserAccount
-
-▸ **GetCurrentUserAccount**(): `string`
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-ts/def/client_def.ts:218
-
-___
-
-### GetLoginState
-
-▸ **GetLoginState**(`json_extension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `json_extension` | `string` |
-
-#### Returns
-
-[`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
-
-#### Defined in
-
-ts/def/client_def.ts:188
-
-___
-
-### GetMultiportPushConfigAsync
-
-▸ **GetMultiportPushConfigAsync**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMSyncMultiportPushConfigCallback`](../wiki/def.client_def.NIMSyncMultiportPushConfigCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:212
-
-___
-
-### GetSDKConfig
-
-▸ **GetSDKConfig**(): [`NIMSDKConfig`](../wiki/def.client_def.NIMSDKConfig)
-
-#### Returns
-
-[`NIMSDKConfig`](../wiki/def.client_def.NIMSDKConfig)
-
-#### Defined in
-
-ts/def/client_def.ts:184
-
-___
-
-### GetSDKVersion
-
-▸ **GetSDKVersion**(): `string`
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-ts/def/client_def.ts:214
-
-___
-
-### GetServerCurrentTime
-
-▸ **GetServerCurrentTime**(`cb`, `calcLocal`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMGetServerCurrentTimeCallback`](../wiki/def.client_def.NIMGetServerCurrentTimeCallback) |
-| `calcLocal` | `boolean` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:216
-
-___
 
 ### Init
 
@@ -165,7 +35,7 @@ ___
 | `appKey` | `string` |
 | `appDataDir` | `string` |
 | `appInstallDir` | `string` |
-| `config` | [`NIMSDKConfig`](../wiki/def.client_def.NIMSDKConfig) |
+| `config` | [`SDKConfig`](../wiki/def.client_def.SDKConfig) |
 
 #### Returns
 
@@ -173,19 +43,13 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:167
+[ts/def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L297)
 
 ___
 
-### KickOtherClient
+### InitEventHandlers
 
-▸ **KickOtherClient**(`clients`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `clients` | `string`[] |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -193,7 +57,7 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:192
+[ts/def/client_def.ts:302](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L302)
 
 ___
 
@@ -208,7 +72,7 @@ ___
 | `appKey` | `string` |
 | `account` | `string` |
 | `password` | `string` |
-| `cb` | [`NIMLoginCallback`](../wiki/def.client_def.NIMLoginCallback) |
+| `cb` | [`LoginCallback`](../wiki/def.client_def#logincallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -217,7 +81,63 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:172
+[ts/def/client_def.ts:304](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L304)
+
+___
+
+### Logout
+
+▸ **Logout**(`logoutType`, `cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `logoutType` | [`NIMLogoutType`](../wiki/def.client_def.NIMLogoutType) |
+| `cb` | [`LogoutCallback`](../wiki/def.client_def#logoutcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/client_def.ts:310](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L310)
+
+___
+
+### Cleanup
+
+▸ **Cleanup**(`json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/client_def.ts:314](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L314)
+
+___
+
+### GetSDKConfig
+
+▸ **GetSDKConfig**(): [`SDKConfig`](../wiki/def.client_def.SDKConfig)
+
+#### Returns
+
+[`SDKConfig`](../wiki/def.client_def.SDKConfig)
+
+#### Defined in
+
+[ts/def/client_def.ts:316](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L316)
 
 ___
 
@@ -237,176 +157,27 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:186
+[ts/def/client_def.ts:318](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L318)
 
 ___
 
-### Logout
+### GetLoginState
 
-▸ **Logout**(`logoutType`, `cb`, `json_extension`): `void`
+▸ **GetLoginState**(`json_extension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `logoutType` | [`NIMLogoutType`](../wiki/def.client_def.NIMLogoutType) |
-| `cb` | [`NIMLogoutCallback`](../wiki/def.client_def.NIMLogoutCallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+[`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
 
 #### Defined in
 
-ts/def/client_def.ts:178
-
-___
-
-### RegDisconnectCb
-
-▸ **RegDisconnectCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | `Function` |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:198
-
-___
-
-### RegKickOtherClientCb
-
-▸ **RegKickOtherClientCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMKickotherCallback`](../wiki/def.client_def.NIMKickotherCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:202
-
-___
-
-### RegKickoutCb
-
-▸ **RegKickoutCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMKickoutCallback`](../wiki/def.client_def.NIMKickoutCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:196
-
-___
-
-### RegMultispotLoginCb
-
-▸ **RegMultispotLoginCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMMultispotCallback`](../wiki/def.client_def.NIMMultispotCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:200
-
-___
-
-### RegReloginCb
-
-▸ **RegReloginCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMLoginCallback`](../wiki/def.client_def.NIMLoginCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:194
-
-___
-
-### RegReloginRequestTokenCb
-
-▸ **RegReloginRequestTokenCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMReloginRequestTokenCallback`](../wiki/def.client_def.NIMReloginRequestTokenCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:206
-
-___
-
-### RegSyncMultiportPushConfigCb
-
-▸ **RegSyncMultiportPushConfigCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMSyncMultiportPushConfigCallback`](../wiki/def.client_def.NIMSyncMultiportPushConfigCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/client_def.ts:204
+[ts/def/client_def.ts:320](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L320)
 
 ___
 
@@ -426,7 +197,27 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:190
+[ts/def/client_def.ts:322](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L322)
+
+___
+
+### KickOtherClient
+
+▸ **KickOtherClient**(`clients`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `clients` | `string`[] |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/client_def.ts:324](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L324)
 
 ___
 
@@ -439,7 +230,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `switch_on` | `boolean` |
-| `cb` | [`NIMSyncMultiportPushConfigCallback`](../wiki/def.client_def.NIMSyncMultiportPushConfigCallback) |
+| `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -448,4 +239,74 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:208
+[ts/def/client_def.ts:326](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L326)
+
+___
+
+### GetMultiportPushConfigAsync
+
+▸ **GetMultiportPushConfigAsync**(`cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/client_def.ts:330](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L330)
+
+___
+
+### GetSDKVersion
+
+▸ **GetSDKVersion**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[ts/def/client_def.ts:332](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L332)
+
+___
+
+### GetServerCurrentTime
+
+▸ **GetServerCurrentTime**(`cb`, `calcLocal`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`GetCurrentServerTimeCallback`](../wiki/def.client_def#getcurrentservertimecallback) |
+| `calcLocal` | `boolean` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/client_def.ts:334](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L334)
+
+___
+
+### GetCurrentUserAccount
+
+▸ **GetCurrentUserAccount**(): `string`
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[ts/def/client_def.ts:336](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L336)

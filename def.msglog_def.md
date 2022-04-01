@@ -4,41 +4,458 @@
 
 ### Enumerations
 
-- [NIMMessageFeature](../wiki/def.msglog_def.NIMMessageFeature)
+- [NIMNotificationId](../wiki/def.msglog_def.NIMNotificationId)
 - [NIMMessageType](../wiki/def.msglog_def.NIMMessageType)
-- [NIMMsgLogQueryRange](../wiki/def.msglog_def.NIMMsgLogQueryRange)
+- [NIMMessageFeature](../wiki/def.msglog_def.NIMMessageFeature)
 - [NIMMsgLogStatus](../wiki/def.msglog_def.NIMMsgLogStatus)
 - [NIMMsgLogSubStatus](../wiki/def.msglog_def.NIMMsgLogSubStatus)
-- [NIMMsglogQuerySource](../wiki/def.msglog_def.NIMMsglogQuerySource)
+- [NIMMsgLogQueryRange](../wiki/def.msglog_def.NIMMsgLogQueryRange)
 - [NIMMsglogSearchDirection](../wiki/def.msglog_def.NIMMsglogSearchDirection)
-- [NIMNotificationId](../wiki/def.msglog_def.NIMNotificationId)
+- [NIMMsglogQuerySource](../wiki/def.msglog_def.NIMMsglogQuerySource)
+- [BoolStatus](../wiki/def.msglog_def.BoolStatus)
 
 ### Interfaces
 
-- [DeleteHistoryMessagesNotifyItemInfo](../wiki/def.msglog_def.DeleteHistoryMessagesNotifyItemInfo)
+- [QueryMsgOnlineAsyncParam](../wiki/def.msglog_def.QueryMsgOnlineAsyncParam)
+- [QueryMsgByKeywordOnlineParam](../wiki/def.msglog_def.QueryMsgByKeywordOnlineParam)
+- [MessageSetting](../wiki/def.msglog_def.MessageSetting)
+- [IMMessageThreadInfo](../wiki/def.msglog_def.IMMessageThreadInfo)
+- [IMMessage](../wiki/def.msglog_def.IMMessage)
+- [QueryMsgAsyncParam](../wiki/def.msglog_def.QueryMsgAsyncParam)
+- [QueryThreadHistoryMsgAsyncParam](../wiki/def.msglog_def.QueryThreadHistoryMsgAsyncParam)
+- [FullTextSearchOnlineAsyncParam](../wiki/def.msglog_def.FullTextSearchOnlineAsyncParam)
+- [QueryMsglogResult](../wiki/def.msglog_def.QueryMsglogResult)
+- [DeleteMsglogSelfNotifyParam](../wiki/def.msglog_def.DeleteMsglogSelfNotifyParam)
+- [MessageStatusChangedResult](../wiki/def.msglog_def.MessageStatusChangedResult)
+- [MessageStatusChanged](../wiki/def.msglog_def.MessageStatusChanged)
+- [LogsBackupExportInfo](../wiki/def.msglog_def.LogsBackupExportInfo)
+- [LogsBackupImportInfo](../wiki/def.msglog_def.LogsBackupImportInfo)
 - [DeleteMsglogSelfNotifyItemInfo](../wiki/def.msglog_def.DeleteMsglogSelfNotifyItemInfo)
-- [NIMDBFunctionCallback](../wiki/def.msglog_def.NIMDBFunctionCallback)
-- [NIMDeleteHistoryMessagesNotifyCallback](../wiki/def.msglog_def.NIMDeleteHistoryMessagesNotifyCallback)
-- [NIMDeleteHistoryOnLineAsyncCallback](../wiki/def.msglog_def.NIMDeleteHistoryOnLineAsyncCallback)
-- [NIMDeleteHistoryOnLineAsyncExCallback](../wiki/def.msglog_def.NIMDeleteHistoryOnLineAsyncExCallback)
-- [NIMDeleteMessageSelfAsyncCallback](../wiki/def.msglog_def.NIMDeleteMessageSelfAsyncCallback)
-- [NIMDeleteMsglogSelfNotifyCallback](../wiki/def.msglog_def.NIMDeleteMsglogSelfNotifyCallback)
-- [NIMFullTextSearchOnlineAsyncCallback](../wiki/def.msglog_def.NIMFullTextSearchOnlineAsyncCallback)
-- [NIMFullTextSearchOnlineAsyncParam](../wiki/def.msglog_def.NIMFullTextSearchOnlineAsyncParam)
-- [NIMImportDbPrgCallback](../wiki/def.msglog_def.NIMImportDbPrgCallback)
-- [NIMMessageStatusChanged](../wiki/def.msglog_def.NIMMessageStatusChanged)
-- [NIMMessageStatusChangedCallback](../wiki/def.msglog_def.NIMMessageStatusChangedCallback)
-- [NIMMessageStatusChangedResult](../wiki/def.msglog_def.NIMMessageStatusChangedResult)
-- [NIMModifyMultipleMsglogCallback](../wiki/def.msglog_def.NIMModifyMultipleMsglogCallback)
-- [NIMModifySingleMsglogCallback](../wiki/def.msglog_def.NIMModifySingleMsglogCallback)
+- [QueryMsgByOptionsAsyncParam](../wiki/def.msglog_def.QueryMsgByOptionsAsyncParam)
 - [NIMMsgLogAPI](../wiki/def.msglog_def.NIMMsgLogAPI)
-- [NIMQueryMessageIsThreadRootCallback](../wiki/def.msglog_def.NIMQueryMessageIsThreadRootCallback)
-- [NIMQueryMessageOnlineCallback](../wiki/def.msglog_def.NIMQueryMessageOnlineCallback)
-- [NIMQueryMsgAsyncParam](../wiki/def.msglog_def.NIMQueryMsgAsyncParam)
-- [NIMQueryMsgByKeywordOnlineParam](../wiki/def.msglog_def.NIMQueryMsgByKeywordOnlineParam)
-- [NIMQueryMsgCallback](../wiki/def.msglog_def.NIMQueryMsgCallback)
-- [NIMQueryMsgOnlineAsyncParam](../wiki/def.msglog_def.NIMQueryMsgOnlineAsyncParam)
-- [NIMQueryMsglogResult](../wiki/def.msglog_def.NIMQueryMsglogResult)
-- [NIMQuerySingleMsgCallback](../wiki/def.msglog_def.NIMQuerySingleMsgCallback)
-- [NIMQueryThreadHistoryMsgAsyncParam](../wiki/def.msglog_def.NIMQueryThreadHistoryMsgAsyncParam)
-- [NIMQueryThreadHistoryMsgCallback](../wiki/def.msglog_def.NIMQueryThreadHistoryMsgCallback)
+
+### Type aliases
+
+- [QueryMsgCallback](../wiki/def.msglog_def#querymsgcallback)
+- [QuerySingleMsgCallback](../wiki/def.msglog_def#querysinglemsgcallback)
+- [ModifyMultipleMsglogCallback](../wiki/def.msglog_def#modifymultiplemsglogcallback)
+- [ModifySingleMsglogCallback](../wiki/def.msglog_def#modifysinglemsglogcallback)
+- [DBFunctionCallback](../wiki/def.msglog_def#dbfunctioncallback)
+- [DeleteMsglogSelfNotifyCallback](../wiki/def.msglog_def#deletemsglogselfnotifycallback)
+- [DeleteHistoryMessagesNotifyCallback](../wiki/def.msglog_def#deletehistorymessagesnotifycallback)
+- [DeleteMessageSelfAsyncCallback](../wiki/def.msglog_def#deletemessageselfasynccallback)
+- [MessageStatusChangedCallback](../wiki/def.msglog_def#messagestatuschangedcallback)
+- [ImportDbPrgCallback](../wiki/def.msglog_def#importdbprgcallback)
+- [DeleteHistoryOnLineAsyncCallback](../wiki/def.msglog_def#deletehistoryonlineasynccallback)
+- [DeleteHistoryOnLineAsyncExCallback](../wiki/def.msglog_def#deletehistoryonlineasyncexcallback)
+- [QueryMessageIsThreadRootCallback](../wiki/def.msglog_def#querymessageisthreadrootcallback)
+- [QueryMessageOnlineCallback](../wiki/def.msglog_def#querymessageonlinecallback)
+- [QueryThreadHistoryMsgCallback](../wiki/def.msglog_def#querythreadhistorymsgcallback)
+- [FullTextSearchOnlineAsyncCallback](../wiki/def.msglog_def#fulltextsearchonlineasynccallback)
+
+## Type aliases
+
+### QueryMsgCallback
+
+Ƭ **QueryMsgCallback**: (`rescode`: `number`, `id`: `string`, `to_type`: [`NIMSessionType`](../wiki/def.session_def.NIMSessionType), `result`: [`QueryMsglogResult`](../wiki/def.msglog_def.QueryMsglogResult)) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `id`, `to_type`, `result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `id` | `string` |
+| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
+| `result` | [`QueryMsglogResult`](../wiki/def.msglog_def.QueryMsglogResult) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:336](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L336)
+
+___
+
+### QuerySingleMsgCallback
+
+Ƭ **QuerySingleMsgCallback**: (`rescode`: `number`, `id`: `string`, `msg`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `id`, `msg`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `id` | `string` |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:337](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L337)
+
+___
+
+### ModifyMultipleMsglogCallback
+
+Ƭ **ModifyMultipleMsglogCallback**: (`rescode`: `number`, `uid`: `string`, `to_type`: [`NIMSessionType`](../wiki/def.session_def.NIMSessionType)) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `uid`, `to_type`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `uid` | `string` |
+| `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:338](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L338)
+
+___
+
+### ModifySingleMsglogCallback
+
+Ƭ **ModifySingleMsglogCallback**: (`rescode`: `number`, `msg_id`: `string`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `msg_id`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `msg_id` | `string` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:339](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L339)
+
+___
+
+### DBFunctionCallback
+
+Ƭ **DBFunctionCallback**: (`rescode`: `number`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:340](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L340)
+
+___
+
+### DeleteMsglogSelfNotifyCallback
+
+Ƭ **DeleteMsglogSelfNotifyCallback**: (`result`: [`DeleteMsglogSelfNotifyItemInfo`](../wiki/def.msglog_def.DeleteMsglogSelfNotifyItemInfo)[]) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`DeleteMsglogSelfNotifyItemInfo`](../wiki/def.msglog_def.DeleteMsglogSelfNotifyItemInfo)[] |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:341](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L341)
+
+___
+
+### DeleteHistoryMessagesNotifyCallback
+
+Ƭ **DeleteHistoryMessagesNotifyCallback**: (`result`: [`DeleteMsglogSelfNotifyParam`](../wiki/def.msglog_def.DeleteMsglogSelfNotifyParam)[]) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`DeleteMsglogSelfNotifyParam`](../wiki/def.msglog_def.DeleteMsglogSelfNotifyParam)[] |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:342](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L342)
+
+___
+
+### DeleteMessageSelfAsyncCallback
+
+Ƭ **DeleteMessageSelfAsyncCallback**: (`rescode`: `number`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:343](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L343)
+
+___
+
+### MessageStatusChangedCallback
+
+Ƭ **MessageStatusChangedCallback**: (`result`: [`MessageStatusChangedResult`](../wiki/def.msglog_def.MessageStatusChangedResult)) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`MessageStatusChangedResult`](../wiki/def.msglog_def.MessageStatusChangedResult) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:344](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L344)
+
+___
+
+### ImportDbPrgCallback
+
+Ƭ **ImportDbPrgCallback**: (`importedCount`: `number`, `totalCount`: `number`) => `void`
+
+#### Type declaration
+
+▸ (`importedCount`, `totalCount`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `importedCount` | `number` |
+| `totalCount` | `number` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:345](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L345)
+
+___
+
+### DeleteHistoryOnLineAsyncCallback
+
+Ƭ **DeleteHistoryOnLineAsyncCallback**: (`rescode`: `number`, `accid`: `string`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `accid`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `accid` | `string` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:346](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L346)
+
+___
+
+### DeleteHistoryOnLineAsyncExCallback
+
+Ƭ **DeleteHistoryOnLineAsyncExCallback**: (`rescode`: `number`, `accid`: `string`, `to_type`: `number`, `timestamp`: `number`, `json_extension`: `string`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `accid`, `to_type`, `timestamp`, `json_extension`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `accid` | `string` |
+| `to_type` | `number` |
+| `timestamp` | `number` |
+| `json_extension` | `string` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:347](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L347)
+
+___
+
+### QueryMessageIsThreadRootCallback
+
+Ƭ **QueryMessageIsThreadRootCallback**: (`rescode`: `number`, `client_id`: `string`, `is_root`: `boolean`) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `client_id`, `is_root`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `client_id` | `string` |
+| `is_root` | `boolean` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:348](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L348)
+
+___
+
+### QueryMessageOnlineCallback
+
+Ƭ **QueryMessageOnlineCallback**: (`rescode`: `number`, `client_id`: `string`, `msg`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `client_id`, `msg`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `client_id` | `string` |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:349](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L349)
+
+___
+
+### QueryThreadHistoryMsgCallback
+
+Ƭ **QueryThreadHistoryMsgCallback**: (`rescode`: `number`, `root_msg`: [`IMMessage`](../wiki/def.msglog_def.IMMessage), `total`: `number`, `last_msg_time`: `number`, `msg_array`: [`IMMessage`](../wiki/def.msglog_def.IMMessage)[]) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `root_msg`, `total`, `last_msg_time`, `msg_array`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `root_msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+| `total` | `number` |
+| `last_msg_time` | `number` |
+| `msg_array` | [`IMMessage`](../wiki/def.msglog_def.IMMessage)[] |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:350](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L350)
+
+___
+
+### FullTextSearchOnlineAsyncCallback
+
+Ƭ **FullTextSearchOnlineAsyncCallback**: (`rescode`: `number`, `result`: [`QueryMsglogResult`](../wiki/def.msglog_def.QueryMsglogResult)) => `void`
+
+#### Type declaration
+
+▸ (`rescode`, `result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `rescode` | `number` |
+| `result` | [`QueryMsglogResult`](../wiki/def.msglog_def.QueryMsglogResult) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:351](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L351)

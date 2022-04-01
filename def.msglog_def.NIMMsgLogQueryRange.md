@@ -6,56 +6,16 @@
 
 ### Enumeration members
 
+- [kNIMMsgLogQueryRangeP2P](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangep2p)
+- [kNIMMsgLogQueryRangeTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeteam)
+- [kNIMMsgLogQueryRangeSuperTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangesuperteam)
 - [kNIMMsgLogQueryRangeAll](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeall)
 - [kNIMMsgLogQueryRangeAllP2P](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeallp2p)
-- [kNIMMsgLogQueryRangeAllSuperTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeallsuperteam)
 - [kNIMMsgLogQueryRangeAllTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeallteam)
-- [kNIMMsgLogQueryRangeP2P](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangep2p)
-- [kNIMMsgLogQueryRangeSuperTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangesuperteam)
-- [kNIMMsgLogQueryRangeTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeteam)
+- [kNIMMsgLogQueryRangeAllSuperTeam](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeallsuperteam)
 - [kNIMMsgLogQueryRangeUnknown](../wiki/def.msglog_def.NIMMsgLogQueryRange#knimmsglogqueryrangeunknown)
 
 ## Enumeration members
-
-### kNIMMsgLogQueryRangeAll
-
-• **kNIMMsgLogQueryRangeAll** = `100`
-
-#### Defined in
-
-ts/def/msglog_def.ts:137
-
-___
-
-### kNIMMsgLogQueryRangeAllP2P
-
-• **kNIMMsgLogQueryRangeAllP2P** = `101`
-
-#### Defined in
-
-ts/def/msglog_def.ts:138
-
-___
-
-### kNIMMsgLogQueryRangeAllSuperTeam
-
-• **kNIMMsgLogQueryRangeAllSuperTeam** = `103`
-
-#### Defined in
-
-ts/def/msglog_def.ts:140
-
-___
-
-### kNIMMsgLogQueryRangeAllTeam
-
-• **kNIMMsgLogQueryRangeAllTeam** = `102`
-
-#### Defined in
-
-ts/def/msglog_def.ts:139
-
-___
 
 ### kNIMMsgLogQueryRangeP2P
 
@@ -63,17 +23,7 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:133
-
-___
-
-### kNIMMsgLogQueryRangeSuperTeam
-
-• **kNIMMsgLogQueryRangeSuperTeam** = `5`
-
-#### Defined in
-
-ts/def/msglog_def.ts:135
+[ts/def/msglog_def.ts:120](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L120)
 
 ___
 
@@ -83,7 +33,57 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:134
+[ts/def/msglog_def.ts:121](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L121)
+
+___
+
+### kNIMMsgLogQueryRangeSuperTeam
+
+• **kNIMMsgLogQueryRangeSuperTeam** = `5`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:122](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L122)
+
+___
+
+### kNIMMsgLogQueryRangeAll
+
+• **kNIMMsgLogQueryRangeAll** = `100`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:124](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L124)
+
+___
+
+### kNIMMsgLogQueryRangeAllP2P
+
+• **kNIMMsgLogQueryRangeAllP2P** = `101`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:125](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L125)
+
+___
+
+### kNIMMsgLogQueryRangeAllTeam
+
+• **kNIMMsgLogQueryRangeAllTeam** = `102`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:126](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L126)
+
+___
+
+### kNIMMsgLogQueryRangeAllSuperTeam
+
+• **kNIMMsgLogQueryRangeAllSuperTeam** = `103`
+
+#### Defined in
+
+[ts/def/msglog_def.ts:127](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L127)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-ts/def/msglog_def.ts:141
+[ts/def/msglog_def.ts:128](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/msglog_def.ts#L128)

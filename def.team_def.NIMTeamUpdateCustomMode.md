@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kNIMTeamUpdateCustomModeEveryone](../wiki/def.team_def.NIMTeamUpdateCustomMode#knimteamupdatecustommodeeveryone)
 - [kNIMTeamUpdateCustomModeManager](../wiki/def.team_def.NIMTeamUpdateCustomMode#knimteamupdatecustommodemanager)
+- [kNIMTeamUpdateCustomModeEveryone](../wiki/def.team_def.NIMTeamUpdateCustomMode#knimteamupdatecustommodeeveryone)
 
 ## Enumeration members
-
-### kNIMTeamUpdateCustomModeEveryone
-
-• **kNIMTeamUpdateCustomModeEveryone** = `1`
-
-#### Defined in
-
-ts/def/team_def.ts:28
-
-___
 
 ### kNIMTeamUpdateCustomModeManager
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/team_def.ts:27
+[ts/def/team_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L24)
+
+___
+
+### kNIMTeamUpdateCustomModeEveryone
+
+• **kNIMTeamUpdateCustomModeEveryone** = `1`
+
+#### Defined in
+
+[ts/def/team_def.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/team_def.ts#L25)

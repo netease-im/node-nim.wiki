@@ -6,38 +6,28 @@
 
 ### Properties
 
-- [client\_id](../wiki/def.talkex_def.QuickCommentInfo#client_id)
-- [ext](../wiki/def.talkex_def.QuickCommentInfo#ext)
-- [from\_account](../wiki/def.talkex_def.QuickCommentInfo#from_account)
 - [id](../wiki/def.talkex_def.QuickCommentInfo#id)
-- [need\_badge](../wiki/def.talkex_def.QuickCommentInfo#need_badge)
-- [need\_push](../wiki/def.talkex_def.QuickCommentInfo#need_push)
-- [push\_content](../wiki/def.talkex_def.QuickCommentInfo#push_content)
-- [push\_payload](../wiki/def.talkex_def.QuickCommentInfo#push_payload)
-- [push\_title](../wiki/def.talkex_def.QuickCommentInfo#push_title)
+- [from\_account](../wiki/def.talkex_def.QuickCommentInfo#from_account)
 - [reply\_type](../wiki/def.talkex_def.QuickCommentInfo#reply_type)
+- [client\_id](../wiki/def.talkex_def.QuickCommentInfo#client_id)
 - [server\_id](../wiki/def.talkex_def.QuickCommentInfo#server_id)
 - [time](../wiki/def.talkex_def.QuickCommentInfo#time)
+- [ext](../wiki/def.talkex_def.QuickCommentInfo#ext)
+- [need\_push](../wiki/def.talkex_def.QuickCommentInfo#need_push)
+- [need\_badge](../wiki/def.talkex_def.QuickCommentInfo#need_badge)
+- [push\_title](../wiki/def.talkex_def.QuickCommentInfo#push_title)
+- [push\_content](../wiki/def.talkex_def.QuickCommentInfo#push_content)
+- [push\_payload](../wiki/def.talkex_def.QuickCommentInfo#push_payload)
 
 ## Properties
 
-### client\_id
+### id
 
-• **client\_id**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:34
-
-___
-
-### ext
-
-• **ext**: `string`
+• **id**: `string`
 
 #### Defined in
 
-ts/def/talkex_def.ts:37
+[ts/def/talkex_def.ts:37](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L37)
 
 ___
 
@@ -47,67 +37,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:32
-
-___
-
-### id
-
-• **id**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:31
-
-___
-
-### need\_badge
-
-• **need\_badge**: `boolean`
-
-#### Defined in
-
-ts/def/talkex_def.ts:39
-
-___
-
-### need\_push
-
-• **need\_push**: `boolean`
-
-#### Defined in
-
-ts/def/talkex_def.ts:38
-
-___
-
-### push\_content
-
-• **push\_content**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:41
-
-___
-
-### push\_payload
-
-• **push\_payload**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:42
-
-___
-
-### push\_title
-
-• **push\_title**: `string`
-
-#### Defined in
-
-ts/def/talkex_def.ts:40
+[ts/def/talkex_def.ts:38](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L38)
 
 ___
 
@@ -117,7 +47,17 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:33
+[ts/def/talkex_def.ts:39](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L39)
+
+___
+
+### client\_id
+
+• **client\_id**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:40](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L40)
 
 ___
 
@@ -127,7 +67,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:35
+[ts/def/talkex_def.ts:41](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L41)
 
 ___
 
@@ -137,4 +77,64 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:36
+[ts/def/talkex_def.ts:42](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L42)
+
+___
+
+### ext
+
+• **ext**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:43](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L43)
+
+___
+
+### need\_push
+
+• **need\_push**: `boolean`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:44](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L44)
+
+___
+
+### need\_badge
+
+• **need\_badge**: `boolean`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:45](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L45)
+
+___
+
+### push\_title
+
+• **push\_title**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:46](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L46)
+
+___
+
+### push\_content
+
+• **push\_content**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:47](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L47)
+
+___
+
+### push\_payload
+
+• **push\_payload**: `string`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:48](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L48)

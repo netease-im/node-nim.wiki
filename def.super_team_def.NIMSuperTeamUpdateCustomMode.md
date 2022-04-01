@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kNIMSuperTeamUpdateCustomModeEveryone](../wiki/def.super_team_def.NIMSuperTeamUpdateCustomMode#knimsuperteamupdatecustommodeeveryone)
 - [kNIMSuperTeamUpdateCustomModeManager](../wiki/def.super_team_def.NIMSuperTeamUpdateCustomMode#knimsuperteamupdatecustommodemanager)
+- [kNIMSuperTeamUpdateCustomModeEveryone](../wiki/def.super_team_def.NIMSuperTeamUpdateCustomMode#knimsuperteamupdatecustommodeeveryone)
 
 ## Enumeration members
-
-### kNIMSuperTeamUpdateCustomModeEveryone
-
-• **kNIMSuperTeamUpdateCustomModeEveryone** = `1`
-
-#### Defined in
-
-ts/def/super_team_def.ts:40
-
-___
 
 ### kNIMSuperTeamUpdateCustomModeManager
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/super_team_def.ts:39
+[ts/def/super_team_def.ts:41](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L41)
+
+___
+
+### kNIMSuperTeamUpdateCustomModeEveryone
+
+• **kNIMSuperTeamUpdateCustomModeEveryone** = `1`
+
+#### Defined in
+
+[ts/def/super_team_def.ts:42](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L42)

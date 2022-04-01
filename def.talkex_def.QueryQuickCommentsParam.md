@@ -12,8 +12,8 @@
 
 ### message\_list
 
-• **message\_list**: [`NIMMessage`](../wiki/def.talk_def.NIMMessage)[]
+• **message\_list**: [`IMMessage`](../wiki/def.msglog_def.IMMessage)[]
 
 #### Defined in
 
-ts/def/talkex_def.ts:50
+[ts/def/talkex_def.ts:58](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L58)

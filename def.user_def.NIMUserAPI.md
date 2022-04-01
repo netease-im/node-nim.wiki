@@ -6,30 +6,22 @@
 
 ### Methods
 
-- [GetBlacklist](../wiki/def.user_def.NIMUserAPI#getblacklist)
-- [GetMutelist](../wiki/def.user_def.NIMUserAPI#getmutelist)
-- [GetUserNameCard](../wiki/def.user_def.NIMUserAPI#getusernamecard)
-- [GetUserNameCardOnline](../wiki/def.user_def.NIMUserAPI#getusernamecardonline)
-- [QueryUserListByKeyword](../wiki/def.user_def.NIMUserAPI#queryuserlistbykeyword)
-- [RegSpecialRelationshipChangedCb](../wiki/def.user_def.NIMUserAPI#regspecialrelationshipchangedcb)
-- [RegUserNameCardChangedCb](../wiki/def.user_def.NIMUserAPI#regusernamecardchangedcb)
+- [InitEventHandlers](../wiki/def.user_def.NIMUserAPI#initeventhandlers)
 - [SetBlack](../wiki/def.user_def.NIMUserAPI#setblack)
 - [SetMute](../wiki/def.user_def.NIMUserAPI#setmute)
+- [GetMutelist](../wiki/def.user_def.NIMUserAPI#getmutelist)
+- [GetBlacklist](../wiki/def.user_def.NIMUserAPI#getblacklist)
+- [GetUserNameCard](../wiki/def.user_def.NIMUserAPI#getusernamecard)
+- [GetUserNameCardOnline](../wiki/def.user_def.NIMUserAPI#getusernamecardonline)
 - [UpdateMyUserNameCard](../wiki/def.user_def.NIMUserAPI#updatemyusernamecard)
+- [QueryUserListByKeyword](../wiki/def.user_def.NIMUserAPI#queryuserlistbykeyword)
 - [UpdatePushToken](../wiki/def.user_def.NIMUserAPI#updatepushtoken)
 
 ## Methods
 
-### GetBlacklist
+### InitEventHandlers
 
-▸ **GetBlacklist**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMGetSpecialListCallback`](../wiki/def.user_def.NIMGetSpecialListCallback) |
-| `json_extension` | `string` |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -37,136 +29,7 @@
 
 #### Defined in
 
-ts/def/user_def.ts:88
-
-___
-
-### GetMutelist
-
-▸ **GetMutelist**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMGetSpecialListCallback`](../wiki/def.user_def.NIMGetSpecialListCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/user_def.ts:86
-
-___
-
-### GetUserNameCard
-
-▸ **GetUserNameCard**(`accids`, `cb`, `json_extension`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `accids` | `string`[] |
-| `cb` | [`NIMGetUserNameCardCallback`](../wiki/def.user_def.NIMGetUserNameCardCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/user_def.ts:90
-
-___
-
-### GetUserNameCardOnline
-
-▸ **GetUserNameCardOnline**(`accids`, `cb`, `json_extension`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `accids` | `string`[] |
-| `cb` | [`NIMGetUserNameCardCallback`](../wiki/def.user_def.NIMGetUserNameCardCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/user_def.ts:92
-
-___
-
-### QueryUserListByKeyword
-
-▸ **QueryUserListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `keyword` | `string` |
-| `cb` | [`NIMGetUserNameCardCallback`](../wiki/def.user_def.NIMGetUserNameCardCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-ts/def/user_def.ts:96
-
-___
-
-### RegSpecialRelationshipChangedCb
-
-▸ **RegSpecialRelationshipChangedCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMSpecialRelationshipChangedCallback`](../wiki/def.user_def.NIMSpecialRelationshipChangedCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/user_def.ts:78
-
-___
-
-### RegUserNameCardChangedCb
-
-▸ **RegUserNameCardChangedCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMUserNameCardChangedCallback`](../wiki/def.user_def.NIMUserNameCardChangedCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/user_def.ts:80
+[ts/def/user_def.ts:55](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L55)
 
 ___
 
@@ -180,7 +43,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `setBlack` | `boolean` |
-| `cb` | [`NIMSetRelationCallback`](../wiki/def.user_def.NIMSetRelationCallback) |
+| `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -189,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/def/user_def.ts:82
+[ts/def/user_def.ts:57](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L57)
 
 ___
 
@@ -203,7 +66,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `set_mute` | `boolean` |
-| `cb` | [`NIMSetRelationCallback`](../wiki/def.user_def.NIMSetRelationCallback) |
+| `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -212,7 +75,93 @@ ___
 
 #### Defined in
 
-ts/def/user_def.ts:84
+[ts/def/user_def.ts:59](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L59)
+
+___
+
+### GetMutelist
+
+▸ **GetMutelist**(`cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/user_def.ts:61](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L61)
+
+___
+
+### GetBlacklist
+
+▸ **GetBlacklist**(`cb`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/user_def.ts:63](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L63)
+
+___
+
+### GetUserNameCard
+
+▸ **GetUserNameCard**(`accids`, `cb`, `json_extension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accids` | `string`[] |
+| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/user_def.ts:65](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L65)
+
+___
+
+### GetUserNameCardOnline
+
+▸ **GetUserNameCardOnline**(`accids`, `cb`, `json_extension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accids` | `string`[] |
+| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/user_def.ts:67](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L67)
 
 ___
 
@@ -224,8 +173,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `nameCard` | [`NIMUserNameCard`](../wiki/def.user_def.NIMUserNameCard) |
-| `cb` | [`NIMUpdateMyUserNameCardCallback`](../wiki/def.user_def.NIMUpdateMyUserNameCardCallback) |
+| `nameCard` | [`UserNameCard`](../wiki/def.user_def.UserNameCard) |
+| `cb` | [`UpdateMyUserNameCardCallback`](../wiki/def.user_def#updatemyusernamecardcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -234,7 +183,29 @@ ___
 
 #### Defined in
 
-ts/def/user_def.ts:94
+[ts/def/user_def.ts:69](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L69)
+
+___
+
+### QueryUserListByKeyword
+
+▸ **QueryUserListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `keyword` | `string` |
+| `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[ts/def/user_def.ts:71](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L71)
 
 ___
 
@@ -256,4 +227,4 @@ ___
 
 #### Defined in
 
-ts/def/user_def.ts:98
+[ts/def/user_def.ts:73](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/user_def.ts#L73)

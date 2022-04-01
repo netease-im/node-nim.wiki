@@ -6,24 +6,14 @@
 
 ### Enumeration members
 
-- [kNIMProxyHttp11](../wiki/def.global_def.NIMProxyType#knimproxyhttp11)
 - [kNIMProxyNone](../wiki/def.global_def.NIMProxyType#knimproxynone)
-- [kNIMProxyNrtc](../wiki/def.global_def.NIMProxyType#knimproxynrtc)
+- [kNIMProxyHttp11](../wiki/def.global_def.NIMProxyType#knimproxyhttp11)
 - [kNIMProxySocks4](../wiki/def.global_def.NIMProxyType#knimproxysocks4)
 - [kNIMProxySocks4a](../wiki/def.global_def.NIMProxyType#knimproxysocks4a)
 - [kNIMProxySocks5](../wiki/def.global_def.NIMProxyType#knimproxysocks5)
+- [kNIMProxyNrtc](../wiki/def.global_def.NIMProxyType#knimproxynrtc)
 
 ## Enumeration members
-
-### kNIMProxyHttp11
-
-• **kNIMProxyHttp11** = `1`
-
-#### Defined in
-
-ts/def/global_def.ts:23
-
-___
 
 ### kNIMProxyNone
 
@@ -31,17 +21,17 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:22
+[ts/def/global_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L22)
 
 ___
 
-### kNIMProxyNrtc
+### kNIMProxyHttp11
 
-• **kNIMProxyNrtc** = `10`
+• **kNIMProxyHttp11** = `1`
 
 #### Defined in
 
-ts/def/global_def.ts:27
+[ts/def/global_def.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L23)
 
 ___
 
@@ -51,7 +41,7 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:24
+[ts/def/global_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L24)
 
 ___
 
@@ -61,7 +51,7 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:25
+[ts/def/global_def.ts:25](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L25)
 
 ___
 
@@ -71,4 +61,14 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:26
+[ts/def/global_def.ts:26](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L26)
+
+___
+
+### kNIMProxyNrtc
+
+• **kNIMProxyNrtc** = `10`
+
+#### Defined in
+
+[ts/def/global_def.ts:27](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L27)

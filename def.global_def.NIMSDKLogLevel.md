@@ -6,21 +6,21 @@
 
 ### Enumeration members
 
-- [kNIMSDKLogLevelApp](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelapp)
-- [kNIMSDKLogLevelError](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelerror)
 - [kNIMSDKLogLevelFatal](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelfatal)
-- [kNIMSDKLogLevelPro](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelpro)
+- [kNIMSDKLogLevelError](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelerror)
 - [kNIMSDKLogLevelWarn](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelwarn)
+- [kNIMSDKLogLevelApp](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelapp)
+- [kNIMSDKLogLevelPro](../wiki/def.global_def.NIMSDKLogLevel#knimsdkloglevelpro)
 
 ## Enumeration members
 
-### kNIMSDKLogLevelApp
+### kNIMSDKLogLevelFatal
 
-• **kNIMSDKLogLevelApp** = `5`
+• **kNIMSDKLogLevelFatal** = `1`
 
 #### Defined in
 
-ts/def/global_def.ts:6
+[ts/def/global_def.ts:3](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L3)
 
 ___
 
@@ -30,27 +30,7 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:4
-
-___
-
-### kNIMSDKLogLevelFatal
-
-• **kNIMSDKLogLevelFatal** = `1`
-
-#### Defined in
-
-ts/def/global_def.ts:3
-
-___
-
-### kNIMSDKLogLevelPro
-
-• **kNIMSDKLogLevelPro** = `6`
-
-#### Defined in
-
-ts/def/global_def.ts:7
+[ts/def/global_def.ts:4](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L4)
 
 ___
 
@@ -60,4 +40,24 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:5
+[ts/def/global_def.ts:5](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L5)
+
+___
+
+### kNIMSDKLogLevelApp
+
+• **kNIMSDKLogLevelApp** = `5`
+
+#### Defined in
+
+[ts/def/global_def.ts:6](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L6)
+
+___
+
+### kNIMSDKLogLevelPro
+
+• **kNIMSDKLogLevelPro** = `6`
+
+#### Defined in
+
+[ts/def/global_def.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L7)

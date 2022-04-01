@@ -6,21 +6,21 @@
 
 ### Enumeration members
 
-- [kNIMSuperTeamUserTypeApply](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypeapply)
-- [kNIMSuperTeamUserTypeCreator](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypecreator)
-- [kNIMSuperTeamUserTypeLocalWaitAccept](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypelocalwaitaccept)
-- [kNIMSuperTeamUserTypeManager](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypemanager)
 - [kNIMSuperTeamUserTypeNomal](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypenomal)
+- [kNIMSuperTeamUserTypeCreator](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypecreator)
+- [kNIMSuperTeamUserTypeManager](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypemanager)
+- [kNIMSuperTeamUserTypeApply](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypeapply)
+- [kNIMSuperTeamUserTypeLocalWaitAccept](../wiki/def.super_team_def.NIMSuperTeamUserType#knimsuperteamusertypelocalwaitaccept)
 
 ## Enumeration members
 
-### kNIMSuperTeamUserTypeApply
+### kNIMSuperTeamUserTypeNomal
 
-• **kNIMSuperTeamUserTypeApply** = `3`
+• **kNIMSuperTeamUserTypeNomal** = `0`
 
 #### Defined in
 
-ts/def/super_team_def.ts:15
+[ts/def/super_team_def.ts:14](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L14)
 
 ___
 
@@ -30,17 +30,7 @@ ___
 
 #### Defined in
 
-ts/def/super_team_def.ts:13
-
-___
-
-### kNIMSuperTeamUserTypeLocalWaitAccept
-
-• **kNIMSuperTeamUserTypeLocalWaitAccept** = `100`
-
-#### Defined in
-
-ts/def/super_team_def.ts:16
+[ts/def/super_team_def.ts:15](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L15)
 
 ___
 
@@ -50,14 +40,24 @@ ___
 
 #### Defined in
 
-ts/def/super_team_def.ts:14
+[ts/def/super_team_def.ts:16](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L16)
 
 ___
 
-### kNIMSuperTeamUserTypeNomal
+### kNIMSuperTeamUserTypeApply
 
-• **kNIMSuperTeamUserTypeNomal** = `0`
+• **kNIMSuperTeamUserTypeApply** = `3`
 
 #### Defined in
 
-ts/def/super_team_def.ts:12
+[ts/def/super_team_def.ts:17](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L17)
+
+___
+
+### kNIMSuperTeamUserTypeLocalWaitAccept
+
+• **kNIMSuperTeamUserTypeLocalWaitAccept** = `100`
+
+#### Defined in
+
+[ts/def/super_team_def.ts:18](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/super_team_def.ts#L18)

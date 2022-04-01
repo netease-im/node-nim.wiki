@@ -6,19 +6,13 @@
 
 ### Methods
 
-- [RegCompleteCb](../wiki/def.data_sync_def.NIMDataSyncAPI#regcompletecb)
+- [InitEventHandlers](../wiki/def.data_sync_def.NIMDataSyncAPI#initeventhandlers)
 
 ## Methods
 
-### RegCompleteCb
+### InitEventHandlers
 
-▸ **RegCompleteCb**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMDataSyncCallback`](../wiki/def.data_sync_def.NIMDataSyncCallback) |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -26,4 +20,4 @@
 
 #### Defined in
 
-ts/def/data_sync_def.ts:23
+[ts/def/data_sync_def.ts:21](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/data_sync_def.ts#L21)

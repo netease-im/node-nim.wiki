@@ -6,24 +6,34 @@
 
 ### Methods
 
+- [InitEventHandlers](../wiki/def.talkex_def.NIMTalkExAPI#initeventhandlers)
 - [AddCollect](../wiki/def.talkex_def.NIMTalkExAPI#addcollect)
-- [AddPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#addpinmessage)
-- [AddQuickComment](../wiki/def.talkex_def.NIMTalkExAPI#addquickcomment)
-- [QueryAllPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#queryallpinmessage)
-- [QueryCollectList](../wiki/def.talkex_def.NIMTalkExAPI#querycollectlist)
-- [QueryQuickCommentList](../wiki/def.talkex_def.NIMTalkExAPI#queryquickcommentlist)
-- [RegAddPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#regaddpinmessage)
-- [RegAddQuickCommentNotify](../wiki/def.talkex_def.NIMTalkExAPI#regaddquickcommentnotify)
-- [RegRemoveQuickCommentNotify](../wiki/def.talkex_def.NIMTalkExAPI#regremovequickcommentnotify)
-- [RegUnPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#regunpinmessage)
-- [RegUpdatePinMessage](../wiki/def.talkex_def.NIMTalkExAPI#regupdatepinmessage)
 - [RemoveCollects](../wiki/def.talkex_def.NIMTalkExAPI#removecollects)
-- [RemoveQuickComment](../wiki/def.talkex_def.NIMTalkExAPI#removequickcomment)
-- [UnPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#unpinmessage)
 - [UpdateCollectExt](../wiki/def.talkex_def.NIMTalkExAPI#updatecollectext)
+- [QueryCollectList](../wiki/def.talkex_def.NIMTalkExAPI#querycollectlist)
+- [AddQuickComment](../wiki/def.talkex_def.NIMTalkExAPI#addquickcomment)
+- [RemoveQuickComment](../wiki/def.talkex_def.NIMTalkExAPI#removequickcomment)
+- [QueryQuickCommentList](../wiki/def.talkex_def.NIMTalkExAPI#queryquickcommentlist)
+- [AddPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#addpinmessage)
+- [UnPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#unpinmessage)
 - [UpdatePinMessage](../wiki/def.talkex_def.NIMTalkExAPI#updatepinmessage)
+- [QueryAllPinMessage](../wiki/def.talkex_def.NIMTalkExAPI#queryallpinmessage)
 
 ## Methods
+
+### InitEventHandlers
+
+▸ **InitEventHandlers**(): `void`
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:114](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L114)
+
+___
 
 ### AddCollect
 
@@ -34,7 +44,7 @@
 | Name | Type |
 | :------ | :------ |
 | `collect_info` | [`CollectInfo`](../wiki/def.talkex_def.CollectInfo) |
-| `cb` | [`AddCollectCallback`](../wiki/def.talkex_def.AddCollectCallback) |
+| `cb` | [`AddCollectCallback`](../wiki/def.talkex_def#addcollectcallback) |
 
 #### Returns
 
@@ -42,215 +52,7 @@
 
 #### Defined in
 
-ts/def/talkex_def.ts:133
-
-___
-
-### AddPinMessage
-
-▸ **AddPinMessage**(`msg`, `info`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-| `info` | [`PinMessageInfo`](../wiki/def.talkex_def.PinMessageInfo) |
-| `cb` | [`PinMessageCallback`](../wiki/def.talkex_def.PinMessageCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:152
-
-___
-
-### AddQuickComment
-
-▸ **AddQuickComment**(`msg`, `info`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-| `info` | [`QuickCommentInfo`](../wiki/def.talkex_def.QuickCommentInfo) |
-| `cb` | [`AddQuickCommentCallback`](../wiki/def.talkex_def.AddQuickCommentCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:146
-
-___
-
-### QueryAllPinMessage
-
-▸ **QueryAllPinMessage**(`session`, `to_type`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `session` | `string` |
-| `to_type` | `number` |
-| `cb` | [`QueryPinMessageCallback`](../wiki/def.talkex_def.QueryPinMessageCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:158
-
-___
-
-### QueryCollectList
-
-▸ **QueryCollectList**(`query_collect_list_param`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `query_collect_list_param` | [`QueryCollectsParm`](../wiki/def.talkex_def.QueryCollectsParm) |
-| `cb` | [`QueryCollectsCallback`](../wiki/def.talkex_def.QueryCollectsCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:139
-
-___
-
-### QueryQuickCommentList
-
-▸ **QueryQuickCommentList**(`query_param`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `query_param` | [`QueryQuickCommentsParam`](../wiki/def.talkex_def.QueryQuickCommentsParam) |
-| `cb` | [`QueryQuickCommentCallback`](../wiki/def.talkex_def.QueryQuickCommentCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:150
-
-___
-
-### RegAddPinMessage
-
-▸ **RegAddPinMessage**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`AddPinMessageNotifyCallback`](../wiki/def.talkex_def.AddPinMessageNotifyCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:160
-
-___
-
-### RegAddQuickCommentNotify
-
-▸ **RegAddQuickCommentNotify**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`AddQuickCommentNotifyCallback`](../wiki/def.talkex_def.AddQuickCommentNotifyCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:142
-
-___
-
-### RegRemoveQuickCommentNotify
-
-▸ **RegRemoveQuickCommentNotify**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`RemoveQuickCommentNotifyCallback`](../wiki/def.talkex_def.RemoveQuickCommentNotifyCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:144
-
-___
-
-### RegUnPinMessage
-
-▸ **RegUnPinMessage**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`UnPinMessageNotifyCallback`](../wiki/def.talkex_def.UnPinMessageNotifyCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:162
-
-___
-
-### RegUpdatePinMessage
-
-▸ **RegUpdatePinMessage**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`UpdatePinMessageNotifyCallback`](../wiki/def.talkex_def.UpdatePinMessageNotifyCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:164
+[ts/def/talkex_def.ts:116](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L116)
 
 ___
 
@@ -263,7 +65,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `collect_list` | [`RemoveCollectsParm`](../wiki/def.talkex_def.RemoveCollectsParm) |
-| `cb` | [`RemoveCollectsCallback`](../wiki/def.talkex_def.RemoveCollectsCallback) |
+| `cb` | [`RemoveCollectsCallback`](../wiki/def.talkex_def#removecollectscallback) |
 
 #### Returns
 
@@ -271,50 +73,7 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:135
-
-___
-
-### RemoveQuickComment
-
-▸ **RemoveQuickComment**(`msg`, `param`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-| `param` | [`RemoveQuickCommentParam`](../wiki/def.talkex_def.RemoveQuickCommentParam) |
-| `cb` | [`RemoveQuickCommentCallback`](../wiki/def.talkex_def.RemoveQuickCommentCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:148
-
-___
-
-### UnPinMessage
-
-▸ **UnPinMessage**(`modify_param`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `modify_param` | [`ModifyPinMessageParam`](../wiki/def.talkex_def.ModifyPinMessageParam) |
-| `cb` | [`UnPinMessageCallback`](../wiki/def.talkex_def.UnPinMessageCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talkex_def.ts:154
+[ts/def/talkex_def.ts:118](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L118)
 
 ___
 
@@ -328,7 +87,7 @@ ___
 | :------ | :------ |
 | `collect_match_param` | [`MatchCollectParm`](../wiki/def.talkex_def.MatchCollectParm) |
 | `ext` | `string` |
-| `cb` | [`UpdateCollectCallback`](../wiki/def.talkex_def.UpdateCollectCallback) |
+| `cb` | [`UpdateCollectCallback`](../wiki/def.talkex_def#updatecollectcallback) |
 
 #### Returns
 
@@ -336,7 +95,136 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:137
+[ts/def/talkex_def.ts:120](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L120)
+
+___
+
+### QueryCollectList
+
+▸ **QueryCollectList**(`query_collect_list_param`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `query_collect_list_param` | [`QueryCollectsParm`](../wiki/def.talkex_def.QueryCollectsParm) |
+| `cb` | [`QueryCollectsCallback`](../wiki/def.talkex_def#querycollectscallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:122](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L122)
+
+___
+
+### AddQuickComment
+
+▸ **AddQuickComment**(`msg`, `info`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+| `info` | [`QuickCommentInfo`](../wiki/def.talkex_def.QuickCommentInfo) |
+| `cb` | [`AddQuickCommentCallback`](../wiki/def.talkex_def#addquickcommentcallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:125](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L125)
+
+___
+
+### RemoveQuickComment
+
+▸ **RemoveQuickComment**(`msg`, `param`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+| `param` | [`RemoveQuickCommentParam`](../wiki/def.talkex_def.RemoveQuickCommentParam) |
+| `cb` | [`RemoveQuickCommentCallback`](../wiki/def.talkex_def#removequickcommentcallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:127](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L127)
+
+___
+
+### QueryQuickCommentList
+
+▸ **QueryQuickCommentList**(`query_param`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `query_param` | [`QueryQuickCommentsParam`](../wiki/def.talkex_def.QueryQuickCommentsParam) |
+| `cb` | [`QueryQuickCommentCallback`](../wiki/def.talkex_def#queryquickcommentcallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:129](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L129)
+
+___
+
+### AddPinMessage
+
+▸ **AddPinMessage**(`msg`, `info`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+| `info` | [`PinMessageInfo`](../wiki/def.talkex_def.PinMessageInfo) |
+| `cb` | [`PinMessageCallback`](../wiki/def.talkex_def#pinmessagecallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:132](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L132)
+
+___
+
+### UnPinMessage
+
+▸ **UnPinMessage**(`modify_param`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `modify_param` | [`ModifyPinMessageParam`](../wiki/def.talkex_def.ModifyPinMessageParam) |
+| `cb` | [`UnPinMessageCallback`](../wiki/def.talkex_def#unpinmessagecallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:134](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L134)
 
 ___
 
@@ -349,7 +237,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `modify_param` | [`ModifyPinMessageParam`](../wiki/def.talkex_def.ModifyPinMessageParam) |
-| `cb` | [`UpdatePinMessageCallback`](../wiki/def.talkex_def.UpdatePinMessageCallback) |
+| `cb` | [`UpdatePinMessageCallback`](../wiki/def.talkex_def#updatepinmessagecallback) |
 
 #### Returns
 
@@ -357,4 +245,26 @@ ___
 
 #### Defined in
 
-ts/def/talkex_def.ts:156
+[ts/def/talkex_def.ts:136](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L136)
+
+___
+
+### QueryAllPinMessage
+
+▸ **QueryAllPinMessage**(`session`, `to_type`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session` | `string` |
+| `to_type` | `number` |
+| `cb` | [`QueryPinMessageCallback`](../wiki/def.talkex_def#querypinmessagecallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talkex_def.ts:138](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talkex_def.ts#L138)

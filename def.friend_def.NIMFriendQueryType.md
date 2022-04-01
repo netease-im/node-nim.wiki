@@ -6,11 +6,21 @@
 
 ### Enumeration members
 
+- [kNIMFriendQueryDefault](../wiki/def.friend_def.NIMFriendQueryType#knimfriendquerydefault)
 - [kNIMFriendQueryByAccId](../wiki/def.friend_def.NIMFriendQueryType#knimfriendquerybyaccid)
 - [kNIMFriendQueryByAlias](../wiki/def.friend_def.NIMFriendQueryType#knimfriendquerybyalias)
-- [kNIMFriendQueryDefault](../wiki/def.friend_def.NIMFriendQueryType#knimfriendquerydefault)
 
 ## Enumeration members
+
+### kNIMFriendQueryDefault
+
+• **kNIMFriendQueryDefault** = `0`
+
+#### Defined in
+
+[ts/def/friend_def.ts:22](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L22)
+
+___
 
 ### kNIMFriendQueryByAccId
 
@@ -18,7 +28,7 @@
 
 #### Defined in
 
-ts/def/friend_def.ts:23
+[ts/def/friend_def.ts:23](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L23)
 
 ___
 
@@ -28,14 +38,4 @@ ___
 
 #### Defined in
 
-ts/def/friend_def.ts:24
-
-___
-
-### kNIMFriendQueryDefault
-
-• **kNIMFriendQueryDefault** = `0`
-
-#### Defined in
-
-ts/def/friend_def.ts:22
+[ts/def/friend_def.ts:24](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/friend_def.ts#L24)

@@ -6,20 +6,10 @@
 
 ### Enumeration members
 
-- [kNIMNosUploadTypeDocTrans](../wiki/def.nos_def.NIMNosUploadType#knimnosuploadtypedoctrans)
 - [kNIMNosUploadTypeNormal](../wiki/def.nos_def.NIMNosUploadType#knimnosuploadtypenormal)
+- [kNIMNosUploadTypeDocTrans](../wiki/def.nos_def.NIMNosUploadType#knimnosuploadtypedoctrans)
 
 ## Enumeration members
-
-### kNIMNosUploadTypeDocTrans
-
-• **kNIMNosUploadTypeDocTrans** = `1`
-
-#### Defined in
-
-ts/def/nos_def.ts:14
-
-___
 
 ### kNIMNosUploadTypeNormal
 
@@ -27,4 +17,14 @@ ___
 
 #### Defined in
 
-ts/def/nos_def.ts:13
+[ts/def/nos_def.ts:12](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L12)
+
+___
+
+### kNIMNosUploadTypeDocTrans
+
+• **kNIMNosUploadTypeDocTrans** = `1`
+
+#### Defined in
+
+[ts/def/nos_def.ts:13](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/nos_def.ts#L13)

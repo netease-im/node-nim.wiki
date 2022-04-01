@@ -6,20 +6,20 @@
 
 ### Enumeration members
 
-- [kNIMAppDataTypeAudio](../wiki/def.tool_def.NIMAppDataType#knimappdatatypeaudio)
-- [kNIMAppDataTypeImage](../wiki/def.tool_def.NIMAppDataType#knimappdatatypeimage)
 - [kNIMAppDataTypeUnknownOtherRes](../wiki/def.tool_def.NIMAppDataType#knimappdatatypeunknownotherres)
+- [kNIMAppDataTypeImage](../wiki/def.tool_def.NIMAppDataType#knimappdatatypeimage)
+- [kNIMAppDataTypeAudio](../wiki/def.tool_def.NIMAppDataType#knimappdatatypeaudio)
 - [kNIMAppDataTypeVideo](../wiki/def.tool_def.NIMAppDataType#knimappdatatypevideo)
 
 ## Enumeration members
 
-### kNIMAppDataTypeAudio
+### kNIMAppDataTypeUnknownOtherRes
 
-• **kNIMAppDataTypeAudio** = `2`
+• **kNIMAppDataTypeUnknownOtherRes** = `0`
 
 #### Defined in
 
-ts/def/tool_def.ts:5
+[ts/def/tool_def.ts:3](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L3)
 
 ___
 
@@ -29,17 +29,17 @@ ___
 
 #### Defined in
 
-ts/def/tool_def.ts:4
+[ts/def/tool_def.ts:4](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L4)
 
 ___
 
-### kNIMAppDataTypeUnknownOtherRes
+### kNIMAppDataTypeAudio
 
-• **kNIMAppDataTypeUnknownOtherRes** = `0`
+• **kNIMAppDataTypeAudio** = `2`
 
 #### Defined in
 
-ts/def/tool_def.ts:3
+[ts/def/tool_def.ts:5](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L5)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-ts/def/tool_def.ts:6
+[ts/def/tool_def.ts:6](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/tool_def.ts#L6)

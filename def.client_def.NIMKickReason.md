@@ -6,21 +6,11 @@
 
 ### Enumeration members
 
-- [kNIMKickReasonKickBySelfOtherClient](../wiki/def.client_def.NIMKickReason#knimkickreasonkickbyselfotherclient)
 - [kNIMKickReasonSameGeneric](../wiki/def.client_def.NIMKickReason#knimkickreasonsamegeneric)
 - [kNIMKickReasonServerKick](../wiki/def.client_def.NIMKickReason#knimkickreasonserverkick)
+- [kNIMKickReasonKickBySelfOtherClient](../wiki/def.client_def.NIMKickReason#knimkickreasonkickbyselfotherclient)
 
 ## Enumeration members
-
-### kNIMKickReasonKickBySelfOtherClient
-
-• **kNIMKickReasonKickBySelfOtherClient** = `3`
-
-#### Defined in
-
-ts/def/client_def.ts:92
-
-___
 
 ### kNIMKickReasonSameGeneric
 
@@ -28,7 +18,7 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:90
+[ts/def/client_def.ts:133](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L133)
 
 ___
 
@@ -38,4 +28,14 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:91
+[ts/def/client_def.ts:134](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L134)
+
+___
+
+### kNIMKickReasonKickBySelfOtherClient
+
+• **kNIMKickReasonKickBySelfOtherClient** = `3`
+
+#### Defined in
+
+[ts/def/client_def.ts:135](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L135)

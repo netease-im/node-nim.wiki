@@ -6,20 +6,20 @@
 
 ### Enumeration members
 
-- [AUDIO](../wiki/def.global_def.NIMCachedFileType#audio)
-- [IMAGE](../wiki/def.global_def.NIMCachedFileType#image)
 - [RES](../wiki/def.global_def.NIMCachedFileType#res)
+- [IMAGE](../wiki/def.global_def.NIMCachedFileType#image)
+- [AUDIO](../wiki/def.global_def.NIMCachedFileType#audio)
 - [VIDEO](../wiki/def.global_def.NIMCachedFileType#video)
 
 ## Enumeration members
 
-### AUDIO
+### RES
 
-• **AUDIO** = `"audio"`
+• **RES** = `"res"`
 
 #### Defined in
 
-ts/def/global_def.ts:34
+[ts/def/global_def.ts:32](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L32)
 
 ___
 
@@ -29,17 +29,17 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:33
+[ts/def/global_def.ts:33](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L33)
 
 ___
 
-### RES
+### AUDIO
 
-• **RES** = `"res"`
+• **AUDIO** = `"audio"`
 
 #### Defined in
 
-ts/def/global_def.ts:32
+[ts/def/global_def.ts:34](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L34)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:35
+[ts/def/global_def.ts:35](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L35)

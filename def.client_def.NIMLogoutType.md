@@ -6,22 +6,12 @@
 
 ### Enumeration members
 
-- [kNIMLogoutAppExit](../wiki/def.client_def.NIMLogoutType#knimlogoutappexit)
 - [kNIMLogoutChangeAccout](../wiki/def.client_def.NIMLogoutType#knimlogoutchangeaccout)
 - [kNIMLogoutKickout](../wiki/def.client_def.NIMLogoutType#knimlogoutkickout)
+- [kNIMLogoutAppExit](../wiki/def.client_def.NIMLogoutType#knimlogoutappexit)
 - [kNIMLogoutRelogin](../wiki/def.client_def.NIMLogoutType#knimlogoutrelogin)
 
 ## Enumeration members
-
-### kNIMLogoutAppExit
-
-• **kNIMLogoutAppExit** = `3`
-
-#### Defined in
-
-ts/def/client_def.ts:59
-
-___
 
 ### kNIMLogoutChangeAccout
 
@@ -29,7 +19,7 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:57
+[ts/def/client_def.ts:7](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L7)
 
 ___
 
@@ -39,7 +29,17 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:58
+[ts/def/client_def.ts:8](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L8)
+
+___
+
+### kNIMLogoutAppExit
+
+• **kNIMLogoutAppExit** = `3`
+
+#### Defined in
+
+[ts/def/client_def.ts:9](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L9)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:60
+[ts/def/client_def.ts:10](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L10)

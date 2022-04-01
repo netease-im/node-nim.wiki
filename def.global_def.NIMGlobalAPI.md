@@ -6,30 +6,20 @@
 
 ### Methods
 
-- [DeleteSDKCachedFileAsync](../wiki/def.global_def.NIMGlobalAPI#deletesdkcachedfileasync)
-- [DetectProxy](../wiki/def.global_def.NIMGlobalAPI#detectproxy)
-- [GetSDKCachedFileInfoAsync](../wiki/def.global_def.NIMGlobalAPI#getsdkcachedfileinfoasync)
-- [RegSDKDBError](../wiki/def.global_def.NIMGlobalAPI#regsdkdberror)
-- [SDKFeedbackAsync](../wiki/def.global_def.NIMGlobalAPI#sdkfeedbackasync)
+- [InitEventHandlers](../wiki/def.global_def.NIMGlobalAPI#initeventhandlers)
 - [SetExceptionReportCallback](../wiki/def.global_def.NIMGlobalAPI#setexceptionreportcallback)
 - [SetProxy](../wiki/def.global_def.NIMGlobalAPI#setproxy)
+- [DetectProxy](../wiki/def.global_def.NIMGlobalAPI#detectproxy)
+- [GetSDKCachedFileInfoAsync](../wiki/def.global_def.NIMGlobalAPI#getsdkcachedfileinfoasync)
+- [DeleteSDKCachedFileAsync](../wiki/def.global_def.NIMGlobalAPI#deletesdkcachedfileasync)
+- [SDKFeedbackAsync](../wiki/def.global_def.NIMGlobalAPI#sdkfeedbackasync)
 - [UploadSDKLog](../wiki/def.global_def.NIMGlobalAPI#uploadsdklog)
 
 ## Methods
 
-### DeleteSDKCachedFileAsync
+### InitEventHandlers
 
-▸ **DeleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `loginId` | `string` |
-| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) |
-| `endTimestamp` | `number` |
-| `cb` | [`NIMDeleteCachedFileCallback`](../wiki/def.global_def.NIMDeleteCachedFileCallback) |
-| `json_extension` | `string` |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -37,111 +27,20 @@
 
 #### Defined in
 
-ts/def/global_def.ts:98
-
-___
-
-### DetectProxy
-
-▸ **DetectProxy**(`type`, `host`, `port`, `user`, `password`, `cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `type` | [`NIMProxyType`](../wiki/def.global_def.NIMProxyType) |
-| `host` | `string` |
-| `port` | `number` |
-| `user` | `string` |
-| `password` | `string` |
-| `cb` | [`NIMDetectProxyCallback`](../wiki/def.global_def.NIMDetectProxyCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/global_def.ts:94
-
-___
-
-### GetSDKCachedFileInfoAsync
-
-▸ **GetSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `loginId` | `string` |
-| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) |
-| `endTimestamp` | `number` |
-| `cb` | [`NIMGetCachedFileInfoCallback`](../wiki/def.global_def.NIMGetCachedFileInfoCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/global_def.ts:96
-
-___
-
-### RegSDKDBError
-
-▸ **RegSDKDBError**(`cb`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMSDKDBErrorCallback`](../wiki/def.global_def.NIMSDKDBErrorCallback) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/global_def.ts:102
-
-___
-
-### SDKFeedbackAsync
-
-▸ **SDKFeedbackAsync**(`url`, `cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `url` | `string` |
-| `cb` | [`NIMSDKFeedbackCallback`](../wiki/def.global_def.NIMSDKFeedbackCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/global_def.ts:100
+[ts/def/global_def.ts:70](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L70)
 
 ___
 
 ### SetExceptionReportCallback
 
-▸ **SetExceptionReportCallback**(`cb`, `json_extension`): `void`
+▸ **SetExceptionReportCallback**(`json_extension`, `cb`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`NIMExceptionCallback`](../wiki/def.global_def.NIMExceptionCallback) |
 | `json_extension` | `string` |
+| `cb` | [`ExceptionCallback`](../wiki/def.global_def#exceptioncallback) |
 
 #### Returns
 
@@ -149,7 +48,7 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:90
+[ts/def/global_def.ts:72](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L72)
 
 ___
 
@@ -173,7 +72,102 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:92
+[ts/def/global_def.ts:74](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L74)
+
+___
+
+### DetectProxy
+
+▸ **DetectProxy**(`type`, `host`, `port`, `user`, `password`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMProxyType`](../wiki/def.global_def.NIMProxyType) |
+| `host` | `string` |
+| `port` | `number` |
+| `user` | `string` |
+| `password` | `string` |
+| `cb` | [`DetectProxyCallback`](../wiki/def.global_def#detectproxycallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/global_def.ts:76](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L76)
+
+___
+
+### GetSDKCachedFileInfoAsync
+
+▸ **GetSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `loginId` | `string` |
+| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) |
+| `endTimestamp` | `number` |
+| `json_extension` | `string` |
+| `cb` | [`GetCachedFileInfoCallback`](../wiki/def.global_def#getcachedfileinfocallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/global_def.ts:78](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L78)
+
+___
+
+### DeleteSDKCachedFileAsync
+
+▸ **DeleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `loginId` | `string` |
+| `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) |
+| `endTimestamp` | `number` |
+| `json_extension` | `string` |
+| `cb` | [`DeleteCachedFileCallback`](../wiki/def.global_def#deletecachedfilecallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/global_def.ts:80](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L80)
+
+___
+
+### SDKFeedbackAsync
+
+▸ **SDKFeedbackAsync**(`url`, `json_extension`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `url` | `string` |
+| `json_extension` | `string` |
+| `cb` | [`SDKFeedbackCallback`](../wiki/def.global_def#sdkfeedbackcallback) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/global_def.ts:82](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L82)
 
 ___
 
@@ -186,7 +180,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `feedbackStr` | `string` |
-| `cb` | [`NIMUploadSDKLogCallback`](../wiki/def.global_def.NIMUploadSDKLogCallback) |
+| `cb` | [`UploadSDKLogCallback`](../wiki/def.global_def#uploadsdklogcallback) |
 
 #### Returns
 
@@ -194,4 +188,4 @@ ___
 
 #### Defined in
 
-ts/def/global_def.ts:104
+[ts/def/global_def.ts:84](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/global_def.ts#L84)

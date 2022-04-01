@@ -6,54 +6,18 @@
 
 ### Methods
 
-- [GetAttachmentPathFromMsg](../wiki/def.talk_def.NIMTalkAPI#getattachmentpathfrommsg)
-- [RecallMsg](../wiki/def.talk_def.NIMTalkAPI#recallmsg)
-- [RegMessageFilter](../wiki/def.talk_def.NIMTalkAPI#regmessagefilter)
-- [RegRecallMsgsCb](../wiki/def.talk_def.NIMTalkAPI#regrecallmsgscb)
-- [RegReceiveBroadcastMsgCb](../wiki/def.talk_def.NIMTalkAPI#regreceivebroadcastmsgcb)
-- [RegReceiveBroadcastMsgsCb](../wiki/def.talk_def.NIMTalkAPI#regreceivebroadcastmsgscb)
-- [RegReceiveCb](../wiki/def.talk_def.NIMTalkAPI#regreceivecb)
-- [RegReceiveMessagesCb](../wiki/def.talk_def.NIMTalkAPI#regreceivemessagescb)
-- [RegSendMsgCb](../wiki/def.talk_def.NIMTalkAPI#regsendmsgcb)
-- [RegTeamNotificationFilter](../wiki/def.talk_def.NIMTalkAPI#regteamnotificationfilter)
-- [ReplyMessage](../wiki/def.talk_def.NIMTalkAPI#replymessage)
+- [InitEventHandlers](../wiki/def.talk_def.NIMTalkAPI#initeventhandlers)
 - [SendMsg](../wiki/def.talk_def.NIMTalkAPI#sendmsg)
 - [StopSendMsg](../wiki/def.talk_def.NIMTalkAPI#stopsendmsg)
+- [RecallMsg](../wiki/def.talk_def.NIMTalkAPI#recallmsg)
+- [GetAttachmentPathFromMsg](../wiki/def.talk_def.NIMTalkAPI#getattachmentpathfrommsg)
+- [ReplyMessage](../wiki/def.talk_def.NIMTalkAPI#replymessage)
 
 ## Methods
 
-### GetAttachmentPathFromMsg
+### InitEventHandlers
 
-▸ **GetAttachmentPathFromMsg**(`msg`): `string`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-ts/def/talk_def.ts:162
-
-___
-
-### RecallMsg
-
-▸ **RecallMsg**(`msg`, `notify_msg`, `cb`, `param`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-| `notify_msg` | `string` |
-| `cb` | [`NIMRecallMsgsCallback`](../wiki/def.talk_def.NIMRecallMsgsCallback) |
-| `param` | [`NIMRecallMsgParam`](../wiki/def.talk_def.NIMRecallMsgParam) |
+▸ **InitEventHandlers**(): `void`
 
 #### Returns
 
@@ -61,210 +25,20 @@ ___
 
 #### Defined in
 
-ts/def/talk_def.ts:157
-
-___
-
-### RegMessageFilter
-
-▸ **RegMessageFilter**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMMessageFilterCallback`](../wiki/def.talk_def.NIMMessageFilterCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:149
-
-___
-
-### RegRecallMsgsCb
-
-▸ **RegRecallMsgsCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMRecallMsgsCallback`](../wiki/def.talk_def.NIMRecallMsgsCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:155
-
-___
-
-### RegReceiveBroadcastMsgCb
-
-▸ **RegReceiveBroadcastMsgCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMReceiveBroadcastMsgCallback`](../wiki/def.talk_def.NIMReceiveBroadcastMsgCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:151
-
-___
-
-### RegReceiveBroadcastMsgsCb
-
-▸ **RegReceiveBroadcastMsgsCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMReceiveBroadcastMsgsCallback`](../wiki/def.talk_def.NIMReceiveBroadcastMsgsCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:153
-
-___
-
-### RegReceiveCb
-
-▸ **RegReceiveCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMReceiveMsgCallback`](../wiki/def.talk_def.NIMReceiveMsgCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:143
-
-___
-
-### RegReceiveMessagesCb
-
-▸ **RegReceiveMessagesCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMReceiveMsgsCallback`](../wiki/def.talk_def.NIMReceiveMsgsCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:145
-
-___
-
-### RegSendMsgCb
-
-▸ **RegSendMsgCb**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMSendMsgAckCallback`](../wiki/def.talk_def.NIMSendMsgAckCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:132
-
-___
-
-### RegTeamNotificationFilter
-
-▸ **RegTeamNotificationFilter**(`cb`, `json_extension`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `cb` | [`NIMTeamNotificationFilterCallback`](../wiki/def.talk_def.NIMTeamNotificationFilterCallback) |
-| `json_extension` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:147
-
-___
-
-### ReplyMessage
-
-▸ **ReplyMessage**(`msg`, `jason_obj`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
-| `jason_obj` | `any` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-ts/def/talk_def.ts:164
+[ts/def/talk_def.ts:47](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L47)
 
 ___
 
 ### SendMsg
 
-▸ **SendMsg**(`msg`, `json_extension`, `fileUploadProgressCb`): `void`
+▸ **SendMsg**(`msg`, `json_extension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `msg` | [`NIMMessage`](../wiki/def.talk_def.NIMMessage) |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
 | `json_extension` | `string` |
-| `fileUploadProgressCb` | [`NIMFileUpPrgCallback`](../wiki/def.talk_def.NIMFileUpPrgCallback) |
 
 #### Returns
 
@@ -272,7 +46,7 @@ ___
 
 #### Defined in
 
-ts/def/talk_def.ts:135
+[ts/def/talk_def.ts:49](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L49)
 
 ___
 
@@ -294,4 +68,70 @@ ___
 
 #### Defined in
 
-ts/def/talk_def.ts:139
+[ts/def/talk_def.ts:52](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L52)
+
+___
+
+### RecallMsg
+
+▸ **RecallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `json_extension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+| `notify_msg` | `string` |
+| `cb` | [`RecallMsgsCallback`](../wiki/def.talk_def#recallmsgscallback) |
+| `apnstext` | `string` |
+| `pushpayloadconst` | `string` |
+| `json_extension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:56](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L56)
+
+___
+
+### GetAttachmentPathFromMsg
+
+▸ **GetAttachmentPathFromMsg**(`msg`): `string`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[ts/def/talk_def.ts:63](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L63)
+
+___
+
+### ReplyMessage
+
+▸ **ReplyMessage**(`msg`, `json_reply_msg`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
+| `json_reply_msg` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[ts/def/talk_def.ts:65](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/talk_def.ts#L65)

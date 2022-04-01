@@ -6,22 +6,12 @@
 
 ### Enumeration members
 
-- [kNIMLoginStepLink](../wiki/def.client_def.NIMLoginStep#knimloginsteplink)
 - [kNIMLoginStepLinking](../wiki/def.client_def.NIMLoginStep#knimloginsteplinking)
-- [kNIMLoginStepLogin](../wiki/def.client_def.NIMLoginStep#knimloginsteplogin)
+- [kNIMLoginStepLink](../wiki/def.client_def.NIMLoginStep#knimloginsteplink)
 - [kNIMLoginStepLogining](../wiki/def.client_def.NIMLoginStep#knimloginsteplogining)
+- [kNIMLoginStepLogin](../wiki/def.client_def.NIMLoginStep#knimloginsteplogin)
 
 ## Enumeration members
-
-### kNIMLoginStepLink
-
-• **kNIMLoginStepLink** = `1`
-
-#### Defined in
-
-ts/def/client_def.ts:83
-
-___
 
 ### kNIMLoginStepLinking
 
@@ -29,17 +19,17 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:82
+[ts/def/client_def.ts:125](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L125)
 
 ___
 
-### kNIMLoginStepLogin
+### kNIMLoginStepLink
 
-• **kNIMLoginStepLogin** = `3`
+• **kNIMLoginStepLink** = `1`
 
 #### Defined in
 
-ts/def/client_def.ts:85
+[ts/def/client_def.ts:126](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L126)
 
 ___
 
@@ -49,4 +39,14 @@ ___
 
 #### Defined in
 
-ts/def/client_def.ts:84
+[ts/def/client_def.ts:127](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L127)
+
+___
+
+### kNIMLoginStepLogin
+
+• **kNIMLoginStepLogin** = `3`
+
+#### Defined in
+
+[ts/def/client_def.ts:128](https://github.com/netease-im/node-nim/blob/4a1615b/ts/def/client_def.ts#L128)
