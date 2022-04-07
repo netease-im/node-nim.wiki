@@ -879,7 +879,7 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L13)
+[ts/api/team.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L13)
 
 ___
 
@@ -900,7 +900,7 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L14)
+[ts/api/team.ts:14](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L14)
 
 ___
 
@@ -916,13 +916,13 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L25)
+[ts/api/team.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L25)
 
 ___
 
 ### createTeamAsync
 
-▸ **createTeamAsync**(`info`, `ids`, `invitationPostscript`, `cb`, `json_extension`): `boolean`
+▸ **createTeamAsync**(`info`, `ids`, `invitationPostscript`, `cb`, `jsonExtension`): `boolean`
 
 创建群组
 
@@ -943,7 +943,7 @@ ___
 | `ids` | `string`[] | 邀请对象id |
 | `invitationPostscript` | `string` | - |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 群通知的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -953,13 +953,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:45](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L45)
+[ts/api/team.ts:45](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L45)
 
 ___
 
 ### inviteAsync
 
-▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `json_extension`): `boolean`
+▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
 
 邀请
 
@@ -982,7 +982,7 @@ ___
 | `invitationPostscript` | `string` | - |
 | `invitationAttachment` | `string` | - |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 邀请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -992,13 +992,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:71](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L71)
+[ts/api/team.ts:71](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L71)
 
 ___
 
 ### kickAsync
 
-▸ **kickAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **kickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 踢人
 
@@ -1019,7 +1019,7 @@ ___
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 被踢对象id |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 踢人的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1029,13 +1029,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:96](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L96)
+[ts/api/team.ts:96](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L96)
 
 ___
 
 ### leaveAsync
 
-▸ **leaveAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **leaveAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 离开群
 
@@ -1054,7 +1054,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 离开群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1064,13 +1064,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:117](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L117)
+[ts/api/team.ts:117](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L117)
 
 ___
 
 ### dismissAsync
 
-▸ **dismissAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **dismissAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 解散群
 
@@ -1087,7 +1087,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 解散群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1097,13 +1097,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L135)
+[ts/api/team.ts:135](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L135)
 
 ___
 
 ### updateTeamInfoAsync
 
-▸ **updateTeamInfoAsync**(`tid`, `info`, `cb`, `json_extension`): `boolean`
+▸ **updateTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `boolean`
 
 更新群信息
 
@@ -1121,7 +1121,7 @@ ___
 | `tid` | `string` | 群组id |
 | `info` | [`TeamInfo`](../wiki/def.team_def.TeamInfo) | - |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 更新群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1131,13 +1131,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:154](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L154)
+[ts/api/team.ts:154](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L154)
 
 ___
 
 ### applyJoinAsync
 
-▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 申请入群
 
@@ -1159,7 +1159,7 @@ ___
 | `tid` | `string` | 群组id |
 | `reason` | `string` | 附言 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 申请入群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1169,13 +1169,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:178](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L178)
+[ts/api/team.ts:178](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L178)
 
 ___
 
 ### passJoinApplyAsync
 
-▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `json_extension`): `boolean`
+▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `boolean`
 
 同意入群申请
 
@@ -1197,7 +1197,7 @@ ___
 | `tid` | `string` | 群组id |
 | `applicantId` | `string` | - |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 同意入群申请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1207,13 +1207,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:202](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L202)
+[ts/api/team.ts:202](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L202)
 
 ___
 
 ### rejectJoinApplyAsync
 
-▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 拒绝入群申请
 
@@ -1234,7 +1234,7 @@ ___
 | `applicantId` | `string` | - |
 | `reason` | `string` | 附言 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 拒绝入群申请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1244,13 +1244,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:225](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L225)
+[ts/api/team.ts:225](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L225)
 
 ___
 
 ### addManagersAsync
 
-▸ **addManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **addManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 添加管理员
 
@@ -1269,7 +1269,7 @@ ___
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 管理员id |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 添加管理员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1279,13 +1279,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:247](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L247)
+[ts/api/team.ts:247](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L247)
 
 ___
 
 ### removeManagersAsync
 
-▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 删除管理员
 
@@ -1304,7 +1304,7 @@ ___
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 管理员id |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 删除管理员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1314,13 +1314,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:268](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L268)
+[ts/api/team.ts:268](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L268)
 
 ___
 
 ### transferTeamAsync
 
-▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `json_extension`): `boolean`
+▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `boolean`
 
 移交群主
 
@@ -1341,7 +1341,7 @@ ___
 | `newOwnerId` | `string` | - |
 | `isLeave` | `boolean` | - |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 移交群主的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1351,13 +1351,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:291](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L291)
+[ts/api/team.ts:291](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L291)
 
 ___
 
 ### updateMyPropertyAsync
 
-▸ **updateMyPropertyAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **updateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 更新自己的群属性
 
@@ -1375,7 +1375,7 @@ ___
 | :------ | :------ | :------ |
 | `prop` | [`TeamMemberProperty`](../wiki/def.team_def.TeamMemberProperty) | 群成员属性 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 更新自己的群属性的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1385,13 +1385,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:312](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L312)
+[ts/api/team.ts:312](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L312)
 
 ___
 
 ### updateOtherNickAsync
 
-▸ **updateOtherNickAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **updateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 修改别人的群昵称
 
@@ -1409,7 +1409,7 @@ ___
 | :------ | :------ | :------ |
 | `prop` | [`TeamMemberProperty`](../wiki/def.team_def.TeamMemberProperty) | 群成员属性 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 修改别人的群昵称的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1419,13 +1419,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:331](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L331)
+[ts/api/team.ts:331](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L331)
 
 ___
 
 ### acceptInvitationAsync
 
-▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `json_extension`): `boolean`
+▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `boolean`
 
 接受邀请
 
@@ -1444,7 +1444,7 @@ ___
 | `tid` | `string` | 群组id |
 | `inviterId` | `string` | - |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 接受邀请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1454,13 +1454,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:351](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L351)
+[ts/api/team.ts:351](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L351)
 
 ___
 
 ### rejectInvitationAsync
 
-▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 拒绝邀请
 
@@ -1480,7 +1480,7 @@ ___
 | `inviterId` | `string` | - |
 | `reason` | `string` | 附言 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 拒绝邀请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1490,13 +1490,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:373](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L373)
+[ts/api/team.ts:373](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L373)
 
 ___
 
 ### queryAllMyTeamsAsync
 
-▸ **queryAllMyTeamsAsync**(`cb`, `json_extension`): `void`
+▸ **queryAllMyTeamsAsync**(`cb`, `jsonExtension`): `void`
 
 查询所有群
 
@@ -1505,7 +1505,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`QueryAllMyTeamsCallback`](../wiki/def.team_def#queryallmyteamscallback) | 查询所有群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1515,13 +1515,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:386](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L386)
+[ts/api/team.ts:386](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L386)
 
 ___
 
 ### queryAllMyTeamsInfoAsync
 
-▸ **queryAllMyTeamsInfoAsync**(`cb`, `json_extension`): `void`
+▸ **queryAllMyTeamsInfoAsync**(`cb`, `jsonExtension`): `void`
 
 查询所有群信息
 
@@ -1530,7 +1530,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`QueryAllMyTeamsInfoCallback`](../wiki/def.team_def#queryallmyteamsinfocallback) | 查询所有群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1540,13 +1540,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:395](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L395)
+[ts/api/team.ts:395](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L395)
 
 ___
 
 ### queryMyAllMemberInfosAsync
 
-▸ **queryMyAllMemberInfosAsync**(`cb`, `json_extension`): `void`
+▸ **queryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `void`
 
 查询所有群里我的成员信息（使用场景：获取了所有群列表后，需要查询自己在每个群里自己的成员信息，使用成员信息里的bits字段，可以判断当某个群发来消息后，是否做消息通知）
 
@@ -1555,7 +1555,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`QueryMyAllMemberInfosCallback`](../wiki/def.team_def#querymyallmemberinfoscallback) | 查询所有群里我的成员信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1565,13 +1565,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:404](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L404)
+[ts/api/team.ts:404](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L404)
 
 ___
 
 ### queryTeamMembersAsync
 
-▸ **queryTeamMembersAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **queryTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 查询群成员
 
@@ -1588,7 +1588,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`QueryTeamMembersCallback`](../wiki/def.team_def#queryteammemberscallback) | 查询群成员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1598,13 +1598,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:420](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L420)
+[ts/api/team.ts:420](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L420)
 
 ___
 
 ### queryTeamMemberAsync
 
-▸ **queryTeamMemberAsync**(`tid`, `id`, `cb`, `json_extension`): `void`
+▸ **queryTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `void`
 
 查询(单个)群成员信息
 
@@ -1615,7 +1615,7 @@ ___
 | `tid` | `string` | 群组id |
 | `id` | `string` | 群成员id |
 | `cb` | [`QueryTeamMemberCallback`](../wiki/def.team_def#queryteammembercallback) | 查询群成员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1625,13 +1625,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:431](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L431)
+[ts/api/team.ts:431](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L431)
 
 ___
 
 ### queryTeamInfoAsync
 
-▸ **queryTeamInfoAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **queryTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 查询群信息
 
@@ -1641,7 +1641,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`QueryTeamInfoCallback`](../wiki/def.team_def#queryteaminfocallback) | 查询群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1651,13 +1651,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:444](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L444)
+[ts/api/team.ts:444](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L444)
 
 ___
 
 ### queryTeamInfoOnlineAsync
 
-▸ **queryTeamInfoOnlineAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **queryTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 获取群信息（从服务器获取）
 
@@ -1673,7 +1673,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 获取群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1683,13 +1683,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:459](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L459)
+[ts/api/team.ts:459](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L459)
 
 ___
 
 ### muteMemberAsync
 
-▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 禁言/解除禁言
 
@@ -1710,7 +1710,7 @@ ___
 | `member_id` | `string` | 操作对象id |
 | `set_mute` | `boolean` | 禁言/解除禁言 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 踢人的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1720,13 +1720,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:479](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L479)
+[ts/api/team.ts:479](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L479)
 
 ___
 
 ### queryMuteListOnlineAsync
 
-▸ **queryMuteListOnlineAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **queryMuteListOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 获取群禁言成员列表
 
@@ -1743,7 +1743,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`QueryTeamMembersOnlineCallback`](../wiki/def.team_def#queryteammembersonlinecallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1753,13 +1753,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:499](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L499)
+[ts/api/team.ts:499](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L499)
 
 ___
 
 ### muteAsync
 
-▸ **muteAsync**(`tid`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **muteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 群禁言/解除群禁言
 
@@ -1776,7 +1776,7 @@ ___
 | `tid` | `string` | 群组id |
 | `set_mute` | `boolean` | 禁言/解除禁言 |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) | 踢人的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1786,13 +1786,13 @@ bool 检查参数如果不符合要求则返回失败.
 
 #### Defined in
 
-[ts/api/team.ts:515](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L515)
+[ts/api/team.ts:515](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L515)
 
 ___
 
 ### teamMsgAckRead
 
-▸ **teamMsgAckRead**(`tid`, `msgs`, `cb`, `json_extension`): `void`
+▸ **teamMsgAckRead**(`tid`, `msgs`, `cb`, `jsonExtension`): `void`
 
 群消息回执
 
@@ -1809,7 +1809,7 @@ ___
 | `tid` | `string` | 群组id |
 | `msgs` | [`IMMessage`](../wiki/def.msglog_def.IMMessage)[] | 需要发送消息回执的群消息 |
 | `cb` | [`TeamMsgAckReadCallback`](../wiki/def.team_def#teammsgackreadcallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1819,13 +1819,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:534](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L534)
+[ts/api/team.ts:534](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L534)
 
 ___
 
 ### teamMsgQueryUnreadList
 
-▸ **teamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `json_extension`): `void`
+▸ **teamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `jsonExtension`): `void`
 
 根据指定 ID 获取群组消息已读未读情况
 
@@ -1835,7 +1835,7 @@ ___
 
 **`param[in]`** accids    要查询的 ID 列表
 
-**`param[in]`** json_extension json扩展参数（备用，目前不需要）
+**`param[in]`** jsonExtension json扩展参数（备用，目前不需要）
 
 **`param[in]`** cb		回调函数
 
@@ -1853,7 +1853,7 @@ ___
 | `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
 | `accids` | `string`[] |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -1863,7 +1863,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:554](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L554)
+[ts/api/team.ts:554](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L554)
 
 ___
 
@@ -1894,13 +1894,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:572](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L572)
+[ts/api/team.ts:572](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L572)
 
 ___
 
 ### queryTeamInfoByKeywordAsync
 
-▸ **queryTeamInfoByKeywordAsync**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **queryTeamInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `boolean`
 
 查询群信息
 
@@ -1910,7 +1910,7 @@ ___
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
 | `cb` | [`QueryTeamsInfoCallback`](../wiki/def.team_def#queryteamsinfocallback) | 查询群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1920,13 +1920,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/team.ts:584](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L584)
+[ts/api/team.ts:584](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L584)
 
 ___
 
 ### updateTInfoLocal
 
-▸ **updateTInfoLocal**(`infos`, `cb`, `json_extension`): `void`
+▸ **updateTInfoLocal**(`infos`, `cb`, `jsonExtension`): `void`
 
 更新群信息
 
@@ -1936,7 +1936,7 @@ ___
 | :------ | :------ | :------ |
 | `infos` | [`TeamInfo`](../wiki/def.team_def.TeamInfo)[] | - |
 | `cb` | [`UpdateTInfoLocalCallback`](../wiki/def.team_def#updatetinfolocalcallback) | 更新群信息的回调函数,回调中会指明更新成功与失败的群ID |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1946,13 +1946,13 @@ void
 
 #### Defined in
 
-[ts/api/team.ts:598](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L598)
+[ts/api/team.ts:598](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L598)
 
 ___
 
 ### getTeamInfoBatchTrans
 
-▸ **getTeamInfoBatchTrans**(`cb`, `time_tag`, `json_extension`): `void`
+▸ **getTeamInfoBatchTrans**(`cb`, `time_tag`, `jsonExtension`): `void`
 
 查询所有群
 
@@ -1962,7 +1962,7 @@ ___
 | :------ | :------ | :------ |
 | `cb` | [`GetTeamInfoBatchSFTransCallback`](../wiki/def.team_def#getteaminfobatchsftranscallback) | 查询所有群的回调函数 |
 | `time_tag` | `number` | 时间戳，没有特殊需求此参数赋0 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1972,7 +1972,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:608](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L608)
+[ts/api/team.ts:608](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L608)
 
 ___
 
@@ -2004,7 +2004,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/team.ts:623](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L623)
+[ts/api/team.ts:623](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L623)
 
 ## Properties
 
@@ -2064,7 +2064,7 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L18)
+[ts/api/team.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L18)
 
 ## Constructors
 
@@ -2074,4 +2074,4 @@ ___
 
 #### Defined in
 
-[ts/api/team.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/team.ts#L19)
+[ts/api/team.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/team.ts#L19)

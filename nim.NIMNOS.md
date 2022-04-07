@@ -855,7 +855,7 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L12)
+[ts/api/nos.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L12)
 
 ▸ **on**(`event`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
@@ -872,7 +872,7 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L13)
+[ts/api/nos.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L13)
 
 ___
 
@@ -893,7 +893,7 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L14)
+[ts/api/nos.ts:14](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L14)
 
 ▸ **once**(`event`, `listener`): [`NIMNOS`](../wiki/nim.NIMNOS)
 
@@ -910,7 +910,7 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L15)
+[ts/api/nos.ts:15](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L15)
 
 ___
 
@@ -926,7 +926,7 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L26)
+[ts/api/nos.ts:26](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L26)
 
 ___
 
@@ -951,13 +951,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/nos.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L35)
+[ts/api/nos.ts:35](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L35)
 
 ___
 
 ### fetchMedia
 
-▸ **fetchMedia**(`msg`, `json_extension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+▸ **fetchMedia**(`msg`, `jsonExtension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
 获取资源
 
@@ -974,7 +974,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | 消息内容 |
-| `json_extension` | `string` | json扩展参数 |
+| `jsonExtension` | `string` | json扩展参数 |
 | `res_cb` | [`DownloadMediaCallback`](../wiki/def.nos_def#downloadmediacallback) | 下载的回调函数 |
 | `prg_cb` | [`ProgressCallback`](../wiki/def.nos_def#progresscallback) | 下载进度的回调函数 |
 | `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) | 下载速度的回调函数 |
@@ -988,7 +988,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/nos.ts:55](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L55)
+[ts/api/nos.ts:55](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L55)
 
 ___
 
@@ -1014,7 +1014,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/nos.ts:69](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L69)
+[ts/api/nos.ts:69](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L69)
 
 ___
 
@@ -1052,13 +1052,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/nos.ts:91](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L91)
+[ts/api/nos.ts:91](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L91)
 
 ___
 
 ### stopUploadResource
 
-▸ **stopUploadResource**(`task_id`, `json_extension`): `boolean`
+▸ **stopUploadResource**(`task_id`, `jsonExtension`): `boolean`
 
 停止上传资源(只能用于调用了UploadResource接口的上传任务)
 
@@ -1072,7 +1072,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `task_id` | `string` | 停止上传任务的ID |
-| `json_extension` | `string` | json扩展参数 |
+| `jsonExtension` | `string` | json扩展参数 |
 
 #### Returns
 
@@ -1082,7 +1082,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/nos.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L110)
+[ts/api/nos.ts:110](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L110)
 
 ___
 
@@ -1119,13 +1119,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/nos.ts:130](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L130)
+[ts/api/nos.ts:130](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L130)
 
 ___
 
 ### stopDownloadResource
 
-▸ **stopDownloadResource**(`task_id`, `json_extension`): `boolean`
+▸ **stopDownloadResource**(`task_id`, `jsonExtension`): `boolean`
 
 停止下载资源(只能用于调用了DownloadResourceEx接口的下载任务)
 
@@ -1139,7 +1139,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `task_id` | `string` | 停止下载任务的ID |
-| `json_extension` | `string` | json扩展参数 |
+| `jsonExtension` | `string` | json扩展参数 |
 
 #### Returns
 
@@ -1149,13 +1149,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/nos.ts:148](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L148)
+[ts/api/nos.ts:148](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L148)
 
 ___
 
 ### safeURLToOriginURL
 
-▸ **safeURLToOriginURL**(`safe_url`, `cb`, `json_extension`): `void`
+▸ **safeURLToOriginURL**(`safe_url`, `cb`, `jsonExtension`): `void`
 
 根据安全链接(短链)换取源链接
 
@@ -1171,7 +1171,7 @@ ___
 | :------ | :------ | :------ |
 | `safe_url` | `string` | 安全链接(短链) |
 | `cb` | [`SafeURLToOriginURLCallback`](../wiki/def.nos_def#safeurltooriginurlcallback) | 结果回调 |
-| `json_extension` | `string` | json扩展参数 |
+| `jsonExtension` | `string` | json扩展参数 |
 
 #### Returns
 
@@ -1181,7 +1181,7 @@ void
 
 #### Defined in
 
-[ts/api/nos.ts:163](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L163)
+[ts/api/nos.ts:163](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L163)
 
 ___
 
@@ -1205,7 +1205,7 @@ void
 
 #### Defined in
 
-[ts/api/nos.ts:173](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L173)
+[ts/api/nos.ts:173](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L173)
 
 ## Properties
 
@@ -1265,7 +1265,7 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L19)
+[ts/api/nos.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L19)
 
 ## Constructors
 
@@ -1275,4 +1275,4 @@ ___
 
 #### Defined in
 
-[ts/api/nos.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/nos.ts#L20)
+[ts/api/nos.ts:20](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/nos.ts#L20)

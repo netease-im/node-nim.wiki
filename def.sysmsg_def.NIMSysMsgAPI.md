@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:83](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L83)
+[ts/def/sysmsg_def.ts:83](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L83)
 
 ___
 
@@ -49,13 +49,13 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:85](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L85)
+[ts/def/sysmsg_def.ts:85](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L85)
 
 ___
 
 ### QueryMsgAsync
 
-▸ **QueryMsgAsync**(`limit_count`, `last_time`, `cb`, `json_extension`): `boolean`
+▸ **QueryMsgAsync**(`limit_count`, `last_time`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -64,7 +64,7 @@ ___
 | `limit_count` | `number` |
 | `last_time` | `number` |
 | `cb` | [`QuerySysmsgCallback`](../wiki/def.sysmsg_def#querysysmsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -72,20 +72,20 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:87](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L87)
+[ts/def/sysmsg_def.ts:87](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L87)
 
 ___
 
 ### QueryUnreadCount
 
-▸ **QueryUnreadCount**(`cb`, `json_extension`): `void`
+▸ **QueryUnreadCount**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -93,13 +93,13 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:92](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L92)
+[ts/def/sysmsg_def.ts:92](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L92)
 
 ___
 
 ### SetStatusAsync
 
-▸ **SetStatusAsync**(`msg_id`, `status`, `cb`, `json_extension`): `boolean`
+▸ **SetStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -108,7 +108,7 @@ ___
 | `msg_id` | `number` |
 | `status` | [`NIMSysMsgStatus`](../wiki/def.sysmsg_def.NIMSysMsgStatus) |
 | `cb` | [`NotifySingleSysmsgCallback`](../wiki/def.sysmsg_def#notifysinglesysmsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -116,20 +116,20 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:94](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L94)
+[ts/def/sysmsg_def.ts:94](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L94)
 
 ___
 
 ### ReadAllAsync
 
-▸ **ReadAllAsync**(`cb`, `json_extension`): `void`
+▸ **ReadAllAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -137,13 +137,13 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:99](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L99)
+[ts/def/sysmsg_def.ts:99](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L99)
 
 ___
 
 ### DeleteAsync
 
-▸ **DeleteAsync**(`msg_id`, `cb`, `json_extension`): `boolean`
+▸ **DeleteAsync**(`msg_id`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -151,7 +151,7 @@ ___
 | :------ | :------ |
 | `msg_id` | `number` |
 | `cb` | [`NotifySingleSysmsgCallback`](../wiki/def.sysmsg_def#notifysinglesysmsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -159,20 +159,20 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:101](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L101)
+[ts/def/sysmsg_def.ts:101](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L101)
 
 ___
 
 ### DeleteAllAsync
 
-▸ **DeleteAllAsync**(`cb`, `json_extension`): `boolean`
+▸ **DeleteAllAsync**(`cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -180,13 +180,13 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:105](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L105)
+[ts/def/sysmsg_def.ts:105](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L105)
 
 ___
 
 ### SetStatusByTypeAsync
 
-▸ **SetStatusByTypeAsync**(`type`, `status`, `cb`, `json_extension`): `boolean`
+▸ **SetStatusByTypeAsync**(`type`, `status`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -195,7 +195,7 @@ ___
 | `type` | [`NIMSysMsgType`](../wiki/def.sysmsg_def.NIMSysMsgType) |
 | `status` | [`NIMSysMsgStatus`](../wiki/def.sysmsg_def.NIMSysMsgStatus) |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -203,13 +203,13 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:107](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L107)
+[ts/def/sysmsg_def.ts:107](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L107)
 
 ___
 
 ### DeleteByTypeAsync
 
-▸ **DeleteByTypeAsync**(`type`, `cb`, `json_extension`): `boolean`
+▸ **DeleteByTypeAsync**(`type`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -217,7 +217,7 @@ ___
 | :------ | :------ |
 | `type` | [`NIMSysMsgType`](../wiki/def.sysmsg_def.NIMSysMsgType) |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -225,4 +225,4 @@ ___
 
 #### Defined in
 
-[ts/def/sysmsg_def.ts:112](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/sysmsg_def.ts#L112)
+[ts/def/sysmsg_def.ts:112](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/sysmsg_def.ts#L112)

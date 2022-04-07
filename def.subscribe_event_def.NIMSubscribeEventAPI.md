@@ -25,13 +25,13 @@
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:88](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L88)
+[ts/def/subscribe_event_def.ts:88](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L88)
 
 ___
 
 ### Publish
 
-▸ **Publish**(`data`, `cb`, `json_extension`): `boolean`
+▸ **Publish**(`data`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -39,7 +39,7 @@ ___
 | :------ | :------ |
 | `data` | [`EventData`](../wiki/def.subscribe_event_def.EventData) |
 | `cb` | [`PublishEventCallback`](../wiki/def.subscribe_event_def#publisheventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -47,13 +47,13 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:90](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L90)
+[ts/def/subscribe_event_def.ts:90](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L90)
 
 ___
 
 ### Subscribe
 
-▸ **Subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `json_extension`): `boolean`
+▸ **Subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -64,7 +64,7 @@ ___
 | `syncType` | [`NIMEventSubscribeSyncEventType`](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType) |
 | `accids` | `string`[] |
 | `cb` | [`SubscribeEventCallback`](../wiki/def.subscribe_event_def#subscribeeventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -72,13 +72,13 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:92](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L92)
+[ts/def/subscribe_event_def.ts:92](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L92)
 
 ___
 
 ### UnSubscribe
 
-▸ **UnSubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `boolean`
+▸ **UnSubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -87,7 +87,7 @@ ___
 | `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) |
 | `accids` | `string`[] |
 | `cb` | [`UnSubscribeEventCallback`](../wiki/def.subscribe_event_def#unsubscribeeventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -95,13 +95,13 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:99](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L99)
+[ts/def/subscribe_event_def.ts:99](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L99)
 
 ___
 
 ### BatchUnSubscribe
 
-▸ **BatchUnSubscribe**(`eventType`, `cb`, `json_extension`): `boolean`
+▸ **BatchUnSubscribe**(`eventType`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -109,7 +109,7 @@ ___
 | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) |
 | `cb` | [`BatchUnSubscribeEventCallback`](../wiki/def.subscribe_event_def#batchunsubscribeeventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -117,13 +117,13 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:104](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L104)
+[ts/def/subscribe_event_def.ts:104](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L104)
 
 ___
 
 ### QuerySubscribe
 
-▸ **QuerySubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `void`
+▸ **QuerySubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -132,7 +132,7 @@ ___
 | `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) |
 | `accids` | `string`[] |
 | `cb` | [`QuerySubscribeEventCallback`](../wiki/def.subscribe_event_def#querysubscribeeventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -140,4 +140,4 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:108](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L108)
+[ts/def/subscribe_event_def.ts:108](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L108)

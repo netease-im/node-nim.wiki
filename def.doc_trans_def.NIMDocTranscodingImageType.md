@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/def/doc_trans_def.ts:10](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/doc_trans_def.ts#L10)
+[ts/def/doc_trans_def.ts:10](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/doc_trans_def.ts#L10)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[ts/def/doc_trans_def.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/doc_trans_def.ts#L11)
+[ts/def/doc_trans_def.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/doc_trans_def.ts#L11)

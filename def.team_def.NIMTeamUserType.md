@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/def/team_def.ts:50](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L50)
+[ts/def/team_def.ts:50](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L50)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:51](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L51)
+[ts/def/team_def.ts:51](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L51)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:52](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L52)
+[ts/def/team_def.ts:52](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L52)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:53](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L53)
+[ts/def/team_def.ts:53](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L53)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:54](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L54)
+[ts/def/team_def.ts:54](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L54)

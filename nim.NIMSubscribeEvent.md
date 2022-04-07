@@ -851,7 +851,7 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L11)
+[ts/api/subscribe_event.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L11)
 
 ▸ **on**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
@@ -868,7 +868,7 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L12)
+[ts/api/subscribe_event.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L12)
 
 ___
 
@@ -889,7 +889,7 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L13)
+[ts/api/subscribe_event.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L13)
 
 ▸ **once**(`event`, `listener`): [`NIMSubscribeEvent`](../wiki/nim.NIMSubscribeEvent)
 
@@ -906,7 +906,7 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L14)
+[ts/api/subscribe_event.ts:14](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L14)
 
 ___
 
@@ -922,13 +922,13 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L25)
+[ts/api/subscribe_event.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L25)
 
 ___
 
 ### publish
 
-▸ **publish**(`data`, `cb`, `json_extension`): `boolean`
+▸ **publish**(`data`, `cb`, `jsonExtension`): `boolean`
 
 发布事件
 
@@ -947,7 +947,7 @@ ___
 | :------ | :------ | :------ |
 | `data` | [`EventData`](../wiki/def.subscribe_event_def.EventData) | - |
 | `cb` | [`PublishEventCallback`](../wiki/def.subscribe_event_def#publisheventcallback) | 发布事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -957,13 +957,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:43](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L43)
+[ts/api/subscribe_event.ts:43](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L43)
 
 ___
 
 ### subscribe
 
-▸ **subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `json_extension`): `boolean`
+▸ **subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `jsonExtension`): `boolean`
 
 订阅事件
 
@@ -983,7 +983,7 @@ ___
 | `syncType` | [`NIMEventSubscribeSyncEventType`](../wiki/def.subscribe_event_def.NIMEventSubscribeSyncEventType) | - |
 | `accids` | `string`[] | - |
 | `cb` | [`SubscribeEventCallback`](../wiki/def.subscribe_event_def#subscribeeventcallback) | 订阅事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -993,13 +993,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:62](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L62)
+[ts/api/subscribe_event.ts:62](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L62)
 
 ___
 
 ### unSubscribe
 
-▸ **unSubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `boolean`
+▸ **unSubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `boolean`
 
 按账号取消指定事件的订阅关系
 
@@ -1017,7 +1017,7 @@ ___
 | `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
 | `accids` | `string`[] | - |
 | `cb` | [`UnSubscribeEventCallback`](../wiki/def.subscribe_event_def#unsubscribeeventcallback) | 取消订阅事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1027,13 +1027,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:84](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L84)
+[ts/api/subscribe_event.ts:84](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L84)
 
 ___
 
 ### batchUnSubscribe
 
-▸ **batchUnSubscribe**(`eventType`, `cb`, `json_extension`): `boolean`
+▸ **batchUnSubscribe**(`eventType`, `cb`, `jsonExtension`): `boolean`
 
 取消指定事件的全部订阅关系
 
@@ -1050,7 +1050,7 @@ ___
 | :------ | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
 | `cb` | [`BatchUnSubscribeEventCallback`](../wiki/def.subscribe_event_def#batchunsubscribeeventcallback) | 取消订阅事件回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1060,13 +1060,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:103](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L103)
+[ts/api/subscribe_event.ts:103](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L103)
 
 ___
 
 ### querySubscribe
 
-▸ **querySubscribe**(`eventType`, `accids`, `cb`, `json_extension`): `void`
+▸ **querySubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `void`
 
 按账号查询指定事件订阅关系
 
@@ -1084,7 +1084,7 @@ ___
 | `eventType` | [`NIMEventType`](../wiki/def.subscribe_event_def.NIMEventType) | - |
 | `accids` | `string`[] | - |
 | `cb` | [`QuerySubscribeEventCallback`](../wiki/def.subscribe_event_def#querysubscribeeventcallback) | 查询订阅关系回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1094,7 +1094,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L122)
+[ts/api/subscribe_event.ts:122](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L122)
 
 ## Properties
 
@@ -1154,7 +1154,7 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L18)
+[ts/api/subscribe_event.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L18)
 
 ## Constructors
 
@@ -1164,4 +1164,4 @@ ___
 
 #### Defined in
 
-[ts/api/subscribe_event.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/subscribe_event.ts#L19)
+[ts/api/subscribe_event.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/subscribe_event.ts#L19)

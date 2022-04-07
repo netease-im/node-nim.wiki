@@ -865,7 +865,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L16)
+[ts/api/session.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L16)
 
 ▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/nim.NIMSession)
 
@@ -882,7 +882,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L17)
+[ts/api/session.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L17)
 
 ▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/nim.NIMSession)
 
@@ -899,7 +899,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L18)
+[ts/api/session.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L18)
 
 ▸ **on**(`event`, `listener`): [`NIMSession`](../wiki/nim.NIMSession)
 
@@ -916,7 +916,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L19)
+[ts/api/session.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L19)
 
 ___
 
@@ -937,7 +937,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L20)
+[ts/api/session.ts:20](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L20)
 
 ▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/nim.NIMSession)
 
@@ -954,7 +954,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L21)
+[ts/api/session.ts:21](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L21)
 
 ▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/nim.NIMSession)
 
@@ -971,7 +971,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L22)
+[ts/api/session.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L22)
 
 ▸ **once**(`event`, `listener`): [`NIMSession`](../wiki/nim.NIMSession)
 
@@ -988,7 +988,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L23)
+[ts/api/session.ts:23](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L23)
 
 ___
 
@@ -1004,7 +1004,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:34](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L34)
+[ts/api/session.ts:34](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L34)
 
 ___
 
@@ -1033,7 +1033,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:46](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L46)
+[ts/api/session.ts:46](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L46)
 
 ___
 
@@ -1065,7 +1065,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:61](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L61)
+[ts/api/session.ts:61](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L61)
 
 ___
 
@@ -1097,7 +1097,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:76](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L76)
+[ts/api/session.ts:76](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L76)
 
 ___
 
@@ -1128,13 +1128,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:90](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L90)
+[ts/api/session.ts:90](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L90)
 
 ___
 
 ### queryLastFewSessionAsync
 
-▸ **queryLastFewSessionAsync**(`limit`, `cb`, `json_extension`): `void`
+▸ **queryLastFewSessionAsync**(`limit`, `cb`, `jsonExtension`): `void`
 
 查询指定数量的最后会话数据
 
@@ -1144,7 +1144,7 @@ ___
 | :------ | :------ | :------ |
 | `limit` | `number` | 要返回的最大数量 |
 | `cb` | [`QuerySessionListCallback`](../wiki/def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1154,13 +1154,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:100](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L100)
+[ts/api/session.ts:100](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L100)
 
 ___
 
 ### queryAllRecentSessionAsync
 
-▸ **queryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `json_extension`): `void`
+▸ **queryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `jsonExtension`): `void`
 
 查询会话列表,可指定最后一条会话消息要排除掉的类型(列表)
 
@@ -1170,7 +1170,7 @@ ___
 | :------ | :------ | :------ |
 | `msg_excluded_type_list` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType)[] | 最后一条会话消息要排除掉的类型(列表),如果不排除任何消息,传入空列表 |
 | `cb` | [`QuerySessionListCallback`](../wiki/def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1180,7 +1180,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L110)
+[ts/api/session.ts:110](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L110)
 
 ___
 
@@ -1212,13 +1212,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:125](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L125)
+[ts/api/session.ts:125](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L125)
 
 ___
 
 ### deleteAllRecentSession
 
-▸ **deleteAllRecentSession**(`cb`, `json_extension`): `void`
+▸ **deleteAllRecentSession**(`cb`, `jsonExtension`): `void`
 
 删除全部最近联系人
 
@@ -1232,7 +1232,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1242,7 +1242,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:138](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L138)
+[ts/api/session.ts:138](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L138)
 
 ___
 
@@ -1274,13 +1274,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:153](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L153)
+[ts/api/session.ts:153](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L153)
 
 ___
 
 ### setUnreadCountZeroAsync
 
-▸ **setUnreadCountZeroAsync**(`type`, `id`, `cb`, `json_extension`): `boolean`
+▸ **setUnreadCountZeroAsync**(`type`, `id`, `cb`, `jsonExtension`): `boolean`
 
 最近联系人项未读数清零
 
@@ -1296,7 +1296,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1306,7 +1306,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:168](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L168)
+[ts/api/session.ts:168](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L168)
 
 ___
 
@@ -1337,13 +1337,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:182](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L182)
+[ts/api/session.ts:182](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L182)
 
 ___
 
 ### setSessionTop
 
-▸ **setSessionTop**(`type`, `id`, `top`, `cb`, `json_extension`): `boolean`
+▸ **setSessionTop**(`type`, `id`, `top`, `cb`, `jsonExtension`): `boolean`
 
 设置会话项是否置顶(置顶属性只保存在本地)
 
@@ -1360,7 +1360,7 @@ ___
 | `id` | `string` | 对方的account id或者群组tid。 |
 | `top` | `boolean` | true - 置顶 false - 取消置顶 |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1370,13 +1370,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:199](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L199)
+[ts/api/session.ts:199](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L199)
 
 ___
 
 ### setSessionExtendData
 
-▸ **setSessionExtendData**(`type`, `id`, `data`, `cb`, `json_extension`): `boolean`
+▸ **setSessionExtendData**(`type`, `id`, `data`, `cb`, `jsonExtension`): `boolean`
 
 设置会话项扩展数据(扩展数据只保存在本地)
 
@@ -1393,7 +1393,7 @@ ___
 | `id` | `string` | 对方的account id或者群组tid。 |
 | `data` | `string` | 扩展数据,建议使用灵活可扩展的数据结构,例如Json |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1403,13 +1403,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:215](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L215)
+[ts/api/session.ts:215](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L215)
 
 ___
 
 ### setAllUnreadCountZeroAsync
 
-▸ **setAllUnreadCountZeroAsync**(`cb`, `json_extension`): `boolean`
+▸ **setAllUnreadCountZeroAsync**(`cb`, `jsonExtension`): `boolean`
 
 最近联系人项全部未读数清零
 
@@ -1423,7 +1423,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1433,13 +1433,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/session.ts:228](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L228)
+[ts/api/session.ts:228](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L228)
 
 ___
 
 ### querySessionDataById
 
-▸ **querySessionDataById**(`type`, `id`, `cb`, `json_extension`): `void`
+▸ **querySessionDataById**(`type`, `id`, `cb`, `jsonExtension`): `void`
 
 根据给定的id查询相应会话的信息
 
@@ -1455,7 +1455,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
 | `cb` | [`QuerySessionDataCallback`](../wiki/def.session_def#querysessiondatacallback) | 会话信息查询结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1465,7 +1465,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:243](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L243)
+[ts/api/session.ts:243](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L243)
 
 ___
 
@@ -1496,7 +1496,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:257](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L257)
+[ts/api/session.ts:257](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L257)
 
 ___
 
@@ -1520,7 +1520,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:265](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L265)
+[ts/api/session.ts:265](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L265)
 
 ___
 
@@ -1545,7 +1545,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:274](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L274)
+[ts/api/session.ts:274](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L274)
 
 ___
 
@@ -1571,7 +1571,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/session.ts:284](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L284)
+[ts/api/session.ts:284](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L284)
 
 ## Properties
 
@@ -1631,7 +1631,7 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:27](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L27)
+[ts/api/session.ts:27](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L27)
 
 ## Constructors
 
@@ -1641,4 +1641,4 @@ ___
 
 #### Defined in
 
-[ts/api/session.ts:28](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/session.ts#L28)
+[ts/api/session.ts:28](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/session.ts#L28)

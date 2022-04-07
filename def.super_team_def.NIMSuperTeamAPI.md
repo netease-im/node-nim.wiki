@@ -44,13 +44,13 @@
 
 #### Defined in
 
-[ts/def/super_team_def.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L126)
+[ts/def/super_team_def.ts:126](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L126)
 
 ___
 
 ### InviteAsync
 
-▸ **InviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `json_extension`): `boolean`
+▸ **InviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -61,7 +61,7 @@ ___
 | `invitationPostscript` | `string` |
 | `invitationAttachment` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -69,13 +69,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:128](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L128)
+[ts/def/super_team_def.ts:128](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L128)
 
 ___
 
 ### KickAsync
 
-▸ **KickAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **KickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -84,7 +84,7 @@ ___
 | `tid` | `string` |
 | `ids` | `string`[] |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -92,13 +92,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L135)
+[ts/def/super_team_def.ts:135](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L135)
 
 ___
 
 ### LeaveAsync
 
-▸ **LeaveAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **LeaveAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -106,7 +106,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -114,13 +114,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:140](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L140)
+[ts/def/super_team_def.ts:140](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L140)
 
 ___
 
 ### UpdateSuperTeamInfoAsync
 
-▸ **UpdateSuperTeamInfoAsync**(`tid`, `info`, `cb`, `json_extension`): `boolean`
+▸ **UpdateSuperTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -129,7 +129,7 @@ ___
 | `tid` | `string` |
 | `info` | [`SuperTeamInfo`](../wiki/def.super_team_def.SuperTeamInfo) |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -137,13 +137,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:144](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L144)
+[ts/def/super_team_def.ts:144](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L144)
 
 ___
 
 ### ApplyJoinAsync
 
-▸ **ApplyJoinAsync**(`tid`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **ApplyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -152,7 +152,7 @@ ___
 | `tid` | `string` |
 | `reason` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -160,13 +160,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:149](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L149)
+[ts/def/super_team_def.ts:149](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L149)
 
 ___
 
 ### PassJoinApplyAsync
 
-▸ **PassJoinApplyAsync**(`tid`, `applicantId`, `cb`, `json_extension`): `boolean`
+▸ **PassJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -175,7 +175,7 @@ ___
 | `tid` | `string` |
 | `applicantId` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -183,13 +183,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:154](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L154)
+[ts/def/super_team_def.ts:154](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L154)
 
 ___
 
 ### RejectJoinApplyAsync
 
-▸ **RejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **RejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -199,7 +199,7 @@ ___
 | `applicantId` | `string` |
 | `reason` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -207,13 +207,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:159](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L159)
+[ts/def/super_team_def.ts:159](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L159)
 
 ___
 
 ### AddManagersAsync
 
-▸ **AddManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **AddManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -222,7 +222,7 @@ ___
 | `tid` | `string` |
 | `ids` | `string`[] |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -230,13 +230,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:165](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L165)
+[ts/def/super_team_def.ts:165](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L165)
 
 ___
 
 ### RemoveManagersAsync
 
-▸ **RemoveManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **RemoveManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -245,7 +245,7 @@ ___
 | `tid` | `string` |
 | `ids` | `string`[] |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -253,13 +253,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:170](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L170)
+[ts/def/super_team_def.ts:170](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L170)
 
 ___
 
 ### TransferTeamAsync
 
-▸ **TransferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `json_extension`): `boolean`
+▸ **TransferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -269,7 +269,7 @@ ___
 | `newOwnerId` | `string` |
 | `isLeave` | `boolean` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -277,13 +277,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:175](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L175)
+[ts/def/super_team_def.ts:175](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L175)
 
 ___
 
 ### UpdateMyPropertyAsync
 
-▸ **UpdateMyPropertyAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **UpdateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -291,7 +291,7 @@ ___
 | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/def.super_team_def.SuperTeamMemberProperty) |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -299,13 +299,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:181](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L181)
+[ts/def/super_team_def.ts:181](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L181)
 
 ___
 
 ### UpdateOtherNickAsync
 
-▸ **UpdateOtherNickAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **UpdateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -313,7 +313,7 @@ ___
 | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/def.super_team_def.SuperTeamMemberProperty) |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -321,13 +321,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:185](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L185)
+[ts/def/super_team_def.ts:185](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L185)
 
 ___
 
 ### AcceptInvitationAsync
 
-▸ **AcceptInvitationAsync**(`tid`, `inviterId`, `cb`, `json_extension`): `boolean`
+▸ **AcceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -336,7 +336,7 @@ ___
 | `tid` | `string` |
 | `inviterId` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -344,13 +344,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:189](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L189)
+[ts/def/super_team_def.ts:189](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L189)
 
 ___
 
 ### RejectInvitationAsync
 
-▸ **RejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **RejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -360,7 +360,7 @@ ___
 | `inviterId` | `string` |
 | `reason` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -368,20 +368,20 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:194](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L194)
+[ts/def/super_team_def.ts:194](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L194)
 
 ___
 
 ### QueryAllMySuperTeamsAsync
 
-▸ **QueryAllMySuperTeamsAsync**(`cb`, `json_extension`): `void`
+▸ **QueryAllMySuperTeamsAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`QueryAllMySuperTeamsCallback`](../wiki/def.super_team_def#queryallmysuperteamscallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -389,20 +389,20 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:200](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L200)
+[ts/def/super_team_def.ts:200](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L200)
 
 ___
 
 ### QueryAllMySuperTeamsInfoAsync
 
-▸ **QueryAllMySuperTeamsInfoAsync**(`cb`, `json_extension`): `void`
+▸ **QueryAllMySuperTeamsInfoAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/def.super_team_def#queryallmysuperteamsinfocallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -410,20 +410,20 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:202](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L202)
+[ts/def/super_team_def.ts:202](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L202)
 
 ___
 
 ### QueryMyAllMemberInfosAsync
 
-▸ **QueryMyAllMemberInfosAsync**(`cb`, `json_extension`): `void`
+▸ **QueryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`QueryMyAllMemberInfosCallback`](../wiki/def.super_team_def#querymyallmemberinfoscallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -431,13 +431,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:204](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L204)
+[ts/def/super_team_def.ts:204](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L204)
 
 ___
 
 ### QuerySuperTeamMembersAsync
 
-▸ **QuerySuperTeamMembersAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QuerySuperTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -445,7 +445,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`QuerySuperTeamMembersCallback`](../wiki/def.super_team_def#querysuperteammemberscallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -453,13 +453,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:206](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L206)
+[ts/def/super_team_def.ts:206](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L206)
 
 ___
 
 ### QuerySuperTeamMemberAsync
 
-▸ **QuerySuperTeamMemberAsync**(`tid`, `id`, `cb`, `json_extension`): `void`
+▸ **QuerySuperTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -468,7 +468,7 @@ ___
 | `tid` | `string` |
 | `id` | `string` |
 | `cb` | [`QuerySuperTeamMemberCallback`](../wiki/def.super_team_def#querysuperteammembercallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -476,13 +476,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:208](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L208)
+[ts/def/super_team_def.ts:208](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L208)
 
 ___
 
 ### QuerySuperTeamInfoAsync
 
-▸ **QuerySuperTeamInfoAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QuerySuperTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -490,7 +490,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`QuerySuperTeamInfoCallback`](../wiki/def.super_team_def#querysuperteaminfocallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -498,13 +498,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:213](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L213)
+[ts/def/super_team_def.ts:213](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L213)
 
 ___
 
 ### QuerySuperTeamInfoOnlineAsync
 
-▸ **QuerySuperTeamInfoOnlineAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QuerySuperTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -512,7 +512,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -520,13 +520,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:215](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L215)
+[ts/def/super_team_def.ts:215](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L215)
 
 ___
 
 ### MuteMemberAsync
 
-▸ **MuteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **MuteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -536,7 +536,7 @@ ___
 | `member_id` | `string` |
 | `set_mute` | `boolean` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -544,13 +544,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:217](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L217)
+[ts/def/super_team_def.ts:217](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L217)
 
 ___
 
 ### MuteAsync
 
-▸ **MuteAsync**(`tid`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **MuteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -559,7 +559,7 @@ ___
 | `tid` | `string` |
 | `set_mute` | `boolean` |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -567,13 +567,13 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:223](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L223)
+[ts/def/super_team_def.ts:223](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L223)
 
 ___
 
 ### QuerySuperTeamsInfoByKeywordAsync
 
-▸ **QuerySuperTeamsInfoByKeywordAsync**(`keyword`, `cb`, `json_extension`): `void`
+▸ **QuerySuperTeamsInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -581,7 +581,7 @@ ___
 | :------ | :------ |
 | `keyword` | `string` |
 | `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/def.super_team_def#queryallmysuperteamsinfocallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -589,4 +589,4 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:228](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L228)
+[ts/def/super_team_def.ts:228](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L228)

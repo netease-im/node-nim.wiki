@@ -63,7 +63,7 @@
 
 #### Defined in
 
-[ts/def/team_def.ts:119](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L119)
+[ts/def/team_def.ts:119](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L119)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L120)
+[ts/def/team_def.ts:120](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L120)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:121](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L121)
+[ts/def/team_def.ts:121](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L121)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L122)
+[ts/def/team_def.ts:122](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L122)
 
 ___
 
@@ -164,7 +164,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:123](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L123)
+[ts/def/team_def.ts:123](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L123)
 
 ___
 
@@ -188,7 +188,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:124](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L124)
+[ts/def/team_def.ts:124](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L124)
 
 ___
 
@@ -213,7 +213,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:125](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L125)
+[ts/def/team_def.ts:125](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L125)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L126)
+[ts/def/team_def.ts:126](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L126)
 
 ___
 
@@ -265,7 +265,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:127](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L127)
+[ts/def/team_def.ts:127](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L127)
 
 ___
 
@@ -290,7 +290,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:128](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L128)
+[ts/def/team_def.ts:128](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L128)
 
 ___
 
@@ -317,7 +317,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:129](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L129)
+[ts/def/team_def.ts:129](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L129)
 
 ___
 
@@ -342,7 +342,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:130](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L130)
+[ts/def/team_def.ts:130](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L130)
 
 ___
 
@@ -367,7 +367,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:131](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L131)
+[ts/def/team_def.ts:131](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L131)
 
 ___
 
@@ -393,4 +393,4 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:132](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L132)
+[ts/def/team_def.ts:132](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L132)

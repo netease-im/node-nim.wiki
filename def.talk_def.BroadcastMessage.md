@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/def/talk_def.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L15)
+[ts/def/talk_def.ts:15](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L15)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L16)
+[ts/def/talk_def.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L16)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L17)
+[ts/def/talk_def.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L17)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L18)
+[ts/def/talk_def.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L18)

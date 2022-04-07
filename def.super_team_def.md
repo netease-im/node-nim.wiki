@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[ts/def/super_team_def.ts:116](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L116)
+[ts/def/super_team_def.ts:116](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L116)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:117](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L117)
+[ts/def/super_team_def.ts:117](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L117)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:118](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L118)
+[ts/def/super_team_def.ts:118](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L118)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:119](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L119)
+[ts/def/super_team_def.ts:119](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L119)
 
 ___
 
@@ -157,7 +157,7 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L120)
+[ts/def/super_team_def.ts:120](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L120)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:121](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L121)
+[ts/def/super_team_def.ts:121](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L121)
 
 ___
 
@@ -206,7 +206,7 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L122)
+[ts/def/super_team_def.ts:122](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L122)
 
 ___
 
@@ -232,4 +232,4 @@ ___
 
 #### Defined in
 
-[ts/def/super_team_def.ts:123](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/super_team_def.ts#L123)
+[ts/def/super_team_def.ts:123](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/super_team_def.ts#L123)

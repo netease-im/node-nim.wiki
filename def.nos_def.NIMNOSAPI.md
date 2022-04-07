@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[ts/def/nos_def.ts:70](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L70)
+[ts/def/nos_def.ts:70](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L70)
 
 ___
 
@@ -50,20 +50,20 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:72](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L72)
+[ts/def/nos_def.ts:72](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L72)
 
 ___
 
 ### FetchMedia
 
-▸ **FetchMedia**(`msg`, `json_extension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+▸ **FetchMedia**(`msg`, `jsonExtension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 | `res_cb` | [`DownloadMediaCallback`](../wiki/def.nos_def#downloadmediacallback) |
 | `prg_cb` | [`ProgressCallback`](../wiki/def.nos_def#progresscallback) |
 | `speed_cb` | [`SpeedCallback`](../wiki/def.nos_def#speedcallback) |
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L74)
+[ts/def/nos_def.ts:74](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L74)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:81](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L81)
+[ts/def/nos_def.ts:81](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L81)
 
 ___
 
@@ -121,20 +121,20 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:83](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L83)
+[ts/def/nos_def.ts:83](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L83)
 
 ___
 
 ### StopUploadResource
 
-▸ **StopUploadResource**(`task_id`, `json_extension`): `boolean`
+▸ **StopUploadResource**(`task_id`, `jsonExtension`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `task_id` | `string` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:91](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L91)
+[ts/def/nos_def.ts:91](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L91)
 
 ___
 
@@ -167,20 +167,20 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:93](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L93)
+[ts/def/nos_def.ts:93](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L93)
 
 ___
 
 ### StopDownloadResource
 
-▸ **StopDownloadResource**(`task_id`, `json_extension`): `boolean`
+▸ **StopDownloadResource**(`task_id`, `jsonExtension`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `task_id` | `string` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -188,13 +188,13 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:100](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L100)
+[ts/def/nos_def.ts:100](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L100)
 
 ___
 
 ### SafeURLToOriginURL
 
-▸ **SafeURLToOriginURL**(`safe_url`, `cb`, `json_extension`): `void`
+▸ **SafeURLToOriginURL**(`safe_url`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -202,7 +202,7 @@ ___
 | :------ | :------ |
 | `safe_url` | `string` |
 | `cb` | [`SafeURLToOriginURLCallback`](../wiki/def.nos_def#safeurltooriginurlcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -210,7 +210,7 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:102](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L102)
+[ts/def/nos_def.ts:102](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L102)
 
 ___
 
@@ -230,4 +230,4 @@ ___
 
 #### Defined in
 
-[ts/def/nos_def.ts:106](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/nos_def.ts#L106)
+[ts/def/nos_def.ts:106](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/nos_def.ts#L106)

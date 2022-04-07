@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L22)
+[ts/def/subscribe_event_def.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L22)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[ts/def/subscribe_event_def.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/subscribe_event_def.ts#L24)
+[ts/def/subscribe_event_def.ts:24](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/subscribe_event_def.ts#L24)

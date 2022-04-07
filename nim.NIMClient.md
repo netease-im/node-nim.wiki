@@ -859,7 +859,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L15)
+[ts/api/client.ts:15](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L15)
 
 ▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -876,7 +876,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L16)
+[ts/api/client.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L16)
 
 ▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -893,7 +893,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L17)
+[ts/api/client.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L17)
 
 ▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -910,7 +910,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L18)
+[ts/api/client.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L18)
 
 ▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -927,7 +927,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L19)
+[ts/api/client.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L19)
 
 ▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -944,7 +944,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L20)
+[ts/api/client.ts:20](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L20)
 
 ___
 
@@ -965,7 +965,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L21)
+[ts/api/client.ts:21](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L21)
 
 ▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -982,7 +982,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L22)
+[ts/api/client.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L22)
 
 ▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -999,7 +999,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L23)
+[ts/api/client.ts:23](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L23)
 
 ▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -1016,7 +1016,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L24)
+[ts/api/client.ts:24](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L24)
 
 ▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -1033,7 +1033,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L25)
+[ts/api/client.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L25)
 
 ▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.NIMClient)
 
@@ -1050,7 +1050,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L26)
+[ts/api/client.ts:26](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L26)
 
 ___
 
@@ -1077,7 +1077,7 @@ bool 返回值true: 成功， false: 失败
 
 #### Defined in
 
-[ts/api/client.ts:43](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L43)
+[ts/api/client.ts:43](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L43)
 
 ___
 
@@ -1093,13 +1093,13 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:51](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L51)
+[ts/api/client.ts:51](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L51)
 
 ___
 
 ### login
 
-▸ **login**(`appKey`, `account`, `password`, `cb`, `json_extension`): `boolean`
+▸ **login**(`appKey`, `account`, `password`, `cb`, `jsonExtension`): `boolean`
 
 NIM客户端登录
 
@@ -1123,7 +1123,7 @@ NIM客户端登录
 | `account` | `string` | 帐号 |
 | `password` | `string` | 密码 |
 | `cb` | [`LoginCallback`](../wiki/def.client_def#logincallback) | 登录流程的回调函数 |
-| `json_extension` | `string` | json扩展参数（v5.7.0 项目增加自定义参数字段） |
+| `jsonExtension` | `string` | json扩展参数（v5.7.0 项目增加自定义参数字段） |
 
 #### Returns
 
@@ -1133,13 +1133,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/client.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L74)
+[ts/api/client.ts:74](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L74)
 
 ___
 
 ### logout
 
-▸ **logout**(`logoutType`, `cb`, `json_extension`): `void`
+▸ **logout**(`logoutType`, `cb`, `jsonExtension`): `void`
 
 NIM客户端注销/退出
 
@@ -1155,7 +1155,7 @@ NIM客户端注销/退出
 | :------ | :------ | :------ |
 | `logoutType` | [`NIMLogoutType`](../wiki/def.client_def.NIMLogoutType) | Logout操作类型，其定义见nim_client_def.h |
 | `cb` | [`LogoutCallback`](../wiki/def.client_def#logoutcallback) | 注销/退出的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1165,13 +1165,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/client.ts:93](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L93)
+[ts/api/client.ts:93](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L93)
 
 ___
 
 ### cleanup
 
-▸ **cleanup**(`json_extension`): `void`
+▸ **cleanup**(`jsonExtension`): `void`
 
 NIM SDK清理
 
@@ -1179,7 +1179,7 @@ NIM SDK清理
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1189,7 +1189,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/client.ts:103](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L103)
+[ts/api/client.ts:103](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L103)
 
 ___
 
@@ -1207,13 +1207,13 @@ SDKConfig 返回值SDKConfig的引用 const类型，不可试图修改
 
 #### Defined in
 
-[ts/api/client.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L110)
+[ts/api/client.ts:110](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L110)
 
 ___
 
 ### getLoginState
 
-▸ **getLoginState**(`json_extension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
+▸ **getLoginState**(`jsonExtension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
 
 获取客户端登录状态
 
@@ -1221,7 +1221,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1231,13 +1231,13 @@ NIMLoginState 登录状态
 
 #### Defined in
 
-[ts/api/client.ts:118](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L118)
+[ts/api/client.ts:118](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L118)
 
 ___
 
 ### relogin
 
-▸ **relogin**(`json_extension`): `void`
+▸ **relogin**(`jsonExtension`): `void`
 
 NIM客户端手动重连（注意 APP需要统一处理自动重连/手动重连的回调，因为如果处于某次自动重连的过程中调用手动重连接口，不起作用！）
 
@@ -1245,7 +1245,7 @@ NIM客户端手动重连（注意 APP需要统一处理自动重连/手动重连
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1255,7 +1255,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/client.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L126)
+[ts/api/client.ts:126](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L126)
 
 ___
 
@@ -1279,13 +1279,13 @@ bool 检查参数如果不符合要求则返回失败, 接口调用成功后的�
 
 #### Defined in
 
-[ts/api/client.ts:134](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L134)
+[ts/api/client.ts:134](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L134)
 
 ___
 
 ### setMultiportPushConfigAsync
 
-▸ **setMultiportPushConfigAsync**(`switch_on`, `cb`, `json_extension`): `void`
+▸ **setMultiportPushConfigAsync**(`switch_on`, `cb`, `jsonExtension`): `void`
 
 (全局回调)设置多端推送
 
@@ -1300,7 +1300,7 @@ ___
 | :------ | :------ | :------ |
 | `switch_on` | `boolean` | 开关 |
 | `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1310,13 +1310,13 @@ void
 
 #### Defined in
 
-[ts/api/client.ts:148](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L148)
+[ts/api/client.ts:148](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L148)
 
 ___
 
 ### getMultiportPushConfigAsync
 
-▸ **getMultiportPushConfigAsync**(`cb`, `json_extension`): `void`
+▸ **getMultiportPushConfigAsync**(`cb`, `jsonExtension`): `void`
 
 获得多端推送设置
 
@@ -1325,7 +1325,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1335,7 +1335,7 @@ void
 
 #### Defined in
 
-[ts/api/client.ts:159](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L159)
+[ts/api/client.ts:159](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L159)
 
 ___
 
@@ -1353,7 +1353,7 @@ string 版本号
 
 #### Defined in
 
-[ts/api/client.ts:166](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L166)
+[ts/api/client.ts:166](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L166)
 
 ___
 
@@ -1385,7 +1385,7 @@ void
 
 #### Defined in
 
-[ts/api/client.ts:181](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L181)
+[ts/api/client.ts:181](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L181)
 
 ___
 
@@ -1405,7 +1405,7 @@ string 当前登录的用户账号(accid)
 
 #### Defined in
 
-[ts/api/client.ts:188](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L188)
+[ts/api/client.ts:188](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L188)
 
 ## Properties
 
@@ -1465,7 +1465,7 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:30](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L30)
+[ts/api/client.ts:30](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L30)
 
 ## Constructors
 
@@ -1475,4 +1475,4 @@ ___
 
 #### Defined in
 
-[ts/api/client.ts:31](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/client.ts#L31)
+[ts/api/client.ts:31](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/client.ts#L31)

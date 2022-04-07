@@ -852,7 +852,7 @@ ___
 
 #### Defined in
 
-[ts/api/friend.ts:10](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L10)
+[ts/api/friend.ts:10](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L10)
 
 ___
 
@@ -873,7 +873,7 @@ ___
 
 #### Defined in
 
-[ts/api/friend.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L11)
+[ts/api/friend.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L11)
 
 ___
 
@@ -889,13 +889,13 @@ ___
 
 #### Defined in
 
-[ts/api/friend.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L22)
+[ts/api/friend.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L22)
 
 ___
 
 ### request
 
-▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `json_extension`): `boolean`
+▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `jsonExtension`): `boolean`
 
 添加、验证好友
 
@@ -914,7 +914,7 @@ ___
 | `verify_type` | [`NIMVerifyType`](../wiki/def.friend_def.NIMVerifyType) | 好友验证类型 |
 | `msg` | `string` | 接口扩展字段 |
 | `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 好友请求回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -924,7 +924,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/friend.ts:40](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L40)
+[ts/api/friend.ts:40](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L40)
 
 ___
 
@@ -957,13 +957,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/friend.ts:56](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L56)
+[ts/api/friend.ts:56](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L56)
 
 ___
 
 ### update
 
-▸ **update**(`profile`, `cb`, `json_extension`): `boolean`
+▸ **update**(`profile`, `cb`, `jsonExtension`): `boolean`
 
 更新好友资料
 
@@ -980,7 +980,7 @@ ___
 | :------ | :------ | :------ |
 | `profile` | [`FriendProfile`](../wiki/def.friend_def.FriendProfile) | 好友资料 |
 | `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) | 更新好友资料回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -990,13 +990,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/friend.ts:72](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L72)
+[ts/api/friend.ts:72](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L72)
 
 ___
 
 ### getList
 
-▸ **getList**(`cb`, `json_extension`): `void`
+▸ **getList**(`cb`, `jsonExtension`): `void`
 
 增量获取好友列表
 
@@ -1010,7 +1010,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1020,13 +1020,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/friend.ts:85](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L85)
+[ts/api/friend.ts:85](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L85)
 
 ___
 
 ### getFriendProfile
 
-▸ **getFriendProfile**(`accid`, `cb`, `json_extension`): `void`
+▸ **getFriendProfile**(`accid`, `cb`, `jsonExtension`): `void`
 
 获取好友信息
 
@@ -1036,7 +1036,7 @@ ___
 | :------ | :------ | :------ |
 | `accid` | `string` | 对方帐号 |
 | `cb` | [`GetFriendProfileCallback`](../wiki/def.friend_def#getfriendprofilecallback) | 获取好友信息回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1046,13 +1046,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/friend.ts:95](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L95)
+[ts/api/friend.ts:95](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L95)
 
 ___
 
 ### queryFriendListByKeyword
 
-▸ **queryFriendListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **queryFriendListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
 
 增量获取好友列表
 
@@ -1067,7 +1067,7 @@ ___
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
 | `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1077,7 +1077,7 @@ bool 返回 true 表示发送查询请求成功，返回 false 表示关键字�
 
 #### Defined in
 
-[ts/api/friend.ts:109](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L109)
+[ts/api/friend.ts:109](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L109)
 
 ## Properties
 
@@ -1137,7 +1137,7 @@ ___
 
 #### Defined in
 
-[ts/api/friend.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L15)
+[ts/api/friend.ts:15](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L15)
 
 ## Constructors
 
@@ -1147,4 +1147,4 @@ ___
 
 #### Defined in
 
-[ts/api/friend.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/friend.ts#L16)
+[ts/api/friend.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/friend.ts#L16)

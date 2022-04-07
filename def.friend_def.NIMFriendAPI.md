@@ -26,13 +26,13 @@
 
 #### Defined in
 
-[ts/def/friend_def.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L67)
+[ts/def/friend_def.ts:67](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L67)
 
 ___
 
 ### Request
 
-▸ **Request**(`accid`, `verify_type`, `msg`, `cb`, `json_extension`): `boolean`
+▸ **Request**(`accid`, `verify_type`, `msg`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -42,7 +42,7 @@ ___
 | `verify_type` | [`NIMVerifyType`](../wiki/def.friend_def.NIMVerifyType) |
 | `msg` | `string` |
 | `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:69](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L69)
+[ts/def/friend_def.ts:69](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L69)
 
 ___
 
@@ -72,13 +72,13 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:71](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L71)
+[ts/def/friend_def.ts:71](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L71)
 
 ___
 
 ### Update
 
-▸ **Update**(`profile`, `cb`, `json_extension`): `boolean`
+▸ **Update**(`profile`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -86,7 +86,7 @@ ___
 | :------ | :------ |
 | `profile` | [`FriendProfile`](../wiki/def.friend_def.FriendProfile) |
 | `cb` | [`FriendOptCallback`](../wiki/def.friend_def#friendoptcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -94,20 +94,20 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:73](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L73)
+[ts/def/friend_def.ts:73](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L73)
 
 ___
 
 ### GetList
 
-▸ **GetList**(`cb`, `json_extension`): `void`
+▸ **GetList**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -115,13 +115,13 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:75](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L75)
+[ts/def/friend_def.ts:75](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L75)
 
 ___
 
 ### GetFriendProfile
 
-▸ **GetFriendProfile**(`accid`, `cb`, `json_extension`): `void`
+▸ **GetFriendProfile**(`accid`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -129,7 +129,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `cb` | [`GetFriendProfileCallback`](../wiki/def.friend_def#getfriendprofilecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -137,13 +137,13 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:77](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L77)
+[ts/def/friend_def.ts:77](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L77)
 
 ___
 
 ### QueryFriendListByKeyword
 
-▸ **QueryFriendListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **QueryFriendListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -151,7 +151,7 @@ ___
 | :------ | :------ |
 | `keyword` | `string` |
 | `cb` | [`GetFriendsListCallback`](../wiki/def.friend_def#getfriendslistcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -159,4 +159,4 @@ ___
 
 #### Defined in
 
-[ts/def/friend_def.ts:79](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/friend_def.ts#L79)
+[ts/def/friend_def.ts:79](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/friend_def.ts#L79)

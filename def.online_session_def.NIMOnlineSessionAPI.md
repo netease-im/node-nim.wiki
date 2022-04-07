@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[ts/def/online_session_def.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/online_session_def.ts#L35)
+[ts/def/online_session_def.ts:35](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/online_session_def.ts#L35)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/def/online_session_def.ts:37](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/online_session_def.ts#L37)
+[ts/def/online_session_def.ts:37](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/online_session_def.ts#L37)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[ts/def/online_session_def.ts:43](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/online_session_def.ts#L43)
+[ts/def/online_session_def.ts:43](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/online_session_def.ts#L43)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[ts/def/online_session_def.ts:47](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/online_session_def.ts#L47)
+[ts/def/online_session_def.ts:47](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/online_session_def.ts#L47)
 
 ___
 
@@ -114,4 +114,4 @@ ___
 
 #### Defined in
 
-[ts/def/online_session_def.ts:52](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/online_session_def.ts#L52)
+[ts/def/online_session_def.ts:52](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/online_session_def.ts#L52)

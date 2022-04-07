@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[ts/def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L297)
+[ts/def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L297)
 
 ___
 
@@ -57,13 +57,13 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:302](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L302)
+[ts/def/client_def.ts:302](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L302)
 
 ___
 
 ### Login
 
-▸ **Login**(`appKey`, `account`, `password`, `cb`, `json_extension`): `boolean`
+▸ **Login**(`appKey`, `account`, `password`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -73,7 +73,7 @@ ___
 | `account` | `string` |
 | `password` | `string` |
 | `cb` | [`LoginCallback`](../wiki/def.client_def#logincallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -81,13 +81,13 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:304](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L304)
+[ts/def/client_def.ts:304](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L304)
 
 ___
 
 ### Logout
 
-▸ **Logout**(`logoutType`, `cb`, `json_extension`): `void`
+▸ **Logout**(`logoutType`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -95,7 +95,7 @@ ___
 | :------ | :------ |
 | `logoutType` | [`NIMLogoutType`](../wiki/def.client_def.NIMLogoutType) |
 | `cb` | [`LogoutCallback`](../wiki/def.client_def#logoutcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -103,19 +103,19 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:310](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L310)
+[ts/def/client_def.ts:310](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L310)
 
 ___
 
 ### Cleanup
 
-▸ **Cleanup**(`json_extension`): `void`
+▸ **Cleanup**(`jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:314](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L314)
+[ts/def/client_def.ts:314](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L314)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:316](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L316)
+[ts/def/client_def.ts:316](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L316)
 
 ___
 
@@ -157,19 +157,19 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:318](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L318)
+[ts/def/client_def.ts:318](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L318)
 
 ___
 
 ### GetLoginState
 
-▸ **GetLoginState**(`json_extension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
+▸ **GetLoginState**(`jsonExtension`): [`NIMLoginState`](../wiki/def.client_def.NIMLoginState)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -177,19 +177,19 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:320](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L320)
+[ts/def/client_def.ts:320](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L320)
 
 ___
 
 ### Relogin
 
-▸ **Relogin**(`json_extension`): `void`
+▸ **Relogin**(`jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:322](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L322)
+[ts/def/client_def.ts:322](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L322)
 
 ___
 
@@ -217,13 +217,13 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:324](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L324)
+[ts/def/client_def.ts:324](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L324)
 
 ___
 
 ### SetMultiportPushConfigAsync
 
-▸ **SetMultiportPushConfigAsync**(`switch_on`, `cb`, `json_extension`): `void`
+▸ **SetMultiportPushConfigAsync**(`switch_on`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -231,7 +231,7 @@ ___
 | :------ | :------ |
 | `switch_on` | `boolean` |
 | `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -239,20 +239,20 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:326](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L326)
+[ts/def/client_def.ts:326](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L326)
 
 ___
 
 ### GetMultiportPushConfigAsync
 
-▸ **GetMultiportPushConfigAsync**(`cb`, `json_extension`): `void`
+▸ **GetMultiportPushConfigAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`MultiportPushConfigCallback`](../wiki/def.client_def#multiportpushconfigcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -260,7 +260,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:330](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L330)
+[ts/def/client_def.ts:330](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L330)
 
 ___
 
@@ -274,7 +274,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:332](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L332)
+[ts/def/client_def.ts:332](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L332)
 
 ___
 
@@ -295,7 +295,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:334](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L334)
+[ts/def/client_def.ts:334](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L334)
 
 ___
 
@@ -309,4 +309,4 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:336](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L336)
+[ts/def/client_def.ts:336](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L336)

@@ -39,4 +39,4 @@
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L18)
+[ts/def/data_sync_def.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L18)

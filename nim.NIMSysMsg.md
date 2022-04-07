@@ -855,7 +855,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L11)
+[ts/api/sysmsg.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L11)
 
 ▸ **on**(`event`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
@@ -872,7 +872,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L12)
+[ts/api/sysmsg.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L12)
 
 ___
 
@@ -893,7 +893,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L13)
+[ts/api/sysmsg.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L13)
 
 ▸ **once**(`event`, `listener`): [`NIMSysMsg`](../wiki/nim.NIMSysMsg)
 
@@ -910,7 +910,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L14)
+[ts/api/sysmsg.ts:14](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L14)
 
 ___
 
@@ -926,7 +926,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L25)
+[ts/api/sysmsg.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L25)
 
 ___
 
@@ -950,13 +950,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:33](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L33)
+[ts/api/sysmsg.ts:33](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L33)
 
 ___
 
 ### queryMsgAsync
 
-▸ **queryMsgAsync**(`limit_count`, `last_time`, `cb`, `json_extension`): `boolean`
+▸ **queryMsgAsync**(`limit_count`, `last_time`, `cb`, `jsonExtension`): `boolean`
 
 查询本地系统消息
 
@@ -967,7 +967,7 @@ ___
 | `limit_count` | `number` | 一次查询数量，建议20 |
 | `last_time` | `number` | 上次查询最后一条消息的时间戳 |
 | `cb` | [`QuerySysmsgCallback`](../wiki/def.sysmsg_def#querysysmsgcallback) | 查询本地系统消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -977,13 +977,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/sysmsg.ts:44](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L44)
+[ts/api/sysmsg.ts:44](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L44)
 
 ___
 
 ### queryUnreadCount
 
-▸ **queryUnreadCount**(`cb`, `json_extension`): `void`
+▸ **queryUnreadCount**(`cb`, `jsonExtension`): `void`
 
 查询未读消息数
 
@@ -997,7 +997,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) | 查询未读消息数的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1007,13 +1007,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:60](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L60)
+[ts/api/sysmsg.ts:60](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L60)
 
 ___
 
 ### setStatusAsync
 
-▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `json_extension`): `boolean`
+▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
 
 设置消息状态
 
@@ -1029,7 +1029,7 @@ ___
 | `msg_id` | `number` | 消息id |
 | `status` | [`NIMSysMsgStatus`](../wiki/def.sysmsg_def.NIMSysMsgStatus) | 消息状态 |
 | `cb` | [`NotifySingleSysmsgCallback`](../wiki/def.sysmsg_def#notifysinglesysmsgcallback) | 设置消息状态的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1039,13 +1039,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:75](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L75)
+[ts/api/sysmsg.ts:75](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L75)
 
 ___
 
 ### readAllAsync
 
-▸ **readAllAsync**(`cb`, `json_extension`): `void`
+▸ **readAllAsync**(`cb`, `jsonExtension`): `void`
 
 设置全部消息为已读
 
@@ -1059,7 +1059,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) | 设置全部消息为已读的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1069,13 +1069,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:91](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L91)
+[ts/api/sysmsg.ts:91](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L91)
 
 ___
 
 ### deleteAsync
 
-▸ **deleteAsync**(`msg_id`, `cb`, `json_extension`): `boolean`
+▸ **deleteAsync**(`msg_id`, `cb`, `jsonExtension`): `boolean`
 
 删除消息
 
@@ -1090,7 +1090,7 @@ ___
 | :------ | :------ | :------ |
 | `msg_id` | `number` | 消息id |
 | `cb` | [`NotifySingleSysmsgCallback`](../wiki/def.sysmsg_def#notifysinglesysmsgcallback) | 删除消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1100,13 +1100,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/sysmsg.ts:105](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L105)
+[ts/api/sysmsg.ts:105](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L105)
 
 ___
 
 ### deleteAllAsync
 
-▸ **deleteAllAsync**(`cb`, `json_extension`): `boolean`
+▸ **deleteAllAsync**(`cb`, `jsonExtension`): `boolean`
 
 全部删除
 
@@ -1120,7 +1120,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) | 删除消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1130,13 +1130,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L120)
+[ts/api/sysmsg.ts:120](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L120)
 
 ___
 
 ### setStatusByTypeAsync
 
-▸ **setStatusByTypeAsync**(`type`, `status`, `cb`, `json_extension`): `boolean`
+▸ **setStatusByTypeAsync**(`type`, `status`, `cb`, `jsonExtension`): `boolean`
 
 按类型设置系统通知状态
 
@@ -1152,7 +1152,7 @@ ___
 | `type` | [`NIMSysMsgType`](../wiki/def.sysmsg_def.NIMSysMsgType) | 类型 |
 | `status` | [`NIMSysMsgStatus`](../wiki/def.sysmsg_def.NIMSysMsgStatus) | 状态 |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1162,13 +1162,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L135)
+[ts/api/sysmsg.ts:135](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L135)
 
 ___
 
 ### deleteByTypeAsync
 
-▸ **deleteByTypeAsync**(`type`, `cb`, `json_extension`): `boolean`
+▸ **deleteByTypeAsync**(`type`, `cb`, `jsonExtension`): `boolean`
 
 按类型删除系统通知
 
@@ -1183,7 +1183,7 @@ ___
 | :------ | :------ | :------ |
 | `type` | [`NIMSysMsgType`](../wiki/def.sysmsg_def.NIMSysMsgType) | 类型 |
 | `cb` | [`NotifySysmsgResCallback`](../wiki/def.sysmsg_def#notifysysmsgrescallback) | 回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1193,7 +1193,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/sysmsg.ts:152](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L152)
+[ts/api/sysmsg.ts:152](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L152)
 
 ## Properties
 
@@ -1253,7 +1253,7 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L18)
+[ts/api/sysmsg.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L18)
 
 ## Constructors
 
@@ -1263,4 +1263,4 @@ ___
 
 #### Defined in
 
-[ts/api/sysmsg.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/sysmsg.ts#L19)
+[ts/api/sysmsg.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/sysmsg.ts#L19)

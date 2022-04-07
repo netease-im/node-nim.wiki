@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/def/talkex_def.ts:5](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L5)
+[ts/def/talkex_def.ts:5](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L5)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:6](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L6)
+[ts/def/talkex_def.ts:6](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L6)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L7)
+[ts/def/talkex_def.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L7)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L8)
+[ts/def/talkex_def.ts:8](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L8)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:9](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L9)
+[ts/def/talkex_def.ts:9](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L9)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:10](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L10)
+[ts/def/talkex_def.ts:10](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L10)
 
 ___
 
@@ -82,4 +82,4 @@ ___
 
 #### Defined in
 
-[ts/def/talkex_def.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talkex_def.ts#L11)
+[ts/def/talkex_def.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talkex_def.ts#L11)

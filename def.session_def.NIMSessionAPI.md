@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[ts/def/session_def.ts:104](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L104)
+[ts/def/session_def.ts:104](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L104)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:106](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L106)
+[ts/def/session_def.ts:106](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L106)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:108](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L108)
+[ts/def/session_def.ts:108](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L108)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L110)
+[ts/def/session_def.ts:110](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L110)
 
 ___
 
@@ -127,13 +127,13 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:112](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L112)
+[ts/def/session_def.ts:112](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L112)
 
 ___
 
 ### QueryLastFewSessionAsync
 
-▸ **QueryLastFewSessionAsync**(`limit`, `cb`, `json_extension`): `void`
+▸ **QueryLastFewSessionAsync**(`limit`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -141,7 +141,7 @@ ___
 | :------ | :------ |
 | `limit` | `number` |
 | `cb` | [`QuerySessionListCallback`](../wiki/def.session_def#querysessionlistcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -149,13 +149,13 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:114](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L114)
+[ts/def/session_def.ts:114](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L114)
 
 ___
 
 ### QueryAllRecentSessionAsync
 
-▸ **QueryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `json_extension`): `void`
+▸ **QueryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -163,7 +163,7 @@ ___
 | :------ | :------ |
 | `msg_excluded_type_list` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType)[] |
 | `cb` | [`QuerySessionListCallback`](../wiki/def.session_def#querysessionlistcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:116](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L116)
+[ts/def/session_def.ts:116](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L116)
 
 ___
 
@@ -194,20 +194,20 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:118](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L118)
+[ts/def/session_def.ts:118](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L118)
 
 ___
 
 ### DeleteAllRecentSession
 
-▸ **DeleteAllRecentSession**(`cb`, `json_extension`): `void`
+▸ **DeleteAllRecentSession**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -215,7 +215,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L120)
+[ts/def/session_def.ts:120](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L120)
 
 ___
 
@@ -238,13 +238,13 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L122)
+[ts/def/session_def.ts:122](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L122)
 
 ___
 
 ### SetUnreadCountZeroAsync
 
-▸ **SetUnreadCountZeroAsync**(`type`, `id`, `cb`, `json_extension`): `boolean`
+▸ **SetUnreadCountZeroAsync**(`type`, `id`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -253,7 +253,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `id` | `string` |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:124](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L124)
+[ts/def/session_def.ts:124](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L124)
 
 ___
 
@@ -283,13 +283,13 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L126)
+[ts/def/session_def.ts:126](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L126)
 
 ___
 
 ### SetSessionTop
 
-▸ **SetSessionTop**(`type`, `id`, `top`, `cb`, `json_extension`): `boolean`
+▸ **SetSessionTop**(`type`, `id`, `top`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -299,7 +299,7 @@ ___
 | `id` | `string` |
 | `top` | `boolean` |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -307,13 +307,13 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:129](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L129)
+[ts/def/session_def.ts:129](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L129)
 
 ___
 
 ### SetSessionExtendData
 
-▸ **SetSessionExtendData**(`type`, `id`, `data`, `cb`, `json_extension`): `boolean`
+▸ **SetSessionExtendData**(`type`, `id`, `data`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -323,7 +323,7 @@ ___
 | `id` | `string` |
 | `data` | `string` |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -331,20 +331,20 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:131](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L131)
+[ts/def/session_def.ts:131](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L131)
 
 ___
 
 ### SetAllUnreadCountZeroAsync
 
-▸ **SetAllUnreadCountZeroAsync**(`cb`, `json_extension`): `boolean`
+▸ **SetAllUnreadCountZeroAsync**(`cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`SessionChangeCallback`](../wiki/def.session_def#sessionchangecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -352,13 +352,13 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:133](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L133)
+[ts/def/session_def.ts:133](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L133)
 
 ___
 
 ### QuerySessionDataById
 
-▸ **QuerySessionDataById**(`type`, `id`, `cb`, `json_extension`): `void`
+▸ **QuerySessionDataById**(`type`, `id`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -367,7 +367,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `id` | `string` |
 | `cb` | [`QuerySessionDataCallback`](../wiki/def.session_def#querysessiondatacallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -375,7 +375,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L135)
+[ts/def/session_def.ts:135](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L135)
 
 ___
 
@@ -397,7 +397,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:137](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L137)
+[ts/def/session_def.ts:137](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L137)
 
 ___
 
@@ -417,7 +417,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:139](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L139)
+[ts/def/session_def.ts:139](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L139)
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:141](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L141)
+[ts/def/session_def.ts:141](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L141)
 
 ___
 
@@ -460,4 +460,4 @@ ___
 
 #### Defined in
 
-[ts/def/session_def.ts:143](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/session_def.ts#L143)
+[ts/def/session_def.ts:143](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/session_def.ts#L143)

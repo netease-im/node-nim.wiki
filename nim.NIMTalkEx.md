@@ -857,7 +857,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L18)
+[ts/api/talkex.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L18)
 
 ▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -874,7 +874,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L19)
+[ts/api/talkex.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L19)
 
 ▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -891,7 +891,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L20)
+[ts/api/talkex.ts:20](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L20)
 
 ▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -908,7 +908,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L21)
+[ts/api/talkex.ts:21](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L21)
 
 ▸ **on**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -925,7 +925,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L22)
+[ts/api/talkex.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L22)
 
 ___
 
@@ -946,7 +946,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L23)
+[ts/api/talkex.ts:23](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L23)
 
 ▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -963,7 +963,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L24)
+[ts/api/talkex.ts:24](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L24)
 
 ▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -980,7 +980,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L25)
+[ts/api/talkex.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L25)
 
 ▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -997,7 +997,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L26)
+[ts/api/talkex.ts:26](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L26)
 
 ▸ **once**(`event`, `listener`): [`NIMTalkEx`](../wiki/nim.NIMTalkEx)
 
@@ -1014,7 +1014,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:27](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L27)
+[ts/api/talkex.ts:27](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L27)
 
 ___
 
@@ -1030,7 +1030,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:38](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L38)
+[ts/api/talkex.ts:38](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L38)
 
 ___
 
@@ -1055,7 +1055,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:48](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L48)
+[ts/api/talkex.ts:48](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L48)
 
 ___
 
@@ -1080,7 +1080,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:57](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L57)
+[ts/api/talkex.ts:57](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L57)
 
 ___
 
@@ -1106,7 +1106,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L67)
+[ts/api/talkex.ts:67](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L67)
 
 ___
 
@@ -1131,7 +1131,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:76](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L76)
+[ts/api/talkex.ts:76](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L76)
 
 ___
 
@@ -1157,7 +1157,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:86](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L86)
+[ts/api/talkex.ts:86](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L86)
 
 ___
 
@@ -1183,7 +1183,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:96](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L96)
+[ts/api/talkex.ts:96](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L96)
 
 ___
 
@@ -1208,7 +1208,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:105](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L105)
+[ts/api/talkex.ts:105](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L105)
 
 ___
 
@@ -1234,7 +1234,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:116](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L116)
+[ts/api/talkex.ts:116](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L116)
 
 ___
 
@@ -1259,7 +1259,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:125](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L125)
+[ts/api/talkex.ts:125](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L125)
 
 ___
 
@@ -1284,7 +1284,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:134](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L134)
+[ts/api/talkex.ts:134](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L134)
 
 ___
 
@@ -1310,7 +1310,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talkex.ts:144](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L144)
+[ts/api/talkex.ts:144](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L144)
 
 ## Properties
 
@@ -1370,7 +1370,7 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:31](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L31)
+[ts/api/talkex.ts:31](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L31)
 
 ## Constructors
 
@@ -1380,4 +1380,4 @@ ___
 
 #### Defined in
 
-[ts/api/talkex.ts:32](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talkex.ts#L32)
+[ts/api/talkex.ts:32](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talkex.ts#L32)

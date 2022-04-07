@@ -53,13 +53,13 @@
 
 #### Defined in
 
-[ts/def/team_def.ts:135](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L135)
+[ts/def/team_def.ts:135](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L135)
 
 ___
 
 ### CreateTeamAsync
 
-▸ **CreateTeamAsync**(`info`, `ids`, `invitationPostscript`, `cb`, `json_extension`): `boolean`
+▸ **CreateTeamAsync**(`info`, `ids`, `invitationPostscript`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -69,7 +69,7 @@ ___
 | `ids` | `string`[] |
 | `invitationPostscript` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -77,13 +77,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:137](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L137)
+[ts/def/team_def.ts:137](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L137)
 
 ___
 
 ### InviteAsync
 
-▸ **InviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `json_extension`): `boolean`
+▸ **InviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -94,7 +94,7 @@ ___
 | `invitationPostscript` | `string` |
 | `invitationAttachment` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -102,13 +102,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:144](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L144)
+[ts/def/team_def.ts:144](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L144)
 
 ___
 
 ### KickAsync
 
-▸ **KickAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **KickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -117,7 +117,7 @@ ___
 | `tid` | `string` |
 | `ids` | `string`[] |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -125,13 +125,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:151](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L151)
+[ts/def/team_def.ts:151](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L151)
 
 ___
 
 ### LeaveAsync
 
-▸ **LeaveAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **LeaveAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -139,7 +139,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -147,13 +147,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:156](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L156)
+[ts/def/team_def.ts:156](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L156)
 
 ___
 
 ### DismissAsync
 
-▸ **DismissAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **DismissAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -161,7 +161,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -169,13 +169,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:160](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L160)
+[ts/def/team_def.ts:160](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L160)
 
 ___
 
 ### UpdateTeamInfoAsync
 
-▸ **UpdateTeamInfoAsync**(`tid`, `info`, `cb`, `json_extension`): `boolean`
+▸ **UpdateTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -184,7 +184,7 @@ ___
 | `tid` | `string` |
 | `info` | [`TeamInfo`](../wiki/def.team_def.TeamInfo) |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -192,13 +192,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:164](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L164)
+[ts/def/team_def.ts:164](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L164)
 
 ___
 
 ### ApplyJoinAsync
 
-▸ **ApplyJoinAsync**(`tid`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **ApplyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -207,7 +207,7 @@ ___
 | `tid` | `string` |
 | `reason` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -215,13 +215,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:169](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L169)
+[ts/def/team_def.ts:169](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L169)
 
 ___
 
 ### PassJoinApplyAsync
 
-▸ **PassJoinApplyAsync**(`tid`, `applicantId`, `cb`, `json_extension`): `boolean`
+▸ **PassJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -230,7 +230,7 @@ ___
 | `tid` | `string` |
 | `applicantId` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -238,13 +238,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:174](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L174)
+[ts/def/team_def.ts:174](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L174)
 
 ___
 
 ### RejectJoinApplyAsync
 
-▸ **RejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **RejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -254,7 +254,7 @@ ___
 | `applicantId` | `string` |
 | `reason` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -262,13 +262,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:179](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L179)
+[ts/def/team_def.ts:179](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L179)
 
 ___
 
 ### AddManagersAsync
 
-▸ **AddManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **AddManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -277,7 +277,7 @@ ___
 | `tid` | `string` |
 | `ids` | `string`[] |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -285,13 +285,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:185](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L185)
+[ts/def/team_def.ts:185](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L185)
 
 ___
 
 ### RemoveManagersAsync
 
-▸ **RemoveManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **RemoveManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -300,7 +300,7 @@ ___
 | `tid` | `string` |
 | `ids` | `string`[] |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -308,13 +308,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:190](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L190)
+[ts/def/team_def.ts:190](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L190)
 
 ___
 
 ### TransferTeamAsync
 
-▸ **TransferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `json_extension`): `boolean`
+▸ **TransferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -324,7 +324,7 @@ ___
 | `newOwnerId` | `string` |
 | `isLeave` | `boolean` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -332,13 +332,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:195](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L195)
+[ts/def/team_def.ts:195](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L195)
 
 ___
 
 ### UpdateMyPropertyAsync
 
-▸ **UpdateMyPropertyAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **UpdateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -346,7 +346,7 @@ ___
 | :------ | :------ |
 | `prop` | [`TeamMemberProperty`](../wiki/def.team_def.TeamMemberProperty) |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -354,13 +354,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:201](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L201)
+[ts/def/team_def.ts:201](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L201)
 
 ___
 
 ### UpdateOtherNickAsync
 
-▸ **UpdateOtherNickAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **UpdateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -368,7 +368,7 @@ ___
 | :------ | :------ |
 | `prop` | [`TeamMemberProperty`](../wiki/def.team_def.TeamMemberProperty) |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -376,13 +376,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:205](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L205)
+[ts/def/team_def.ts:205](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L205)
 
 ___
 
 ### AcceptInvitationAsync
 
-▸ **AcceptInvitationAsync**(`tid`, `inviterId`, `cb`, `json_extension`): `boolean`
+▸ **AcceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -391,7 +391,7 @@ ___
 | `tid` | `string` |
 | `inviterId` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -399,13 +399,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:209](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L209)
+[ts/def/team_def.ts:209](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L209)
 
 ___
 
 ### RejectInvitationAsync
 
-▸ **RejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **RejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -415,7 +415,7 @@ ___
 | `inviterId` | `string` |
 | `reason` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -423,20 +423,20 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:214](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L214)
+[ts/def/team_def.ts:214](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L214)
 
 ___
 
 ### QueryAllMyTeamsAsync
 
-▸ **QueryAllMyTeamsAsync**(`cb`, `json_extension`): `void`
+▸ **QueryAllMyTeamsAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`QueryAllMyTeamsCallback`](../wiki/def.team_def#queryallmyteamscallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -444,20 +444,20 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:220](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L220)
+[ts/def/team_def.ts:220](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L220)
 
 ___
 
 ### QueryAllMyTeamsInfoAsync
 
-▸ **QueryAllMyTeamsInfoAsync**(`cb`, `json_extension`): `void`
+▸ **QueryAllMyTeamsInfoAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`QueryAllMyTeamsInfoCallback`](../wiki/def.team_def#queryallmyteamsinfocallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -465,20 +465,20 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:222](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L222)
+[ts/def/team_def.ts:222](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L222)
 
 ___
 
 ### QueryMyAllMemberInfosAsync
 
-▸ **QueryMyAllMemberInfosAsync**(`cb`, `json_extension`): `void`
+▸ **QueryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`QueryMyAllMemberInfosCallback`](../wiki/def.team_def#querymyallmemberinfoscallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -486,13 +486,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:224](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L224)
+[ts/def/team_def.ts:224](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L224)
 
 ___
 
 ### QueryTeamMembersAsync
 
-▸ **QueryTeamMembersAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QueryTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -500,7 +500,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`QueryTeamMembersCallback`](../wiki/def.team_def#queryteammemberscallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -508,13 +508,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:226](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L226)
+[ts/def/team_def.ts:226](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L226)
 
 ___
 
 ### QueryTeamMemberAsync
 
-▸ **QueryTeamMemberAsync**(`tid`, `id`, `cb`, `json_extension`): `void`
+▸ **QueryTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -523,7 +523,7 @@ ___
 | `tid` | `string` |
 | `id` | `string` |
 | `cb` | [`QueryTeamMemberCallback`](../wiki/def.team_def#queryteammembercallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -531,13 +531,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:228](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L228)
+[ts/def/team_def.ts:228](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L228)
 
 ___
 
 ### QueryTeamInfoAsync
 
-▸ **QueryTeamInfoAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QueryTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -545,7 +545,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`QueryTeamInfoCallback`](../wiki/def.team_def#queryteaminfocallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -553,13 +553,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:233](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L233)
+[ts/def/team_def.ts:233](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L233)
 
 ___
 
 ### QueryTeamInfoOnlineAsync
 
-▸ **QueryTeamInfoOnlineAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QueryTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -567,7 +567,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -575,13 +575,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:235](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L235)
+[ts/def/team_def.ts:235](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L235)
 
 ___
 
 ### MuteMemberAsync
 
-▸ **MuteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **MuteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -591,7 +591,7 @@ ___
 | `member_id` | `string` |
 | `set_mute` | `boolean` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -599,13 +599,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:237](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L237)
+[ts/def/team_def.ts:237](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L237)
 
 ___
 
 ### QueryMuteListOnlineAsync
 
-▸ **QueryMuteListOnlineAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **QueryMuteListOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -613,7 +613,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `cb` | [`QueryTeamMembersOnlineCallback`](../wiki/def.team_def#queryteammembersonlinecallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -621,13 +621,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:243](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L243)
+[ts/def/team_def.ts:243](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L243)
 
 ___
 
 ### MuteAsync
 
-▸ **MuteAsync**(`tid`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **MuteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -636,7 +636,7 @@ ___
 | `tid` | `string` |
 | `set_mute` | `boolean` |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -644,13 +644,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:245](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L245)
+[ts/def/team_def.ts:245](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L245)
 
 ___
 
 ### TeamMsgAckRead
 
-▸ **TeamMsgAckRead**(`tid`, `msgs`, `cb`, `json_extension`): `void`
+▸ **TeamMsgAckRead**(`tid`, `msgs`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -659,7 +659,7 @@ ___
 | `tid` | `string` |
 | `msgs` | [`IMMessage`](../wiki/def.msglog_def.IMMessage)[] |
 | `cb` | [`TeamMsgAckReadCallback`](../wiki/def.team_def#teammsgackreadcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -667,13 +667,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:250](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L250)
+[ts/def/team_def.ts:250](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L250)
 
 ___
 
 ### TeamMsgQueryUnreadList
 
-▸ **TeamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `json_extension`): `void`
+▸ **TeamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -683,7 +683,7 @@ ___
 | `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
 | `accids` | `string`[] |
 | `cb` | [`TeamEventCallback`](../wiki/def.team_def#teameventcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -691,7 +691,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:255](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L255)
+[ts/def/team_def.ts:255](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L255)
 
 ___
 
@@ -713,13 +713,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:261](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L261)
+[ts/def/team_def.ts:261](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L261)
 
 ___
 
 ### QueryTeamInfoByKeywordAsync
 
-▸ **QueryTeamInfoByKeywordAsync**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **QueryTeamInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -727,7 +727,7 @@ ___
 | :------ | :------ |
 | `keyword` | `string` |
 | `cb` | [`QueryTeamsInfoCallback`](../wiki/def.team_def#queryteamsinfocallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -735,13 +735,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:265](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L265)
+[ts/def/team_def.ts:265](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L265)
 
 ___
 
 ### UpdateTInfoLocal
 
-▸ **UpdateTInfoLocal**(`infos`, `cb`, `json_extension`): `void`
+▸ **UpdateTInfoLocal**(`infos`, `cb`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -749,7 +749,7 @@ ___
 | :------ | :------ |
 | `infos` | [`TeamInfo`](../wiki/def.team_def.TeamInfo)[] |
 | `cb` | [`UpdateTInfoLocalCallback`](../wiki/def.team_def#updatetinfolocalcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -757,13 +757,13 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:269](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L269)
+[ts/def/team_def.ts:269](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L269)
 
 ___
 
 ### GetTeamInfoBatchSFTrans
 
-▸ **GetTeamInfoBatchSFTrans**(`cb`, `time_tag`, `json_extension`): `void`
+▸ **GetTeamInfoBatchSFTrans**(`cb`, `time_tag`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -771,7 +771,7 @@ ___
 | :------ | :------ |
 | `cb` | [`GetTeamInfoBatchSFTransCallback`](../wiki/def.team_def#getteaminfobatchsftranscallback) |
 | `time_tag` | `number` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -779,7 +779,7 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:271](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L271)
+[ts/def/team_def.ts:271](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L271)
 
 ___
 
@@ -800,4 +800,4 @@ ___
 
 #### Defined in
 
-[ts/def/team_def.ts:273](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/team_def.ts#L273)
+[ts/def/team_def.ts:273](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/team_def.ts#L273)

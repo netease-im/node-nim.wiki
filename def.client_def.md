@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[ts/def/client_def.ts:287](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L287)
+[ts/def/client_def.ts:287](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L287)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:288](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L288)
+[ts/def/client_def.ts:288](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L288)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:289](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L289)
+[ts/def/client_def.ts:289](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L289)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:290](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L290)
+[ts/def/client_def.ts:290](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L290)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:291](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L291)
+[ts/def/client_def.ts:291](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L291)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:292](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L292)
+[ts/def/client_def.ts:292](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L292)
 
 ___
 
@@ -196,7 +196,7 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:293](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L293)
+[ts/def/client_def.ts:293](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L293)
 
 ___
 
@@ -222,4 +222,4 @@ ___
 
 #### Defined in
 
-[ts/def/client_def.ts:294](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/client_def.ts#L294)
+[ts/def/client_def.ts:294](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/client_def.ts#L294)

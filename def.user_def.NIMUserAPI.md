@@ -29,13 +29,13 @@
 
 #### Defined in
 
-[ts/def/user_def.ts:55](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L55)
+[ts/def/user_def.ts:55](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L55)
 
 ___
 
 ### SetBlack
 
-▸ **SetBlack**(`accid`, `setBlack`, `cb`, `json_extension`): `boolean`
+▸ **SetBlack**(`accid`, `setBlack`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -44,7 +44,7 @@ ___
 | `accid` | `string` |
 | `setBlack` | `boolean` |
 | `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -52,13 +52,13 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:57](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L57)
+[ts/def/user_def.ts:57](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L57)
 
 ___
 
 ### SetMute
 
-▸ **SetMute**(`accid`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **SetMute**(`accid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -67,7 +67,7 @@ ___
 | `accid` | `string` |
 | `set_mute` | `boolean` |
 | `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -75,20 +75,20 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:59](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L59)
+[ts/def/user_def.ts:59](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L59)
 
 ___
 
 ### GetMutelist
 
-▸ **GetMutelist**(`cb`, `json_extension`): `void`
+▸ **GetMutelist**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -96,20 +96,20 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:61](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L61)
+[ts/def/user_def.ts:61](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L61)
 
 ___
 
 ### GetBlacklist
 
-▸ **GetBlacklist**(`cb`, `json_extension`): `void`
+▸ **GetBlacklist**(`cb`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -117,13 +117,13 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:63](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L63)
+[ts/def/user_def.ts:63](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L63)
 
 ___
 
 ### GetUserNameCard
 
-▸ **GetUserNameCard**(`accids`, `cb`, `json_extension`): `boolean`
+▸ **GetUserNameCard**(`accids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -131,7 +131,7 @@ ___
 | :------ | :------ |
 | `accids` | `string`[] |
 | `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -139,13 +139,13 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:65](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L65)
+[ts/def/user_def.ts:65](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L65)
 
 ___
 
 ### GetUserNameCardOnline
 
-▸ **GetUserNameCardOnline**(`accids`, `cb`, `json_extension`): `boolean`
+▸ **GetUserNameCardOnline**(`accids`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -153,7 +153,7 @@ ___
 | :------ | :------ |
 | `accids` | `string`[] |
 | `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -161,13 +161,13 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L67)
+[ts/def/user_def.ts:67](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L67)
 
 ___
 
 ### UpdateMyUserNameCard
 
-▸ **UpdateMyUserNameCard**(`nameCard`, `cb`, `json_extension`): `boolean`
+▸ **UpdateMyUserNameCard**(`nameCard`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -175,7 +175,7 @@ ___
 | :------ | :------ |
 | `nameCard` | [`UserNameCard`](../wiki/def.user_def.UserNameCard) |
 | `cb` | [`UpdateMyUserNameCardCallback`](../wiki/def.user_def#updatemyusernamecardcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -183,13 +183,13 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:69](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L69)
+[ts/def/user_def.ts:69](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L69)
 
 ___
 
 ### QueryUserListByKeyword
 
-▸ **QueryUserListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **QueryUserListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -197,7 +197,7 @@ ___
 | :------ | :------ |
 | `keyword` | `string` |
 | `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:71](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L71)
+[ts/def/user_def.ts:71](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L71)
 
 ___
 
@@ -227,4 +227,4 @@ ___
 
 #### Defined in
 
-[ts/def/user_def.ts:73](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/user_def.ts#L73)
+[ts/def/user_def.ts:73](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/user_def.ts#L73)

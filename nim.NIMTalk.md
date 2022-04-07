@@ -851,7 +851,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:15](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L15)
+[ts/api/talk.ts:15](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L15)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -868,7 +868,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L16)
+[ts/api/talk.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L16)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -885,7 +885,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L17)
+[ts/api/talk.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L17)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -902,7 +902,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L18)
+[ts/api/talk.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L18)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -919,7 +919,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L19)
+[ts/api/talk.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L19)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -936,7 +936,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L20)
+[ts/api/talk.ts:20](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L20)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -953,7 +953,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L21)
+[ts/api/talk.ts:21](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L21)
 
 ▸ **on**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -970,7 +970,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L22)
+[ts/api/talk.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L22)
 
 ___
 
@@ -991,7 +991,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L23)
+[ts/api/talk.ts:23](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L23)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1008,7 +1008,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:24](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L24)
+[ts/api/talk.ts:24](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L24)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1025,7 +1025,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L25)
+[ts/api/talk.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L25)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1042,7 +1042,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L26)
+[ts/api/talk.ts:26](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L26)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1059,7 +1059,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:27](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L27)
+[ts/api/talk.ts:27](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L27)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1076,7 +1076,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:28](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L28)
+[ts/api/talk.ts:28](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L28)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1093,7 +1093,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:29](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L29)
+[ts/api/talk.ts:29](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L29)
 
 ▸ **once**(`event`, `listener`): [`NIMTalk`](../wiki/nim.NIMTalk)
 
@@ -1110,7 +1110,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:30](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L30)
+[ts/api/talk.ts:30](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L30)
 
 ___
 
@@ -1126,13 +1126,13 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:41](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L41)
+[ts/api/talk.ts:41](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L41)
 
 ___
 
 ### sendMsg
 
-▸ **sendMsg**(`msg`, `json_extension`): `void`
+▸ **sendMsg**(`msg`, `jsonExtension`): `void`
 
 发送消息
 
@@ -1141,7 +1141,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) | - |
-| `json_extension` | `string` | json扩展参数（备用,目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用,目前不需要） |
 
 #### Returns
 
@@ -1151,13 +1151,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talk.ts:51](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L51)
+[ts/api/talk.ts:51](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L51)
 
 ___
 
 ### stopSendMsg
 
-▸ **stopSendMsg**(`clientMsgId`, `type`, `json_extension`): `void`
+▸ **stopSendMsg**(`clientMsgId`, `type`, `jsonExtension`): `void`
 
 停止正在发送中的消息（目前只支持发送文件消息时的终止）
 
@@ -1167,7 +1167,7 @@ ___
 | :------ | :------ | :------ |
 | `clientMsgId` | `string` | - |
 | `type` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType) | 停止发送的消息类型 |
-| `json_extension` | `string` | json扩展参数（备用,目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用,目前不需要） |
 
 #### Returns
 
@@ -1177,13 +1177,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talk.ts:62](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L62)
+[ts/api/talk.ts:62](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L62)
 
 ___
 
 ### recallMsg
 
-▸ **recallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `json_extension`): `void`
+▸ **recallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `jsonExtension`): `void`
 
 撤回消息
 
@@ -1205,7 +1205,7 @@ ___
 | `cb` | [`RecallMsgsCallback`](../wiki/def.talk_def#recallmsgscallback) | 回调 |
 | `apnstext` | `string` | - |
 | `pushpayloadconst` | `string` | - |
-| `json_extension` | `string` | - |
+| `jsonExtension` | `string` | - |
 
 #### Returns
 
@@ -1213,7 +1213,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:82](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L82)
+[ts/api/talk.ts:82](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L82)
 
 ___
 
@@ -1237,7 +1237,7 @@ string	消息如果有附件，不管是否已下载，返回附件的本地路�
 
 #### Defined in
 
-[ts/api/talk.ts:95](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L95)
+[ts/api/talk.ts:95](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L95)
 
 ___
 
@@ -1262,7 +1262,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/talk.ts:105](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L105)
+[ts/api/talk.ts:105](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L105)
 
 ## Properties
 
@@ -1322,7 +1322,7 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:34](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L34)
+[ts/api/talk.ts:34](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L34)
 
 ## Constructors
 
@@ -1332,4 +1332,4 @@ ___
 
 #### Defined in
 
-[ts/api/talk.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/talk.ts#L35)
+[ts/api/talk.ts:35](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/talk.ts#L35)

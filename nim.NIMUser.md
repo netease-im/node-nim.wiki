@@ -855,7 +855,7 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L11)
+[ts/api/user.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L11)
 
 ▸ **on**(`event`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
@@ -872,7 +872,7 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L12)
+[ts/api/user.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L12)
 
 ___
 
@@ -893,7 +893,7 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L13)
+[ts/api/user.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L13)
 
 ▸ **once**(`event`, `listener`): [`NIMUser`](../wiki/nim.NIMUser)
 
@@ -910,7 +910,7 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:14](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L14)
+[ts/api/user.ts:14](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L14)
 
 ___
 
@@ -926,13 +926,13 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:25](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L25)
+[ts/api/user.ts:25](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L25)
 
 ___
 
 ### setBlack
 
-▸ **setBlack**(`accid`, `setBlack`, `cb`, `json_extension`): `boolean`
+▸ **setBlack**(`accid`, `setBlack`, `cb`, `jsonExtension`): `boolean`
 
 设置、取消设置黑名单
 
@@ -949,7 +949,7 @@ ___
 | `accid` | `string` | 好友id |
 | `setBlack` | `boolean` | - |
 | `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -959,13 +959,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/user.ts:41](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L41)
+[ts/api/user.ts:41](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L41)
 
 ___
 
 ### setMute
 
-▸ **setMute**(`accid`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **setMute**(`accid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 设置、取消设置静音名单
 
@@ -982,7 +982,7 @@ ___
 | `accid` | `string` | 好友id |
 | `set_mute` | `boolean` | 取消或设置 |
 | `cb` | [`SetRelationCallback`](../wiki/def.user_def#setrelationcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -992,13 +992,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/user.ts:57](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L57)
+[ts/api/user.ts:57](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L57)
 
 ___
 
 ### getMutelist
 
-▸ **getMutelist**(`cb`, `json_extension`): `void`
+▸ **getMutelist**(`cb`, `jsonExtension`): `void`
 
 获得静音名单列表
 
@@ -1012,7 +1012,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1022,13 +1022,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/user.ts:70](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L70)
+[ts/api/user.ts:70](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L70)
 
 ___
 
 ### getBlacklist
 
-▸ **getBlacklist**(`cb`, `json_extension`): `void`
+▸ **getBlacklist**(`cb`, `jsonExtension`): `void`
 
 获得黑名单名单
 
@@ -1037,7 +1037,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`GetSpecialListCallback`](../wiki/def.user_def#getspeciallistcallback) |  |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1047,13 +1047,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/user.ts:79](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L79)
+[ts/api/user.ts:79](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L79)
 
 ___
 
 ### getUserNameCard
 
-▸ **getUserNameCard**(`accids`, `cb`, `json_extension`): `boolean`
+▸ **getUserNameCard**(`accids`, `cb`, `jsonExtension`): `boolean`
 
 获取本地的指定帐号的用户名片
 
@@ -1071,7 +1071,7 @@ ___
 | :------ | :------ | :------ |
 | `accids` | `string`[] |  |
 | `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1081,13 +1081,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/user.ts:96](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L96)
+[ts/api/user.ts:96](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L96)
 
 ___
 
 ### getUserNameCardOnline
 
-▸ **getUserNameCardOnline**(`accids`, `cb`, `json_extension`): `boolean`
+▸ **getUserNameCardOnline**(`accids`, `cb`, `jsonExtension`): `boolean`
 
 在线查询指定帐号的用户名片
 
@@ -1105,7 +1105,7 @@ ___
 | :------ | :------ | :------ |
 | `accids` | `string`[] |  |
 | `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1115,13 +1115,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/user.ts:113](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L113)
+[ts/api/user.ts:113](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L113)
 
 ___
 
 ### updateMyUserNameCard
 
-▸ **updateMyUserNameCard**(`nameCard`, `cb`, `json_extension`): `boolean`
+▸ **updateMyUserNameCard**(`nameCard`, `cb`, `jsonExtension`): `boolean`
 
 更新自己的用户名片
 
@@ -1137,7 +1137,7 @@ ___
 | :------ | :------ | :------ |
 | `nameCard` | [`UserNameCard`](../wiki/def.user_def.UserNameCard) | - |
 | `cb` | [`UpdateMyUserNameCardCallback`](../wiki/def.user_def#updatemyusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1147,13 +1147,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/user.ts:128](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L128)
+[ts/api/user.ts:128](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L128)
 
 ___
 
 ### queryUserListByKeyword
 
-▸ **queryUserListByKeyword**(`keyword`, `cb`, `json_extension`): `boolean`
+▸ **queryUserListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
 
 获取本地的指定帐号的用户名片
 
@@ -1163,7 +1163,7 @@ ___
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
 | `cb` | [`GetUserNameCardCallback`](../wiki/def.user_def#getusernamecardcallback) | 操作结果回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1173,7 +1173,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/user.ts:138](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L138)
+[ts/api/user.ts:138](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L138)
 
 ___
 
@@ -1199,7 +1199,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/user.ts:148](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L148)
+[ts/api/user.ts:148](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L148)
 
 ## Properties
 
@@ -1259,7 +1259,7 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L18)
+[ts/api/user.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L18)
 
 ## Constructors
 
@@ -1269,4 +1269,4 @@ ___
 
 #### Defined in
 
-[ts/api/user.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/user.ts#L19)
+[ts/api/user.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/user.ts#L19)

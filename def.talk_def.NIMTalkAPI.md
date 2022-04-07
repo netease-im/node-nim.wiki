@@ -25,20 +25,20 @@
 
 #### Defined in
 
-[ts/def/talk_def.ts:47](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L47)
+[ts/def/talk_def.ts:47](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L47)
 
 ___
 
 ### SendMsg
 
-▸ **SendMsg**(`msg`, `json_extension`): `void`
+▸ **SendMsg**(`msg`, `jsonExtension`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/def.msglog_def.IMMessage) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -46,13 +46,13 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:49](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L49)
+[ts/def/talk_def.ts:49](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L49)
 
 ___
 
 ### StopSendMsg
 
-▸ **StopSendMsg**(`clientMsgId`, `type`, `json_extension`): `void`
+▸ **StopSendMsg**(`clientMsgId`, `type`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -60,7 +60,7 @@ ___
 | :------ | :------ |
 | `clientMsgId` | `string` |
 | `type` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -68,13 +68,13 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:52](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L52)
+[ts/def/talk_def.ts:52](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L52)
 
 ___
 
 ### RecallMsg
 
-▸ **RecallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `json_extension`): `void`
+▸ **RecallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `jsonExtension`): `void`
 
 #### Parameters
 
@@ -85,7 +85,7 @@ ___
 | `cb` | [`RecallMsgsCallback`](../wiki/def.talk_def#recallmsgscallback) |
 | `apnstext` | `string` |
 | `pushpayloadconst` | `string` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:56](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L56)
+[ts/def/talk_def.ts:56](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L56)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:63](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L63)
+[ts/def/talk_def.ts:63](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L63)
 
 ___
 
@@ -134,4 +134,4 @@ ___
 
 #### Defined in
 
-[ts/def/talk_def.ts:65](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/talk_def.ts#L65)
+[ts/def/talk_def.ts:65](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/talk_def.ts#L65)

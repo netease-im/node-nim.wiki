@@ -879,7 +879,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L17)
+[ts/api/msglog.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L17)
 
 ▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
@@ -896,7 +896,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:18](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L18)
+[ts/api/msglog.ts:18](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L18)
 
 ▸ **on**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
@@ -913,7 +913,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L19)
+[ts/api/msglog.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L19)
 
 ___
 
@@ -934,7 +934,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:20](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L20)
+[ts/api/msglog.ts:20](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L20)
 
 ▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
@@ -951,7 +951,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L21)
+[ts/api/msglog.ts:21](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L21)
 
 ▸ **once**(`event`, `listener`): [`NIMMsgLog`](../wiki/nim.NIMMsgLog)
 
@@ -968,7 +968,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:22](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L22)
+[ts/api/msglog.ts:22](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L22)
 
 ___
 
@@ -984,13 +984,13 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:33](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L33)
+[ts/api/msglog.ts:33](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L33)
 
 ___
 
 ### queryMsgByIDAysnc
 
-▸ **queryMsgByIDAysnc**(`clientMsgId`, `cb`, `json_extension`): `boolean`
+▸ **queryMsgByIDAysnc**(`clientMsgId`, `cb`, `jsonExtension`): `boolean`
 
 根据消息ID查询本地（单条）消息
 
@@ -1005,7 +1005,7 @@ ___
 | :------ | :------ | :------ |
 | `clientMsgId` | `string` | 客户端消息ID |
 | `cb` | [`QuerySingleMsgCallback`](../wiki/def.msglog_def#querysinglemsgcallback) | 查询本地消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1015,13 +1015,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:47](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L47)
+[ts/api/msglog.ts:47](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L47)
 
 ___
 
 ### queryMsgAsync
 
-▸ **queryMsgAsync**(`accid`, `to_type`, `limit_count`, `anchor_msg_time`, `cb`, `json_extension`): `boolean`
+▸ **queryMsgAsync**(`accid`, `to_type`, `limit_count`, `anchor_msg_time`, `cb`, `jsonExtension`): `boolean`
 
 查询本地消息
 
@@ -1039,7 +1039,7 @@ ___
 | `limit_count` | `number` | 一次查询数量，建议20 |
 | `anchor_msg_time` | `number` | 作为此次查询的定位点的消息历史的消息时间戳（上次查询最后一条消息的时间戳，按指定的时间的顺序起查，默认为逆序，2.4.0之前命名为last_name） |
 | `cb` | [`QueryMsgCallback`](../wiki/def.msglog_def#querymsgcallback) | 查询本地消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1049,7 +1049,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L67)
+[ts/api/msglog.ts:67](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L67)
 
 ___
 
@@ -1081,7 +1081,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:87](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L87)
+[ts/api/msglog.ts:87](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L87)
 
 ___
 
@@ -1113,13 +1113,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:103](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L103)
+[ts/api/msglog.ts:103](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L103)
 
 ___
 
 ### queryMsgOfSpecifiedTypeInASessionAsync
 
-▸ **queryMsgOfSpecifiedTypeInASessionAsync**(`to_type`, `id`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `cb`, `json_extension`): `boolean`
+▸ **queryMsgOfSpecifiedTypeInASessionAsync**(`to_type`, `id`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `cb`, `jsonExtension`): `boolean`
 
 根据指定条件在一个会话中查询指定单个或多个类型的本地消息
 
@@ -1141,7 +1141,7 @@ ___
 | `reverse` | `boolean` | true：反向查询(按时间正序起查，正序排列)，false：按时间逆序起查，逆序排列（建议默认为false） |
 | `msgType` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType)[] | 检索的消息类型 |
 | `cb` | [`QueryMsgCallback`](../wiki/def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1151,13 +1151,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:125](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L125)
+[ts/api/msglog.ts:125](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L125)
 
 ___
 
 ### queryMsgByOptionsAsync
 
-▸ **queryMsgByOptionsAsync**(`queryRange`, `ids`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `searchContent`, `cb`, `json_extension`): `boolean`
+▸ **queryMsgByOptionsAsync**(`queryRange`, `ids`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `searchContent`, `cb`, `jsonExtension`): `boolean`
 
 根据指定条件查询本地消息,使用此接口可以完成全局搜索等功能,具体请参阅开发手册
 
@@ -1180,7 +1180,7 @@ ___
 | `msgType` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType) | 检索的消息类型（目前只支持kNIMMessageTypeText、kNIMMessageTypeImage和kNIMMessageTypeFile这三种类型消息） |
 | `searchContent` | `string` | 检索文本（目前只支持kNIMMessageTypeText和kNIMMessageTypeFile这两种类型消息的文本关键字检索，即支持文字消息和文件名的检索。如果合并检索，需使用未知类型消息kNIMMessageTypeUnknown） |
 | `cb` | [`QueryMsgCallback`](../wiki/def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1190,13 +1190,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:158](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L158)
+[ts/api/msglog.ts:158](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L158)
 
 ___
 
 ### batchStatusReadAsync
 
-▸ **batchStatusReadAsync**(`accid`, `to_type`, `cb`, `json_extension`): `boolean`
+▸ **batchStatusReadAsync**(`accid`, `to_type`, `cb`, `jsonExtension`): `boolean`
 
 批量设置已读状态
 
@@ -1212,7 +1212,7 @@ ___
 | `accid` | `string` | 查询id，account_id/uid或者tid |
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
 | `cb` | [`ModifyMultipleMsglogCallback`](../wiki/def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1222,13 +1222,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:184](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L184)
+[ts/api/msglog.ts:184](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L184)
 
 ___
 
 ### batchStatusDeleteAsync
 
-▸ **batchStatusDeleteAsync**(`accid`, `to_type`, `revert_by_query_online`, `cb`, `json_extension`): `boolean`
+▸ **batchStatusDeleteAsync**(`accid`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
 
 删除某个会话的全部聊天记录
 
@@ -1245,7 +1245,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
 | `cb` | [`ModifyMultipleMsglogCallback`](../wiki/def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1255,13 +1255,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:203](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L203)
+[ts/api/msglog.ts:203](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L203)
 
 ___
 
 ### setStatusAsync
 
-▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `json_extension`): `boolean`
+▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
 
 设置消息状态
 
@@ -1277,7 +1277,7 @@ ___
 | `msg_id` | `string` | 消息id |
 | `status` | [`NIMMsgLogStatus`](../wiki/def.msglog_def.NIMMsgLogStatus) | 消息状态枚举值 |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1287,13 +1287,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:222](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L222)
+[ts/api/msglog.ts:222](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L222)
 
 ___
 
 ### setSubStatusAsync
 
-▸ **setSubStatusAsync**(`msg_id`, `status`, `cb`, `json_extension`): `boolean`
+▸ **setSubStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
 
 设置消息子状态
 
@@ -1309,7 +1309,7 @@ ___
 | `msg_id` | `string` | 消息id |
 | `status` | [`NIMMsgLogSubStatus`](../wiki/def.msglog_def.NIMMsgLogSubStatus) | 消息子状态枚举值 |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1319,7 +1319,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:240](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L240)
+[ts/api/msglog.ts:240](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L240)
 
 ___
 
@@ -1353,13 +1353,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:260](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L260)
+[ts/api/msglog.ts:260](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L260)
 
 ___
 
 ### deleteBySessionTypeAsync
 
-▸ **deleteBySessionTypeAsync**(`delSessions`, `to_type`, `revert_by_query_online`, `cb`, `json_extension`): `boolean`
+▸ **deleteBySessionTypeAsync**(`delSessions`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
 
 删除指定会话类型的所有消息
 
@@ -1376,7 +1376,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
 | `cb` | [`ModifyMultipleMsglogCallback`](../wiki/def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1386,13 +1386,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:281](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L281)
+[ts/api/msglog.ts:281](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L281)
 
 ___
 
 ### deleteAsync
 
-▸ **deleteAsync**(`session_id`, `to_type`, `msg_id`, `cb`, `json_extension`): `boolean`
+▸ **deleteAsync**(`session_id`, `to_type`, `msg_id`, `cb`, `jsonExtension`): `boolean`
 
 删除指定一条消息
 
@@ -1409,7 +1409,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) | 会话类型 |
 | `msg_id` | `string` | 消息id |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1419,13 +1419,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:301](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L301)
+[ts/api/msglog.ts:301](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L301)
 
 ___
 
 ### deleteAllAsync
 
-▸ **deleteAllAsync**(`del_session`, `revert_by_query_online`, `cb`, `json_extension`): `boolean`
+▸ **deleteAllAsync**(`del_session`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
 
 删除全部消息历史
 
@@ -1441,7 +1441,7 @@ ___
 | `del_session` | `boolean` | 是否删除所有会话列表项（即全部最近联系人）。 ture则删除，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSessionCommandRemoveAll事件（不会触发每个会话项的kNIMSessionCommandRemove事件）； false则不删除，并将所有会话项的最后一条消息的状态kNIMSessionMsgStatus设置为已删除状态，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSession CommandAllMsgDeleted事件（不会触发每个会话项的kNIMSessionCommandUpdate事件，避免频繁通知上层）。 |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1451,13 +1451,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:323](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L323)
+[ts/api/msglog.ts:323](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L323)
 
 ___
 
 ### deleteMsgByTimeAsync
 
-▸ **deleteMsgByTimeAsync**(`session_id`, `to_type`, `revert_by_query_online`, `timestamp1`, `timestamp2`, `cb`, `json_extension`): `boolean`
+▸ **deleteMsgByTimeAsync**(`session_id`, `to_type`, `revert_by_query_online`, `timestamp1`, `timestamp2`, `cb`, `jsonExtension`): `boolean`
 
 根据时间段删除部分会话的历史消息
 
@@ -1476,7 +1476,7 @@ ___
 | `timestamp1` | `number` | 单位ms timestamp1 与 timestamp2 组成一个时间段，SDK 内部会判断大小调整入参顺序 |
 | `timestamp2` | `number` | 单位ms timestamp2 与 timestamp1 组成一个时间段，SDK 内部会判断大小调整入参顺序 |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1486,13 +1486,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:344](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L344)
+[ts/api/msglog.ts:344](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L344)
 
 ___
 
 ### exportDbAsync
 
-▸ **exportDbAsync**(`dst_path`, `cb`, `json_extension`): `boolean`
+▸ **exportDbAsync**(`dst_path`, `cb`, `jsonExtension`): `boolean`
 
 导出整个消息历史DB文件（不包括系统消息历史）
 
@@ -1507,7 +1507,7 @@ ___
 | :------ | :------ | :------ |
 | `dst_path` | `string` | 导出时保存的目标全路径（UTF-8编码）。 |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1517,13 +1517,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:364](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L364)
+[ts/api/msglog.ts:364](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L364)
 
 ___
 
 ### importDbAsync
 
-▸ **importDbAsync**(`src_path`, `cb`, `prg_cb`, `json_extension`): `boolean`
+▸ **importDbAsync**(`src_path`, `cb`, `prg_cb`, `jsonExtension`): `boolean`
 
 导入消息历史DB文件（不包括系统消息历史）。先验证是否自己的消息历史文件和DB加密密钥(见nim_client_def.h里的kNIMDataBaseEncryptKey），如果验证不通过，则不导入。
 
@@ -1541,7 +1541,7 @@ ___
 | `src_path` | `string` | 导入源文件的全路径（UTF-8编码）。 |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `prg_cb` | [`ImportDbPrgCallback`](../wiki/def.msglog_def#importdbprgcallback) | 导入进度的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1551,7 +1551,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:383](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L383)
+[ts/api/msglog.ts:383](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L383)
 
 ___
 
@@ -1584,7 +1584,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:402](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L402)
+[ts/api/msglog.ts:402](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L402)
 
 ___
 
@@ -1608,7 +1608,7 @@ bool 是否被已读
 
 #### Defined in
 
-[ts/api/msglog.ts:411](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L411)
+[ts/api/msglog.ts:411](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L411)
 
 ___
 
@@ -1632,13 +1632,13 @@ bool 是否已发送过
 
 #### Defined in
 
-[ts/api/msglog.ts:419](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L419)
+[ts/api/msglog.ts:419](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L419)
 
 ___
 
 ### updateLocalExtAsync
 
-▸ **updateLocalExtAsync**(`msg_id`, `local_ext`, `cb`, `json_extension`): `boolean`
+▸ **updateLocalExtAsync**(`msg_id`, `local_ext`, `cb`, `jsonExtension`): `boolean`
 
 更新本地消息扩展字段内容
 
@@ -1654,7 +1654,7 @@ ___
 | `msg_id` | `string` | 消息id |
 | `local_ext` | `string` | 本地扩展字段内容 |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1664,13 +1664,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:434](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L434)
+[ts/api/msglog.ts:434](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L434)
 
 ___
 
 ### readAllAsync
 
-▸ **readAllAsync**(`cb`, `json_extension`): `boolean`
+▸ **readAllAsync**(`cb`, `jsonExtension`): `boolean`
 
 全部未读消息历史标记为已读
 
@@ -1684,7 +1684,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1694,7 +1694,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/msglog.ts:450](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L450)
+[ts/api/msglog.ts:450](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L450)
 
 ___
 
@@ -1718,7 +1718,7 @@ bool false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-[ts/api/msglog.ts:458](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L458)
+[ts/api/msglog.ts:458](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L458)
 
 ___
 
@@ -1742,7 +1742,7 @@ bool false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-[ts/api/msglog.ts:466](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L466)
+[ts/api/msglog.ts:466](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L466)
 
 ___
 
@@ -1760,7 +1760,7 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:473](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L473)
+[ts/api/msglog.ts:473](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L473)
 
 ___
 
@@ -1778,13 +1778,13 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:480](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L480)
+[ts/api/msglog.ts:480](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L480)
 
 ___
 
 ### deleteHistoryOnlineAsync
 
-▸ **deleteHistoryOnlineAsync**(`accid`, `del_remote`, `json_extension`, `cb`): `void`
+▸ **deleteHistoryOnlineAsync**(`accid`, `del_remote`, `jsonExtension`, `cb`): `void`
 
 删除与某账号的所有云端历史记录与漫游消息(p2p)
 
@@ -1799,7 +1799,7 @@ ___
 | :------ | :------ | :------ |
 | `accid` | `string` | 对方的accid |
 | `del_remote` | `boolean` | 是否同时删除所有的漫游消息 true : 是 false : 否 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 | `cb` | [`DeleteHistoryOnLineAsyncCallback`](../wiki/def.msglog_def#deletehistoryonlineasynccallback) | 操作结果的回调函数 |
 
 #### Returns
@@ -1810,13 +1810,13 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:495](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L495)
+[ts/api/msglog.ts:495](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L495)
 
 ___
 
 ### deleteHistoryOnlineAsyncEx
 
-▸ **deleteHistoryOnlineAsyncEx**(`accid`, `to_type`, `needs_notify_self`, `json_extension`, `cb`): `void`
+▸ **deleteHistoryOnlineAsyncEx**(`accid`, `to_type`, `needs_notify_self`, `jsonExtension`, `cb`): `void`
 
 删除某一会话的云端的历史记录[v8.0.0]
 
@@ -1829,7 +1829,7 @@ ___
 | `accid` | `string` | 对方的accid(p2p:accid team:tid) |
 | `to_type` | `number` | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
 | `needs_notify_self` | `boolean` | 是否通知其它终端 |
-| `json_extension` | `string` | 扩展字段 |
+| `jsonExtension` | `string` | 扩展字段 |
 | `cb` | [`DeleteHistoryOnLineAsyncExCallback`](../wiki/def.msglog_def#deletehistoryonlineasyncexcallback) | 操作结果的回调函数 |
 
 #### Returns
@@ -1840,7 +1840,7 @@ void
 
 #### Defined in
 
-[ts/api/msglog.ts:511](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L511)
+[ts/api/msglog.ts:511](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L511)
 
 ___
 
@@ -1871,7 +1871,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:529](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L529)
+[ts/api/msglog.ts:529](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L529)
 
 ___
 
@@ -1901,7 +1901,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:542](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L542)
+[ts/api/msglog.ts:542](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L542)
 
 ___
 
@@ -1931,7 +1931,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:555](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L555)
+[ts/api/msglog.ts:555](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L555)
 
 ___
 
@@ -1962,7 +1962,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:569](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L569)
+[ts/api/msglog.ts:569](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L569)
 
 ___
 
@@ -1992,7 +1992,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/msglog.ts:582](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L582)
+[ts/api/msglog.ts:582](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L582)
 
 ## Properties
 
@@ -2052,7 +2052,7 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:26](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L26)
+[ts/api/msglog.ts:26](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L26)
 
 ## Constructors
 
@@ -2062,4 +2062,4 @@ ___
 
 #### Defined in
 
-[ts/api/msglog.ts:27](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/msglog.ts#L27)
+[ts/api/msglog.ts:27](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/msglog.ts#L27)

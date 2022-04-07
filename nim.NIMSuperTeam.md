@@ -870,7 +870,7 @@ ___
 
 #### Defined in
 
-[ts/api/super_team.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L11)
+[ts/api/super_team.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L11)
 
 ___
 
@@ -891,7 +891,7 @@ ___
 
 #### Defined in
 
-[ts/api/super_team.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L12)
+[ts/api/super_team.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L12)
 
 ___
 
@@ -907,13 +907,13 @@ ___
 
 #### Defined in
 
-[ts/api/super_team.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L23)
+[ts/api/super_team.ts:23](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L23)
 
 ___
 
 ### inviteAsync
 
-▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `json_extension`): `boolean`
+▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
 
 邀请
 
@@ -936,7 +936,7 @@ ___
 | `invitationPostscript` | `string` | - |
 | `invitationAttachment` | `string` | - |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 邀请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -946,13 +946,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:45](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L45)
+[ts/api/super_team.ts:45](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L45)
 
 ___
 
 ### kickAsync
 
-▸ **kickAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **kickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 踢人
 
@@ -973,7 +973,7 @@ ___
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 被踢对象id |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 踢人的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -983,13 +983,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:70](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L70)
+[ts/api/super_team.ts:70](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L70)
 
 ___
 
 ### leaveAsync
 
-▸ **leaveAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **leaveAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 离开群
 
@@ -1008,7 +1008,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 离开群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1018,13 +1018,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:91](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L91)
+[ts/api/super_team.ts:91](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L91)
 
 ___
 
 ### updateSuperTeamInfoAsync
 
-▸ **updateSuperTeamInfoAsync**(`tid`, `info`, `cb`, `json_extension`): `boolean`
+▸ **updateSuperTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `boolean`
 
 更新群信息
 
@@ -1042,7 +1042,7 @@ ___
 | `tid` | `string` | 群组id |
 | `info` | [`SuperTeamInfo`](../wiki/def.super_team_def.SuperTeamInfo) | - |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 更新群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1052,13 +1052,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:110](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L110)
+[ts/api/super_team.ts:110](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L110)
 
 ___
 
 ### applyJoinAsync
 
-▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 申请入群
 
@@ -1080,7 +1080,7 @@ ___
 | `tid` | `string` | 群组id |
 | `reason` | `string` | 附言 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 申请入群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1090,13 +1090,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:134](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L134)
+[ts/api/super_team.ts:134](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L134)
 
 ___
 
 ### passJoinApplyAsync
 
-▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `json_extension`): `boolean`
+▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `boolean`
 
 同意入群申请
 
@@ -1118,7 +1118,7 @@ ___
 | `tid` | `string` | 群组id |
 | `applicantId` | `string` | - |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 同意入群申请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1128,13 +1128,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:158](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L158)
+[ts/api/super_team.ts:158](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L158)
 
 ___
 
 ### rejectJoinApplyAsync
 
-▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 拒绝入群申请
 
@@ -1155,7 +1155,7 @@ ___
 | `applicantId` | `string` | - |
 | `reason` | `string` | 附言 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 拒绝入群申请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1165,13 +1165,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:181](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L181)
+[ts/api/super_team.ts:181](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L181)
 
 ___
 
 ### addManagersAsync
 
-▸ **addManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **addManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 添加管理员
 
@@ -1190,7 +1190,7 @@ ___
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 管理员id |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 添加管理员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1200,13 +1200,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:203](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L203)
+[ts/api/super_team.ts:203](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L203)
 
 ___
 
 ### removeManagersAsync
 
-▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `json_extension`): `boolean`
+▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
 
 删除管理员
 
@@ -1225,7 +1225,7 @@ ___
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 管理员id |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 删除管理员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1235,13 +1235,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:224](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L224)
+[ts/api/super_team.ts:224](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L224)
 
 ___
 
 ### transferTeamAsync
 
-▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `json_extension`): `boolean`
+▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `boolean`
 
 移交群主
 
@@ -1262,7 +1262,7 @@ ___
 | `newOwnerId` | `string` | - |
 | `isLeave` | `boolean` | - |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 移交群主的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1272,13 +1272,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:247](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L247)
+[ts/api/super_team.ts:247](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L247)
 
 ___
 
 ### updateMyPropertyAsync
 
-▸ **updateMyPropertyAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **updateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 更新自己的群属性
 
@@ -1295,7 +1295,7 @@ ___
 | :------ | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/def.super_team_def.SuperTeamMemberProperty) | 群成员属性 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 更新自己的群属性的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1305,13 +1305,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:267](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L267)
+[ts/api/super_team.ts:267](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L267)
 
 ___
 
 ### updateOtherNickAsync
 
-▸ **updateOtherNickAsync**(`prop`, `cb`, `json_extension`): `boolean`
+▸ **updateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
 
 修改别人的群昵称
 
@@ -1330,7 +1330,7 @@ ___
 | :------ | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/def.super_team_def.SuperTeamMemberProperty) | 群成员属性 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 修改别人的群昵称的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1340,13 +1340,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:287](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L287)
+[ts/api/super_team.ts:287](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L287)
 
 ___
 
 ### acceptInvitationAsync
 
-▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `json_extension`): `boolean`
+▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `boolean`
 
 接受邀请
 
@@ -1365,7 +1365,7 @@ ___
 | `tid` | `string` | 群组id |
 | `inviterId` | `string` | - |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 接受邀请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1375,13 +1375,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:307](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L307)
+[ts/api/super_team.ts:307](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L307)
 
 ___
 
 ### rejectInvitationAsync
 
-▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `json_extension`): `boolean`
+▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `boolean`
 
 拒绝邀请
 
@@ -1401,7 +1401,7 @@ ___
 | `inviterId` | `string` | - |
 | `reason` | `string` | 附言 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 拒绝邀请的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1411,13 +1411,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:329](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L329)
+[ts/api/super_team.ts:329](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L329)
 
 ___
 
 ### queryAllMySuperTeamsAsync
 
-▸ **queryAllMySuperTeamsAsync**(`cb`, `json_extension`): `void`
+▸ **queryAllMySuperTeamsAsync**(`cb`, `jsonExtension`): `void`
 
 查询所有群
 
@@ -1426,7 +1426,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`QueryAllMySuperTeamsCallback`](../wiki/def.super_team_def#queryallmysuperteamscallback) | 查询所有群的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1436,13 +1436,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/super_team.ts:342](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L342)
+[ts/api/super_team.ts:342](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L342)
 
 ___
 
 ### queryAllMySuperTeamsInfoAsync
 
-▸ **queryAllMySuperTeamsInfoAsync**(`cb`, `json_extension`): `void`
+▸ **queryAllMySuperTeamsInfoAsync**(`cb`, `jsonExtension`): `void`
 
 查询所有群信息
 
@@ -1451,7 +1451,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/def.super_team_def#queryallmysuperteamsinfocallback) | 查询所有群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1461,13 +1461,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/super_team.ts:351](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L351)
+[ts/api/super_team.ts:351](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L351)
 
 ___
 
 ### queryMyAllMemberInfosAsync
 
-▸ **queryMyAllMemberInfosAsync**(`cb`, `json_extension`): `void`
+▸ **queryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `void`
 
 查询所有群里我的成员信息（使用场景：获取了所有群列表后，需要查询自己在每个群里自己的成员信息，使用成员信息里的bits字段，可以判断当某个群发来消息后，是否做消息通知）
 
@@ -1476,7 +1476,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `cb` | [`QueryMyAllMemberInfosCallback`](../wiki/def.super_team_def#querymyallmemberinfoscallback) | 查询所有群里我的成员信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1486,13 +1486,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/super_team.ts:360](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L360)
+[ts/api/super_team.ts:360](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L360)
 
 ___
 
 ### querySuperTeamMembersAsync
 
-▸ **querySuperTeamMembersAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **querySuperTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 查询群成员
 
@@ -1509,7 +1509,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`QuerySuperTeamMembersCallback`](../wiki/def.super_team_def#querysuperteammemberscallback) | 查询群成员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1519,13 +1519,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:376](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L376)
+[ts/api/super_team.ts:376](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L376)
 
 ___
 
 ### querySuperTeamMemberAsync
 
-▸ **querySuperTeamMemberAsync**(`tid`, `id`, `cb`, `json_extension`): `void`
+▸ **querySuperTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `void`
 
 查询(单个)群成员信息
 
@@ -1536,7 +1536,7 @@ ___
 | `tid` | `string` | 群组id |
 | `id` | `string` | 群成员id |
 | `cb` | [`QuerySuperTeamMemberCallback`](../wiki/def.super_team_def#querysuperteammembercallback) | 查询群成员的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1546,13 +1546,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:387](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L387)
+[ts/api/super_team.ts:387](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L387)
 
 ___
 
 ### querySuperTeamInfoAsync
 
-▸ **querySuperTeamInfoAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **querySuperTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 查询群信息
 
@@ -1562,7 +1562,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`QuerySuperTeamInfoCallback`](../wiki/def.super_team_def#querysuperteaminfocallback) | 查询群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1572,13 +1572,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:400](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L400)
+[ts/api/super_team.ts:400](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L400)
 
 ___
 
 ### querySuperTeamInfoOnlineAsync
 
-▸ **querySuperTeamInfoOnlineAsync**(`tid`, `cb`, `json_extension`): `boolean`
+▸ **querySuperTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
 
 获取群信息（从服务器获取）
 
@@ -1594,7 +1594,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 获取群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1604,13 +1604,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:415](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L415)
+[ts/api/super_team.ts:415](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L415)
 
 ___
 
 ### muteMemberAsync
 
-▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 禁言/解除禁言
 
@@ -1631,7 +1631,7 @@ ___
 | `member_id` | `string` | 操作对象id |
 | `set_mute` | `boolean` | 禁言/解除禁言 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 踢人的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1641,13 +1641,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:435](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L435)
+[ts/api/super_team.ts:435](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L435)
 
 ___
 
 ### muteAsync
 
-▸ **muteAsync**(`tid`, `set_mute`, `cb`, `json_extension`): `boolean`
+▸ **muteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
 
 群禁言/解除群禁言
 
@@ -1664,7 +1664,7 @@ ___
 | `tid` | `string` | 群组id |
 | `set_mute` | `boolean` | 禁言/解除禁言 |
 | `cb` | [`SuperTeamEventCallback`](../wiki/def.super_team_def#superteameventcallback) | 踢人的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1674,13 +1674,13 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:455](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L455)
+[ts/api/super_team.ts:455](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L455)
 
 ___
 
 ### querySuperTeamsInfoByKeywordAsync
 
-▸ **querySuperTeamsInfoByKeywordAsync**(`keyword`, `cb`, `json_extension`): `void`
+▸ **querySuperTeamsInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `void`
 
 查询所有群信息
 
@@ -1690,7 +1690,7 @@ ___
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
 | `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/def.super_team_def#queryallmysuperteamsinfocallback) | 查询所有群信息的回调函数 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1700,7 +1700,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/super_team.ts:468](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L468)
+[ts/api/super_team.ts:468](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L468)
 
 ## Properties
 
@@ -1760,7 +1760,7 @@ ___
 
 #### Defined in
 
-[ts/api/super_team.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L16)
+[ts/api/super_team.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L16)
 
 ## Constructors
 
@@ -1770,4 +1770,4 @@ ___
 
 #### Defined in
 
-[ts/api/super_team.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/super_team.ts#L17)
+[ts/api/super_team.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/super_team.ts#L17)

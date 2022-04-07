@@ -1026,7 +1026,7 @@ ___
 
 #### Defined in
 
-[ts/api/tool.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L13)
+[ts/api/tool.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L13)
 
 ___
 
@@ -1050,7 +1050,7 @@ std::string 返回的目录路径(UTF8)
 
 #### Defined in
 
-[ts/api/tool.ts:21](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L21)
+[ts/api/tool.ts:21](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L21)
 
 ___
 
@@ -1075,7 +1075,7 @@ std::string返回的目录路径（目录可能未生成，需要app自行判断
 
 #### Defined in
 
-[ts/api/tool.ts:30](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L30)
+[ts/api/tool.ts:30](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L30)
 
 ___
 
@@ -1093,7 +1093,7 @@ std::string 返回的目录路径(UTF8)
 
 #### Defined in
 
-[ts/api/tool.ts:37](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L37)
+[ts/api/tool.ts:37](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L37)
 
 ___
 
@@ -1111,7 +1111,7 @@ std::string 返回的目录路径(UTF8)
 
 #### Defined in
 
-[ts/api/tool.ts:44](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L44)
+[ts/api/tool.ts:44](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L44)
 
 ___
 
@@ -1135,7 +1135,7 @@ std::string 返回的md5
 
 #### Defined in
 
-[ts/api/tool.ts:52](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L52)
+[ts/api/tool.ts:52](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L52)
 
 ___
 
@@ -1159,7 +1159,7 @@ std::string 返回的md5
 
 #### Defined in
 
-[ts/api/tool.ts:60](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L60)
+[ts/api/tool.ts:60](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L60)
 
 ___
 
@@ -1177,13 +1177,13 @@ std::string 返回的UUID
 
 #### Defined in
 
-[ts/api/tool.ts:67](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L67)
+[ts/api/tool.ts:67](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L67)
 
 ___
 
 ### getAudioTextAsync
 
-▸ **getAudioTextAsync**(`audioInfo`, `cb`, `json_extension`): `boolean`
+▸ **getAudioTextAsync**(`audioInfo`, `cb`, `jsonExtension`): `boolean`
 
 语音转文字
 
@@ -1205,7 +1205,7 @@ ___
 | :------ | :------ | :------ |
 | `audioInfo` | [`AudioInfo`](../wiki/def.tool_def.AudioInfo) | - |
 | `cb` | [`GetAudioTextCallback`](../wiki/def.tool_def#getaudiotextcallback) | 语音转文字回调 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
 
@@ -1215,7 +1215,7 @@ bool 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/api/tool.ts:88](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L88)
+[ts/api/tool.ts:88](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L88)
 
 ___
 
@@ -1248,7 +1248,7 @@ ___
 
 #### Defined in
 
-[ts/api/tool.ts:106](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L106)
+[ts/api/tool.ts:106](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L106)
 
 ## Properties
 
@@ -1324,7 +1324,7 @@ ___
 
 #### Defined in
 
-[ts/api/tool.ts:6](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L6)
+[ts/api/tool.ts:6](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L6)
 
 ## Constructors
 
@@ -1338,4 +1338,4 @@ ev.EventEmitter.constructor
 
 #### Defined in
 
-[ts/api/tool.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/tool.ts#L7)
+[ts/api/tool.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/tool.ts#L7)

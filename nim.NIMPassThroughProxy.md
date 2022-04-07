@@ -847,7 +847,7 @@ ___
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L7)
+[ts/api/pass_through_proxy.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/pass_through_proxy.ts#L7)
 
 ___
 
@@ -868,7 +868,7 @@ ___
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L8)
+[ts/api/pass_through_proxy.ts:8](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/pass_through_proxy.ts#L8)
 
 ___
 
@@ -884,13 +884,13 @@ ___
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L19)
+[ts/api/pass_through_proxy.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/pass_through_proxy.ts#L19)
 
 ___
 
 ### sendHttpRequest
 
-▸ **sendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `json_extension`, `cb`): `void`
+▸ **sendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `jsonExtension`, `cb`): `void`
 
 发送一个透传 HTTP 请求
 
@@ -903,7 +903,7 @@ ___
 | `method` | [`NIMSendHttpRequestMethods`](../wiki/def.pass_through_proxy_def.NIMSendHttpRequestMethods) | 要发送的 HTTP 请求方式 |
 | `headers` | `string` | - |
 | `body` | `string` | 要发送的 HTTP 请求 Body 内容 |
-| `json_extension` | `string` | 拓展字段，暂时无用 |
+| `jsonExtension` | `string` | 拓展字段，暂时无用 |
 | `cb` | [`SendHttpRequestCallback`](../wiki/def.pass_through_proxy_def#sendhttprequestcallback) | 发送请求后的数据回调函数 |
 
 #### Returns
@@ -914,7 +914,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:34](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L34)
+[ts/api/pass_through_proxy.ts:34](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/pass_through_proxy.ts#L34)
 
 ## Properties
 
@@ -974,7 +974,7 @@ ___
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L12)
+[ts/api/pass_through_proxy.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/pass_through_proxy.ts#L12)
 
 ## Constructors
 
@@ -984,4 +984,4 @@ ___
 
 #### Defined in
 
-[ts/api/pass_through_proxy.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/pass_through_proxy.ts#L13)
+[ts/api/pass_through_proxy.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/pass_through_proxy.ts#L13)

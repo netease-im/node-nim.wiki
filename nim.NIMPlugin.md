@@ -1019,7 +1019,7 @@ ___
 
 #### Defined in
 
-[ts/api/plugin.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L13)
+[ts/api/plugin.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/plugin.ts#L13)
 
 ___
 
@@ -1055,7 +1055,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/plugin.ts:32](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L32)
+[ts/api/plugin.ts:32](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/plugin.ts#L32)
 
 ___
 
@@ -1069,7 +1069,7 @@ ___
 
 **`param[in]`** callback                回调函数
 
-**`param[in]`** json_extension        json扩展参数（备用，目前不需要）
+**`param[in]`** jsonExtension        json扩展参数（备用，目前不需要）
 
 **`note`**
 <pre>
@@ -1093,7 +1093,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/plugin.ts:47](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L47)
+[ts/api/plugin.ts:47](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/plugin.ts#L47)
 
 ## Properties
 
@@ -1169,7 +1169,7 @@ ___
 
 #### Defined in
 
-[ts/api/plugin.ts:6](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L6)
+[ts/api/plugin.ts:6](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/plugin.ts#L6)
 
 ## Constructors
 
@@ -1183,4 +1183,4 @@ ev.EventEmitter.constructor
 
 #### Defined in
 
-[ts/api/plugin.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/plugin.ts#L7)
+[ts/api/plugin.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/plugin.ts#L7)

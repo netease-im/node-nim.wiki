@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[ts/def/msglog_def.ts:120](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L120)
+[ts/def/msglog_def.ts:120](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L120)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:121](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L121)
+[ts/def/msglog_def.ts:121](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L121)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:122](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L122)
+[ts/def/msglog_def.ts:122](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L122)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:124](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L124)
+[ts/def/msglog_def.ts:124](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L124)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:125](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L125)
+[ts/def/msglog_def.ts:125](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L125)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:126](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L126)
+[ts/def/msglog_def.ts:126](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L126)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:127](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L127)
+[ts/def/msglog_def.ts:127](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L127)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:128](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L128)
+[ts/def/msglog_def.ts:128](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L128)

@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:3](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L3)
+[ts/def/data_sync_def.ts:3](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L3)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:4](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L4)
+[ts/def/data_sync_def.ts:4](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L4)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:5](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L5)
+[ts/def/data_sync_def.ts:5](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L5)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:6](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L6)
+[ts/def/data_sync_def.ts:6](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L6)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L7)
+[ts/def/data_sync_def.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L7)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L8)
+[ts/def/data_sync_def.ts:8](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L8)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:9](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L9)
+[ts/def/data_sync_def.ts:9](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L9)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[ts/def/data_sync_def.ts:10](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/data_sync_def.ts#L10)
+[ts/def/data_sync_def.ts:10](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/data_sync_def.ts#L10)

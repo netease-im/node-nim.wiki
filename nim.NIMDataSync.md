@@ -846,7 +846,7 @@ ___
 
 #### Defined in
 
-[ts/api/data_sync.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L7)
+[ts/api/data_sync.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/data_sync.ts#L7)
 
 ___
 
@@ -867,7 +867,7 @@ ___
 
 #### Defined in
 
-[ts/api/data_sync.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L8)
+[ts/api/data_sync.ts:8](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/data_sync.ts#L8)
 
 ___
 
@@ -883,7 +883,7 @@ ___
 
 #### Defined in
 
-[ts/api/data_sync.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L19)
+[ts/api/data_sync.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/data_sync.ts#L19)
 
 ## Properties
 
@@ -943,7 +943,7 @@ ___
 
 #### Defined in
 
-[ts/api/data_sync.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L12)
+[ts/api/data_sync.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/data_sync.ts#L12)
 
 ## Constructors
 
@@ -953,4 +953,4 @@ ___
 
 #### Defined in
 
-[ts/api/data_sync.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/data_sync.ts#L13)
+[ts/api/data_sync.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/data_sync.ts#L13)

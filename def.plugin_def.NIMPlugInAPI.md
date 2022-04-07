@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/def/plugin_def.ts:5](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/plugin_def.ts#L5)
+[ts/def/plugin_def.ts:5](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/plugin_def.ts#L5)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[ts/def/plugin_def.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/plugin_def.ts#L7)
+[ts/def/plugin_def.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/plugin_def.ts#L7)
 
 ___
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[ts/def/plugin_def.ts:9](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/plugin_def.ts#L9)
+[ts/def/plugin_def.ts:9](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/plugin_def.ts#L9)

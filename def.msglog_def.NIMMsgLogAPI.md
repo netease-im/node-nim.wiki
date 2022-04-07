@@ -53,13 +53,13 @@
 
 #### Defined in
 
-[ts/def/msglog_def.ts:354](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L354)
+[ts/def/msglog_def.ts:354](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L354)
 
 ___
 
 ### QueryMsgByIDAysnc
 
-▸ **QueryMsgByIDAysnc**(`clientMsgId`, `cb`, `json_extension`): `boolean`
+▸ **QueryMsgByIDAysnc**(`clientMsgId`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -67,7 +67,7 @@ ___
 | :------ | :------ |
 | `clientMsgId` | `string` |
 | `cb` | [`QuerySingleMsgCallback`](../wiki/def.msglog_def#querysinglemsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -75,13 +75,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:356](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L356)
+[ts/def/msglog_def.ts:356](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L356)
 
 ___
 
 ### QueryMsgAsync
 
-▸ **QueryMsgAsync**(`accid`, `to_type`, `limit_count`, `anchor_msg_time`, `cb`, `json_extension`): `boolean`
+▸ **QueryMsgAsync**(`accid`, `to_type`, `limit_count`, `anchor_msg_time`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -92,7 +92,7 @@ ___
 | `limit_count` | `number` |
 | `anchor_msg_time` | `number` |
 | `cb` | [`QueryMsgCallback`](../wiki/def.msglog_def#querymsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:360](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L360)
+[ts/def/msglog_def.ts:360](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L360)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:367](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L367)
+[ts/def/msglog_def.ts:367](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L367)
 
 ___
 
@@ -142,13 +142,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:370](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L370)
+[ts/def/msglog_def.ts:370](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L370)
 
 ___
 
 ### QueryMsgOfSpecifiedTypeInASessionAsync
 
-▸ **QueryMsgOfSpecifiedTypeInASessionAsync**(`to_type`, `id`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `cb`, `json_extension`): `boolean`
+▸ **QueryMsgOfSpecifiedTypeInASessionAsync**(`to_type`, `id`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -163,7 +163,7 @@ ___
 | `reverse` | `boolean` |
 | `msgType` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType)[] |
 | `cb` | [`QueryMsgCallback`](../wiki/def.msglog_def#querymsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -171,13 +171,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:373](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L373)
+[ts/def/msglog_def.ts:373](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L373)
 
 ___
 
 ### QueryMsgByOptionsAsync
 
-▸ **QueryMsgByOptionsAsync**(`queryRange`, `ids`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `searchContent`, `cb`, `json_extension`): `boolean`
+▸ **QueryMsgByOptionsAsync**(`queryRange`, `ids`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `searchContent`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -193,7 +193,7 @@ ___
 | `msgType` | [`NIMMessageType`](../wiki/def.msglog_def.NIMMessageType) |
 | `searchContent` | `string` |
 | `cb` | [`QueryMsgCallback`](../wiki/def.msglog_def#querymsgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -201,13 +201,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:384](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L384)
+[ts/def/msglog_def.ts:384](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L384)
 
 ___
 
 ### BatchStatusReadAsync
 
-▸ **BatchStatusReadAsync**(`accid`, `to_type`, `cb`, `json_extension`): `boolean`
+▸ **BatchStatusReadAsync**(`accid`, `to_type`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -216,7 +216,7 @@ ___
 | `accid` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `cb` | [`ModifyMultipleMsglogCallback`](../wiki/def.msglog_def#modifymultiplemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -224,13 +224,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:396](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L396)
+[ts/def/msglog_def.ts:396](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L396)
 
 ___
 
 ### BatchStatusDeleteAsync
 
-▸ **BatchStatusDeleteAsync**(`accid`, `to_type`, `revert_by_query_online`, `cb`, `json_extension`): `boolean`
+▸ **BatchStatusDeleteAsync**(`accid`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -240,7 +240,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `revert_by_query_online` | `boolean` |
 | `cb` | [`ModifyMultipleMsglogCallback`](../wiki/def.msglog_def#modifymultiplemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -248,13 +248,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:401](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L401)
+[ts/def/msglog_def.ts:401](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L401)
 
 ___
 
 ### SetStatusAsync
 
-▸ **SetStatusAsync**(`msg_id`, `status`, `cb`, `json_extension`): `boolean`
+▸ **SetStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -263,7 +263,7 @@ ___
 | `msg_id` | `string` |
 | `status` | [`NIMMsgLogStatus`](../wiki/def.msglog_def.NIMMsgLogStatus) |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -271,13 +271,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:407](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L407)
+[ts/def/msglog_def.ts:407](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L407)
 
 ___
 
 ### SetSubStatusAsync
 
-▸ **SetSubStatusAsync**(`msg_id`, `status`, `cb`, `json_extension`): `boolean`
+▸ **SetSubStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -286,7 +286,7 @@ ___
 | `msg_id` | `string` |
 | `status` | [`NIMMsgLogSubStatus`](../wiki/def.msglog_def.NIMMsgLogSubStatus) |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -294,7 +294,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:412](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L412)
+[ts/def/msglog_def.ts:412](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L412)
 
 ___
 
@@ -319,13 +319,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:417](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L417)
+[ts/def/msglog_def.ts:417](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L417)
 
 ___
 
 ### DeleteBySessionTypeAsync
 
-▸ **DeleteBySessionTypeAsync**(`delSessions`, `to_type`, `revert_by_query_online`, `cb`, `json_extension`): `boolean`
+▸ **DeleteBySessionTypeAsync**(`delSessions`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -335,7 +335,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `revert_by_query_online` | `boolean` |
 | `cb` | [`ModifyMultipleMsglogCallback`](../wiki/def.msglog_def#modifymultiplemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -343,13 +343,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:424](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L424)
+[ts/def/msglog_def.ts:424](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L424)
 
 ___
 
 ### DeleteAsync
 
-▸ **DeleteAsync**(`session_id`, `to_type`, `msg_id`, `cb`, `json_extension`): `boolean`
+▸ **DeleteAsync**(`session_id`, `to_type`, `msg_id`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -359,7 +359,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/def.session_def.NIMSessionType) |
 | `msg_id` | `string` |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -367,13 +367,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:430](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L430)
+[ts/def/msglog_def.ts:430](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L430)
 
 ___
 
 ### DeleteAllAsync
 
-▸ **DeleteAllAsync**(`del_session`, `revert_by_query_online`, `cb`, `json_extension`): `boolean`
+▸ **DeleteAllAsync**(`del_session`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -382,7 +382,7 @@ ___
 | `del_session` | `boolean` |
 | `revert_by_query_online` | `boolean` |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -390,13 +390,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:436](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L436)
+[ts/def/msglog_def.ts:436](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L436)
 
 ___
 
 ### DeleteMsgByTimeAsync
 
-▸ **DeleteMsgByTimeAsync**(`session_id`, `to_type`, `revert_by_query_online`, `timestamp1`, `timestamp2`, `cb`, `json_extension`): `boolean`
+▸ **DeleteMsgByTimeAsync**(`session_id`, `to_type`, `revert_by_query_online`, `timestamp1`, `timestamp2`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -408,7 +408,7 @@ ___
 | `timestamp1` | `number` |
 | `timestamp2` | `number` |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -416,13 +416,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:441](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L441)
+[ts/def/msglog_def.ts:441](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L441)
 
 ___
 
 ### ExportDbAsync
 
-▸ **ExportDbAsync**(`dst_path`, `cb`, `json_extension`): `boolean`
+▸ **ExportDbAsync**(`dst_path`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -430,7 +430,7 @@ ___
 | :------ | :------ |
 | `dst_path` | `string` |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -438,13 +438,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:449](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L449)
+[ts/def/msglog_def.ts:449](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L449)
 
 ___
 
 ### ImportDbAsync
 
-▸ **ImportDbAsync**(`src_path`, `db_cb`, `prg_cb`, `json_extension`): `boolean`
+▸ **ImportDbAsync**(`src_path`, `db_cb`, `prg_cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -453,7 +453,7 @@ ___
 | `src_path` | `string` |
 | `db_cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) |
 | `prg_cb` | [`ImportDbPrgCallback`](../wiki/def.msglog_def#importdbprgcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -461,7 +461,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:453](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L453)
+[ts/def/msglog_def.ts:453](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L453)
 
 ___
 
@@ -482,7 +482,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:458](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L458)
+[ts/def/msglog_def.ts:458](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L458)
 
 ___
 
@@ -502,7 +502,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:461](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L461)
+[ts/def/msglog_def.ts:461](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L461)
 
 ___
 
@@ -522,13 +522,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:463](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L463)
+[ts/def/msglog_def.ts:463](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L463)
 
 ___
 
 ### UpdateLocalExtAsync
 
-▸ **UpdateLocalExtAsync**(`msg_id`, `local_ext`, `cb`, `json_extension`): `boolean`
+▸ **UpdateLocalExtAsync**(`msg_id`, `local_ext`, `cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
@@ -537,7 +537,7 @@ ___
 | `msg_id` | `string` |
 | `local_ext` | `string` |
 | `cb` | [`ModifySingleMsglogCallback`](../wiki/def.msglog_def#modifysinglemsglogcallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -545,20 +545,20 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:465](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L465)
+[ts/def/msglog_def.ts:465](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L465)
 
 ___
 
 ### ReadAllAsync
 
-▸ **ReadAllAsync**(`cb`, `json_extension`): `boolean`
+▸ **ReadAllAsync**(`cb`, `jsonExtension`): `boolean`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `cb` | [`DBFunctionCallback`](../wiki/def.msglog_def#dbfunctioncallback) |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 #### Returns
 
@@ -566,7 +566,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:470](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L470)
+[ts/def/msglog_def.ts:470](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L470)
 
 ___
 
@@ -586,7 +586,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:472](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L472)
+[ts/def/msglog_def.ts:472](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L472)
 
 ___
 
@@ -606,7 +606,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:474](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L474)
+[ts/def/msglog_def.ts:474](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L474)
 
 ___
 
@@ -620,7 +620,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:476](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L476)
+[ts/def/msglog_def.ts:476](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L476)
 
 ___
 
@@ -634,13 +634,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:478](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L478)
+[ts/def/msglog_def.ts:478](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L478)
 
 ___
 
 ### DeleteHistoryOnlineAsync
 
-▸ **DeleteHistoryOnlineAsync**(`accid`, `delete_roaming`, `json_extension`, `cb`): `void`
+▸ **DeleteHistoryOnlineAsync**(`accid`, `delete_roaming`, `jsonExtension`, `cb`): `void`
 
 #### Parameters
 
@@ -648,7 +648,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `delete_roaming` | `boolean` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 | `cb` | [`DeleteHistoryOnLineAsyncExCallback`](../wiki/def.msglog_def#deletehistoryonlineasyncexcallback) |
 
 #### Returns
@@ -657,13 +657,13 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:480](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L480)
+[ts/def/msglog_def.ts:480](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L480)
 
 ___
 
 ### DeleteHistoryOnlineAsyncEx
 
-▸ **DeleteHistoryOnlineAsyncEx**(`accid`, `to_type`, `needs_notify_self`, `json_extension`, `cb`): `void`
+▸ **DeleteHistoryOnlineAsyncEx**(`accid`, `to_type`, `needs_notify_self`, `jsonExtension`, `cb`): `void`
 
 #### Parameters
 
@@ -672,7 +672,7 @@ ___
 | `accid` | `string` |
 | `to_type` | `number` |
 | `needs_notify_self` | `boolean` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 | `cb` | [`DeleteHistoryOnLineAsyncExCallback`](../wiki/def.msglog_def#deletehistoryonlineasyncexcallback) |
 
 #### Returns
@@ -681,7 +681,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:485](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L485)
+[ts/def/msglog_def.ts:485](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L485)
 
 ___
 
@@ -703,7 +703,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:491](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L491)
+[ts/def/msglog_def.ts:491](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L491)
 
 ___
 
@@ -724,7 +724,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:493](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L493)
+[ts/def/msglog_def.ts:493](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L493)
 
 ___
 
@@ -745,7 +745,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:495](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L495)
+[ts/def/msglog_def.ts:495](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L495)
 
 ___
 
@@ -767,7 +767,7 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:497](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L497)
+[ts/def/msglog_def.ts:497](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L497)
 
 ___
 
@@ -788,4 +788,4 @@ ___
 
 #### Defined in
 
-[ts/def/msglog_def.ts:499](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L499)
+[ts/def/msglog_def.ts:499](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L499)

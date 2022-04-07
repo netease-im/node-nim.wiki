@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/def/msglog_def.ts:314](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/msglog_def.ts#L314)
+[ts/def/msglog_def.ts:314](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/msglog_def.ts#L314)

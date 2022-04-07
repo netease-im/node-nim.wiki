@@ -39,17 +39,17 @@
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L8)
+[ts/def/pass_through_proxy_def.ts:8](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/pass_through_proxy_def.ts#L8)
 
 ___
 
 ### SendHttpRequestCallback
 
-Ƭ **SendHttpRequestCallback**: (`res_code`: `number`, `header`: `string`, `body`: `string`, `json_extension`: `string`) => `void`
+Ƭ **SendHttpRequestCallback**: (`res_code`: `number`, `header`: `string`, `body`: `string`, `jsonExtension`: `string`) => `void`
 
 #### Type declaration
 
-▸ (`res_code`, `header`, `body`, `json_extension`): `void`
+▸ (`res_code`, `header`, `body`, `jsonExtension`): `void`
 
 ##### Parameters
 
@@ -58,7 +58,7 @@ ___
 | `res_code` | `number` |
 | `header` | `string` |
 | `body` | `string` |
-| `json_extension` | `string` |
+| `jsonExtension` | `string` |
 
 ##### Returns
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[ts/def/pass_through_proxy_def.ts:9](https://github.com/netease-im/node-nim/blob/4de4179/ts/def/pass_through_proxy_def.ts#L9)
+[ts/def/pass_through_proxy_def.ts:9](https://github.com/netease-im/node-nim/blob/a766f58/ts/def/pass_through_proxy_def.ts#L9)

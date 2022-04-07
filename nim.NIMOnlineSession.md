@@ -850,7 +850,7 @@ ___
 
 #### Defined in
 
-[ts/api/online_session.ts:11](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L11)
+[ts/api/online_session.ts:11](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L11)
 
 ___
 
@@ -871,7 +871,7 @@ ___
 
 #### Defined in
 
-[ts/api/online_session.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L12)
+[ts/api/online_session.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L12)
 
 ___
 
@@ -887,7 +887,7 @@ ___
 
 #### Defined in
 
-[ts/api/online_session.ts:23](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L23)
+[ts/api/online_session.ts:23](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L23)
 
 ___
 
@@ -915,7 +915,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/online_session.ts:35](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L35)
+[ts/api/online_session.ts:35](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L35)
 
 ___
 
@@ -941,7 +941,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/online_session.ts:49](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L49)
+[ts/api/online_session.ts:49](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L49)
 
 ___
 
@@ -968,7 +968,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/online_session.ts:62](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L62)
+[ts/api/online_session.ts:62](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L62)
 
 ___
 
@@ -993,7 +993,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/online_session.ts:74](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L74)
+[ts/api/online_session.ts:74](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L74)
 
 ## Properties
 
@@ -1053,7 +1053,7 @@ ___
 
 #### Defined in
 
-[ts/api/online_session.ts:16](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L16)
+[ts/api/online_session.ts:16](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L16)
 
 ## Constructors
 
@@ -1063,4 +1063,4 @@ ___
 
 #### Defined in
 
-[ts/api/online_session.ts:17](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/online_session.ts#L17)
+[ts/api/online_session.ts:17](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/online_session.ts#L17)

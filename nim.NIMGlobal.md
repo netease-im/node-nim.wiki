@@ -853,7 +853,7 @@ ___
 
 #### Defined in
 
-[ts/api/global.ts:7](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L7)
+[ts/api/global.ts:7](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L7)
 
 ___
 
@@ -874,7 +874,7 @@ ___
 
 #### Defined in
 
-[ts/api/global.ts:8](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L8)
+[ts/api/global.ts:8](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L8)
 
 ___
 
@@ -890,13 +890,13 @@ ___
 
 #### Defined in
 
-[ts/api/global.ts:19](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L19)
+[ts/api/global.ts:19](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L19)
 
 ___
 
 ### setExceptionReportCallback
 
-▸ **setExceptionReportCallback**(`json_extension`, `cb`): `void`
+▸ **setExceptionReportCallback**(`jsonExtension`, `cb`): `void`
 
 注册输出系统环境异常的回调
 
@@ -904,7 +904,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 | `cb` | [`ExceptionCallback`](../wiki/def.global_def#exceptioncallback) |  |
 
 #### Returns
@@ -915,7 +915,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:28](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L28)
+[ts/api/global.ts:28](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L28)
 
 ___
 
@@ -943,7 +943,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:40](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L40)
+[ts/api/global.ts:40](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L40)
 
 ___
 
@@ -972,13 +972,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:53](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L53)
+[ts/api/global.ts:53](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L53)
 
 ___
 
 ### getSDKCachedFileInfoAsync
 
-▸ **getSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
+▸ **getSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `jsonExtension`, `cb`): `void`
 
 获取sdk缓存文件信息
 
@@ -989,7 +989,7 @@ ___
 | `loginId` | `string` | 查询的账号ID |
 | `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
 | `endTimestamp` | `number` | 查询时间截止点（查询全部填0） |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 | `cb` | [`GetCachedFileInfoCallback`](../wiki/def.global_def#getcachedfileinfocallback) |  |
 
 #### Returns
@@ -1000,13 +1000,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:65](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L65)
+[ts/api/global.ts:65](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L65)
 
 ___
 
 ### deleteSDKCachedFileAsync
 
-▸ **deleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `json_extension`, `cb`): `void`
+▸ **deleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `jsonExtension`, `cb`): `void`
 
 删除sdk缓存文件
 
@@ -1017,7 +1017,7 @@ ___
 | `loginId` | `string` | 查询的账号ID |
 | `fileType` | [`NIMCachedFileType`](../wiki/def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
 | `endTimestamp` | `number` | 删除时间截止点（查询全部填0） |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 | `cb` | [`DeleteCachedFileCallback`](../wiki/def.global_def#deletecachedfilecallback) |  |
 
 #### Returns
@@ -1028,13 +1028,13 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:78](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L78)
+[ts/api/global.ts:78](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L78)
 
 ___
 
 ### sdkFeedbackAsync
 
-▸ **sdkFeedbackAsync**(`url`, `json_extension`, `cb`): `void`
+▸ **sdkFeedbackAsync**(`url`, `jsonExtension`, `cb`): `void`
 
 SDK 反馈
 
@@ -1043,7 +1043,7 @@ SDK 反馈
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `url` | `string` | 开发者需将所需要反馈的文件（dump，应用日志等）上传至nos。 |
-| `json_extension` | `string` | json扩展参数（备用，目前不需要） |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 | `cb` | [`SDKFeedbackCallback`](../wiki/def.global_def#sdkfeedbackcallback) |  |
 
 #### Returns
@@ -1054,7 +1054,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/api/global.ts:89](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L89)
+[ts/api/global.ts:89](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L89)
 
 ___
 
@@ -1079,7 +1079,7 @@ void
 
 #### Defined in
 
-[ts/api/global.ts:98](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L98)
+[ts/api/global.ts:98](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L98)
 
 ## Properties
 
@@ -1139,7 +1139,7 @@ ___
 
 #### Defined in
 
-[ts/api/global.ts:12](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L12)
+[ts/api/global.ts:12](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L12)
 
 ## Constructors
 
@@ -1149,4 +1149,4 @@ ___
 
 #### Defined in
 
-[ts/api/global.ts:13](https://github.com/netease-im/node-nim/blob/4de4179/ts/api/global.ts#L13)
+[ts/api/global.ts:13](https://github.com/netease-im/node-nim/blob/a766f58/ts/api/global.ts#L13)
