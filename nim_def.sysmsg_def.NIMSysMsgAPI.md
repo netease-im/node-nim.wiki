@@ -1,0 +1,188 @@
+# Interface: NIMSysMsgAPI
+
+[nim_def/sysmsg_def](../wiki/nim_def.sysmsg_def).NIMSysMsgAPI
+
+## Table of contents
+
+### Methods
+
+- [InitEventHandlers](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#initeventhandlers)
+- [SendCustomNotificationMsg](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#sendcustomnotificationmsg)
+- [QueryMsgAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#querymsgasync)
+- [QueryUnreadCount](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#queryunreadcount)
+- [SetStatusAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#setstatusasync)
+- [ReadAllAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#readallasync)
+- [DeleteAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#deleteasync)
+- [DeleteAllAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#deleteallasync)
+- [SetStatusByTypeAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#setstatusbytypeasync)
+- [DeleteByTypeAsync](../wiki/nim_def.sysmsg_def.NIMSysMsgAPI#deletebytypeasync)
+
+## Methods
+
+### InitEventHandlers
+
+▸ **InitEventHandlers**(): `void`
+
+#### Returns
+
+`void`
+
+___
+
+### SendCustomNotificationMsg
+
+▸ **SendCustomNotificationMsg**(`msg`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`SysMessage`](../wiki/nim_def.sysmsg_def.SysMessage) |
+
+#### Returns
+
+`void`
+
+___
+
+### QueryMsgAsync
+
+▸ **QueryMsgAsync**(`limit_count`, `last_time`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `limit_count` | `number` |
+| `last_time` | `number` |
+| `cb` | [`QuerySysmsgCallback`](../wiki/nim_def.sysmsg_def#querysysmsgcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### QueryUnreadCount
+
+▸ **QueryUnreadCount**(`cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### SetStatusAsync
+
+▸ **SetStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg_id` | `number` |
+| `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) |
+| `cb` | [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### ReadAllAsync
+
+▸ **ReadAllAsync**(`cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### DeleteAsync
+
+▸ **DeleteAsync**(`msg_id`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg_id` | `number` |
+| `cb` | [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### DeleteAllAsync
+
+▸ **DeleteAllAsync**(`cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetStatusByTypeAsync
+
+▸ **SetStatusByTypeAsync**(`type`, `status`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSysMsgType`](../wiki/nim_def.sysmsg_def.NIMSysMsgType) |
+| `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) |
+| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### DeleteByTypeAsync
+
+▸ **DeleteByTypeAsync**(`type`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSysMsgType`](../wiki/nim_def.sysmsg_def.NIMSysMsgType) |
+| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`

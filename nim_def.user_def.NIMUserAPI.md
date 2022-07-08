@@ -1,0 +1,190 @@
+# Interface: NIMUserAPI
+
+[nim_def/user_def](../wiki/nim_def.user_def).NIMUserAPI
+
+## Table of contents
+
+### Methods
+
+- [InitEventHandlers](../wiki/nim_def.user_def.NIMUserAPI#initeventhandlers)
+- [SetBlack](../wiki/nim_def.user_def.NIMUserAPI#setblack)
+- [SetMute](../wiki/nim_def.user_def.NIMUserAPI#setmute)
+- [GetMutelist](../wiki/nim_def.user_def.NIMUserAPI#getmutelist)
+- [GetBlacklist](../wiki/nim_def.user_def.NIMUserAPI#getblacklist)
+- [GetUserNameCard](../wiki/nim_def.user_def.NIMUserAPI#getusernamecard)
+- [GetUserNameCardOnline](../wiki/nim_def.user_def.NIMUserAPI#getusernamecardonline)
+- [UpdateMyUserNameCard](../wiki/nim_def.user_def.NIMUserAPI#updatemyusernamecard)
+- [QueryUserListByKeyword](../wiki/nim_def.user_def.NIMUserAPI#queryuserlistbykeyword)
+- [UpdatePushToken](../wiki/nim_def.user_def.NIMUserAPI#updatepushtoken)
+
+## Methods
+
+### InitEventHandlers
+
+▸ **InitEventHandlers**(): `void`
+
+#### Returns
+
+`void`
+
+___
+
+### SetBlack
+
+▸ **SetBlack**(`accid`, `setBlack`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accid` | `string` |
+| `setBlack` | `boolean` |
+| `cb` | [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetMute
+
+▸ **SetMute**(`accid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accid` | `string` |
+| `set_mute` | `boolean` |
+| `cb` | [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### GetMutelist
+
+▸ **GetMutelist**(`cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### GetBlacklist
+
+▸ **GetBlacklist**(`cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### GetUserNameCard
+
+▸ **GetUserNameCard**(`accids`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accids` | `string`[] |
+| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### GetUserNameCardOnline
+
+▸ **GetUserNameCardOnline**(`accids`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `accids` | `string`[] |
+| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### UpdateMyUserNameCard
+
+▸ **UpdateMyUserNameCard**(`nameCard`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `nameCard` | [`UserNameCard`](../wiki/nim_def.user_def.UserNameCard) |
+| `cb` | [`UpdateMyUserNameCardCallback`](../wiki/nim_def.user_def#updatemyusernamecardcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### QueryUserListByKeyword
+
+▸ **QueryUserListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `keyword` | `string` |
+| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### UpdatePushToken
+
+▸ **UpdatePushToken**(`cerName`, `token`, `type`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cerName` | `string` |
+| `token` | `string` |
+| `type` | [`NINPushType`](../wiki/nim_def.user_def.NINPushType) |
+
+#### Returns
+
+`void`

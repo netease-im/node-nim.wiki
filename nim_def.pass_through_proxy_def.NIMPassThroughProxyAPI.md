@@ -1,0 +1,42 @@
+# Interface: NIMPassThroughProxyAPI
+
+[nim_def/pass_through_proxy_def](../wiki/nim_def.pass_through_proxy_def).NIMPassThroughProxyAPI
+
+## Table of contents
+
+### Methods
+
+- [InitEventHandlers](../wiki/nim_def.pass_through_proxy_def.NIMPassThroughProxyAPI#initeventhandlers)
+- [SendHttpRequest](../wiki/nim_def.pass_through_proxy_def.NIMPassThroughProxyAPI#sendhttprequest)
+
+## Methods
+
+### InitEventHandlers
+
+▸ **InitEventHandlers**(): `void`
+
+#### Returns
+
+`void`
+
+___
+
+### SendHttpRequest
+
+▸ **SendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `jsonExtension`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `host` | `string` |
+| `path` | `string` |
+| `method` | [`NIMSendHttpRequestMethods`](../wiki/nim_def.pass_through_proxy_def.NIMSendHttpRequestMethods) |
+| `headers` | `string` |
+| `body` | `string` |
+| `jsonExtension` | `string` |
+| `cb` | [`SendHttpRequestCallback`](../wiki/nim_def.pass_through_proxy_def#sendhttprequestcallback) |
+
+#### Returns
+
+`void`

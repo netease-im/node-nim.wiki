@@ -1,0 +1,383 @@
+# Interface: NIMSessionAPI
+
+[nim_def/session_def](../wiki/nim_def.session_def).NIMSessionAPI
+
+## Table of contents
+
+### Methods
+
+- [InitEventHandlers](../wiki/nim_def.session_def.NIMSessionAPI#initeventhandlers)
+- [QueryStickTopSessionList](../wiki/nim_def.session_def.NIMSessionAPI#querysticktopsessionlist)
+- [SetToStickTopSession](../wiki/nim_def.session_def.NIMSessionAPI#settosticktopsession)
+- [UpdateToStickTopSession](../wiki/nim_def.session_def.NIMSessionAPI#updatetosticktopsession)
+- [CancelToStickTopSession](../wiki/nim_def.session_def.NIMSessionAPI#canceltosticktopsession)
+- [QueryLastFewSessionAsync](../wiki/nim_def.session_def.NIMSessionAPI#querylastfewsessionasync)
+- [QueryAllRecentSessionAsync](../wiki/nim_def.session_def.NIMSessionAPI#queryallrecentsessionasync)
+- [DeleteRecentSession](../wiki/nim_def.session_def.NIMSessionAPI#deleterecentsession)
+- [DeleteAllRecentSession](../wiki/nim_def.session_def.NIMSessionAPI#deleteallrecentsession)
+- [DeleteSessionRoamingMessage](../wiki/nim_def.session_def.NIMSessionAPI#deletesessionroamingmessage)
+- [SetUnreadCountZeroAsync](../wiki/nim_def.session_def.NIMSessionAPI#setunreadcountzeroasync)
+- [SetMultiUnreadCountZeroAsync](../wiki/nim_def.session_def.NIMSessionAPI#setmultiunreadcountzeroasync)
+- [SetSessionTop](../wiki/nim_def.session_def.NIMSessionAPI#setsessiontop)
+- [SetSessionExtendData](../wiki/nim_def.session_def.NIMSessionAPI#setsessionextenddata)
+- [SetAllUnreadCountZeroAsync](../wiki/nim_def.session_def.NIMSessionAPI#setallunreadcountzeroasync)
+- [QuerySessionDataById](../wiki/nim_def.session_def.NIMSessionAPI#querysessiondatabyid)
+- [QueryHasmoreRoammsg](../wiki/nim_def.session_def.NIMSessionAPI#queryhasmoreroammsg)
+- [QueryAllHasmoreRoammsg](../wiki/nim_def.session_def.NIMSessionAPI#queryallhasmoreroammsg)
+- [UpdateHasmoreRoammsg](../wiki/nim_def.session_def.NIMSessionAPI#updatehasmoreroammsg)
+- [DeleteHasmoreRoammsg](../wiki/nim_def.session_def.NIMSessionAPI#deletehasmoreroammsg)
+
+## Methods
+
+### InitEventHandlers
+
+▸ **InitEventHandlers**(): `void`
+
+#### Returns
+
+`void`
+
+___
+
+### QueryStickTopSessionList
+
+▸ **QueryStickTopSessionList**(`cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`QueryStickTopSessionListCallback`](../wiki/nim_def.session_def#querysticktopsessionlistcallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### SetToStickTopSession
+
+▸ **SetToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | `number` |
+| `ext` | `string` |
+| `cb` | [`SetToStickTopSessionCallback`](../wiki/nim_def.session_def#settosticktopsessioncallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### UpdateToStickTopSession
+
+▸ **UpdateToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | `number` |
+| `ext` | `string` |
+| `cb` | [`UpdateStickTopSessionCallback`](../wiki/nim_def.session_def#updatesticktopsessioncallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### CancelToStickTopSession
+
+▸ **CancelToStickTopSession**(`session_id`, `to_type`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | `number` |
+| `cb` | [`CancelToStickTopSessionCallback`](../wiki/nim_def.session_def#canceltosticktopsessioncallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### QueryLastFewSessionAsync
+
+▸ **QueryLastFewSessionAsync**(`limit`, `cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `limit` | `number` |
+| `cb` | [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### QueryAllRecentSessionAsync
+
+▸ **QueryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg_excluded_type_list` | [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[] |
+| `cb` | [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### DeleteRecentSession
+
+▸ **DeleteRecentSession**(`type`, `id`, `cb`, `delete_roaming`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `id` | `string` |
+| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `delete_roaming` | `boolean` |
+
+#### Returns
+
+`void`
+
+___
+
+### DeleteAllRecentSession
+
+▸ **DeleteAllRecentSession**(`cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### DeleteSessionRoamingMessage
+
+▸ **DeleteSessionRoamingMessage**(`to_type`, `session_id`, `cb`, `ext`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `to_type` | `number` |
+| `session_id` | `string` |
+| `cb` | [`DeleteSessionRoamingMessageCallback`](../wiki/nim_def.session_def#deletesessionroamingmessagecallback) |
+| `ext` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetUnreadCountZeroAsync
+
+▸ **SetUnreadCountZeroAsync**(`type`, `id`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `id` | `string` |
+| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetMultiUnreadCountZeroAsync
+
+▸ **SetMultiUnreadCountZeroAsync**(`is_super_team`, `zero_list`, `cb`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `is_super_team` | `boolean` |
+| `zero_list` | [`MultiUnreadCountZeroInfo`](../wiki/nim_def.session_def.MultiUnreadCountZeroInfo)[] |
+| `cb` | [`SetMultiUnreadCountZeroAsyncCallback`](../wiki/nim_def.session_def#setmultiunreadcountzeroasynccallback) |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetSessionTop
+
+▸ **SetSessionTop**(`type`, `id`, `top`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `id` | `string` |
+| `top` | `boolean` |
+| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetSessionExtendData
+
+▸ **SetSessionExtendData**(`type`, `id`, `data`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `id` | `string` |
+| `data` | `string` |
+| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### SetAllUnreadCountZeroAsync
+
+▸ **SetAllUnreadCountZeroAsync**(`cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+___
+
+### QuerySessionDataById
+
+▸ **QuerySessionDataById**(`type`, `id`, `cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `id` | `string` |
+| `cb` | [`QuerySessionDataCallback`](../wiki/nim_def.session_def#querysessiondatacallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+___
+
+### QueryHasmoreRoammsg
+
+▸ **QueryHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | `number` |
+| `cb` | [`QueryHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryhasmoreroammsgcallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### QueryAllHasmoreRoammsg
+
+▸ **QueryAllHasmoreRoammsg**(`cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `cb` | [`QueryAllHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryallhasmoreroammsgcallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### UpdateHasmoreRoammsg
+
+▸ **UpdateHasmoreRoammsg**(`msg`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
+| `cb` | [`UpdateHasmoreRoammsgCallback`](../wiki/nim_def.session_def#updatehasmoreroammsgcallback) |
+
+#### Returns
+
+`void`
+
+___
+
+### DeleteHasmoreRoammsg
+
+▸ **DeleteHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `cb` | [`DeleteHasmoreRoammsgCallback`](../wiki/nim_def.session_def#deletehasmoreroammsgcallback) |
+
+#### Returns
+
+`void`

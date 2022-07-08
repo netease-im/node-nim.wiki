@@ -1,0 +1,34 @@
+# Interface: QChatAddQuickCommentParam
+
+[qchat_def/message_def](../wiki/qchat_def.message_def).QChatAddQuickCommentParam
+
+## Table of contents
+
+### Properties
+
+- [message](../wiki/qchat_def.message_def.QChatAddQuickCommentParam#message)
+- [type](../wiki/qchat_def.message_def.QChatAddQuickCommentParam#type)
+
+## Properties
+
+### message
+
+• **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+
+快速评论内容
+
+#### Defined in
+
+[ts/qchat_def/message_def.ts:529](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L529)
+
+___
+
+### type
+
+• **type**: `number`
+
+快速评论类型，是一个数组，大于 0
+
+#### Defined in
+
+[ts/qchat_def/message_def.ts:531](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L531)
