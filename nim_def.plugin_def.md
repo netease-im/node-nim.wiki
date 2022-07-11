@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[ts/nim_def/plugin_def.ts:1](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/plugin_def.ts#L1)
+[ts/nim_def/plugin_def.ts:1](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/plugin_def.ts#L1)
 
 ___
 
@@ -59,4 +59,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/plugin_def.ts:2](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/plugin_def.ts#L2)
+[ts/nim_def/plugin_def.ts:2](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/plugin_def.ts#L2)

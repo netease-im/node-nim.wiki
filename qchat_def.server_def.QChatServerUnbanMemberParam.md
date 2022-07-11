@@ -24,7 +24,7 @@ QChatServerUnbanMemberParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:464](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L464)
+[ts/qchat_def/server_def.ts:464](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L464)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:466](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L466)
+[ts/qchat_def/server_def.ts:466](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L466)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:468](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L468)
+[ts/qchat_def/server_def.ts:468](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L468)

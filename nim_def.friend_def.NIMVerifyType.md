@@ -21,7 +21,7 @@ NIMVerifyType 好友验证方式
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:14](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/friend_def.ts#L14)
+[ts/nim_def/friend_def.ts:14](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L14)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:15](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/friend_def.ts#L15)
+[ts/nim_def/friend_def.ts:15](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L15)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:16](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/friend_def.ts#L16)
+[ts/nim_def/friend_def.ts:16](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L16)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:17](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/friend_def.ts#L17)
+[ts/nim_def/friend_def.ts:17](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L17)

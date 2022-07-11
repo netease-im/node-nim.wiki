@@ -26,7 +26,7 @@ QChatChannelGetWhiteBlackRolesPageParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:474](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L474)
+[ts/qchat_def/channel_def.ts:474](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L474)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:476](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L476)
+[ts/qchat_def/channel_def.ts:476](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L476)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:478](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L478)
+[ts/qchat_def/channel_def.ts:478](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L478)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:480](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L480)
+[ts/qchat_def/channel_def.ts:480](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L480)
 
 ___
 
@@ -74,4 +74,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:482](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L482)
+[ts/qchat_def/channel_def.ts:482](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L482)

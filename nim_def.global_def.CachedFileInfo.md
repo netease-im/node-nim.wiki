@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:38](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L38)
+[ts/nim_def/global_def.ts:38](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L38)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:39](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L39)
+[ts/nim_def/global_def.ts:39](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L39)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:40](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L40)
+[ts/nim_def/global_def.ts:40](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L40)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:41](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L41)
+[ts/nim_def/global_def.ts:41](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L41)

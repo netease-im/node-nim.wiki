@@ -29,7 +29,7 @@ APP数据存储路径，如果为空，则使用系统默认路径
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:188](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L188)
+[ts/qchat_def/instance_def.ts:188](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L188)
 
 ___
 
@@ -41,7 +41,7 @@ APP安装路径，用于加载依赖库，如果为空，则使用当前路径
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:190](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L190)
+[ts/qchat_def/instance_def.ts:190](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L190)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:192](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L192)
+[ts/qchat_def/instance_def.ts:192](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L192)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:194](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L194)
+[ts/qchat_def/instance_def.ts:194](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L194)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:196](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L196)
+[ts/qchat_def/instance_def.ts:196](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L196)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:198](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L198)
+[ts/qchat_def/instance_def.ts:198](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L198)
 
 ___
 
@@ -101,7 +101,7 @@ FCS配置
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:200](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L200)
+[ts/qchat_def/instance_def.ts:200](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L200)
 
 ___
 
@@ -113,4 +113,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:202](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L202)
+[ts/qchat_def/instance_def.ts:202](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L202)

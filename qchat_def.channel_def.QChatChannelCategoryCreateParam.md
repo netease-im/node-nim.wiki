@@ -25,7 +25,7 @@ QChatChannelCategoryCreateParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:570](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L570)
+[ts/qchat_def/channel_def.ts:570](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L570)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:572](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L572)
+[ts/qchat_def/channel_def.ts:572](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L572)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:574](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L574)
+[ts/qchat_def/channel_def.ts:574](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L574)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:576](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L576)
+[ts/qchat_def/channel_def.ts:576](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L576)

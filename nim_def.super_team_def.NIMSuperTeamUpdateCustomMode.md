@@ -19,7 +19,7 @@ NIMSuperTeamUpdateCustomMode 谁可以更新群自定义属性
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:41](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/super_team_def.ts#L41)
+[ts/nim_def/super_team_def.ts:41](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L41)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:42](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/super_team_def.ts#L42)
+[ts/nim_def/super_team_def.ts:42](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L42)

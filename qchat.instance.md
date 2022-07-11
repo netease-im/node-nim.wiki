@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [QChatInstance](../wiki/qchat.instance.QChatInstance)
+- [QChatInstanceEvents](../wiki/qchat.instance.QChatInstanceEvents)
 
 ### Classes
 

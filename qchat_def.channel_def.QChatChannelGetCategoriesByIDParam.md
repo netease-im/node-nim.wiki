@@ -22,4 +22,4 @@ QChatChannelGetCategoriesByIDParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:606](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L606)
+[ts/qchat_def/channel_def.ts:606](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L606)

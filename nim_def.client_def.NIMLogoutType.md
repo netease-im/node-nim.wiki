@@ -21,7 +21,7 @@ NIMLogoutType Logout类型
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:11](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/client_def.ts#L11)
+[ts/nim_def/client_def.ts:11](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L11)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:12](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/client_def.ts#L12)
+[ts/nim_def/client_def.ts:12](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L12)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:13](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/client_def.ts#L13)
+[ts/nim_def/client_def.ts:13](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L13)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:14](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/client_def.ts#L14)
+[ts/nim_def/client_def.ts:14](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L14)

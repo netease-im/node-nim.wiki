@@ -47,7 +47,7 @@ QChatSystemNotification
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:7](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L7)
+[ts/qchat_def/system_notification_def.ts:7](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L7)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:9](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L9)
+[ts/qchat_def/system_notification_def.ts:9](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L9)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:11](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L11)
+[ts/qchat_def/system_notification_def.ts:11](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L11)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:13](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L13)
+[ts/qchat_def/system_notification_def.ts:13](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L13)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:15](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L15)
+[ts/qchat_def/system_notification_def.ts:15](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L15)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:17](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L17)
+[ts/qchat_def/system_notification_def.ts:17](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L17)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:19](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L19)
+[ts/qchat_def/system_notification_def.ts:19](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L19)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:21](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L21)
+[ts/qchat_def/system_notification_def.ts:21](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L21)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:23](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L23)
+[ts/qchat_def/system_notification_def.ts:23](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L23)
 
 ___
 
@@ -155,7 +155,7 @@ false 或者 true, 是否存离线，只有 to_accids 不为空，才能设置�
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:25](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L25)
+[ts/qchat_def/system_notification_def.ts:25](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L25)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:27](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L27)
+[ts/qchat_def/system_notification_def.ts:27](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L27)
 
 ___
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:29](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L29)
+[ts/qchat_def/system_notification_def.ts:29](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L29)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:31](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L31)
+[ts/qchat_def/system_notification_def.ts:31](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L31)
 
 ___
 
@@ -203,7 +203,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:33](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L33)
+[ts/qchat_def/system_notification_def.ts:33](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L33)
 
 ___
 
@@ -215,7 +215,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:35](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L35)
+[ts/qchat_def/system_notification_def.ts:35](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L35)
 
 ___
 
@@ -227,7 +227,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:37](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L37)
+[ts/qchat_def/system_notification_def.ts:37](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L37)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:39](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L39)
+[ts/qchat_def/system_notification_def.ts:39](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L39)
 
 ___
 
@@ -251,7 +251,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:42](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L42)
+[ts/qchat_def/system_notification_def.ts:42](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L42)
 
 ___
 
@@ -263,7 +263,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:44](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L44)
+[ts/qchat_def/system_notification_def.ts:44](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L44)
 
 ___
 
@@ -275,7 +275,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:46](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L46)
+[ts/qchat_def/system_notification_def.ts:46](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L46)
 
 ___
 
@@ -287,7 +287,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:48](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L48)
+[ts/qchat_def/system_notification_def.ts:48](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L48)
 
 ___
 
@@ -299,7 +299,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:50](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L50)
+[ts/qchat_def/system_notification_def.ts:50](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L50)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:52](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L52)
+[ts/qchat_def/system_notification_def.ts:52](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L52)
 
 ___
 
@@ -323,7 +323,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:54](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L54)
+[ts/qchat_def/system_notification_def.ts:54](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L54)
 
 ___
 
@@ -335,7 +335,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:56](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L56)
+[ts/qchat_def/system_notification_def.ts:56](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L56)
 
 ___
 
@@ -347,4 +347,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:58](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L58)
+[ts/qchat_def/system_notification_def.ts:58](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L58)

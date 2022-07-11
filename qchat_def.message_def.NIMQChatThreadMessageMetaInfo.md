@@ -25,7 +25,7 @@ NIMQChatThreadMessageMetaInfo
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:284](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L284)
+[ts/qchat_def/message_def.ts:284](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L284)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:286](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L286)
+[ts/qchat_def/message_def.ts:286](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L286)
 
 ___
 
@@ -49,7 +49,7 @@ thread 消息服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:288](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L288)
+[ts/qchat_def/message_def.ts:288](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L288)
 
 ___
 
@@ -61,4 +61,4 @@ thread 消息时间戳
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:290](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L290)
+[ts/qchat_def/message_def.ts:290](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L290)

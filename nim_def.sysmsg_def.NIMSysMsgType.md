@@ -27,7 +27,7 @@ NIMSysMsgType 系统消息内容类型
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:16](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L16)
+[ts/nim_def/sysmsg_def.ts:16](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L16)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:17](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L17)
+[ts/nim_def/sysmsg_def.ts:17](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L17)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:18](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L18)
+[ts/nim_def/sysmsg_def.ts:18](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L18)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:20](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L20)
+[ts/nim_def/sysmsg_def.ts:20](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L20)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:21](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L21)
+[ts/nim_def/sysmsg_def.ts:21](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L21)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:22](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L22)
+[ts/nim_def/sysmsg_def.ts:22](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L22)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:23](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L23)
+[ts/nim_def/sysmsg_def.ts:23](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L23)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:24](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L24)
+[ts/nim_def/sysmsg_def.ts:24](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L24)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:25](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L25)
+[ts/nim_def/sysmsg_def.ts:25](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L25)
 
 ___
 
@@ -117,4 +117,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/sysmsg_def.ts:26](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/sysmsg_def.ts#L26)
+[ts/nim_def/sysmsg_def.ts:26](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/sysmsg_def.ts#L26)

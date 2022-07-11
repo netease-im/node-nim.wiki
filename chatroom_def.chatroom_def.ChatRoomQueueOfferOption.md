@@ -19,7 +19,7 @@ true 表示当提交这个新元素的用户从聊天室掉线或退出的时候
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:378](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L378)
+[ts/chatroom_def/chatroom_def.ts:378](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L378)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:380](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L380)
+[ts/chatroom_def/chatroom_def.ts:380](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L380)

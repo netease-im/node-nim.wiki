@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:301](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L301)
+[ts/chatroom_def/chatroom_def.ts:301](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L301)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:303](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L303)
+[ts/chatroom_def/chatroom_def.ts:303](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L303)
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:305](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L305)
+[ts/chatroom_def/chatroom_def.ts:305](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L305)

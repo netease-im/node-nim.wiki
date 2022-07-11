@@ -81,7 +81,7 @@
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:416](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L416)
+[ts/chatroom_def/chatroom_def.ts:416](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L416)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:417](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L417)
+[ts/chatroom_def/chatroom_def.ts:417](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L417)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:418](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L418)
+[ts/chatroom_def/chatroom_def.ts:418](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L418)
 
 ___
 
@@ -159,7 +159,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:419](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L419)
+[ts/chatroom_def/chatroom_def.ts:419](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L419)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:420](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L420)
+[ts/chatroom_def/chatroom_def.ts:420](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L420)
 
 ___
 
@@ -210,7 +210,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:421](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L421)
+[ts/chatroom_def/chatroom_def.ts:421](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L421)
 
 ___
 
@@ -236,7 +236,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:422](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L422)
+[ts/chatroom_def/chatroom_def.ts:422](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L422)
 
 ___
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:423](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L423)
+[ts/chatroom_def/chatroom_def.ts:423](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L423)
 
 ___
 
@@ -286,7 +286,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:424](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L424)
+[ts/chatroom_def/chatroom_def.ts:424](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L424)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:425](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L425)
+[ts/chatroom_def/chatroom_def.ts:425](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L425)
 
 ___
 
@@ -336,7 +336,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:426](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L426)
+[ts/chatroom_def/chatroom_def.ts:426](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L426)
 
 ___
 
@@ -362,7 +362,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:427](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L427)
+[ts/chatroom_def/chatroom_def.ts:427](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L427)
 
 ___
 
@@ -388,7 +388,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:428](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L428)
+[ts/chatroom_def/chatroom_def.ts:428](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L428)
 
 ___
 
@@ -414,7 +414,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:429](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L429)
+[ts/chatroom_def/chatroom_def.ts:429](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L429)
 
 ___
 
@@ -439,7 +439,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:430](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L430)
+[ts/chatroom_def/chatroom_def.ts:430](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L430)
 
 ___
 
@@ -465,7 +465,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:431](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L431)
+[ts/chatroom_def/chatroom_def.ts:431](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L431)
 
 ___
 
@@ -491,4 +491,4 @@ ___
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:432](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/chatroom_def/chatroom_def.ts#L432)
+[ts/chatroom_def/chatroom_def.ts:432](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom_def/chatroom_def.ts#L432)

@@ -23,7 +23,7 @@ QChatAddChannelCategoryMemberRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:119](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L119)
+[ts/qchat_def/role_def.ts:119](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L119)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:121](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L121)
+[ts/qchat_def/role_def.ts:121](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L121)

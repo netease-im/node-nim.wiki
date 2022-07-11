@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [QChatChannelCategory](../wiki/qchat.channel_category.QChatChannelCategory)
+- [QChatChannelCategoryEvents](../wiki/qchat.channel_category.QChatChannelCategoryEvents)
 
 ### Classes
 

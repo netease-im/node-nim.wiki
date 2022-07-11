@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `EventEmitter`
+- `EventEmitter`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>
 
   ↳ **`NIMClient`**
 
@@ -12,25 +12,16 @@
 
 ### Methods
 
-- [once](../wiki/nim.client.NIMClient#once)
-- [on](../wiki/nim.client.NIMClient#on)
+- [eventNames](../wiki/nim.client.NIMClient#eventnames)
+- [listeners](../wiki/nim.client.NIMClient#listeners)
 - [listenerCount](../wiki/nim.client.NIMClient#listenercount)
-- [getEventListeners](../wiki/nim.client.NIMClient#geteventlisteners)
+- [emit](../wiki/nim.client.NIMClient#emit)
+- [on](../wiki/nim.client.NIMClient#on)
 - [addListener](../wiki/nim.client.NIMClient#addlistener)
+- [once](../wiki/nim.client.NIMClient#once)
 - [removeListener](../wiki/nim.client.NIMClient#removelistener)
 - [off](../wiki/nim.client.NIMClient#off)
 - [removeAllListeners](../wiki/nim.client.NIMClient#removealllisteners)
-- [setMaxListeners](../wiki/nim.client.NIMClient#setmaxlisteners)
-- [getMaxListeners](../wiki/nim.client.NIMClient#getmaxlisteners)
-- [listeners](../wiki/nim.client.NIMClient#listeners)
-- [rawListeners](../wiki/nim.client.NIMClient#rawlisteners)
-- [emit](../wiki/nim.client.NIMClient#emit)
-- [listenerCount](../wiki/nim.client.NIMClient#listenercount-1)
-- [prependListener](../wiki/nim.client.NIMClient#prependlistener)
-- [prependOnceListener](../wiki/nim.client.NIMClient#prependoncelistener)
-- [eventNames](../wiki/nim.client.NIMClient#eventnames)
-- [on](../wiki/nim.client.NIMClient#on-1)
-- [once](../wiki/nim.client.NIMClient#once-1)
 - [init](../wiki/nim.client.NIMClient#init)
 - [initEventHandlers](../wiki/nim.client.NIMClient#initeventhandlers)
 - [login](../wiki/nim.client.NIMClient#login)
@@ -48,10 +39,6 @@
 
 ### Properties
 
-- [errorMonitor](../wiki/nim.client.NIMClient#errormonitor)
-- [captureRejectionSymbol](../wiki/nim.client.NIMClient#capturerejectionsymbol)
-- [captureRejections](../wiki/nim.client.NIMClient#capturerejections)
-- [defaultMaxListeners](../wiki/nim.client.NIMClient#defaultmaxlisteners)
 - [client](../wiki/nim.client.NIMClient#client)
 
 ### Constructors
@@ -60,423 +47,247 @@
 
 ## Methods
 
-### once
+### eventNames
 
-▸ `Static` **once**(`emitter`, `eventName`, `options?`): `Promise`<`any`[]\>
+▸ **eventNames**(): keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)[]
 
-Creates a `Promise` that is fulfilled when the `EventEmitter` emits the given
-event or that is rejected if the `EventEmitter` emits `'error'` while waiting.
-The `Promise` will resolve with an array of all the arguments emitted to the
-given event.
-
-This method is intentionally generic and works with the web platform [EventTarget](https://dom.spec.whatwg.org/#interface-eventtarget) interface, which has no special`'error'` event
-semantics and does not listen to the `'error'` event.
-
-```js
-const { once, EventEmitter } = require('events');
-
-async function run() {
-  const ee = new EventEmitter();
-
-  process.nextTick(() => {
-    ee.emit('myevent', 42);
-  });
-
-  const [value] = await once(ee, 'myevent');
-  console.log(value);
-
-  const err = new Error('kaboom');
-  process.nextTick(() => {
-    ee.emit('error', err);
-  });
-
-  try {
-    await once(ee, 'myevent');
-  } catch (err) {
-    console.log('error happened', err);
-  }
-}
-
-run();
-```
-
-The special handling of the `'error'` event is only used when `events.once()`is used to wait for another event. If `events.once()` is used to wait for the
-'`error'` event itself, then it is treated as any other kind of event without
-special handling:
-
-```js
-const { EventEmitter, once } = require('events');
-
-const ee = new EventEmitter();
-
-once(ee, 'error')
-  .then(([err]) => console.log('ok', err.message))
-  .catch((err) => console.log('error', err.message));
-
-ee.emit('error', new Error('boom'));
-
-// Prints: ok boom
-```
-
-An `AbortSignal` can be used to cancel waiting for the event:
-
-```js
-const { EventEmitter, once } = require('events');
-
-const ee = new EventEmitter();
-const ac = new AbortController();
-
-async function foo(emitter, event, signal) {
-  try {
-    await once(emitter, event, { signal });
-    console.log('event emitted!');
-  } catch (error) {
-    if (error.name === 'AbortError') {
-      console.error('Waiting for the event was canceled!');
-    } else {
-      console.error('There was an error', error.message);
-    }
-  }
-}
-
-foo(ee, 'foo', ac.signal);
-ac.abort(); // Abort waiting for the event
-ee.emit('foo'); // Prints: Waiting for the event was canceled!
-```
-
-**`Since`**
-
-v11.13.0, v10.16.0
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `emitter` | `NodeEventTarget` |
-| `eventName` | `string` \| `symbol` |
-| `options?` | `StaticEventEmitterOptions` |
+Return an array listing the events for which the emitter has registered
+listeners.
 
 #### Returns
 
-`Promise`<`any`[]\>
+keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)[]
 
-▸ `Static` **once**(`emitter`, `eventName`, `options?`): `Promise`<`any`[]\>
+#### Inherited from
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `emitter` | `DOMEventTarget` |
-| `eventName` | `string` |
-| `options?` | `StaticEventEmitterOptions` |
-
-#### Returns
-
-`Promise`<`any`[]\>
+EventEmitter.eventNames
 
 ___
 
-### on
+### listeners
 
-▸ `Static` **on**(`emitter`, `eventName`, `options?`): `AsyncIterableIterator`<`any`\>
+▸ **listeners**<`T`\>(`event`): (...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void`[]
 
-```js
-const { on, EventEmitter } = require('events');
+Return the listeners registered for a given event.
 
-(async () => {
-  const ee = new EventEmitter();
+#### Type parameters
 
-  // Emit later on
-  process.nextTick(() => {
-    ee.emit('foo', 'bar');
-    ee.emit('foo', 42);
-  });
-
-  for await (const event of on(ee, 'foo')) {
-    // The execution of this inner block is synchronous and it
-    // processes one event at a time (even with await). Do not use
-    // if concurrent execution is required.
-    console.log(event); // prints ['bar'] [42]
-  }
-  // Unreachable here
-})();
-```
-
-Returns an `AsyncIterator` that iterates `eventName` events. It will throw
-if the `EventEmitter` emits `'error'`. It removes all listeners when
-exiting the loop. The `value` returned by each iteration is an array
-composed of the emitted event arguments.
-
-An `AbortSignal` can be used to cancel waiting on events:
-
-```js
-const { on, EventEmitter } = require('events');
-const ac = new AbortController();
-
-(async () => {
-  const ee = new EventEmitter();
-
-  // Emit later on
-  process.nextTick(() => {
-    ee.emit('foo', 'bar');
-    ee.emit('foo', 42);
-  });
-
-  for await (const event of on(ee, 'foo', { signal: ac.signal })) {
-    // The execution of this inner block is synchronous and it
-    // processes one event at a time (even with await). Do not use
-    // if concurrent execution is required.
-    console.log(event); // prints ['bar'] [42]
-  }
-  // Unreachable here
-})();
-
-process.nextTick(() => ac.abort());
-```
-
-**`Since`**
-
-v13.6.0, v12.16.0
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `emitter` | `EventEmitter` | - |
-| `eventName` | `string` | The name of the event being listened for |
-| `options?` | `StaticEventEmitterOptions` | - |
+| Name | Type |
+| :------ | :------ |
+| `event` | `T` |
 
 #### Returns
 
-`AsyncIterableIterator`<`any`\>
+(...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void`[]
 
-that iterates `eventName` events emitted by the `emitter`
+#### Inherited from
+
+EventEmitter.listeners
 
 ___
 
 ### listenerCount
 
-▸ `Static` **listenerCount**(`emitter`, `eventName`): `number`
+▸ **listenerCount**(`event`): `number`
 
-A class method that returns the number of listeners for the given `eventName`registered on the given `emitter`.
-
-```js
-const { EventEmitter, listenerCount } = require('events');
-const myEmitter = new EventEmitter();
-myEmitter.on('event', () => {});
-myEmitter.on('event', () => {});
-console.log(listenerCount(myEmitter, 'event'));
-// Prints: 2
-```
-
-**`Since`**
-
-v0.9.12
-
-**`Deprecated`**
-
-Since v3.2.0 - Use `listenerCount` instead.
+Return the number of listeners listening to a given event.
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `emitter` | `EventEmitter` | The emitter to query |
-| `eventName` | `string` \| `symbol` | The event name |
+| Name | Type |
+| :------ | :------ |
+| `event` | keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Returns
 
 `number`
 
+#### Inherited from
+
+EventEmitter.listenerCount
+
 ___
 
-### getEventListeners
+### emit
 
-▸ `Static` **getEventListeners**(`emitter`, `name`): `Function`[]
+▸ **emit**<`T`\>(`event`, ...`args`): `boolean`
 
-Returns a copy of the array of listeners for the event named `eventName`.
+Calls each of the listeners registered for a given event.
 
-For `EventEmitter`s this behaves exactly the same as calling `.listeners` on
-the emitter.
+#### Type parameters
 
-For `EventTarget`s this is the only way to get the event listeners for the
-event target. This is useful for debugging and diagnostic purposes.
-
-```js
-const { getEventListeners, EventEmitter } = require('events');
-
-{
-  const ee = new EventEmitter();
-  const listener = () => console.log('Events are fun');
-  ee.on('foo', listener);
-  getEventListeners(ee, 'foo'); // [listener]
-}
-{
-  const et = new EventTarget();
-  const listener = () => console.log('Events are fun');
-  et.addEventListener('foo', listener);
-  getEventListeners(et, 'foo'); // [listener]
-}
-```
-
-**`Since`**
-
-v15.2.0
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `emitter` | `EventEmitter` \| `DOMEventTarget` |
-| `name` | `string` \| `symbol` |
+| `event` | `T` |
+| `...args` | `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>] |
 
 #### Returns
 
-`Function`[]
+`boolean`
+
+#### Inherited from
+
+EventEmitter.emit
+
+___
+
+### on
+
+▸ **on**<`T`\>(`event`, `fn`, `context?`): [`NIMClient`](../wiki/nim.client.NIMClient)
+
+Add a listener for a given event.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | `T` |
+| `fn` | (...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void` |
+| `context?` | `any` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.client.NIMClient)
+
+#### Inherited from
+
+EventEmitter.on
 
 ___
 
 ### addListener
 
-▸ **addListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
+▸ **addListener**<`T`\>(`event`, `fn`, `context?`): [`NIMClient`](../wiki/nim.client.NIMClient)
 
-Alias for `emitter.on(eventName, listener)`.
+#### Type parameters
 
-**`Since`**
-
-v0.1.26
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `eventName` | `string` \| `symbol` |
-| `listener` | (...`args`: `any`[]) => `void` |
+| `event` | `T` |
+| `fn` | (...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void` |
+| `context?` | `any` |
 
 #### Returns
 
 [`NIMClient`](../wiki/nim.client.NIMClient)
+
+#### Inherited from
+
+EventEmitter.addListener
+
+___
+
+### once
+
+▸ **once**<`T`\>(`event`, `fn`, `context?`): [`NIMClient`](../wiki/nim.client.NIMClient)
+
+Add a one-time listener for a given event.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `event` | `T` |
+| `fn` | (...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void` |
+| `context?` | `any` |
+
+#### Returns
+
+[`NIMClient`](../wiki/nim.client.NIMClient)
+
+#### Inherited from
+
+EventEmitter.once
 
 ___
 
 ### removeListener
 
-▸ **removeListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
+▸ **removeListener**<`T`\>(`event`, `fn?`, `context?`, `once?`): [`NIMClient`](../wiki/nim.client.NIMClient)
 
-Removes the specified `listener` from the listener array for the event named`eventName`.
+Remove the listeners of a given event.
 
-```js
-const callback = (stream) => {
-  console.log('someone connected!');
-};
-server.on('connection', callback);
-// ...
-server.removeListener('connection', callback);
-```
+#### Type parameters
 
-`removeListener()` will remove, at most, one instance of a listener from the
-listener array. If any single listener has been added multiple times to the
-listener array for the specified `eventName`, then `removeListener()` must be
-called multiple times to remove each instance.
-
-Once an event is emitted, all listeners attached to it at the
-time of emitting are called in order. This implies that any`removeListener()` or `removeAllListeners()` calls _after_ emitting and_before_ the last listener finishes execution will
-not remove them from`emit()` in progress. Subsequent events behave as expected.
-
-```js
-const myEmitter = new MyEmitter();
-
-const callbackA = () => {
-  console.log('A');
-  myEmitter.removeListener('event', callbackB);
-};
-
-const callbackB = () => {
-  console.log('B');
-};
-
-myEmitter.on('event', callbackA);
-
-myEmitter.on('event', callbackB);
-
-// callbackA removes listener callbackB but it will still be called.
-// Internal listener array at time of emit [callbackA, callbackB]
-myEmitter.emit('event');
-// Prints:
-//   A
-//   B
-
-// callbackB is now removed.
-// Internal listener array [callbackA]
-myEmitter.emit('event');
-// Prints:
-//   A
-```
-
-Because listeners are managed using an internal array, calling this will
-change the position indices of any listener registered _after_ the listener
-being removed. This will not impact the order in which listeners are called,
-but it means that any copies of the listener array as returned by
-the `emitter.listeners()` method will need to be recreated.
-
-When a single function has been added as a handler multiple times for a single
-event (as in the example below), `removeListener()` will remove the most
-recently added instance. In the example the `once('ping')`listener is removed:
-
-```js
-const ee = new EventEmitter();
-
-function pong() {
-  console.log('pong');
-}
-
-ee.on('ping', pong);
-ee.once('ping', pong);
-ee.removeListener('ping', pong);
-
-ee.emit('ping');
-ee.emit('ping');
-```
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-**`Since`**
-
-v0.1.26
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `eventName` | `string` \| `symbol` |
-| `listener` | (...`args`: `any`[]) => `void` |
+| `event` | `T` |
+| `fn?` | (...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void` |
+| `context?` | `any` |
+| `once?` | `boolean` |
 
 #### Returns
 
 [`NIMClient`](../wiki/nim.client.NIMClient)
+
+#### Inherited from
+
+EventEmitter.removeListener
 
 ___
 
 ### off
 
-▸ **off**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
+▸ **off**<`T`\>(`event`, `fn?`, `context?`, `once?`): [`NIMClient`](../wiki/nim.client.NIMClient)
 
-Alias for `emitter.removeListener()`.
+#### Type parameters
 
-**`Since`**
-
-v10.0.0
+| Name | Type |
+| :------ | :------ |
+| `T` | extends keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `eventName` | `string` \| `symbol` |
-| `listener` | (...`args`: `any`[]) => `void` |
+| `event` | `T` |
+| `fn?` | (...`args`: `ArgumentMap`<[`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>[`Extract`<`T`, keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)\>]) => `void` |
+| `context?` | `any` |
+| `once?` | `boolean` |
 
 #### Returns
 
 [`NIMClient`](../wiki/nim.client.NIMClient)
+
+#### Inherited from
+
+EventEmitter.off
 
 ___
 
@@ -484,489 +295,21 @@ ___
 
 ▸ **removeAllListeners**(`event?`): [`NIMClient`](../wiki/nim.client.NIMClient)
 
-Removes all listeners, or those of the specified `eventName`.
-
-It is bad practice to remove listeners added elsewhere in the code,
-particularly when the `EventEmitter` instance was created by some other
-component or module (e.g. sockets or file streams).
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-**`Since`**
-
-v0.1.26
+Remove all listeners, or those of the specified event.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `event?` | `string` \| `symbol` |
+| `event?` | keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents) |
 
 #### Returns
 
 [`NIMClient`](../wiki/nim.client.NIMClient)
 
-___
+#### Inherited from
 
-### setMaxListeners
-
-▸ **setMaxListeners**(`n`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-By default `EventEmitter`s will print a warning if more than `10` listeners are
-added for a particular event. This is a useful default that helps finding
-memory leaks. The `emitter.setMaxListeners()` method allows the limit to be
-modified for this specific `EventEmitter` instance. The value can be set to`Infinity` (or `0`) to indicate an unlimited number of listeners.
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-**`Since`**
-
-v0.3.5
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `n` | `number` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-___
-
-### getMaxListeners
-
-▸ **getMaxListeners**(): `number`
-
-Returns the current max listener value for the `EventEmitter` which is either
-set by `emitter.setMaxListeners(n)` or defaults to [defaultMaxListeners](../wiki/nim.client.NIMClient#defaultmaxlisteners).
-
-**`Since`**
-
-v1.0.0
-
-#### Returns
-
-`number`
-
-___
-
-### listeners
-
-▸ **listeners**(`eventName`): `Function`[]
-
-Returns a copy of the array of listeners for the event named `eventName`.
-
-```js
-server.on('connection', (stream) => {
-  console.log('someone connected!');
-});
-console.log(util.inspect(server.listeners('connection')));
-// Prints: [ [Function] ]
-```
-
-**`Since`**
-
-v0.1.26
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `eventName` | `string` \| `symbol` |
-
-#### Returns
-
-`Function`[]
-
-___
-
-### rawListeners
-
-▸ **rawListeners**(`eventName`): `Function`[]
-
-Returns a copy of the array of listeners for the event named `eventName`,
-including any wrappers (such as those created by `.once()`).
-
-```js
-const emitter = new EventEmitter();
-emitter.once('log', () => console.log('log once'));
-
-// Returns a new Array with a function `onceWrapper` which has a property
-// `listener` which contains the original listener bound above
-const listeners = emitter.rawListeners('log');
-const logFnWrapper = listeners[0];
-
-// Logs "log once" to the console and does not unbind the `once` event
-logFnWrapper.listener();
-
-// Logs "log once" to the console and removes the listener
-logFnWrapper();
-
-emitter.on('log', () => console.log('log persistently'));
-// Will return a new Array with a single function bound by `.on()` above
-const newListeners = emitter.rawListeners('log');
-
-// Logs "log persistently" twice
-newListeners[0]();
-emitter.emit('log');
-```
-
-**`Since`**
-
-v9.4.0
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `eventName` | `string` \| `symbol` |
-
-#### Returns
-
-`Function`[]
-
-___
-
-### emit
-
-▸ **emit**(`eventName`, ...`args`): `boolean`
-
-Synchronously calls each of the listeners registered for the event named`eventName`, in the order they were registered, passing the supplied arguments
-to each.
-
-Returns `true` if the event had listeners, `false` otherwise.
-
-```js
-const EventEmitter = require('events');
-const myEmitter = new EventEmitter();
-
-// First listener
-myEmitter.on('event', function firstListener() {
-  console.log('Helloooo! first listener');
-});
-// Second listener
-myEmitter.on('event', function secondListener(arg1, arg2) {
-  console.log(`event with parameters ${arg1}, ${arg2} in second listener`);
-});
-// Third listener
-myEmitter.on('event', function thirdListener(...args) {
-  const parameters = args.join(', ');
-  console.log(`event with parameters ${parameters} in third listener`);
-});
-
-console.log(myEmitter.listeners('event'));
-
-myEmitter.emit('event', 1, 2, 3, 4, 5);
-
-// Prints:
-// [
-//   [Function: firstListener],
-//   [Function: secondListener],
-//   [Function: thirdListener]
-// ]
-// Helloooo! first listener
-// event with parameters 1, 2 in second listener
-// event with parameters 1, 2, 3, 4, 5 in third listener
-```
-
-**`Since`**
-
-v0.1.26
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `eventName` | `string` \| `symbol` |
-| `...args` | `any`[] |
-
-#### Returns
-
-`boolean`
-
-___
-
-### listenerCount
-
-▸ **listenerCount**(`eventName`): `number`
-
-Returns the number of listeners listening to the event named `eventName`.
-
-**`Since`**
-
-v3.2.0
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventName` | `string` \| `symbol` | The name of the event being listened for |
-
-#### Returns
-
-`number`
-
-___
-
-### prependListener
-
-▸ **prependListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-Adds the `listener` function to the _beginning_ of the listeners array for the
-event named `eventName`. No checks are made to see if the `listener` has
-already been added. Multiple calls passing the same combination of `eventName`and `listener` will result in the `listener` being added, and called, multiple
-times.
-
-```js
-server.prependListener('connection', (stream) => {
-  console.log('someone connected!');
-});
-```
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-**`Since`**
-
-v6.0.0
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventName` | `string` \| `symbol` | The name of the event. |
-| `listener` | (...`args`: `any`[]) => `void` | The callback function |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-___
-
-### prependOnceListener
-
-▸ **prependOnceListener**(`eventName`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-Adds a **one-time**`listener` function for the event named `eventName` to the_beginning_ of the listeners array. The next time `eventName` is triggered, this
-listener is removed, and then invoked.
-
-```js
-server.prependOnceListener('connection', (stream) => {
-  console.log('Ah, we have our first user!');
-});
-```
-
-Returns a reference to the `EventEmitter`, so that calls can be chained.
-
-**`Since`**
-
-v6.0.0
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `eventName` | `string` \| `symbol` | The name of the event. |
-| `listener` | (...`args`: `any`[]) => `void` | The callback function |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-___
-
-### eventNames
-
-▸ **eventNames**(): (`string` \| `symbol`)[]
-
-Returns an array listing the events for which the emitter has registered
-listeners. The values in the array are strings or `Symbol`s.
-
-```js
-const EventEmitter = require('events');
-const myEE = new EventEmitter();
-myEE.on('foo', () => {});
-myEE.on('bar', () => {});
-
-const sym = Symbol('symbol');
-myEE.on(sym, () => {});
-
-console.log(myEE.eventNames());
-// Prints: [ 'foo', 'bar', Symbol(symbol) ]
-```
-
-**`Since`**
-
-v6.0.0
-
-#### Returns
-
-(`string` \| `symbol`)[]
-
-___
-
-### on
-
-▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"disconnect"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"multispotLogin"`` |
-| `listener` | (`result`: [`MultiSpotLoginRes`](../wiki/nim_def.client_def.MultiSpotLoginRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"syncMultiportPushConfig"`` |
-| `listener` | (`rescode`: `number`, `open`: `boolean`) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"kickout"`` |
-| `listener` | (`result`: [`KickoutRes`](../wiki/nim_def.client_def.KickoutRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"kickOtherClient"`` |
-| `listener` | (`result`: [`KickOtherRes`](../wiki/nim_def.client_def.KickOtherRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **on**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"relogin"`` |
-| `listener` | (`result`: [`LoginRes`](../wiki/nim_def.client_def.LoginRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-___
-
-### once
-
-▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"disconnect"`` |
-| `listener` | () => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"multispotLogin"`` |
-| `listener` | (`result`: [`MultiSpotLoginRes`](../wiki/nim_def.client_def.MultiSpotLoginRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"syncMultiportPushConfig"`` |
-| `listener` | (`rescode`: `number`, `open`: `boolean`) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"kickout"`` |
-| `listener` | (`result`: [`KickoutRes`](../wiki/nim_def.client_def.KickoutRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"kickOtherClient"`` |
-| `listener` | (`result`: [`KickOtherRes`](../wiki/nim_def.client_def.KickOtherRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
-
-▸ **once**(`event`, `listener`): [`NIMClient`](../wiki/nim.client.NIMClient)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `event` | ``"relogin"`` |
-| `listener` | (`result`: [`LoginRes`](../wiki/nim_def.client_def.LoginRes)) => `void` |
-
-#### Returns
-
-[`NIMClient`](../wiki/nim.client.NIMClient)
+EventEmitter.removeAllListeners
 
 ___
 
@@ -1275,66 +618,20 @@ string 当前登录的用户账号(accid)
 
 ## Properties
 
-### errorMonitor
-
-▪ `Static` `Readonly` **errorMonitor**: typeof [`errorMonitor`](../wiki/chatroom.chatroom.ChatRoomModule#errormonitor)
-
-This symbol shall be used to install a listener for only monitoring `'error'`
-events. Listeners installed using this symbol are called before the regular
-`'error'` listeners are called.
-
-Installing a listener using this symbol does not change the behavior once an
-`'error'` event is emitted, therefore the process will still crash if no
-regular `'error'` listener is installed.
-
-#### Defined in
-
-node_modules/@types/node/events.d.ts:272
-
-___
-
-### captureRejectionSymbol
-
-▪ `Static` `Readonly` **captureRejectionSymbol**: typeof [`captureRejectionSymbol`](../wiki/chatroom.chatroom.ChatRoomModule#capturerejectionsymbol)
-
-#### Defined in
-
-node_modules/@types/node/events.d.ts:273
-
-___
-
-### captureRejections
-
-▪ `Static` **captureRejections**: `boolean`
-
-Sets or gets the default captureRejection value for all emitters.
-
-#### Defined in
-
-node_modules/@types/node/events.d.ts:278
-
-___
-
-### defaultMaxListeners
-
-▪ `Static` **defaultMaxListeners**: `number`
-
-#### Defined in
-
-node_modules/@types/node/events.d.ts:279
-
-___
-
 ### client
 
 • **client**: [`NIMClientAPI`](../wiki/nim_def.client_def.NIMClientAPI)
 
 #### Defined in
 
-[ts/nim/client.ts:40](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim/client.ts#L40)
+[ts/nim/client.ts:34](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L34)
 
 ## Constructors
 
 ### constructor
 
 • **new NIMClient**()
+
+#### Overrides
+
+EventEmitter&lt;NIMClientEvents\&gt;.constructor

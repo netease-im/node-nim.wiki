@@ -20,7 +20,7 @@ NIMTeamBitsConfigMask 群组成员信息Bits属性kNIMTeamUserKeyBits的配置�
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:37](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/team_def.ts#L37)
+[ts/nim_def/team_def.ts:37](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L37)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:38](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/team_def.ts#L38)
+[ts/nim_def/team_def.ts:38](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L38)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:39](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/team_def.ts#L39)
+[ts/nim_def/team_def.ts:39](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L39)

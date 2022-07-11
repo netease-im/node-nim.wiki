@@ -19,7 +19,7 @@ NIMTeamType 群组类型
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:44](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/team_def.ts#L44)
+[ts/nim_def/team_def.ts:44](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L44)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:45](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/team_def.ts#L45)
+[ts/nim_def/team_def.ts:45](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L45)

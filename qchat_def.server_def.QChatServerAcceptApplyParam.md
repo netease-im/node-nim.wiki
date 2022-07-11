@@ -24,7 +24,7 @@ QChatServerAcceptApplyParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:359](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L359)
+[ts/qchat_def/server_def.ts:359](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L359)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:361](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L361)
+[ts/qchat_def/server_def.ts:361](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L361)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:363](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L363)
+[ts/qchat_def/server_def.ts:363](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L363)

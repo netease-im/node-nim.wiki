@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:47](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L47)
+[ts/nim_def/user_def.ts:47](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L47)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:48](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L48)
+[ts/nim_def/user_def.ts:48](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L48)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:49](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L49)
+[ts/nim_def/user_def.ts:49](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L49)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:50](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L50)
+[ts/nim_def/user_def.ts:50](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L50)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:51](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L51)
+[ts/nim_def/user_def.ts:51](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L51)
 
 ___
 
@@ -169,4 +169,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:52](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L52)
+[ts/nim_def/user_def.ts:52](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L52)

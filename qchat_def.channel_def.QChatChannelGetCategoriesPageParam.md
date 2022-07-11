@@ -24,7 +24,7 @@ QChatChannelGetCategoriesPageParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:614](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L614)
+[ts/qchat_def/channel_def.ts:614](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L614)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:616](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L616)
+[ts/qchat_def/channel_def.ts:616](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L616)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:618](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L618)
+[ts/qchat_def/channel_def.ts:618](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L618)

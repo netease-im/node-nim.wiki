@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:43](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L43)
+[ts/nim_def/user_def.ts:43](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L43)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:44](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L44)
+[ts/nim_def/user_def.ts:44](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L44)

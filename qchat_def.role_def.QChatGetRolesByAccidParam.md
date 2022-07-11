@@ -24,7 +24,7 @@ QChatGetRolesByAccidParam
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:374](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L374)
+[ts/qchat_def/role_def.ts:374](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L374)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:376](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L376)
+[ts/qchat_def/role_def.ts:376](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L376)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:378](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L378)
+[ts/qchat_def/role_def.ts:378](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L378)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:380](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L380)
+[ts/qchat_def/role_def.ts:380](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L380)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:382](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L382)
+[ts/qchat_def/role_def.ts:382](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L382)

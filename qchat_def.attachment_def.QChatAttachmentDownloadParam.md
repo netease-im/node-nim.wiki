@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/qchat_def/attachment_def.ts:70](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/attachment_def.ts#L70)
+[ts/qchat_def/attachment_def.ts:70](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/attachment_def.ts#L70)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/attachment_def.ts:72](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/attachment_def.ts#L72)
+[ts/qchat_def/attachment_def.ts:72](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/attachment_def.ts#L72)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/attachment_def.ts:74](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/attachment_def.ts#L74)
+[ts/qchat_def/attachment_def.ts:74](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/attachment_def.ts#L74)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/attachment_def.ts:76](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/attachment_def.ts#L76)
+[ts/qchat_def/attachment_def.ts:76](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/attachment_def.ts#L76)
 
 ___
 
@@ -70,4 +70,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/attachment_def.ts:78](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/attachment_def.ts#L78)
+[ts/qchat_def/attachment_def.ts:78](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/attachment_def.ts#L78)

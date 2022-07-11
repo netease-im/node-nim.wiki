@@ -23,7 +23,7 @@ QChatSendTypingEventResp
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:125](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L125)
+[ts/qchat_def/system_notification_def.ts:125](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L125)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:127](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L127)
+[ts/qchat_def/system_notification_def.ts:127](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L127)

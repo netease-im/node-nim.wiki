@@ -22,7 +22,7 @@ QChatDeleteServerRoleParam
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:233](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L233)
+[ts/qchat_def/role_def.ts:233](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L233)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:235](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L235)
+[ts/qchat_def/role_def.ts:235](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L235)
 
 ___
 
@@ -46,4 +46,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:237](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L237)
+[ts/qchat_def/role_def.ts:237](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L237)

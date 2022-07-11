@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [QChatAttachment](../wiki/qchat.attachment.QChatAttachment)
+- [QChatAttachmentEvents](../wiki/qchat.attachment.QChatAttachmentEvents)
 
 ### Classes
 

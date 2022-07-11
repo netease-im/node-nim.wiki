@@ -41,7 +41,7 @@ QChatMessageSend 发送消息时指定的参数
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:73](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L73)
+[ts/qchat_def/message_def.ts:73](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L73)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:75](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L75)
+[ts/qchat_def/message_def.ts:75](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L75)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:77](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L77)
+[ts/qchat_def/message_def.ts:77](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L77)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:79](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L79)
+[ts/qchat_def/message_def.ts:79](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L79)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:81](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L81)
+[ts/qchat_def/message_def.ts:81](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L81)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:83](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L83)
+[ts/qchat_def/message_def.ts:83](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L83)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:85](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L85)
+[ts/qchat_def/message_def.ts:85](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L85)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:87](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L87)
+[ts/qchat_def/message_def.ts:87](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L87)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:89](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L89)
+[ts/qchat_def/message_def.ts:89](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L89)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:91](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L91)
+[ts/qchat_def/message_def.ts:91](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L91)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:93](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L93)
+[ts/qchat_def/message_def.ts:93](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L93)
 
 ___
 
@@ -173,7 +173,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:95](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L95)
+[ts/qchat_def/message_def.ts:95](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L95)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:97](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L97)
+[ts/qchat_def/message_def.ts:97](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L97)
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:99](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L99)
+[ts/qchat_def/message_def.ts:99](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L99)
 
 ___
 
@@ -209,7 +209,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:101](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L101)
+[ts/qchat_def/message_def.ts:101](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L101)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:103](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L103)
+[ts/qchat_def/message_def.ts:103](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L103)
 
 ___
 
@@ -233,7 +233,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:105](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L105)
+[ts/qchat_def/message_def.ts:105](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L105)
 
 ___
 
@@ -245,7 +245,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:107](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L107)
+[ts/qchat_def/message_def.ts:107](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L107)
 
 ___
 
@@ -257,7 +257,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:109](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L109)
+[ts/qchat_def/message_def.ts:109](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L109)
 
 ___
 
@@ -269,4 +269,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:111](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L111)
+[ts/qchat_def/message_def.ts:111](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L111)

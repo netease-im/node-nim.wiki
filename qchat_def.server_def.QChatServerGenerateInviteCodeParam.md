@@ -23,7 +23,7 @@ QChatServerGenerateInviteCodeParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:524](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L524)
+[ts/qchat_def/server_def.ts:524](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L524)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:526](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/server_def.ts#L526)
+[ts/qchat_def/server_def.ts:526](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L526)

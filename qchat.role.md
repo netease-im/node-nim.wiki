@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [QChatRole](../wiki/qchat.role.QChatRole)
+- [QChatRoleEvents](../wiki/qchat.role.QChatRoleEvents)
 
 ### Classes
 

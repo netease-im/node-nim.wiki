@@ -24,7 +24,7 @@ QChatLoginResp
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:75](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L75)
+[ts/qchat_def/instance_def.ts:75](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L75)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:77](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L77)
+[ts/qchat_def/instance_def.ts:77](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L77)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:79](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L79)
+[ts/qchat_def/instance_def.ts:79](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L79)

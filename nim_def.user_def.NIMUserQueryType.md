@@ -20,7 +20,7 @@ NIMUserQueryType 查询用户信息条件选项
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:10](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L10)
+[ts/nim_def/user_def.ts:10](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L10)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:11](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L11)
+[ts/nim_def/user_def.ts:11](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L11)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:12](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/user_def.ts#L12)
+[ts/nim_def/user_def.ts:12](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L12)

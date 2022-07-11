@@ -23,7 +23,7 @@ QChatGetRTCTokenParam
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:243](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L243)
+[ts/qchat_def/instance_def.ts:243](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L243)
 
 ___
 
@@ -35,4 +35,4 @@ device_id
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:245](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L245)
+[ts/qchat_def/instance_def.ts:245](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L245)

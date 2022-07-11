@@ -23,7 +23,7 @@ QChatUpdateSystemNotificationResp
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:105](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L105)
+[ts/qchat_def/system_notification_def.ts:105](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L105)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:107](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L107)
+[ts/qchat_def/system_notification_def.ts:107](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L107)

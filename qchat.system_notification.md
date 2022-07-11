@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [QChatSystemNotification](../wiki/qchat.system_notification.QChatSystemNotification)
+- [QChatSystemNotificationEvents](../wiki/qchat.system_notification.QChatSystemNotificationEvents)
 
 ### Classes
 

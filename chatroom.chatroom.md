@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [ChatRoom](../wiki/chatroom.chatroom.ChatRoom)
+- [ChatRoomEvents](../wiki/chatroom.chatroom.ChatRoomEvents)
 
 ### Classes
 

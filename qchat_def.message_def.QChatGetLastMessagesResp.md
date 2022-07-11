@@ -23,7 +23,7 @@ QChatGetLastMessagesResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:259](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L259)
+[ts/qchat_def/message_def.ts:259](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L259)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:261](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/message_def.ts#L261)
+[ts/qchat_def/message_def.ts:261](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L261)

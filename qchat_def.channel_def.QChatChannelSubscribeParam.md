@@ -24,7 +24,7 @@ QChatChannelSubscribeParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:340](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L340)
+[ts/qchat_def/channel_def.ts:340](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L340)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:342](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L342)
+[ts/qchat_def/channel_def.ts:342](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L342)
 
 ___
 
@@ -48,4 +48,4 @@ ID 列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:344](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L344)
+[ts/qchat_def/channel_def.ts:344](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L344)

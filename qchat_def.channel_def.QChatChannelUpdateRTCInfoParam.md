@@ -25,7 +25,7 @@ QChatChannelUpdateRTCInfoParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:730](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L730)
+[ts/qchat_def/channel_def.ts:730](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L730)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:732](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L732)
+[ts/qchat_def/channel_def.ts:732](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L732)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:734](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L734)
+[ts/qchat_def/channel_def.ts:734](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L734)
 
 ___
 
@@ -61,4 +61,4 @@ RTC频道参数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:736](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L736)
+[ts/qchat_def/channel_def.ts:736](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L736)

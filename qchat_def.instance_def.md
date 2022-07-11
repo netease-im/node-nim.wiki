@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:113](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L113)
+[ts/qchat_def/instance_def.ts:113](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L113)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:115](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L115)
+[ts/qchat_def/instance_def.ts:115](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L115)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 ▸ (`resp`): `void`
 
-被踢回调
+登录状态回调
 
 ##### Parameters
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:117](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L117)
+[ts/qchat_def/instance_def.ts:117](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L117)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:119](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L119)
+[ts/qchat_def/instance_def.ts:119](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L119)
 
 ___
 
@@ -164,7 +164,7 @@ SDK系统日志回调模板
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:121](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L121)
+[ts/qchat_def/instance_def.ts:121](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L121)
 
 ___
 
@@ -190,7 +190,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:123](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L123)
+[ts/qchat_def/instance_def.ts:123](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L123)
 
 ___
 
@@ -216,7 +216,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:125](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L125)
+[ts/qchat_def/instance_def.ts:125](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L125)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:127](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L127)
+[ts/qchat_def/instance_def.ts:127](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L127)
 
 ___
 
@@ -268,4 +268,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:129](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L129)
+[ts/qchat_def/instance_def.ts:129](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L129)

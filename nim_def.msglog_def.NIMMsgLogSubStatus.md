@@ -20,7 +20,7 @@ NIMMsgLogSubStatus 消息子状态
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:111](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L111)
+[ts/nim_def/msglog_def.ts:111](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L111)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:114](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L114)
+[ts/nim_def/msglog_def.ts:114](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L114)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:115](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L115)
+[ts/nim_def/msglog_def.ts:115](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L115)

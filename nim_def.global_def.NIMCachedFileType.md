@@ -21,7 +21,7 @@ NIMCachedFileType 查询/删除SDK文件缓存信息文件类型
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:23](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L23)
+[ts/nim_def/global_def.ts:23](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L23)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:24](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L24)
+[ts/nim_def/global_def.ts:24](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L24)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:25](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L25)
+[ts/nim_def/global_def.ts:25](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L25)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:26](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/global_def.ts#L26)
+[ts/nim_def/global_def.ts:26](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L26)

@@ -27,7 +27,7 @@ QChatUpdateSystemNotificationParam
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:158](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L158)
+[ts/qchat_def/system_notification_def.ts:158](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L158)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:160](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L160)
+[ts/qchat_def/system_notification_def.ts:160](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L160)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:162](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L162)
+[ts/qchat_def/system_notification_def.ts:162](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L162)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:164](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L164)
+[ts/qchat_def/system_notification_def.ts:164](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L164)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:166](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L166)
+[ts/qchat_def/system_notification_def.ts:166](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L166)
 
 ___
 
@@ -87,4 +87,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:168](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/system_notification_def.ts#L168)
+[ts/qchat_def/system_notification_def.ts:168](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L168)

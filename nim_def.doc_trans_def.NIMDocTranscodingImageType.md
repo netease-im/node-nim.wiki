@@ -19,7 +19,7 @@ NIMDocTranscodingImageType 转码目标图像文件类型
 
 #### Defined in
 
-[ts/nim_def/doc_trans_def.ts:10](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/doc_trans_def.ts#L10)
+[ts/nim_def/doc_trans_def.ts:10](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/doc_trans_def.ts#L10)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/doc_trans_def.ts:11](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/doc_trans_def.ts#L11)
+[ts/nim_def/doc_trans_def.ts:11](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/doc_trans_def.ts#L11)

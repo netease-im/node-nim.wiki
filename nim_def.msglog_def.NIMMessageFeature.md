@@ -22,7 +22,7 @@ NIMMessageFeature 消息种类
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:87](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L87)
+[ts/nim_def/msglog_def.ts:87](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L87)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:88](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L88)
+[ts/nim_def/msglog_def.ts:88](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L88)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:89](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L89)
+[ts/nim_def/msglog_def.ts:89](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L89)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:90](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L90)
+[ts/nim_def/msglog_def.ts:90](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L90)
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:91](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/msglog_def.ts#L91)
+[ts/nim_def/msglog_def.ts:91](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L91)

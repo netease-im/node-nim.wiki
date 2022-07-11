@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:256](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L256)
+[ts/qchat_def/channel_def.ts:256](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L256)
 
 ___
 
@@ -31,4 +31,4 @@ RTC信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:258](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/channel_def.ts#L258)
+[ts/qchat_def/channel_def.ts:258](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L258)

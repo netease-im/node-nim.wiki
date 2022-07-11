@@ -22,7 +22,7 @@ QChatGetExistingServerRolesByAccidsParam
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:387](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L387)
+[ts/qchat_def/role_def.ts:387](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L387)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:388](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L388)
+[ts/qchat_def/role_def.ts:388](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L388)
 
 ___
 
@@ -42,4 +42,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:389](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/role_def.ts#L389)
+[ts/qchat_def/role_def.ts:389](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L389)

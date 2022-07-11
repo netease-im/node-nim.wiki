@@ -4,7 +4,7 @@
 
 ### Interfaces
 
-- [QChatMessage](../wiki/qchat.message.QChatMessage)
+- [QChatMessageEvents](../wiki/qchat.message.QChatMessageEvents)
 
 ### Classes
 

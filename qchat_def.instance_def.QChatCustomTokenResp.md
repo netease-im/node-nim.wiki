@@ -24,7 +24,7 @@ appkey
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:15](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L15)
+[ts/qchat_def/instance_def.ts:15](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L15)
 
 ___
 
@@ -36,7 +36,7 @@ accid
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:17](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L17)
+[ts/qchat_def/instance_def.ts:17](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L17)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:19](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/qchat_def/instance_def.ts#L19)
+[ts/qchat_def/instance_def.ts:19](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L19)

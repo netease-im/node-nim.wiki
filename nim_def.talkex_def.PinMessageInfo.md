@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:71](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L71)
+[ts/nim_def/talkex_def.ts:71](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L71)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:72](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L72)
+[ts/nim_def/talkex_def.ts:72](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L72)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:73](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L73)
+[ts/nim_def/talkex_def.ts:73](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L73)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:74](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L74)
+[ts/nim_def/talkex_def.ts:74](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L74)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:75](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L75)
+[ts/nim_def/talkex_def.ts:75](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L75)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:76](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L76)
+[ts/nim_def/talkex_def.ts:76](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L76)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:77](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L77)
+[ts/nim_def/talkex_def.ts:77](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L77)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:78](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L78)
+[ts/nim_def/talkex_def.ts:78](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L78)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:79](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L79)
+[ts/nim_def/talkex_def.ts:79](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L79)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:80](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L80)
+[ts/nim_def/talkex_def.ts:80](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L80)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:81](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L81)
+[ts/nim_def/talkex_def.ts:81](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L81)
 
 ___
 
@@ -137,4 +137,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:82](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/talkex_def.ts#L82)
+[ts/nim_def/talkex_def.ts:82](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L82)

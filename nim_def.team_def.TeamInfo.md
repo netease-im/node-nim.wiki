@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:111](https://github.com/netease-im/node-nim/blob/7b4b4b3/ts/nim_def/team_def.ts#L111)
+[ts/nim_def/team_def.ts:111](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L111)
