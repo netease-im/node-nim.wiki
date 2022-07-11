@@ -350,7 +350,7 @@ ___
 
 ### login
 
-▸ **login**(`appKey`, `account`, `password`, `cb`, `jsonExtension`): `boolean`
+▸ **login**(`appKey`, `account`, `password`, `cb`, `jsonExtension`): `Promise`<[[`LoginRes`](../wiki/nim_def.client_def.LoginRes)]\>
 
 NIM客户端登录
 
@@ -379,7 +379,7 @@ NIM客户端登录
 
 #### Returns
 
-`boolean`
+`Promise`<[[`LoginRes`](../wiki/nim_def.client_def.LoginRes)]\>
 
 bool 检查参数如果不符合要求则返回失败
 
@@ -387,7 +387,7 @@ ___
 
 ### logout
 
-▸ **logout**(`logoutType`, `cb`, `jsonExtension`): `void`
+▸ **logout**(`logoutType`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 NIM客户端注销/退出
 
@@ -408,7 +408,7 @@ NIM客户端注销/退出
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -510,7 +510,7 @@ ___
 
 ### setMultiportPushConfigAsync
 
-▸ **setMultiportPushConfigAsync**(`switch_on`, `cb`, `jsonExtension`): `void`
+▸ **setMultiportPushConfigAsync**(`switch_on`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `boolean`]\>
 
 (全局回调)设置多端推送
 
@@ -530,7 +530,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `boolean`]\>
 
 void
 
@@ -538,7 +538,7 @@ ___
 
 ### getMultiportPushConfigAsync
 
-▸ **getMultiportPushConfigAsync**(`cb`, `jsonExtension`): `void`
+▸ **getMultiportPushConfigAsync**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `boolean`]\>
 
 获得多端推送设置
 
@@ -551,7 +551,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `boolean`]\>
 
 void
 
@@ -573,7 +573,7 @@ ___
 
 ### getServerCurrentTime
 
-▸ **getServerCurrentTime**(`cb`, `calcLocal`): `void`
+▸ **getServerCurrentTime**(`cb`, `calcLocal`): `Promise`<[`number`, `boolean`, `number`]\>
 
 获取当前服务器时间
 
@@ -594,7 +594,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, `boolean`, `number`]\>
 
 void
 
@@ -624,7 +624,7 @@ string 当前登录的用户账号(accid)
 
 #### Defined in
 
-[ts/nim/client.ts:34](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L34)
+[ts/nim/client.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L36)
 
 ## Constructors
 

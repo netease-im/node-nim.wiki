@@ -22,7 +22,7 @@
 
 ### QueryOnlineSessionInfoCallback
 
-Ƭ **QueryOnlineSessionInfoCallback**: (`rescode`: `number`, `result`: [`SessionInfo`](../wiki/nim_def.online_session_def.SessionInfo)) => `void`
+Ƭ **QueryOnlineSessionInfoCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`SessionInfo`](../wiki/nim_def.online_session_def.SessionInfo)) => `void`
 
 #### Type declaration
 
@@ -32,7 +32,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`SessionInfo`](../wiki/nim_def.online_session_def.SessionInfo) |
 
 ##### Returns
@@ -41,7 +41,7 @@
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:28](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/online_session_def.ts#L28)
+[ts/nim_def/online_session_def.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L28)
 
 ___
 
@@ -65,13 +65,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:29](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/online_session_def.ts#L29)
+[ts/nim_def/online_session_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L29)
 
 ___
 
 ### UpdateOnlineSessionInfoCallback
 
-Ƭ **UpdateOnlineSessionInfoCallback**: (`rescode`: `number`) => `void`
+Ƭ **UpdateOnlineSessionInfoCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -81,7 +81,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -89,13 +89,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:30](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/online_session_def.ts#L30)
+[ts/nim_def/online_session_def.ts:30](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L30)
 
 ___
 
 ### DeleteOnlineSessionInfoCallback
 
-Ƭ **DeleteOnlineSessionInfoCallback**: (`rescode`: `number`) => `void`
+Ƭ **DeleteOnlineSessionInfoCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -105,7 +105,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:31](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/online_session_def.ts#L31)
+[ts/nim_def/online_session_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L31)
 
 ___
 
@@ -137,4 +137,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:32](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/online_session_def.ts#L32)
+[ts/nim_def/online_session_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L32)

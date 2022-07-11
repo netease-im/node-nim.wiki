@@ -20,7 +20,7 @@ NIMSessionType 会话类型
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:5](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L5)
+[ts/nim_def/session_def.ts:5](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L5)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:6](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L6)
+[ts/nim_def/session_def.ts:6](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L6)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:7](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L7)
+[ts/nim_def/session_def.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L7)

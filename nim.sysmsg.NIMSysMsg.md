@@ -343,7 +343,7 @@ ___
 
 ### queryMsgAsync
 
-▸ **queryMsgAsync**(`limit_count`, `last_time`, `cb`, `jsonExtension`): `boolean`
+▸ **queryMsgAsync**(`limit_count`, `last_time`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`number`, `number`, [`SysMessage`](../wiki/nim_def.sysmsg_def.SysMessage)[]]\>
 
 查询本地系统消息
 
@@ -358,7 +358,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`number`, `number`, [`SysMessage`](../wiki/nim_def.sysmsg_def.SysMessage)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -366,7 +366,7 @@ ___
 
 ### queryUnreadCount
 
-▸ **queryUnreadCount**(`cb`, `jsonExtension`): `void`
+▸ **queryUnreadCount**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 查询未读消息数
 
@@ -385,7 +385,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
 
@@ -393,7 +393,7 @@ ___
 
 ### setStatusAsync
 
-▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
+▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `number`]\>
 
 设置消息状态
 
@@ -414,7 +414,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `number`]\>
 
 void 无返回值
 
@@ -422,7 +422,7 @@ ___
 
 ### readAllAsync
 
-▸ **readAllAsync**(`cb`, `jsonExtension`): `void`
+▸ **readAllAsync**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 设置全部消息为已读
 
@@ -441,7 +441,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
 
@@ -449,7 +449,7 @@ ___
 
 ### deleteAsync
 
-▸ **deleteAsync**(`msg_id`, `cb`, `jsonExtension`): `boolean`
+▸ **deleteAsync**(`msg_id`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `number`]\>
 
 删除消息
 
@@ -469,7 +469,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -477,7 +477,7 @@ ___
 
 ### deleteAllAsync
 
-▸ **deleteAllAsync**(`cb`, `jsonExtension`): `boolean`
+▸ **deleteAllAsync**(`cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 全部删除
 
@@ -496,7 +496,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
 
@@ -504,7 +504,7 @@ ___
 
 ### setStatusByTypeAsync
 
-▸ **setStatusByTypeAsync**(`type`, `status`, `cb`, `jsonExtension`): `boolean`
+▸ **setStatusByTypeAsync**(`type`, `status`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 按类型设置系统通知状态
 
@@ -525,7 +525,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
 
@@ -533,7 +533,7 @@ ___
 
 ### deleteByTypeAsync
 
-▸ **deleteByTypeAsync**(`type`, `cb`, `jsonExtension`): `boolean`
+▸ **deleteByTypeAsync**(`type`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 按类型删除系统通知
 
@@ -553,7 +553,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
 
@@ -565,7 +565,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/sysmsg.ts:22](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/sysmsg.ts#L22)
+[ts/nim/sysmsg.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/sysmsg.ts#L23)
 
 ## Constructors
 

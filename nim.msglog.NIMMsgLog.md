@@ -347,7 +347,7 @@ ___
 
 ### queryMsgByIDAysnc
 
-▸ **queryMsgByIDAysnc**(`clientMsgId`, `cb`, `jsonExtension`): `boolean`
+▸ **queryMsgByIDAysnc**(`clientMsgId`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)]\>
 
 根据消息ID查询本地（单条）消息
 
@@ -367,7 +367,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -375,7 +375,7 @@ ___
 
 ### queryMsgAsync
 
-▸ **queryMsgAsync**(`accid`, `to_type`, `limit_count`, `anchor_msg_time`, `cb`, `jsonExtension`): `boolean`
+▸ **queryMsgAsync**(`accid`, `to_type`, `limit_count`, `anchor_msg_time`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 查询本地消息
 
@@ -398,7 +398,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -406,7 +406,7 @@ ___
 
 ### queryMsgOnlineAsync
 
-▸ **queryMsgOnlineAsync**(`param`, `cb`): `boolean`
+▸ **queryMsgOnlineAsync**(`param`, `cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 在线查询消息（不包括系统消息）
 
@@ -427,7 +427,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -435,7 +435,7 @@ ___
 
 ### queryMsgByKeywordOnlineAsync
 
-▸ **queryMsgByKeywordOnlineAsync**(`param`, `cb`): `boolean`
+▸ **queryMsgByKeywordOnlineAsync**(`param`, `cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 在线查询消息（不包括系统消息）
 
@@ -456,7 +456,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -464,7 +464,7 @@ ___
 
 ### queryMsgOfSpecifiedTypeInASessionAsync
 
-▸ **queryMsgOfSpecifiedTypeInASessionAsync**(`to_type`, `id`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `cb`, `jsonExtension`): `boolean`
+▸ **queryMsgOfSpecifiedTypeInASessionAsync**(`to_type`, `id`, `limit_count`, `fromTime`, `endTime`, `endClientMsgId`, `reverse`, `msgType`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 根据指定条件在一个会话中查询指定单个或多个类型的本地消息
 
@@ -491,7 +491,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -499,7 +499,7 @@ ___
 
 ### queryMsgByOptionsAsync
 
-▸ **queryMsgByOptionsAsync**(`param`, `cb`): `boolean`
+▸ **queryMsgByOptionsAsync**(`param`, `cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 根据指定条件查询本地消息,使用此接口可以完成全局搜索等功能,具体请参阅开发手册
 
@@ -518,7 +518,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean  检查参数如果不符合要求则返回失败
 
@@ -526,7 +526,7 @@ ___
 
 ### batchStatusReadAsync
 
-▸ **batchStatusReadAsync**(`accid`, `to_type`, `cb`, `jsonExtension`): `boolean`
+▸ **batchStatusReadAsync**(`accid`, `to_type`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 批量设置已读状态
 
@@ -547,7 +547,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -555,7 +555,7 @@ ___
 
 ### batchStatusDeleteAsync
 
-▸ **batchStatusDeleteAsync**(`accid`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
+▸ **batchStatusDeleteAsync**(`accid`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 删除某个会话的全部聊天记录
 
@@ -577,7 +577,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -585,7 +585,7 @@ ___
 
 ### setStatusAsync
 
-▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
+▸ **setStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 设置消息状态
 
@@ -606,7 +606,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -614,7 +614,7 @@ ___
 
 ### setSubStatusAsync
 
-▸ **setSubStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `boolean`
+▸ **setSubStatusAsync**(`msg_id`, `status`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 设置消息子状态
 
@@ -635,7 +635,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -643,7 +643,7 @@ ___
 
 ### writeMsglogToLocalAsync
 
-▸ **writeMsglogToLocalAsync**(`talkId`, `msg`, `needUpdateSession`, `composeLastMsg`, `excludeMsgType`, `cb`): `boolean`
+▸ **writeMsglogToLocalAsync**(`talkId`, `msg`, `needUpdateSession`, `composeLastMsg`, `excludeMsgType`, `cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 只往本地消息历史数据库里写入一条消息（如果已存在这条消息，则更新。通常是APP的本地自定义消息，并不会发给服务器）
 
@@ -666,7 +666,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -674,7 +674,7 @@ ___
 
 ### deleteBySessionTypeAsync
 
-▸ **deleteBySessionTypeAsync**(`delSessions`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
+▸ **deleteBySessionTypeAsync**(`delSessions`, `to_type`, `revert_by_query_online`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 删除指定会话类型的所有消息
 
@@ -696,7 +696,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -704,7 +704,7 @@ ___
 
 ### deleteAsync
 
-▸ **deleteAsync**(`session_id`, `to_type`, `msg_id`, `cb`, `jsonExtension`): `boolean`
+▸ **deleteAsync**(`session_id`, `to_type`, `msg_id`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 删除指定一条消息
 
@@ -726,7 +726,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -734,7 +734,7 @@ ___
 
 ### deleteAllAsync
 
-▸ **deleteAllAsync**(`del_session`, `revert_by_query_online`, `cb`, `jsonExtension`): `boolean`
+▸ **deleteAllAsync**(`del_session`, `revert_by_query_online`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 删除全部消息历史
 
@@ -755,7 +755,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -763,7 +763,7 @@ ___
 
 ### deleteMsgByTimeAsync
 
-▸ **deleteMsgByTimeAsync**(`session_id`, `to_type`, `revert_by_query_online`, `timestamp1`, `timestamp2`, `cb`, `jsonExtension`): `boolean`
+▸ **deleteMsgByTimeAsync**(`session_id`, `to_type`, `revert_by_query_online`, `timestamp1`, `timestamp2`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 根据时间段删除部分会话的历史消息
 
@@ -787,7 +787,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -795,7 +795,7 @@ ___
 
 ### exportDbAsync
 
-▸ **exportDbAsync**(`dst_path`, `cb`, `jsonExtension`): `boolean`
+▸ **exportDbAsync**(`dst_path`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 导出整个消息历史DB文件（不包括系统消息历史）
 
@@ -815,7 +815,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -823,7 +823,7 @@ ___
 
 ### importDbAsync
 
-▸ **importDbAsync**(`src_path`, `cb`, `prg_cb`, `jsonExtension`): `boolean`
+▸ **importDbAsync**(`src_path`, `cb`, `prg_cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 导入消息历史DB文件（不包括系统消息历史）。先验证是否自己的消息历史文件和DB加密密钥(见nim_client_def.h里的kNIMDataBaseEncryptKey），如果验证不通过，则不导入。
 
@@ -846,7 +846,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -854,7 +854,7 @@ ___
 
 ### sendReceiptAsync
 
-▸ **sendReceiptAsync**(`msg`, `cb`): `void`
+▸ **sendReceiptAsync**(`msg`, `cb`): `Promise`<[[`MessageStatusChangedResult`](../wiki/nim_def.msglog_def.MessageStatusChangedResult)]\>
 
 发送消息已读回执
 
@@ -876,7 +876,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`MessageStatusChangedResult`](../wiki/nim_def.msglog_def.MessageStatusChangedResult)]\>
 
 void 无返回值
 
@@ -924,7 +924,7 @@ ___
 
 ### updateLocalExtAsync
 
-▸ **updateLocalExtAsync**(`msg_id`, `local_ext`, `cb`, `jsonExtension`): `boolean`
+▸ **updateLocalExtAsync**(`msg_id`, `local_ext`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 更新本地消息扩展字段内容
 
@@ -945,7 +945,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -953,7 +953,7 @@ ___
 
 ### readAllAsync
 
-▸ **readAllAsync**(`cb`, `jsonExtension`): `boolean`
+▸ **readAllAsync**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 全部未读消息历史标记为已读
 
@@ -972,7 +972,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1048,7 +1048,7 @@ ___
 
 ### deleteHistoryOnlineAsync
 
-▸ **deleteHistoryOnlineAsync**(`accid`, `del_remote`, `jsonExtension`, `cb`): `void`
+▸ **deleteHistoryOnlineAsync**(`accid`, `del_remote`, `jsonExtension`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 删除与某账号的所有云端历史记录与漫游消息(p2p)
 
@@ -1069,7 +1069,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void
 
@@ -1077,7 +1077,7 @@ ___
 
 ### deleteHistoryOnlineAsyncEx
 
-▸ **deleteHistoryOnlineAsyncEx**(`accid`, `to_type`, `needs_notify_self`, `jsonExtension`, `cb`): `void`
+▸ **deleteHistoryOnlineAsyncEx**(`accid`, `to_type`, `needs_notify_self`, `jsonExtension`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, `number`, `string`]\>
 
 删除某一会话的云端的历史记录[v8.0.0]
 
@@ -1097,7 +1097,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, `number`, `string`]\>
 
 void
 
@@ -1105,7 +1105,7 @@ ___
 
 ### deleteMessageSelfAsync
 
-▸ **deleteMessageSelfAsync**(`msg`, `ext`, `cb`): `void`
+▸ **deleteMessageSelfAsync**(`msg`, `ext`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 单向删除某条消息记录(同时删除本地与云端)
 
@@ -1125,7 +1125,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -1133,7 +1133,7 @@ ___
 
 ### queryMessageIsThreadRoot
 
-▸ **queryMessageIsThreadRoot**(`client_id`, `cb`): `void`
+▸ **queryMessageIsThreadRoot**(`client_id`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `boolean`]\>
 
 查询某条消息是否为thread聊天的根消息
 
@@ -1152,7 +1152,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `boolean`]\>
 
 void 无返回值
 
@@ -1160,7 +1160,7 @@ ___
 
 ### queryMessageOnline
 
-▸ **queryMessageOnline**(`param`, `cb`): `void`
+▸ **queryMessageOnline**(`param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)]\>
 
 查询某条消息的具体内容一般用在thread talk 场景中
 
@@ -1179,7 +1179,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)]\>
 
 void 无返回值
 
@@ -1187,7 +1187,7 @@ ___
 
 ### queryThreadHistoryMsg
 
-▸ **queryThreadHistoryMsg**(`msg`, `param`, `cb`): `void`
+▸ **queryThreadHistoryMsg**(`msg`, `param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage), `number`, `number`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)[]]\>
 
 分页查询thread talk消息历史
 
@@ -1207,7 +1207,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage), `number`, `number`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)[]]\>
 
 void 无返回值
 
@@ -1215,7 +1215,7 @@ ___
 
 ### fullTextSearchOnlineAsync
 
-▸ **fullTextSearchOnlineAsync**(`param`, `cb`): `void`
+▸ **fullTextSearchOnlineAsync**(`param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 在线全文检索
 
@@ -1234,7 +1234,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 void 无返回值
 
@@ -1246,7 +1246,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/msglog.ts:48](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/msglog.ts#L48)
+[ts/nim/msglog.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/msglog.ts#L50)
 
 ## Constructors
 

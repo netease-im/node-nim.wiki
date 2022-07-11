@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/nim/online_session.ts:16](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/online_session.ts#L16)
+[ts/nim/online_session.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/online_session.ts#L18)

@@ -24,7 +24,7 @@ QChatServerGenerateInviteCodeResp
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:176](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L176)
+[ts/qchat_def/server_def.ts:176](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L176)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:178](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L178)
+[ts/qchat_def/server_def.ts:178](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L178)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:180](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L180)
+[ts/qchat_def/server_def.ts:180](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L180)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:182](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L182)
+[ts/qchat_def/server_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L182)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:184](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L184)
+[ts/qchat_def/server_def.ts:184](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L184)

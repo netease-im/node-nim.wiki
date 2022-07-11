@@ -323,7 +323,7 @@ ___
 
 ### initConfig
 
-▸ **initConfig**(`param`, `cb`): `void`
+▸ **initConfig**(`param`, `cb`): `Promise`<[[`InitNosResult`](../wiki/nim_def.nos_def.InitNosResult)]\>
 
 Nos模块初始化接口，对上传资源时使用的各场景资源生命周期进行初始化，开发者最多可自定义10个场景，并指定场景资源的生命周期，并可以对缺省场景（kNIMNosDefaultTagResource、kNIMNosDefaultTagIM）进行覆盖（重新指定生命周期）
 
@@ -336,7 +336,7 @@ Nos模块初始化接口，对上传资源时使用的各场景资源生命周�
 
 #### Returns
 
-`void`
+`Promise`<[[`InitNosResult`](../wiki/nim_def.nos_def.InitNosResult)]\>
 
 void 无返回值
 
@@ -344,7 +344,7 @@ ___
 
 ### fetchMedia
 
-▸ **fetchMedia**(`msg`, `jsonExtension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+▸ **fetchMedia**(`msg`, `jsonExtension`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `string`, `string`]\>
 
 获取资源
 
@@ -370,7 +370,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `string`, `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -402,7 +402,7 @@ ___
 
 ### uploadResource
 
-▸ **uploadResource**(`local_file`, `tag`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+▸ **uploadResource**(`local_file`, `tag`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`UploadMediaResult`](../wiki/nim_def.nos_def.UploadMediaResult)]\>
 
 上传资源
 
@@ -429,7 +429,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`UploadMediaResult`](../wiki/nim_def.nos_def.UploadMediaResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -464,7 +464,7 @@ ___
 
 ### downloadResource
 
-▸ **downloadResource**(`nosUrl`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `boolean`
+▸ **downloadResource**(`nosUrl`, `param`, `res_cb`, `prg_cb`, `speed_cb`, `transfer_cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`DownloadMediaResult`](../wiki/nim_def.nos_def.DownloadMediaResult)]\>
 
 下载资源
 
@@ -490,7 +490,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`DownloadMediaResult`](../wiki/nim_def.nos_def.DownloadMediaResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -525,7 +525,7 @@ ___
 
 ### safeURLToOriginURL
 
-▸ **safeURLToOriginURL**(`safe_url`, `cb`, `jsonExtension`): `void`
+▸ **safeURLToOriginURL**(`safe_url`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 根据安全链接(短链)换取源链接
 
@@ -546,7 +546,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void
 
@@ -578,7 +578,7 @@ void
 
 #### Defined in
 
-[ts/nim/nos.ts:28](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/nos.ts#L28)
+[ts/nim/nos.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/nos.ts#L31)
 
 ## Constructors
 

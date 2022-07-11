@@ -446,7 +446,7 @@ ___
 
 ### getAudioTextAsync
 
-▸ **getAudioTextAsync**(`audioInfo`, `cb`, `jsonExtension`): `boolean`
+▸ **getAudioTextAsync**(`audioInfo`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 语音转文字
 
@@ -473,7 +473,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -481,7 +481,7 @@ ___
 
 ### filterClientAntispam
 
-▸ **filterClientAntispam**(`text`, `replaceString`, `libName`, `cb`): `void`
+▸ **filterClientAntispam**(`text`, `replaceString`, `libName`, `cb`): `Promise`<[`boolean`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 客户端本地反垃圾
 
@@ -505,7 +505,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`boolean`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 ## Properties
 
@@ -515,7 +515,7 @@ ___
 
 #### Defined in
 
-[ts/nim/tool.ts:8](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/tool.ts#L8)
+[ts/nim/tool.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/tool.ts#L9)
 
 ## Constructors
 

@@ -28,7 +28,7 @@ QChatGetMessagesParam
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:429](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L429)
+[ts/qchat_def/message_def.ts:429](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L429)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:431](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L431)
+[ts/qchat_def/message_def.ts:431](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L431)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:433](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L433)
+[ts/qchat_def/message_def.ts:433](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L433)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:435](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L435)
+[ts/qchat_def/message_def.ts:435](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L435)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:437](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L437)
+[ts/qchat_def/message_def.ts:437](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L437)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:439](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L439)
+[ts/qchat_def/message_def.ts:439](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L439)
 
 ___
 
@@ -100,4 +100,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:441](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L441)
+[ts/qchat_def/message_def.ts:441](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L441)

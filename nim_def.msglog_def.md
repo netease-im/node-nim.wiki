@@ -57,7 +57,7 @@
 
 ### QueryMsgCallback
 
-Ƭ **QueryMsgCallback**: (`rescode`: `number`, `id`: `string`, `to_type`: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), `result`: [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)) => `void`
+Ƭ **QueryMsgCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `id`: `string`, `to_type`: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), `result`: [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)) => `void`
 
 #### Type declaration
 
@@ -67,7 +67,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `id` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `result` | [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult) |
@@ -78,13 +78,13 @@
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:336](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L336)
+[ts/nim_def/msglog_def.ts:336](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L336)
 
 ___
 
 ### QuerySingleMsgCallback
 
-Ƭ **QuerySingleMsgCallback**: (`rescode`: `number`, `id`: `string`, `msg`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)) => `void`
+Ƭ **QuerySingleMsgCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `id`: `string`, `msg`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)) => `void`
 
 #### Type declaration
 
@@ -94,7 +94,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `id` | `string` |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 
@@ -104,13 +104,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:337](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L337)
+[ts/nim_def/msglog_def.ts:337](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L337)
 
 ___
 
 ### ModifyMultipleMsglogCallback
 
-Ƭ **ModifyMultipleMsglogCallback**: (`rescode`: `number`, `uid`: `string`, `to_type`: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)) => `void`
+Ƭ **ModifyMultipleMsglogCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `uid`: `string`, `to_type`: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)) => `void`
 
 #### Type declaration
 
@@ -120,7 +120,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `uid` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 
@@ -130,13 +130,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:338](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L338)
+[ts/nim_def/msglog_def.ts:338](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L338)
 
 ___
 
 ### ModifySingleMsglogCallback
 
-Ƭ **ModifySingleMsglogCallback**: (`rescode`: `number`, `msg_id`: `string`) => `void`
+Ƭ **ModifySingleMsglogCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `msg_id`: `string`) => `void`
 
 #### Type declaration
 
@@ -146,7 +146,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `msg_id` | `string` |
 
 ##### Returns
@@ -155,13 +155,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:339](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L339)
+[ts/nim_def/msglog_def.ts:339](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L339)
 
 ___
 
 ### DBFunctionCallback
 
-Ƭ **DBFunctionCallback**: (`rescode`: `number`) => `void`
+Ƭ **DBFunctionCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -171,7 +171,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:340](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L340)
+[ts/nim_def/msglog_def.ts:340](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L340)
 
 ___
 
@@ -203,7 +203,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:341](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L341)
+[ts/nim_def/msglog_def.ts:341](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L341)
 
 ___
 
@@ -227,13 +227,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:342](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L342)
+[ts/nim_def/msglog_def.ts:342](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L342)
 
 ___
 
 ### DeleteMessageSelfAsyncCallback
 
-Ƭ **DeleteMessageSelfAsyncCallback**: (`rescode`: `number`) => `void`
+Ƭ **DeleteMessageSelfAsyncCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -243,7 +243,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -251,7 +251,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:343](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L343)
+[ts/nim_def/msglog_def.ts:343](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L343)
 
 ___
 
@@ -275,7 +275,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:344](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L344)
+[ts/nim_def/msglog_def.ts:344](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L344)
 
 ___
 
@@ -300,13 +300,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:345](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L345)
+[ts/nim_def/msglog_def.ts:345](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L345)
 
 ___
 
 ### DeleteHistoryOnLineAsyncCallback
 
-Ƭ **DeleteHistoryOnLineAsyncCallback**: (`rescode`: `number`, `accid`: `string`) => `void`
+Ƭ **DeleteHistoryOnLineAsyncCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `accid`: `string`) => `void`
 
 #### Type declaration
 
@@ -316,7 +316,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `accid` | `string` |
 
 ##### Returns
@@ -325,13 +325,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:346](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L346)
+[ts/nim_def/msglog_def.ts:346](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L346)
 
 ___
 
 ### DeleteHistoryOnLineAsyncExCallback
 
-Ƭ **DeleteHistoryOnLineAsyncExCallback**: (`rescode`: `number`, `accid`: `string`, `to_type`: `number`, `timestamp`: `number`, `jsonExtension`: `string`) => `void`
+Ƭ **DeleteHistoryOnLineAsyncExCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `accid`: `string`, `to_type`: `number`, `timestamp`: `number`, `jsonExtension`: `string`) => `void`
 
 #### Type declaration
 
@@ -341,7 +341,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `accid` | `string` |
 | `to_type` | `number` |
 | `timestamp` | `number` |
@@ -353,13 +353,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:347](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L347)
+[ts/nim_def/msglog_def.ts:347](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L347)
 
 ___
 
 ### QueryMessageIsThreadRootCallback
 
-Ƭ **QueryMessageIsThreadRootCallback**: (`rescode`: `number`, `client_id`: `string`, `is_root`: `boolean`) => `void`
+Ƭ **QueryMessageIsThreadRootCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `client_id`: `string`, `is_root`: `boolean`) => `void`
 
 #### Type declaration
 
@@ -369,7 +369,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `client_id` | `string` |
 | `is_root` | `boolean` |
 
@@ -379,13 +379,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:348](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L348)
+[ts/nim_def/msglog_def.ts:348](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L348)
 
 ___
 
 ### QueryMessageOnlineCallback
 
-Ƭ **QueryMessageOnlineCallback**: (`rescode`: `number`, `client_id`: `string`, `msg`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)) => `void`
+Ƭ **QueryMessageOnlineCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `client_id`: `string`, `msg`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)) => `void`
 
 #### Type declaration
 
@@ -395,7 +395,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `client_id` | `string` |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 
@@ -405,13 +405,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:349](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L349)
+[ts/nim_def/msglog_def.ts:349](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L349)
 
 ___
 
 ### QueryThreadHistoryMsgCallback
 
-Ƭ **QueryThreadHistoryMsgCallback**: (`rescode`: `number`, `root_msg`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage), `total`: `number`, `last_msg_time`: `number`, `msg_array`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)[]) => `void`
+Ƭ **QueryThreadHistoryMsgCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `root_msg`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage), `total`: `number`, `last_msg_time`: `number`, `msg_array`: [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)[]) => `void`
 
 #### Type declaration
 
@@ -421,7 +421,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `root_msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `total` | `number` |
 | `last_msg_time` | `number` |
@@ -433,13 +433,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:350](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L350)
+[ts/nim_def/msglog_def.ts:350](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L350)
 
 ___
 
 ### FullTextSearchOnlineAsyncCallback
 
-Ƭ **FullTextSearchOnlineAsyncCallback**: (`rescode`: `number`, `result`: [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)) => `void`
+Ƭ **FullTextSearchOnlineAsyncCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)) => `void`
 
 #### Type declaration
 
@@ -449,7 +449,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult) |
 
 ##### Returns
@@ -458,4 +458,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:351](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L351)
+[ts/nim_def/msglog_def.ts:357](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L357)

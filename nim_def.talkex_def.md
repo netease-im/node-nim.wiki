@@ -42,17 +42,17 @@
 
 ### AddCollectCallback
 
-Ƭ **AddCollectCallback**: (`code`: `number`, `info`: [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)) => `void`
+Ƭ **AddCollectCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `info`: [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `info`): `void`
+▸ (`rescode`, `info`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `info` | [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo) |
 
 ##### Returns
@@ -61,23 +61,23 @@
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:96](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L96)
+[ts/nim_def/talkex_def.ts:97](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L97)
 
 ___
 
 ### RemoveCollectsCallback
 
-Ƭ **RemoveCollectsCallback**: (`code`: `number`, `count`: `number`) => `void`
+Ƭ **RemoveCollectsCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `count`: `number`) => `void`
 
 #### Type declaration
 
-▸ (`code`, `count`): `void`
+▸ (`rescode`, `count`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `count` | `number` |
 
 ##### Returns
@@ -86,23 +86,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:97](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L97)
+[ts/nim_def/talkex_def.ts:98](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L98)
 
 ___
 
 ### UpdateCollectCallback
 
-Ƭ **UpdateCollectCallback**: (`code`: `number`, `info`: [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)) => `void`
+Ƭ **UpdateCollectCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `info`: [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `info`): `void`
+▸ (`rescode`, `info`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `info` | [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo) |
 
 ##### Returns
@@ -111,23 +111,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:98](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L98)
+[ts/nim_def/talkex_def.ts:99](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L99)
 
 ___
 
 ### QueryCollectsCallback
 
-Ƭ **QueryCollectsCallback**: (`code`: `number`, `count`: `number`, `info`: [`CollectInfoList`](../wiki/nim_def.talkex_def.CollectInfoList)) => `void`
+Ƭ **QueryCollectsCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `count`: `number`, `info`: [`CollectInfoList`](../wiki/nim_def.talkex_def.CollectInfoList)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `count`, `info`): `void`
+▸ (`rescode`, `count`, `info`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `count` | `number` |
 | `info` | [`CollectInfoList`](../wiki/nim_def.talkex_def.CollectInfoList) |
 
@@ -137,23 +137,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:99](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L99)
+[ts/nim_def/talkex_def.ts:100](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L100)
 
 ___
 
 ### AddQuickCommentCallback
 
-Ƭ **AddQuickCommentCallback**: (`code`: `number`, `info`: [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo)) => `void`
+Ƭ **AddQuickCommentCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `info`: [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `info`): `void`
+▸ (`rescode`, `info`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `info` | [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo) |
 
 ##### Returns
@@ -162,23 +162,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:100](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L100)
+[ts/nim_def/talkex_def.ts:101](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L101)
 
 ___
 
 ### RemoveQuickCommentCallback
 
-Ƭ **RemoveQuickCommentCallback**: (`code`: `number`, `id`: `string`) => `void`
+Ƭ **RemoveQuickCommentCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `id`: `string`) => `void`
 
 #### Type declaration
 
-▸ (`code`, `id`): `void`
+▸ (`rescode`, `id`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `id` | `string` |
 
 ##### Returns
@@ -187,23 +187,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:101](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L101)
+[ts/nim_def/talkex_def.ts:102](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L102)
 
 ___
 
 ### QueryQuickCommentCallback
 
-Ƭ **QueryQuickCommentCallback**: (`code`: `number`, `res`: [`QueryQuickCommentsResponse`](../wiki/nim_def.talkex_def.QueryQuickCommentsResponse)) => `void`
+Ƭ **QueryQuickCommentCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `res`: [`QueryQuickCommentsResponse`](../wiki/nim_def.talkex_def.QueryQuickCommentsResponse)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `res`): `void`
+▸ (`rescode`, `res`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `res` | [`QueryQuickCommentsResponse`](../wiki/nim_def.talkex_def.QueryQuickCommentsResponse) |
 
 ##### Returns
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:102](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L102)
+[ts/nim_def/talkex_def.ts:103](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L103)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:103](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L103)
+[ts/nim_def/talkex_def.ts:104](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L104)
 
 ___
 
@@ -267,23 +267,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:104](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L104)
+[ts/nim_def/talkex_def.ts:105](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L105)
 
 ___
 
 ### PinMessageCallback
 
-Ƭ **PinMessageCallback**: (`code`: `number`, `session`: `string`, `to_type`: `number`, `info`: [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)) => `void`
+Ƭ **PinMessageCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `session`: `string`, `to_type`: `number`, `info`: [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `session`, `to_type`, `info`): `void`
+▸ (`rescode`, `session`, `to_type`, `info`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `session` | `string` |
 | `to_type` | `number` |
 | `info` | [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo) |
@@ -294,23 +294,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:105](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L105)
+[ts/nim_def/talkex_def.ts:106](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L106)
 
 ___
 
 ### UnPinMessageCallback
 
-Ƭ **UnPinMessageCallback**: (`code`: `number`, `session`: `string`, `to_type`: `number`, `id`: `string`) => `void`
+Ƭ **UnPinMessageCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `session`: `string`, `to_type`: `number`, `id`: `string`) => `void`
 
 #### Type declaration
 
-▸ (`code`, `session`, `to_type`, `id`): `void`
+▸ (`rescode`, `session`, `to_type`, `id`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `session` | `string` |
 | `to_type` | `number` |
 | `id` | `string` |
@@ -321,23 +321,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:106](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L106)
+[ts/nim_def/talkex_def.ts:107](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L107)
 
 ___
 
 ### UpdatePinMessageCallback
 
-Ƭ **UpdatePinMessageCallback**: (`code`: `number`, `session`: `string`, `to_type`: `number`, `info`: [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)) => `void`
+Ƭ **UpdatePinMessageCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `session`: `string`, `to_type`: `number`, `info`: [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `session`, `to_type`, `info`): `void`
+▸ (`rescode`, `session`, `to_type`, `info`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `session` | `string` |
 | `to_type` | `number` |
 | `info` | [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo) |
@@ -348,23 +348,23 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:107](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L107)
+[ts/nim_def/talkex_def.ts:108](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L108)
 
 ___
 
 ### QueryPinMessageCallback
 
-Ƭ **QueryPinMessageCallback**: (`code`: `number`, `session`: `string`, `to_type`: `number`, `res`: [`QueryAllPinMessageResponse`](../wiki/nim_def.talkex_def.QueryAllPinMessageResponse)) => `void`
+Ƭ **QueryPinMessageCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `session`: `string`, `to_type`: `number`, `res`: [`QueryAllPinMessageResponse`](../wiki/nim_def.talkex_def.QueryAllPinMessageResponse)) => `void`
 
 #### Type declaration
 
-▸ (`code`, `session`, `to_type`, `res`): `void`
+▸ (`rescode`, `session`, `to_type`, `res`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `code` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `session` | `string` |
 | `to_type` | `number` |
 | `res` | [`QueryAllPinMessageResponse`](../wiki/nim_def.talkex_def.QueryAllPinMessageResponse) |
@@ -375,7 +375,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:108](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L108)
+[ts/nim_def/talkex_def.ts:109](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L109)
 
 ___
 
@@ -401,7 +401,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:109](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L109)
+[ts/nim_def/talkex_def.ts:110](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L110)
 
 ___
 
@@ -427,7 +427,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:110](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L110)
+[ts/nim_def/talkex_def.ts:111](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L111)
 
 ___
 
@@ -453,4 +453,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:111](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talkex_def.ts#L111)
+[ts/nim_def/talkex_def.ts:112](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L112)

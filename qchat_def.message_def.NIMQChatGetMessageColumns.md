@@ -23,7 +23,7 @@ NIMQChatGetMessageColumns
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:487](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L487)
+[ts/qchat_def/message_def.ts:487](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L487)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:489](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L489)
+[ts/qchat_def/message_def.ts:489](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L489)

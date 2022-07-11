@@ -24,10 +24,10 @@
 - [removeAllListeners](../wiki/nim.team.NIMTeam#removealllisteners)
 - [initEventHandlers](../wiki/nim.team.NIMTeam#initeventhandlers)
 - [createTeamAsync](../wiki/nim.team.NIMTeam#createteamasync)
+- [dismissAsync](../wiki/nim.team.NIMTeam#dismissasync)
 - [inviteAsync](../wiki/nim.team.NIMTeam#inviteasync)
 - [kickAsync](../wiki/nim.team.NIMTeam#kickasync)
 - [leaveAsync](../wiki/nim.team.NIMTeam#leaveasync)
-- [dismissAsync](../wiki/nim.team.NIMTeam#dismissasync)
 - [updateTeamInfoAsync](../wiki/nim.team.NIMTeam#updateteaminfoasync)
 - [applyJoinAsync](../wiki/nim.team.NIMTeam#applyjoinasync)
 - [passJoinApplyAsync](../wiki/nim.team.NIMTeam#passjoinapplyasync)
@@ -47,8 +47,8 @@
 - [queryTeamInfoAsync](../wiki/nim.team.NIMTeam#queryteaminfoasync)
 - [queryTeamInfoOnlineAsync](../wiki/nim.team.NIMTeam#queryteaminfoonlineasync)
 - [muteMemberAsync](../wiki/nim.team.NIMTeam#mutememberasync)
-- [queryMuteListOnlineAsync](../wiki/nim.team.NIMTeam#querymutelistonlineasync)
 - [muteAsync](../wiki/nim.team.NIMTeam#muteasync)
+- [queryMuteListOnlineAsync](../wiki/nim.team.NIMTeam#querymutelistonlineasync)
 - [teamMsgAckRead](../wiki/nim.team.NIMTeam#teammsgackread)
 - [teamMsgQueryUnreadList](../wiki/nim.team.NIMTeam#teammsgqueryunreadlist)
 - [queryTeamMembersInvitor](../wiki/nim.team.NIMTeam#queryteammembersinvitor)
@@ -347,7 +347,7 @@ ___
 
 ### createTeamAsync
 
-▸ **createTeamAsync**(`info`, `ids`, `invitationPostscript`, `cb`, `jsonExtension`): `boolean`
+▸ **createTeamAsync**(`info`, `ids`, `invitationPostscript`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 创建群组
 
@@ -373,7 +373,37 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
+
+boolean 检查参数如果不符合要求则返回失败
+
+___
+
+### dismissAsync
+
+▸ **dismissAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
+
+解散群
+
+**`Note`**
+
+<pre>
+200:成功
+802:没有权限
+803:群不存在
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `tid` | `string` | 群组id |
+| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) | 解散群的回调函数 |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -381,7 +411,7 @@ ___
 
 ### inviteAsync
 
-▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
+▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 邀请
 
@@ -409,7 +439,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -417,7 +447,7 @@ ___
 
 ### kickAsync
 
-▸ **kickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
+▸ **kickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 踢人
 
@@ -443,7 +473,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -451,7 +481,7 @@ ___
 
 ### leaveAsync
 
-▸ **leaveAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **leaveAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 离开群
 
@@ -475,37 +505,7 @@ ___
 
 #### Returns
 
-`boolean`
-
-boolean 检查参数如果不符合要求则返回失败
-
-___
-
-### dismissAsync
-
-▸ **dismissAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
-
-解散群
-
-**`Note`**
-
-<pre>
-200:成功
-802:没有权限
-803:群不存在
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tid` | `string` | 群组id |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) | 解散群的回调函数 |
-| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -513,7 +513,7 @@ ___
 
 ### updateTeamInfoAsync
 
-▸ **updateTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `boolean`
+▸ **updateTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 更新群信息
 
@@ -521,7 +521,7 @@ ___
 
 <pre>
 200:成功
-802:没有权限
+802:没有群权限、群主不能退群
 803:群不存在
 </pre>
 
@@ -536,7 +536,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -544,7 +544,7 @@ ___
 
 ### applyJoinAsync
 
-▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `boolean`
+▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 申请入群
 
@@ -571,7 +571,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -579,7 +579,7 @@ ___
 
 ### passJoinApplyAsync
 
-▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `boolean`
+▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 同意入群申请
 
@@ -606,7 +606,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -614,7 +614,7 @@ ___
 
 ### rejectJoinApplyAsync
 
-▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `boolean`
+▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 拒绝入群申请
 
@@ -640,7 +640,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -648,7 +648,7 @@ ___
 
 ### addManagersAsync
 
-▸ **addManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
+▸ **addManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 添加管理员
 
@@ -672,7 +672,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -680,7 +680,7 @@ ___
 
 ### removeManagersAsync
 
-▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
+▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 删除管理员
 
@@ -704,7 +704,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -712,7 +712,7 @@ ___
 
 ### transferTeamAsync
 
-▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `boolean`
+▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 移交群主
 
@@ -738,7 +738,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -746,7 +746,7 @@ ___
 
 ### updateMyPropertyAsync
 
-▸ **updateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
+▸ **updateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 更新自己的群属性
 
@@ -769,7 +769,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -777,7 +777,7 @@ ___
 
 ### updateOtherNickAsync
 
-▸ **updateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
+▸ **updateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 修改别人的群昵称
 
@@ -785,6 +785,7 @@ ___
 
 <pre>
 200:成功
+802:没有权限
 803:群不存在
 804:不在群里
 805:群类型不对
@@ -800,7 +801,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -808,7 +809,7 @@ ___
 
 ### acceptInvitationAsync
 
-▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `boolean`
+▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 接受邀请
 
@@ -832,7 +833,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -840,7 +841,7 @@ ___
 
 ### rejectInvitationAsync
 
-▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `boolean`
+▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 拒绝邀请
 
@@ -865,7 +866,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -873,7 +874,7 @@ ___
 
 ### queryAllMyTeamsAsync
 
-▸ **queryAllMyTeamsAsync**(`cb`, `jsonExtension`): `void`
+▸ **queryAllMyTeamsAsync**(`cb`, `jsonExtension`): `Promise`<[`number`, `string`[]]\>
 
 查询所有群
 
@@ -886,7 +887,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, `string`[]]\>
 
 void 无返回值
 
@@ -894,7 +895,7 @@ ___
 
 ### queryAllMyTeamsInfoAsync
 
-▸ **queryAllMyTeamsInfoAsync**(`cb`, `jsonExtension`): `void`
+▸ **queryAllMyTeamsInfoAsync**(`cb`, `jsonExtension`): `Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 查询所有群信息
 
@@ -907,7 +908,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 void 无返回值
 
@@ -915,7 +916,7 @@ ___
 
 ### queryMyAllMemberInfosAsync
 
-▸ **queryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `void`
+▸ **queryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `Promise`<[`number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
 
 查询所有群里我的成员信息（使用场景：获取了所有群列表后，需要查询自己在每个群里自己的成员信息，使用成员信息里的bits字段，可以判断当某个群发来消息后，是否做消息通知）
 
@@ -928,7 +929,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
 
 void 无返回值
 
@@ -936,7 +937,7 @@ ___
 
 ### queryTeamMembersAsync
 
-▸ **queryTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **queryTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`string`, `number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
 
 查询群成员
 
@@ -958,7 +959,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`string`, `number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -966,7 +967,7 @@ ___
 
 ### queryTeamMemberAsync
 
-▸ **queryTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `void`
+▸ **queryTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `Promise`<[[`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)]\>
 
 查询(单个)群成员信息
 
@@ -981,7 +982,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -989,7 +990,7 @@ ___
 
 ### queryTeamInfoAsync
 
-▸ **queryTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **queryTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`string`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)]\>
 
 查询群信息
 
@@ -1003,7 +1004,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`string`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1011,7 +1012,7 @@ ___
 
 ### queryTeamInfoOnlineAsync
 
-▸ **queryTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **queryTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 获取群信息（从服务器获取）
 
@@ -1032,7 +1033,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1040,7 +1041,7 @@ ___
 
 ### muteMemberAsync
 
-▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `boolean`
+▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 禁言/解除禁言
 
@@ -1066,37 +1067,7 @@ ___
 
 #### Returns
 
-`boolean`
-
-boolean 检查参数如果不符合要求则返回失败
-
-___
-
-### queryMuteListOnlineAsync
-
-▸ **queryMuteListOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
-
-获取群禁言成员列表
-
-**`Note`**
-
-<pre>
-200:成功
-802:没有权限
-803:群不存在
-</pre>
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `tid` | `string` | 群组id |
-| `cb` | [`QueryTeamMembersOnlineCallback`](../wiki/nim_def.team_def#queryteammembersonlinecallback) | 回调函数 |
-| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-
-#### Returns
-
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1104,7 +1075,7 @@ ___
 
 ### muteAsync
 
-▸ **muteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
+▸ **muteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 群禁言/解除群禁言
 
@@ -1126,15 +1097,45 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
-boolean 检查参数如果不符合要求则返回失败.
+boolean 检查参数如果不符合要求则返回失败
+
+___
+
+### queryMuteListOnlineAsync
+
+▸ **queryMuteListOnlineAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
+
+获取群禁言成员列表
+
+**`Note`**
+
+<pre>
+200:成功
+802:没有权限
+803:群不存在
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `tid` | `string` | 群组id |
+| `cb` | [`QueryTeamMembersOnlineCallback`](../wiki/nim_def.team_def#queryteammembersonlinecallback) | 回调函数 |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
+
+boolean 检查参数如果不符合要求则返回失败
 
 ___
 
 ### teamMsgAckRead
 
-▸ **teamMsgAckRead**(`tid`, `msgs`, `cb`, `jsonExtension`): `void`
+▸ **teamMsgAckRead**(`tid`, `msgs`, `cb`, `jsonExtension`): `Promise`<[`string`, `string`[], `string`[], `string`[]]\>
 
 群消息回执
 
@@ -1156,7 +1157,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`string`, `string`[], `string`[], `string`[]]\>
 
 void 无返回值
 
@@ -1164,7 +1165,7 @@ ___
 
 ### teamMsgQueryUnreadList
 
-▸ **teamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `jsonExtension`): `void`
+▸ **teamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `jsonExtension`): `Promise`<[[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 根据指定 ID 获取群组消息已读未读情况
 
@@ -1187,7 +1188,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 void 无返回值
 
@@ -1195,7 +1196,7 @@ ___
 
 ### queryTeamMembersInvitor
 
-▸ **queryTeamMembersInvitor**(`tid`, `members`, `cb`): `void`
+▸ **queryTeamMembersInvitor**(`tid`, `members`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `Map`<`string`, `string`\>]\>
 
 查询群成员的邀请人 accid 由接口 原 TeamQueryTeamMembersInvitor方法
 
@@ -1215,7 +1216,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `Map`<`string`, `string`\>]\>
 
 void 无返回值
 
@@ -1223,7 +1224,7 @@ ___
 
 ### queryTeamInfoByKeywordAsync
 
-▸ **queryTeamInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `boolean`
+▸ **queryTeamInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 查询群信息
 
@@ -1237,7 +1238,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1245,7 +1246,7 @@ ___
 
 ### updateTInfoLocal
 
-▸ **updateTInfoLocal**(`infos`, `cb`, `jsonExtension`): `void`
+▸ **updateTInfoLocal**(`infos`, `cb`, `jsonExtension`): `Promise`<[`string`[], `string`[]]\>
 
 更新群信息
 
@@ -1259,7 +1260,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`string`[], `string`[]]\>
 
 void
 
@@ -1267,7 +1268,7 @@ ___
 
 ### getTeamInfoBatchTrans
 
-▸ **getTeamInfoBatchTrans**(`cb`, `time_tag`, `jsonExtension`): `void`
+▸ **getTeamInfoBatchTrans**(`cb`, `time_tag`, `jsonExtension`): `Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 查询所有群
 
@@ -1281,7 +1282,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 void 无返回值
 
@@ -1289,7 +1290,7 @@ ___
 
 ### getTeaminfoList
 
-▸ **getTeaminfoList**(`tids`, `cb`): `void`
+▸ **getTeaminfoList**(`tids`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[], `string`[]]\>
 
 查询给定的一组群ID详细信息
 
@@ -1310,7 +1311,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[], `string`[]]\>
 
 void 无返回值
 
@@ -1322,7 +1323,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/team.ts:31](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/team.ts#L31)
+[ts/nim/team.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/team.ts#L32)
 
 ## Constructors
 

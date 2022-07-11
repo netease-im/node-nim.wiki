@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:25](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/online_session_def.ts#L25)
+[ts/nim_def/online_session_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L25)

@@ -19,7 +19,7 @@ NIMTeamInviteMode 谁可以邀请他人入群
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:12](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L12)
+[ts/nim_def/team_def.ts:12](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L12)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:13](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/team_def.ts#L13)
+[ts/nim_def/team_def.ts:13](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L13)

@@ -316,7 +316,7 @@ ___
 
 ### chatRoomRequestEnterAsync
 
-▸ **chatRoomRequestEnterAsync**(`roomId`, `cb`, `ext`): `void`
+▸ **chatRoomRequestEnterAsync**(`roomId`, `cb`, `ext`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 异步获取聊天室登录信息
 
@@ -341,7 +341,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void 无返回值
 
@@ -349,7 +349,7 @@ ___
 
 ### qchatRequestLinkAddress
 
-▸ **qchatRequestLinkAddress**(`ip_version`, `cb`, `ext`): `void`
+▸ **qchatRequestLinkAddress**(`ip_version`, `cb`, `ext`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
 
 异步获取圈组link地址
 
@@ -370,7 +370,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
 
 void 无返回值
 
@@ -382,7 +382,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/plugin.ts:8](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/plugin.ts#L8)
+[ts/nim/plugin.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/plugin.ts#L9)
 
 ## Constructors
 

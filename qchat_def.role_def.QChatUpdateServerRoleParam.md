@@ -22,7 +22,7 @@ QChatUpdateServerRoleParam
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:217](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L217)
+[ts/qchat_def/role_def.ts:217](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L217)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:218](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L218)
+[ts/qchat_def/role_def.ts:218](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L218)
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:220](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L220)
+[ts/qchat_def/role_def.ts:220](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L220)

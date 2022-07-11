@@ -22,7 +22,7 @@ QChatGetThreadRootMessagesMetaParam
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:547](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L547)
+[ts/qchat_def/message_def.ts:547](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L547)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:548](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L548)
+[ts/qchat_def/message_def.ts:548](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L548)
 
 ___
 
@@ -42,4 +42,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:549](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L549)
+[ts/qchat_def/message_def.ts:549](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L549)

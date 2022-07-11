@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:47](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L47)
+[ts/nim_def/user_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L49)
 
 ___
 
@@ -70,13 +70,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:48](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L48)
+[ts/nim_def/user_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L50)
 
 ___
 
 ### SetRelationCallback
 
-Ƭ **SetRelationCallback**: (`rescode`: `number`, `accid`: `string`, `setOpt`: `boolean`) => `void`
+Ƭ **SetRelationCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `accid`: `string`, `setOpt`: `boolean`) => `void`
 
 #### Type declaration
 
@@ -86,7 +86,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `accid` | `string` |
 | `setOpt` | `boolean` |
 
@@ -96,13 +96,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:49](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L49)
+[ts/nim_def/user_def.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L51)
 
 ___
 
 ### GetSpecialListCallback
 
-Ƭ **GetSpecialListCallback**: (`rescode`: `number`, `result`: [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[]) => `void`
+Ƭ **GetSpecialListCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[]) => `void`
 
 #### Type declaration
 
@@ -112,7 +112,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[] |
 
 ##### Returns
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:50](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L50)
+[ts/nim_def/user_def.ts:52](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L52)
 
 ___
 
@@ -145,13 +145,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:51](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L51)
+[ts/nim_def/user_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L53)
 
 ___
 
 ### UpdateMyUserNameCardCallback
 
-Ƭ **UpdateMyUserNameCardCallback**: (`rescode`: `number`) => `void`
+Ƭ **UpdateMyUserNameCardCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -161,7 +161,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -169,4 +169,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:52](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/user_def.ts#L52)
+[ts/nim_def/user_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L54)

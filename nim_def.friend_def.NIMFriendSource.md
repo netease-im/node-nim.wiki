@@ -18,4 +18,4 @@ NIMFriendSource 好友来源
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:9](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L9)
+[ts/nim_def/friend_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L11)

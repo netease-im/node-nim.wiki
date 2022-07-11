@@ -19,7 +19,7 @@ NIMLoginState 登录状态
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:19](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L19)
+[ts/nim_def/client_def.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L19)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:20](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L20)
+[ts/nim_def/client_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L20)

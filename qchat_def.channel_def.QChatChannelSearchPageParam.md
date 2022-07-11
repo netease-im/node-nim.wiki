@@ -29,7 +29,7 @@ QChatChannelSearchPageParam
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:534](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L534)
+[ts/qchat_def/channel_def.ts:534](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L534)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:536](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L536)
+[ts/qchat_def/channel_def.ts:536](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L536)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:538](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L538)
+[ts/qchat_def/channel_def.ts:538](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L538)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:540](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L540)
+[ts/qchat_def/channel_def.ts:540](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L540)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:542](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L542)
+[ts/qchat_def/channel_def.ts:542](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L542)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:544](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L544)
+[ts/qchat_def/channel_def.ts:544](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L544)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:546](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L546)
+[ts/qchat_def/channel_def.ts:546](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L546)
 
 ___
 
@@ -113,4 +113,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:548](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/channel_def.ts#L548)
+[ts/qchat_def/channel_def.ts:548](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L548)

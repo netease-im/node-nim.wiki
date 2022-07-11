@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:3](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L3)
+[ts/qchat_def/public_def.ts:3](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L3)
 
 ___
 
@@ -32,7 +32,7 @@ RTC频道
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:5](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L5)
+[ts/qchat_def/public_def.ts:5](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L5)
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:7](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L7)
+[ts/qchat_def/public_def.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L7)

@@ -318,7 +318,7 @@ ___
 
 ### querySessionList
 
-▸ **querySessionList**(`minTime`, `maxTime`, `needLastMsg`, `limit`, `cb`): `void`
+▸ **querySessionList**(`minTime`, `maxTime`, `needLastMsg`, `limit`, `cb`): `Promise`<[[`QuerySessionListResult`](../wiki/nim_def.online_session_def.QuerySessionListResult)]\>
 
 会话服务 查询会话列表
 
@@ -334,7 +334,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`QuerySessionListResult`](../wiki/nim_def.online_session_def.QuerySessionListResult)]\>
 
 void 无返回值
 
@@ -342,7 +342,7 @@ ___
 
 ### querySession
 
-▸ **querySession**(`to_type`, `session_id`, `cb`): `void`
+▸ **querySession**(`to_type`, `session_id`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionInfo`](../wiki/nim_def.online_session_def.SessionInfo)]\>
 
 会话服务 查询会话
 
@@ -356,7 +356,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionInfo`](../wiki/nim_def.online_session_def.SessionInfo)]\>
 
 void 无返回值
 
@@ -364,7 +364,7 @@ ___
 
 ### updateSession
 
-▸ **updateSession**(`to_type`, `session_id`, `ext`, `cb`): `void`
+▸ **updateSession**(`to_type`, `session_id`, `ext`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 会话服务 更新会话
 
@@ -379,7 +379,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -387,7 +387,7 @@ ___
 
 ### deleteSession
 
-▸ **deleteSession**(`param`, `cb`): `void`
+▸ **deleteSession**(`param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 会话服务 删除会话
 
@@ -400,7 +400,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -412,7 +412,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/online_session.ts:20](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/online_session.ts#L20)
+[ts/nim/online_session.ts:22](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/online_session.ts#L22)
 
 ## Constructors
 

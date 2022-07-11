@@ -23,7 +23,7 @@ QChatServerGetServersResp
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:32](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L32)
+[ts/qchat_def/server_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L32)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:34](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L34)
+[ts/qchat_def/server_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L34)

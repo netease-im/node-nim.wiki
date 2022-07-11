@@ -22,4 +22,4 @@ QChatMessageCacheConfiguration
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:182](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L182)
+[ts/qchat_def/instance_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L182)

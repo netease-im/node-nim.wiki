@@ -606,7 +606,7 @@ void
 
 #### Defined in
 
-[ts/qchat/channel_category.ts:33](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat/channel_category.ts#L33)
+[ts/qchat/channel_category.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/channel_category.ts#L33)
 
 ## Constructors
 

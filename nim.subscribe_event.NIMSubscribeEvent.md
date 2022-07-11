@@ -319,7 +319,7 @@ ___
 
 ### publish
 
-▸ **publish**(`data`, `cb`, `jsonExtension`): `boolean`
+▸ **publish**(`data`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)]\>
 
 发布事件
 
@@ -343,7 +343,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -351,7 +351,7 @@ ___
 
 ### subscribe
 
-▸ **subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `jsonExtension`): `boolean`
+▸ **subscribe**(`eventType`, `ttl`, `syncType`, `accids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `string`[]]\>
 
 订阅事件
 
@@ -376,7 +376,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `string`[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -384,7 +384,7 @@ ___
 
 ### unSubscribe
 
-▸ **unSubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `boolean`
+▸ **unSubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `string`[]]\>
 
 按账号取消指定事件的订阅关系
 
@@ -407,7 +407,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `string`[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -415,7 +415,7 @@ ___
 
 ### batchUnSubscribe
 
-▸ **batchUnSubscribe**(`eventType`, `cb`, `jsonExtension`): `boolean`
+▸ **batchUnSubscribe**(`eventType`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 取消指定事件的全部订阅关系
 
@@ -437,7 +437,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -445,7 +445,7 @@ ___
 
 ### querySubscribe
 
-▸ **querySubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `void`
+▸ **querySubscribe**(`eventType`, `accids`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`EventSubscribeData`](../wiki/nim_def.subscribe_event_def.EventSubscribeData)[]]\>
 
 按账号查询指定事件订阅关系
 
@@ -468,7 +468,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`EventSubscribeData`](../wiki/nim_def.subscribe_event_def.EventSubscribeData)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -480,7 +480,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/nim/subscribe_event.ts:25](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/subscribe_event.ts#L25)
+[ts/nim/subscribe_event.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/subscribe_event.ts#L27)
 
 ## Constructors
 

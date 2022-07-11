@@ -25,7 +25,7 @@ QChatGetThreadMessagesResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:296](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L296)
+[ts/qchat_def/message_def.ts:296](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L296)
 
 ___
 
@@ -37,7 +37,7 @@ thread 消息元信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:298](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L298)
+[ts/qchat_def/message_def.ts:298](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L298)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:300](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L300)
+[ts/qchat_def/message_def.ts:300](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L300)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:302](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L302)
+[ts/qchat_def/message_def.ts:302](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L302)

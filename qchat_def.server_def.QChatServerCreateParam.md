@@ -23,7 +23,7 @@ QChatServerCreateParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:261](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L261)
+[ts/qchat_def/server_def.ts:261](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L261)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:263](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L263)
+[ts/qchat_def/server_def.ts:263](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L263)

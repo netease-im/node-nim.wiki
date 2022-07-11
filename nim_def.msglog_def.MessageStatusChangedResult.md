@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:298](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L298)
+[ts/nim_def/msglog_def.ts:298](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L298)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:299](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/msglog_def.ts#L299)
+[ts/nim_def/msglog_def.ts:299](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L299)

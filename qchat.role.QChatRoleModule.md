@@ -1187,7 +1187,7 @@ QChatGetChannelCategoryMemberRolesPageParam
 
 #### Defined in
 
-[ts/qchat/role.ts:69](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat/role.ts#L69)
+[ts/qchat/role.ts:69](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/role.ts#L69)
 
 ## Constructors
 

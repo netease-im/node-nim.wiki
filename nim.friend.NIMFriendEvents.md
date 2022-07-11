@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/nim/friend.ts:16](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/friend.ts#L16)
+[ts/nim/friend.ts:17](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/friend.ts#L17)

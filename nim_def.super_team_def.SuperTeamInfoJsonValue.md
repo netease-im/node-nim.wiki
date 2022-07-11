@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:81](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L81)
+[ts/nim_def/super_team_def.ts:81](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L81)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:82](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L82)
+[ts/nim_def/super_team_def.ts:82](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L82)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:83](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L83)
+[ts/nim_def/super_team_def.ts:83](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L83)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:84](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L84)
+[ts/nim_def/super_team_def.ts:84](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L84)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:85](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L85)
+[ts/nim_def/super_team_def.ts:85](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L85)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:86](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L86)
+[ts/nim_def/super_team_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L86)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:87](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L87)
+[ts/nim_def/super_team_def.ts:87](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L87)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:88](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L88)
+[ts/nim_def/super_team_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L88)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:89](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L89)
+[ts/nim_def/super_team_def.ts:89](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L89)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:90](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L90)
+[ts/nim_def/super_team_def.ts:90](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L90)
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:91](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L91)
+[ts/nim_def/super_team_def.ts:91](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L91)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:92](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L92)
+[ts/nim_def/super_team_def.ts:92](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L92)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:93](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L93)
+[ts/nim_def/super_team_def.ts:93](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L93)
 
 ___
 
@@ -159,4 +159,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:94](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L94)
+[ts/nim_def/super_team_def.ts:94](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L94)

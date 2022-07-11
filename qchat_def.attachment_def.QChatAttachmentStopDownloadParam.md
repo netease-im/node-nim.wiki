@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/qchat_def/attachment_def.ts:83](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/attachment_def.ts#L83)
+[ts/qchat_def/attachment_def.ts:83](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/attachment_def.ts#L83)

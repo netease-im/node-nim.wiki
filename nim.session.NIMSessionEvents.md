@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[ts/nim/session.ts:26](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/session.ts#L26)
+[ts/nim/session.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/session.ts#L29)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[ts/nim/session.ts:28](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/session.ts#L28)
+[ts/nim/session.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/session.ts#L31)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[ts/nim/session.ts:30](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/session.ts#L30)
+[ts/nim/session.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/session.ts#L33)
 
 ___
 
@@ -57,4 +57,4 @@ ___
 
 #### Defined in
 
-[ts/nim/session.ts:32](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/session.ts#L32)
+[ts/nim/session.ts:35](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/session.ts#L35)

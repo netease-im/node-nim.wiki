@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/nim/talkex.ts:30](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talkex.ts#L30)
+[ts/nim/talkex.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L34)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/nim/talkex.ts:32](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talkex.ts#L32)
+[ts/nim/talkex.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L36)
 
 ___
 
@@ -46,7 +46,7 @@ Pin消息
 
 #### Defined in
 
-[ts/nim/talkex.ts:34](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talkex.ts#L34)
+[ts/nim/talkex.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L38)
 
 ___
 
@@ -58,7 +58,7 @@ Unpin消息
 
 #### Defined in
 
-[ts/nim/talkex.ts:36](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talkex.ts#L36)
+[ts/nim/talkex.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L40)
 
 ___
 
@@ -70,4 +70,4 @@ ___
 
 #### Defined in
 
-[ts/nim/talkex.ts:38](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talkex.ts#L38)
+[ts/nim/talkex.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L42)

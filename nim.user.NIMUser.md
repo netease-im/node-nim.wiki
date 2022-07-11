@@ -323,7 +323,7 @@ ___
 
 ### setBlack
 
-▸ **setBlack**(`accid`, `setBlack`, `cb`, `jsonExtension`): `boolean`
+▸ **setBlack**(`accid`, `setBlack`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `boolean`]\>
 
 设置、取消设置黑名单
 
@@ -345,7 +345,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `boolean`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -353,7 +353,7 @@ ___
 
 ### setMute
 
-▸ **setMute**(`accid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
+▸ **setMute**(`accid`, `set_mute`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `boolean`]\>
 
 设置、取消设置静音名单
 
@@ -375,7 +375,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `boolean`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -383,7 +383,7 @@ ___
 
 ### getMutelist
 
-▸ **getMutelist**(`cb`, `jsonExtension`): `void`
+▸ **getMutelist**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[]]\>
 
 获得静音名单列表
 
@@ -402,7 +402,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -410,7 +410,7 @@ ___
 
 ### getBlacklist
 
-▸ **getBlacklist**(`cb`, `jsonExtension`): `void`
+▸ **getBlacklist**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[]]\>
 
 获得黑名单名单
 
@@ -423,7 +423,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`BlackMuteListInfo`](../wiki/nim_def.user_def.BlackMuteListInfo)[]]\>
 
 void 无返回值
 
@@ -431,7 +431,7 @@ ___
 
 ### getUserNameCard
 
-▸ **getUserNameCard**(`accids`, `cb`, `jsonExtension`): `boolean`
+▸ **getUserNameCard**(`accids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`UserNameCard`](../wiki/nim_def.user_def.UserNameCard)[]]\>
 
 获取本地的指定帐号的用户名片
 
@@ -454,7 +454,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`UserNameCard`](../wiki/nim_def.user_def.UserNameCard)[]]\>
 
 void 无返回值
 
@@ -462,7 +462,7 @@ ___
 
 ### getUserNameCardOnline
 
-▸ **getUserNameCardOnline**(`accids`, `cb`, `jsonExtension`): `boolean`
+▸ **getUserNameCardOnline**(`accids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`UserNameCard`](../wiki/nim_def.user_def.UserNameCard)[]]\>
 
 在线查询指定帐号的用户名片
 
@@ -485,7 +485,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`UserNameCard`](../wiki/nim_def.user_def.UserNameCard)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -493,7 +493,7 @@ ___
 
 ### updateMyUserNameCard
 
-▸ **updateMyUserNameCard**(`nameCard`, `cb`, `jsonExtension`): `boolean`
+▸ **updateMyUserNameCard**(`nameCard`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 更新自己的用户名片
 
@@ -514,7 +514,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -522,7 +522,7 @@ ___
 
 ### queryUserListByKeyword
 
-▸ **queryUserListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
+▸ **queryUserListByKeyword**(`keyword`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`UserNameCard`](../wiki/nim_def.user_def.UserNameCard)[]]\>
 
 获取本地的指定帐号的用户名片
 
@@ -536,7 +536,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`UserNameCard`](../wiki/nim_def.user_def.UserNameCard)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -570,7 +570,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/user.ts:22](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/user.ts#L22)
+[ts/nim/user.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/user.ts#L24)
 
 ## Constructors
 

@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/nim/sysmsg.ts:16](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/sysmsg.ts#L16)
+[ts/nim/sysmsg.ts:17](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/sysmsg.ts#L17)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[ts/nim/sysmsg.ts:18](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/sysmsg.ts#L18)
+[ts/nim/sysmsg.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/sysmsg.ts#L19)

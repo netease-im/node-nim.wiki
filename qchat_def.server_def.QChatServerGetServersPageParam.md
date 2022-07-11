@@ -23,7 +23,7 @@ QChatServerGetServersPageParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:297](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L297)
+[ts/qchat_def/server_def.ts:297](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L297)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:299](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L299)
+[ts/qchat_def/server_def.ts:299](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L299)

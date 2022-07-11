@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:366](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L366)
+[ts/qchat_def/public_def.ts:366](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L366)
 
 ___
 
@@ -31,7 +31,7 @@ RC4 加密
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:368](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L368)
+[ts/qchat_def/public_def.ts:368](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L368)
 
 ___
 
@@ -43,7 +43,7 @@ AES128 加密
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:370](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L370)
+[ts/qchat_def/public_def.ts:370](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L370)
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:371](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L371)
+[ts/qchat_def/public_def.ts:371](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L371)

@@ -364,7 +364,7 @@ ___
 
 ### recallMsg
 
-▸ **recallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `jsonExtension`): `void`
+▸ **recallMsg**(`msg`, `notify_msg`, `cb`, `apnstext`, `pushpayloadconst`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`RecallMsgNotify`](../wiki/nim_def.talk_def.RecallMsgNotify)[]]\>
 
 撤回消息
 
@@ -391,7 +391,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`RecallMsgNotify`](../wiki/nim_def.talk_def.RecallMsgNotify)[]]\>
 
 ___
 
@@ -484,7 +484,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/talk.ts:30](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talk.ts#L30)
+[ts/nim/talk.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L31)
 
 ## Constructors
 

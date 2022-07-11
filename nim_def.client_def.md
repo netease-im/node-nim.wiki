@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:291](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L291)
+[ts/nim_def/client_def.ts:291](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L291)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:292](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L292)
+[ts/nim_def/client_def.ts:292](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L292)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:293](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L293)
+[ts/nim_def/client_def.ts:293](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L293)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:294](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L294)
+[ts/nim_def/client_def.ts:294](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L294)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:295](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L295)
+[ts/nim_def/client_def.ts:295](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L295)
 
 ___
 
@@ -171,13 +171,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:296](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L296)
+[ts/nim_def/client_def.ts:296](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L296)
 
 ___
 
 ### MultiportPushConfigCallback
 
-Ƭ **MultiportPushConfigCallback**: (`rescode`: `number`, `open`: `boolean`) => `void`
+Ƭ **MultiportPushConfigCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `open`: `boolean`) => `void`
 
 #### Type declaration
 
@@ -187,7 +187,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `open` | `boolean` |
 
 ##### Returns
@@ -196,13 +196,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L297)
+[ts/nim_def/client_def.ts:297](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L297)
 
 ___
 
 ### GetCurrentServerTimeCallback
 
-Ƭ **GetCurrentServerTimeCallback**: (`rescode`: `number`, `calcLocal`: `boolean`, `time`: `number`) => `void`
+Ƭ **GetCurrentServerTimeCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `calcLocal`: `boolean`, `time`: `number`) => `void`
 
 #### Type declaration
 
@@ -212,7 +212,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `calcLocal` | `boolean` |
 | `time` | `number` |
 
@@ -222,4 +222,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:298](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/client_def.ts#L298)
+[ts/nim_def/client_def.ts:298](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L298)

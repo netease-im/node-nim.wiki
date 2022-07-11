@@ -499,7 +499,7 @@ ___
 
 ### getMembersOnlineAsync
 
-▸ **getMembersOnlineAsync**(`room_id`, `parameters`, `callback`, `json_extension`): `void`
+▸ **getMembersOnlineAsync**(`room_id`, `parameters`, `cb`, `json_extension`): `Promise`<[`number`, `number`, [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
 #### Parameters
 
@@ -507,18 +507,18 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMembersParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMembersParameters) |
-| `callback` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
+| `cb` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, `number`, [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
 ___
 
 ### getMembersByTagOnlineAsync
 
-▸ **getMembersByTagOnlineAsync**(`room_id`, `parameters`, `callback`, `json_extension`): `void`
+▸ **getMembersByTagOnlineAsync**(`room_id`, `parameters`, `cb`, `json_extension`): `Promise`<[`number`, `number`, [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
 #### Parameters
 
@@ -526,18 +526,18 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMembersParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMembersParameters) |
-| `callback` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
+| `cb` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, `number`, [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
 ___
 
 ### getMembersCountByTagOnlineAsync
 
-▸ **getMembersCountByTagOnlineAsync**(`room_id`, `parameters`, `callback`, `json_extension`): `void`
+▸ **getMembersCountByTagOnlineAsync**(`room_id`, `parameters`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 #### Parameters
 
@@ -545,18 +545,18 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMembersParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMembersParameters) |
-| `callback` | [`GetMembersCountByTagCallback`](../wiki/chatroom_def.chatroom_def#getmemberscountbytagcallback) |
+| `cb` | [`GetMembersCountByTagCallback`](../wiki/chatroom_def.chatroom_def#getmemberscountbytagcallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 ___
 
 ### getMessageHistoryOnlineAsync
 
-▸ **getMessageHistoryOnlineAsync**(`room_id`, `parameters`, `callback`, `json_extension`): `void`
+▸ **getMessageHistoryOnlineAsync**(`room_id`, `parameters`, `cb`, `json_extension`): `Promise`<[`number`, `number`, [`ChatRoomMessage`](../wiki/chatroom_def.chatroom_def.ChatRoomMessage)[]]\>
 
 #### Parameters
 
@@ -564,18 +564,18 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMsgHistoryParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMsgHistoryParameters) |
-| `callback` | [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
+| `cb` | [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, `number`, [`ChatRoomMessage`](../wiki/chatroom_def.chatroom_def.ChatRoomMessage)[]]\>
 
 ___
 
 ### setMemberAttributeOnlineAsync
 
-▸ **setMemberAttributeOnlineAsync**(`room_id`, `parameters`, `callback`, `json_extension`): `void`
+▸ **setMemberAttributeOnlineAsync**(`room_id`, `parameters`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
 #### Parameters
 
@@ -583,36 +583,36 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomSetMemberAttributeParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomSetMemberAttributeParameters) |
-| `callback` | [`SetMemberAttributeCallback`](../wiki/chatroom_def.chatroom_def#setmemberattributecallback) |
+| `cb` | [`SetMemberAttributeCallback`](../wiki/chatroom_def.chatroom_def#setmemberattributecallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
 ___
 
 ### getInfoAsync
 
-▸ **getInfoAsync**(`room_id`, `callback`, `json_extension`): `void`
+▸ **getInfoAsync**(`room_id`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomInfo)]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `callback` | [`GetChatRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#getchatroominfocallback) |
+| `cb` | [`GetChatRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#getchatroominfocallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomInfo)]\>
 
 ___
 
 ### getMemberInfoByIDsAsync
 
-▸ **getMemberInfoByIDsAsync**(`room_id`, `ids`, `callback`, `json_extension`): `void`
+▸ **getMemberInfoByIDsAsync**(`room_id`, `ids`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
 #### Parameters
 
@@ -620,18 +620,18 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `ids` | `string`[] |
-| `callback` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
+| `cb` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
 ___
 
 ### kickMemberAsync
 
-▸ **kickMemberAsync**(`room_id`, `id`, `notify_ext`, `callback`, `json_extension`): `void`
+▸ **kickMemberAsync**(`room_id`, `id`, `notify_ext`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 #### Parameters
 
@@ -640,12 +640,12 @@ ___
 | `room_id` | `number` |
 | `id` | `string` |
 | `notify_ext` | `string` |
-| `callback` | [`KickMemberCallback`](../wiki/chatroom_def.chatroom_def#kickmembercallback) |
+| `cb` | [`KickMemberCallback`](../wiki/chatroom_def.chatroom_def#kickmembercallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 ___
 
@@ -671,7 +671,7 @@ ___
 
 ### tempMuteMemberAsync
 
-▸ **tempMuteMemberAsync**(`room_id`, `accid`, `duration`, `need_notify`, `notify_ext`, `callback`, `json_extension`): `void`
+▸ **tempMuteMemberAsync**(`room_id`, `accid`, `duration`, `need_notify`, `notify_ext`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
 #### Parameters
 
@@ -682,18 +682,18 @@ ___
 | `duration` | `number` |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `callback` | [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
+| `cb` | [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
 ___
 
 ### tempMuteMemberByTagAsync
 
-▸ **tempMuteMemberByTagAsync**(`room_id`, `target_tag`, `duration`, `need_notify`, `notify_ext`, `callback`, `notify_tags`, `json_extension`): `void`
+▸ **tempMuteMemberByTagAsync**(`room_id`, `target_tag`, `duration`, `need_notify`, `notify_ext`, `cb`, `notify_tags`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
 #### Parameters
 
@@ -704,19 +704,19 @@ ___
 | `duration` | `number` |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `callback` | [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
+| `cb` | [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
 | `notify_tags` | `string` |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
 ___
 
 ### updateRoomInfoAsync
 
-▸ **updateRoomInfoAsync**(`room_id`, `room_info`, `need_notify`, `notify_ext`, `callback`, `json_extension`): `void`
+▸ **updateRoomInfoAsync**(`room_id`, `room_info`, `need_notify`, `notify_ext`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 #### Parameters
 
@@ -726,18 +726,18 @@ ___
 | `room_info` | [`ChatRoomInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomInfo) |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `callback` | [`UpdateRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#updateroominfocallback) |
+| `cb` | [`UpdateRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#updateroominfocallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 ___
 
 ### updateMyRoomRoleAsync
 
-▸ **updateMyRoomRoleAsync**(`room_id`, `info`, `need_notify`, `notify_ext`, `callback`, `json_extension`): `void`
+▸ **updateMyRoomRoleAsync**(`room_id`, `info`, `need_notify`, `notify_ext`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 #### Parameters
 
@@ -747,18 +747,18 @@ ___
 | `info` | [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo) |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `callback` | [`UpdateMyRoomRoleCallback`](../wiki/chatroom_def.chatroom_def#updatemyroomrolecallback) |
+| `cb` | [`UpdateMyRoomRoleCallback`](../wiki/chatroom_def.chatroom_def#updatemyroomrolecallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 ___
 
 ### queueOfferAsync
 
-▸ **queueOfferAsync**(`room_id`, `element`, `option`, `callback`, `json_extension`): `void`
+▸ **queueOfferAsync**(`room_id`, `element`, `option`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
 #### Parameters
 
@@ -767,18 +767,18 @@ ___
 | `room_id` | `number` |
 | `element` | [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement) |
 | `option` | [`ChatRoomQueueOfferOption`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueOfferOption) |
-| `callback` | [`QueueOfferCallback`](../wiki/chatroom_def.chatroom_def#queueoffercallback) |
+| `cb` | [`QueueOfferCallback`](../wiki/chatroom_def.chatroom_def#queueoffercallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
 ___
 
 ### queuePollAsync
 
-▸ **queuePollAsync**(`room_id`, `element_key`, `callback`, `json_extension`): `void`
+▸ **queuePollAsync**(`room_id`, `element_key`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
 #### Parameters
 
@@ -786,72 +786,72 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `element_key` | `string` |
-| `callback` | [`QueuePollCallback`](../wiki/chatroom_def.chatroom_def#queuepollcallback) |
+| `cb` | [`QueuePollCallback`](../wiki/chatroom_def.chatroom_def#queuepollcallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
 ___
 
 ### queueListAsync
 
-▸ **queueListAsync**(`room_id`, `callback`, `json_extension`): `void`
+▸ **queueListAsync**(`room_id`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)[]]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `callback` | [`QueueListCallback`](../wiki/chatroom_def.chatroom_def#queuelistcallback) |
+| `cb` | [`QueueListCallback`](../wiki/chatroom_def.chatroom_def#queuelistcallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)[]]\>
 
 ___
 
 ### queueHeaderAsync
 
-▸ **queueHeaderAsync**(`room_id`, `callback`, `json_extension`): `void`
+▸ **queueHeaderAsync**(`room_id`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `callback` | [`QueueHeaderCallback`](../wiki/chatroom_def.chatroom_def#queueheadercallback) |
+| `cb` | [`QueueHeaderCallback`](../wiki/chatroom_def.chatroom_def#queueheadercallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
 ___
 
 ### queueDropAsync
 
-▸ **queueDropAsync**(`room_id`, `callback`, `json_extension`): `void`
+▸ **queueDropAsync**(`room_id`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `callback` | [`QueueDropCallback`](../wiki/chatroom_def.chatroom_def#queuedropcallback) |
+| `cb` | [`QueueDropCallback`](../wiki/chatroom_def.chatroom_def#queuedropcallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 ___
 
 ### queueBatchUpdateAsync
 
-▸ **queueBatchUpdateAsync**(`room_id`, `batch_elements`, `need_notify`, `notify_ext`, `callback`, `json_extension`): `void`
+▸ **queueBatchUpdateAsync**(`room_id`, `batch_elements`, `need_notify`, `notify_ext`, `cb`, `json_extension`): `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
 
 #### Parameters
 
@@ -861,18 +861,18 @@ ___
 | `batch_elements` | [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)[] |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `callback` | [`QueueBatchUpdateCallback`](../wiki/chatroom_def.chatroom_def#queuebatchupdatecallback) |
+| `cb` | [`QueueBatchUpdateCallback`](../wiki/chatroom_def.chatroom_def#queuebatchupdatecallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
 
 ___
 
 ### updateLocation
 
-▸ **updateLocation**(`room_id`, `location`, `callback`, `json_extension`): `boolean`
+▸ **updateLocation**(`room_id`, `location`, `cb`, `json_extension`): `Promise`<``null`` \| [`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 #### Parameters
 
@@ -880,18 +880,18 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `location` | [`NIMChatRoomLocation`](../wiki/chatroom_def.chatroom_def.NIMChatRoomLocation) |
-| `callback` | [`UpdateLocationCallback`](../wiki/chatroom_def.chatroom_def#updatelocationcallback) |
+| `cb` | [`UpdateLocationCallback`](../wiki/chatroom_def.chatroom_def#updatelocationcallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 ___
 
 ### updateTags
 
-▸ **updateTags**(`room_id`, `tags_info`, `callback`, `json_extension`): `boolean`
+▸ **updateTags**(`room_id`, `tags_info`, `cb`, `json_extension`): `Promise`<``null`` \| [`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 #### Parameters
 
@@ -899,12 +899,12 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `tags_info` | [`ChatRoomUpdateTagsInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomUpdateTagsInfo) |
-| `callback` | [`UpdateTagsCallback`](../wiki/chatroom_def.chatroom_def#updatetagscallback) |
+| `cb` | [`UpdateTagsCallback`](../wiki/chatroom_def.chatroom_def#updatetagscallback) |
 | `json_extension` | `string` |
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 ## Properties
 
@@ -914,7 +914,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:60](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/chatroom/chatroom.ts#L60)
+[ts/chatroom/chatroom.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L61)
 
 ## Constructors
 

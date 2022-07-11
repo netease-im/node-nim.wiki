@@ -24,7 +24,7 @@ QChatUpdateChannelRoleParam
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:300](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L300)
+[ts/qchat_def/role_def.ts:300](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L300)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:301](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L301)
+[ts/qchat_def/role_def.ts:301](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L301)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:302](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L302)
+[ts/qchat_def/role_def.ts:302](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L302)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:303](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L303)
+[ts/qchat_def/role_def.ts:303](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L303)
 
 ___
 
@@ -64,4 +64,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:304](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L304)
+[ts/qchat_def/role_def.ts:304](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L304)

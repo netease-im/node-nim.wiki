@@ -320,7 +320,7 @@ ___
 
 ### request
 
-▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `jsonExtension`): `boolean`
+▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 添加、验证好友
 
@@ -344,7 +344,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -352,7 +352,7 @@ ___
 
 ### delete
 
-▸ **delete**(`accid`, `option`, `cb`): `boolean`
+▸ **delete**(`accid`, `option`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 删除好友
 
@@ -374,7 +374,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -382,7 +382,7 @@ ___
 
 ### update
 
-▸ **update**(`profile`, `cb`, `jsonExtension`): `boolean`
+▸ **update**(`profile`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 更新好友资料
 
@@ -404,7 +404,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -412,7 +412,7 @@ ___
 
 ### getList
 
-▸ **getList**(`cb`, `jsonExtension`): `void`
+▸ **getList**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
 
 增量获取好友列表
 
@@ -431,7 +431,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
 
 void 无返回值
 
@@ -439,7 +439,7 @@ ___
 
 ### getFriendProfile
 
-▸ **getFriendProfile**(`accid`, `cb`, `jsonExtension`): `void`
+▸ **getFriendProfile**(`accid`, `cb`, `jsonExtension`): `Promise`<[`string`, [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)]\>
 
 获取好友信息
 
@@ -453,7 +453,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`string`, [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)]\>
 
 void 无返回值
 
@@ -461,7 +461,7 @@ ___
 
 ### queryFriendListByKeyword
 
-▸ **queryFriendListByKeyword**(`keyword`, `cb`, `jsonExtension`): `boolean`
+▸ **queryFriendListByKeyword**(`keyword`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
 
 增量获取好友列表
 
@@ -481,7 +481,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
 
 boolean 返回 true 表示发送查询请求成功，返回 false 表示关键字为空
 
@@ -493,7 +493,7 @@ boolean 返回 true 表示发送查询请求成功，返回 false 表示关键�
 
 #### Defined in
 
-[ts/nim/friend.ts:20](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/friend.ts#L20)
+[ts/nim/friend.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/friend.ts#L21)
 
 ## Constructors
 

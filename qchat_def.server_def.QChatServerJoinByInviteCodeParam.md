@@ -24,7 +24,7 @@ QChatServerJoinByInviteCodeParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:534](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L534)
+[ts/qchat_def/server_def.ts:534](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L534)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:536](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L536)
+[ts/qchat_def/server_def.ts:536](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L536)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:538](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L538)
+[ts/qchat_def/server_def.ts:538](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L538)

@@ -21,7 +21,7 @@ QChatMarkSystemNotificationsReadParam
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:181](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L181)
+[ts/qchat_def/system_notification_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L181)
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:182](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L182)
+[ts/qchat_def/system_notification_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L182)

@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:102](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L102)
+[ts/nim_def/super_team_def.ts:102](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L102)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:103](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L103)
+[ts/nim_def/super_team_def.ts:103](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L103)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:104](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L104)
+[ts/nim_def/super_team_def.ts:104](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L104)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:105](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L105)
+[ts/nim_def/super_team_def.ts:105](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L105)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:106](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L106)
+[ts/nim_def/super_team_def.ts:106](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L106)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:107](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L107)
+[ts/nim_def/super_team_def.ts:107](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L107)

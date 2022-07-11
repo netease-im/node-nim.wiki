@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:487](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L487)
+[ts/qchat_def/public_def.ts:487](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L487)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:489](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L489)
+[ts/qchat_def/public_def.ts:489](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L489)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:491](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L491)
+[ts/qchat_def/public_def.ts:491](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L491)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:493](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L493)
+[ts/qchat_def/public_def.ts:493](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L493)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:495](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L495)
+[ts/qchat_def/public_def.ts:495](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L495)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:497](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L497)
+[ts/qchat_def/public_def.ts:497](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L497)
 
 ___
 
@@ -96,4 +96,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:499](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L499)
+[ts/qchat_def/public_def.ts:499](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L499)

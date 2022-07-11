@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:37](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L37)
+[ts/nim_def/friend_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L39)

@@ -421,7 +421,7 @@ void
 
 #### Defined in
 
-[ts/qchat/system_notification.ts:27](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat/system_notification.ts#L27)
+[ts/qchat/system_notification.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/system_notification.ts#L27)
 
 ## Constructors
 

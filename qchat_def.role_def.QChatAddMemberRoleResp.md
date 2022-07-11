@@ -23,7 +23,7 @@ QChatAddMemberRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:107](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L107)
+[ts/qchat_def/role_def.ts:107](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L107)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:108](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L108)
+[ts/qchat_def/role_def.ts:108](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L108)

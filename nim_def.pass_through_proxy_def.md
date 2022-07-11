@@ -39,23 +39,23 @@
 
 #### Defined in
 
-[ts/nim_def/pass_through_proxy_def.ts:10](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/pass_through_proxy_def.ts#L10)
+[ts/nim_def/pass_through_proxy_def.ts:10](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/pass_through_proxy_def.ts#L10)
 
 ___
 
 ### SendHttpRequestCallback
 
-Ƭ **SendHttpRequestCallback**: (`res_code`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `header`: `string`, `body`: `string`, `jsonExtension`: `string`) => `void`
+Ƭ **SendHttpRequestCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `header`: `string`, `body`: `string`, `jsonExtension`: `string`) => `void`
 
 #### Type declaration
 
-▸ (`res_code`, `header`, `body`, `jsonExtension`): `void`
+▸ (`rescode`, `header`, `body`, `jsonExtension`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `res_code` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `header` | `string` |
 | `body` | `string` |
 | `jsonExtension` | `string` |
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/pass_through_proxy_def.ts:11](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/pass_through_proxy_def.ts#L11)
+[ts/nim_def/pass_through_proxy_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/pass_through_proxy_def.ts#L11)

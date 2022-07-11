@@ -23,7 +23,7 @@ QChatCheckPermissionResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:169](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L169)
+[ts/qchat_def/role_def.ts:169](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L169)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:170](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/role_def.ts#L170)
+[ts/qchat_def/role_def.ts:170](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L170)

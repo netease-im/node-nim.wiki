@@ -20,7 +20,7 @@ NIMSuperTeamBitsConfigMask 群组成员信息Bits属性kNIMSuperTeamUserKeyBits�
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:7](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L7)
+[ts/nim_def/super_team_def.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L7)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:8](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L8)
+[ts/nim_def/super_team_def.ts:8](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L8)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:9](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L9)
+[ts/nim_def/super_team_def.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L9)

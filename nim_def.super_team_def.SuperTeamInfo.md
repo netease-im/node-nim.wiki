@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:98](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/super_team_def.ts#L98)
+[ts/nim_def/super_team_def.ts:98](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L98)

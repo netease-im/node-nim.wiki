@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:37](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L37)
+[ts/nim_def/talk_def.ts:37](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L37)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:38](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L38)
+[ts/nim_def/talk_def.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L38)
 
 ___
 
@@ -90,13 +90,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:39](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L39)
+[ts/nim_def/talk_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L39)
 
 ___
 
 ### RecallMsgsCallback
 
-Ƭ **RecallMsgsCallback**: (`rescode`: `number`, `result`: [`RecallMsgNotify`](../wiki/nim_def.talk_def.RecallMsgNotify)[]) => `void`
+Ƭ **RecallMsgsCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`RecallMsgNotify`](../wiki/nim_def.talk_def.RecallMsgNotify)[]) => `void`
 
 #### Type declaration
 
@@ -106,7 +106,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`RecallMsgNotify`](../wiki/nim_def.talk_def.RecallMsgNotify)[] |
 
 ##### Returns
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:40](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L40)
+[ts/nim_def/talk_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L40)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:41](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L41)
+[ts/nim_def/talk_def.ts:41](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L41)
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:42](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L42)
+[ts/nim_def/talk_def.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L42)
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:43](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L43)
+[ts/nim_def/talk_def.ts:43](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L43)
 
 ___
 
@@ -211,4 +211,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:44](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/talk_def.ts#L44)
+[ts/nim_def/talk_def.ts:44](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L44)

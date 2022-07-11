@@ -19,7 +19,7 @@ RSA 加密
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:360](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L360)
+[ts/qchat_def/public_def.ts:360](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L360)
 
 ___
 
@@ -31,4 +31,4 @@ SM2 加密
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:362](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/public_def.ts#L362)
+[ts/qchat_def/public_def.ts:362](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L362)

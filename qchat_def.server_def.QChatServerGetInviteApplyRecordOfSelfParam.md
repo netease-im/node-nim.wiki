@@ -26,7 +26,7 @@ QChatServerGetInviteApplyRecordOfSelfParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:564](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L564)
+[ts/qchat_def/server_def.ts:564](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L564)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:566](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L566)
+[ts/qchat_def/server_def.ts:566](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L566)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:568](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L568)
+[ts/qchat_def/server_def.ts:568](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L568)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:570](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L570)
+[ts/qchat_def/server_def.ts:570](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L570)
 
 ___
 
@@ -74,4 +74,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:572](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L572)
+[ts/qchat_def/server_def.ts:572](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L572)

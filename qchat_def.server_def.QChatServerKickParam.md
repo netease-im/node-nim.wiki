@@ -23,7 +23,7 @@ QChatServerKickParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:385](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L385)
+[ts/qchat_def/server_def.ts:385](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L385)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:387](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L387)
+[ts/qchat_def/server_def.ts:387](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L387)

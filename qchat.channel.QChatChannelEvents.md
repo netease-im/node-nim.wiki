@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/qchat/channel.ts:49](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat/channel.ts#L49)
+[ts/qchat/channel.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/channel.ts#L49)

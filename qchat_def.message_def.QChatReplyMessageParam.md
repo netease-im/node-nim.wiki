@@ -23,7 +23,7 @@ QChatReplyMessageParam
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:479](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L479)
+[ts/qchat_def/message_def.ts:479](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L479)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:481](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L481)
+[ts/qchat_def/message_def.ts:481](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L481)

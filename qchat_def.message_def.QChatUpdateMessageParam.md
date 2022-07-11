@@ -27,7 +27,7 @@ QChatUpdateMessageParam
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:393](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L393)
+[ts/qchat_def/message_def.ts:393](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L393)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:394](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L394)
+[ts/qchat_def/message_def.ts:394](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L394)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:395](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L395)
+[ts/qchat_def/message_def.ts:395](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L395)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:396](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L396)
+[ts/qchat_def/message_def.ts:396](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L396)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:397](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L397)
+[ts/qchat_def/message_def.ts:397](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L397)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:399](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L399)
+[ts/qchat_def/message_def.ts:399](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L399)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:400](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L400)
+[ts/qchat_def/message_def.ts:400](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L400)
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:401](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L401)
+[ts/qchat_def/message_def.ts:401](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L401)

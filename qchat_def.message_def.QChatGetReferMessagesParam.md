@@ -22,7 +22,7 @@ QChatGetReferMessagesParam
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:502](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L502)
+[ts/qchat_def/message_def.ts:502](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L502)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:503](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L503)
+[ts/qchat_def/message_def.ts:503](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L503)
 
 ___
 
@@ -42,4 +42,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:504](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L504)
+[ts/qchat_def/message_def.ts:504](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L504)

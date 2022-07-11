@@ -43,7 +43,7 @@
 
 ### SessionChangeCallback
 
-Ƭ **SessionChangeCallback**: (`rescode`: `number`, `result`: [`SessionData`](../wiki/nim_def.session_def.SessionData), `count`: `number`) => `void`
+Ƭ **SessionChangeCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`SessionData`](../wiki/nim_def.session_def.SessionData), `count`: `number`) => `void`
 
 #### Type declaration
 
@@ -53,7 +53,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`SessionData`](../wiki/nim_def.session_def.SessionData) |
 | `count` | `number` |
 
@@ -63,13 +63,13 @@
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:86](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L86)
+[ts/nim_def/session_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L86)
 
 ___
 
 ### DeleteSessionRoamingMessageCallback
 
-Ƭ **DeleteSessionRoamingMessageCallback**: (`rescode`: `number`, `to_type`: `number`, `session_id`: `string`) => `void`
+Ƭ **DeleteSessionRoamingMessageCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `to_type`: `number`, `session_id`: `string`) => `void`
 
 #### Type declaration
 
@@ -79,7 +79,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `to_type` | `number` |
 | `session_id` | `string` |
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:87](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L87)
+[ts/nim_def/session_def.ts:87](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L87)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:88](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L88)
+[ts/nim_def/session_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L88)
 
 ___
 
@@ -138,13 +138,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:89](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L89)
+[ts/nim_def/session_def.ts:89](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L89)
 
 ___
 
 ### QuerySessionDataCallback
 
-Ƭ **QuerySessionDataCallback**: (`rescode`: `number`, `result`: [`SessionData`](../wiki/nim_def.session_def.SessionData)) => `void`
+Ƭ **QuerySessionDataCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`SessionData`](../wiki/nim_def.session_def.SessionData)) => `void`
 
 #### Type declaration
 
@@ -154,7 +154,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`SessionData`](../wiki/nim_def.session_def.SessionData) |
 
 ##### Returns
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:90](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L90)
+[ts/nim_def/session_def.ts:90](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L90)
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:91](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L91)
+[ts/nim_def/session_def.ts:91](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L91)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:92](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L92)
+[ts/nim_def/session_def.ts:92](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L92)
 
 ___
 
@@ -236,7 +236,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:93](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L93)
+[ts/nim_def/session_def.ts:93](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L93)
 
 ___
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:94](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L94)
+[ts/nim_def/session_def.ts:94](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L94)
 
 ___
 
@@ -286,7 +286,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:95](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L95)
+[ts/nim_def/session_def.ts:95](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L95)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:96](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L96)
+[ts/nim_def/session_def.ts:96](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L96)
 
 ___
 
@@ -337,7 +337,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:97](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L97)
+[ts/nim_def/session_def.ts:97](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L97)
 
 ___
 
@@ -362,7 +362,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:98](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L98)
+[ts/nim_def/session_def.ts:98](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L98)
 
 ___
 
@@ -387,7 +387,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:99](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L99)
+[ts/nim_def/session_def.ts:99](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L99)
 
 ___
 
@@ -411,7 +411,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:100](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L100)
+[ts/nim_def/session_def.ts:100](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L100)
 
 ___
 
@@ -435,7 +435,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:101](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L101)
+[ts/nim_def/session_def.ts:101](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L101)
 
 ___
 
@@ -461,4 +461,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:102](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/session_def.ts#L102)
+[ts/nim_def/session_def.ts:102](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L102)

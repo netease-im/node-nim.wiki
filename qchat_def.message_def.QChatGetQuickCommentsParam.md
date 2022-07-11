@@ -24,7 +24,7 @@ QChatGetQuickCommentsParam
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:557](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L557)
+[ts/qchat_def/message_def.ts:557](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L557)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:559](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L559)
+[ts/qchat_def/message_def.ts:559](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L559)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:561](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L561)
+[ts/qchat_def/message_def.ts:561](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L561)

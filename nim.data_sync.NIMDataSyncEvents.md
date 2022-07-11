@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/nim/data_sync.ts:7](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/data_sync.ts#L7)
+[ts/nim/data_sync.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/data_sync.ts#L7)

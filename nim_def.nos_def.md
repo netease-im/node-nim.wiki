@@ -51,13 +51,13 @@
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:59](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L59)
+[ts/nim_def/nos_def.ts:60](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L60)
 
 ___
 
 ### DownloadMediaCallback
 
-Ƭ **DownloadMediaCallback**: (`rescode`: `number`, `filePath`: `string`, `callId`: `string`, `resId`: `string`) => `void`
+Ƭ **DownloadMediaCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `filePath`: `string`, `callId`: `string`, `resId`: `string`) => `void`
 
 #### Type declaration
 
@@ -67,7 +67,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `filePath` | `string` |
 | `callId` | `string` |
 | `resId` | `string` |
@@ -78,13 +78,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:60](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L60)
+[ts/nim_def/nos_def.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L61)
 
 ___
 
 ### UploadMediaExCallback
 
-Ƭ **UploadMediaExCallback**: (`rescode`: `number`, `result`: [`UploadMediaResult`](../wiki/nim_def.nos_def.UploadMediaResult)) => `void`
+Ƭ **UploadMediaExCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`UploadMediaResult`](../wiki/nim_def.nos_def.UploadMediaResult)) => `void`
 
 #### Type declaration
 
@@ -94,7 +94,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`UploadMediaResult`](../wiki/nim_def.nos_def.UploadMediaResult) |
 
 ##### Returns
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:61](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L61)
+[ts/nim_def/nos_def.ts:62](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L62)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:62](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L62)
+[ts/nim_def/nos_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L63)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:63](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L63)
+[ts/nim_def/nos_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L64)
 
 ___
 
@@ -179,13 +179,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:64](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L64)
+[ts/nim_def/nos_def.ts:65](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L65)
 
 ___
 
 ### DownloadMediaExCallback
 
-Ƭ **DownloadMediaExCallback**: (`rescode`: `number`, `result`: [`DownloadMediaResult`](../wiki/nim_def.nos_def.DownloadMediaResult)) => `void`
+Ƭ **DownloadMediaExCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`DownloadMediaResult`](../wiki/nim_def.nos_def.DownloadMediaResult)) => `void`
 
 #### Type declaration
 
@@ -195,7 +195,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`DownloadMediaResult`](../wiki/nim_def.nos_def.DownloadMediaResult) |
 
 ##### Returns
@@ -204,13 +204,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:65](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L65)
+[ts/nim_def/nos_def.ts:66](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L66)
 
 ___
 
 ### SafeURLToOriginURLCallback
 
-Ƭ **SafeURLToOriginURLCallback**: (`rescode`: `number`, `originalUrl`: `string`) => `void`
+Ƭ **SafeURLToOriginURLCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `originalUrl`: `string`) => `void`
 
 #### Type declaration
 
@@ -220,7 +220,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `originalUrl` | `string` |
 
 ##### Returns
@@ -229,7 +229,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:66](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L66)
+[ts/nim_def/nos_def.ts:67](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L67)
 
 ___
 
@@ -253,4 +253,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:67](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/nos_def.ts#L67)
+[ts/nim_def/nos_def.ts:68](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L68)

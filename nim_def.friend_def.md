@@ -46,13 +46,13 @@
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:61](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L61)
+[ts/nim_def/friend_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L63)
 
 ___
 
 ### FriendOptCallback
 
-Ƭ **FriendOptCallback**: (`rescode`: `number`) => `void`
+Ƭ **FriendOptCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -62,7 +62,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -70,13 +70,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:62](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L62)
+[ts/nim_def/friend_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L64)
 
 ___
 
 ### GetFriendsListCallback
 
-Ƭ **GetFriendsListCallback**: (`rescode`: `number`, `result`: [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]) => `void`
+Ƭ **GetFriendsListCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]) => `void`
 
 #### Type declaration
 
@@ -86,7 +86,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[] |
 
 ##### Returns
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:63](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L63)
+[ts/nim_def/friend_def.ts:65](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L65)
 
 ___
 
@@ -120,4 +120,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:64](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/friend_def.ts#L64)
+[ts/nim_def/friend_def.ts:66](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L66)

@@ -942,7 +942,7 @@ void
 
 #### Defined in
 
-[ts/qchat/server.ts:65](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat/server.ts#L65)
+[ts/qchat/server.ts:65](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/server.ts#L65)
 
 ## Constructors
 

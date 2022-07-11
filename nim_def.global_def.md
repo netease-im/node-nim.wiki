@@ -49,13 +49,13 @@
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:52](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L52)
+[ts/nim_def/global_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L54)
 
 ___
 
 ### SDKFeedbackCallback
 
-Ƭ **SDKFeedbackCallback**: (`rescode`: `number`) => `void`
+Ƭ **SDKFeedbackCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -65,7 +65,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:53](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L53)
+[ts/nim_def/global_def.ts:55](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L55)
 
 ___
 
@@ -99,13 +99,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:54](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L54)
+[ts/nim_def/global_def.ts:56](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L56)
 
 ___
 
 ### GetCachedFileInfoCallback
 
-Ƭ **GetCachedFileInfoCallback**: (`rescode`: `number`, `result`: [`CachedFileInfo`](../wiki/nim_def.global_def.CachedFileInfo)) => `void`
+Ƭ **GetCachedFileInfoCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`CachedFileInfo`](../wiki/nim_def.global_def.CachedFileInfo)) => `void`
 
 #### Type declaration
 
@@ -115,7 +115,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`CachedFileInfo`](../wiki/nim_def.global_def.CachedFileInfo) |
 
 ##### Returns
@@ -124,13 +124,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:55](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L55)
+[ts/nim_def/global_def.ts:57](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L57)
 
 ___
 
 ### DeleteCachedFileCallback
 
-Ƭ **DeleteCachedFileCallback**: (`rescode`: `number`) => `void`
+Ƭ **DeleteCachedFileCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -140,7 +140,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:56](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L56)
+[ts/nim_def/global_def.ts:58](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L58)
 
 ___
 
@@ -172,13 +172,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:57](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L57)
+[ts/nim_def/global_def.ts:59](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L59)
 
 ___
 
 ### UploadSDKLogCallback
 
-Ƭ **UploadSDKLogCallback**: (`rescode`: `number`) => `void`
+Ƭ **UploadSDKLogCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)) => `void`
 
 #### Type declaration
 
@@ -188,7 +188,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 
 ##### Returns
 
@@ -196,4 +196,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:58](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/global_def.ts#L58)
+[ts/nim_def/global_def.ts:60](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L60)

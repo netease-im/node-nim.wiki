@@ -15,7 +15,7 @@
 
 ### ChatRoomRequestEnterCallback
 
-Ƭ **ChatRoomRequestEnterCallback**: (`rescode`: `number`, `result`: `string`) => `void`
+Ƭ **ChatRoomRequestEnterCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: `string`) => `void`
 
 #### Type declaration
 
@@ -25,7 +25,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | `string` |
 
 ##### Returns
@@ -34,13 +34,13 @@
 
 #### Defined in
 
-[ts/nim_def/plugin_def.ts:1](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/plugin_def.ts#L1)
+[ts/nim_def/plugin_def.ts:3](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/plugin_def.ts#L3)
 
 ___
 
 ### QChatRequestLinkAddressCallback
 
-Ƭ **QChatRequestLinkAddressCallback**: (`rescode`: `number`, `result`: `string`[]) => `void`
+Ƭ **QChatRequestLinkAddressCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: `string`[]) => `void`
 
 #### Type declaration
 
@@ -50,7 +50,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | `string`[] |
 
 ##### Returns
@@ -59,4 +59,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/plugin_def.ts:2](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/plugin_def.ts#L2)
+[ts/nim_def/plugin_def.ts:4](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/plugin_def.ts#L4)

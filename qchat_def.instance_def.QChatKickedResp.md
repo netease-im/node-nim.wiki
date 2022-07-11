@@ -25,7 +25,7 @@ QChatKickedResp
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:47](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L47)
+[ts/qchat_def/instance_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L47)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:49](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L49)
+[ts/qchat_def/instance_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L49)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:51](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L51)
+[ts/qchat_def/instance_def.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L51)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:53](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L53)
+[ts/qchat_def/instance_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L53)

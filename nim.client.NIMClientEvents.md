@@ -23,7 +23,7 @@ NIM客户端掉线
 
 #### Defined in
 
-[ts/nim/client.ts:20](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L20)
+[ts/nim/client.ts:22](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L22)
 
 ___
 
@@ -35,7 +35,7 @@ NIM客户端多点登录通知
 
 #### Defined in
 
-[ts/nim/client.ts:22](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L22)
+[ts/nim/client.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L24)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[ts/nim/client.ts:24](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L24)
+[ts/nim/client.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L26)
 
 ___
 
@@ -59,7 +59,7 @@ NIM客户端被踢
 
 #### Defined in
 
-[ts/nim/client.ts:26](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L26)
+[ts/nim/client.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L28)
 
 ___
 
@@ -71,7 +71,7 @@ NIM客户端将本帐号的其他端踢下线结果
 
 #### Defined in
 
-[ts/nim/client.ts:28](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L28)
+[ts/nim/client.ts:30](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L30)
 
 ___
 
@@ -83,4 +83,4 @@ NIM客户端自动重连
 
 #### Defined in
 
-[ts/nim/client.ts:30](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/client.ts#L30)
+[ts/nim/client.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L32)

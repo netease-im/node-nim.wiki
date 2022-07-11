@@ -37,7 +37,7 @@ NIMQChatFCSConfiguration
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:154](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L154)
+[ts/qchat_def/instance_def.ts:154](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L154)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:156](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L156)
+[ts/qchat_def/instance_def.ts:156](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L156)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:158](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L158)
+[ts/qchat_def/instance_def.ts:158](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L158)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:160](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L160)
+[ts/qchat_def/instance_def.ts:160](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L160)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:162](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L162)
+[ts/qchat_def/instance_def.ts:162](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L162)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:164](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L164)
+[ts/qchat_def/instance_def.ts:164](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L164)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:166](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L166)
+[ts/qchat_def/instance_def.ts:166](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L166)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:168](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L168)
+[ts/qchat_def/instance_def.ts:168](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L168)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:170](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L170)
+[ts/qchat_def/instance_def.ts:170](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L170)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:172](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L172)
+[ts/qchat_def/instance_def.ts:172](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L172)
 
 ___
 
@@ -157,7 +157,7 @@ mock user-agent
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:174](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L174)
+[ts/qchat_def/instance_def.ts:174](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L174)
 
 ___
 
@@ -169,4 +169,4 @@ mock refer
 
 #### Defined in
 
-[ts/qchat_def/instance_def.ts:176](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/instance_def.ts#L176)
+[ts/qchat_def/instance_def.ts:176](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/instance_def.ts#L176)

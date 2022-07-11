@@ -438,7 +438,7 @@ void
 
 #### Defined in
 
-[ts/qchat/instance.ts:26](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat/instance.ts#L26)
+[ts/qchat/instance.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/instance.ts#L26)
 
 ## Constructors
 

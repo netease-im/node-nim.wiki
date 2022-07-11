@@ -20,7 +20,7 @@
 
 ### GetAudioTextCallback
 
-Ƭ **GetAudioTextCallback**: (`rescode`: `number`, `text`: `string`) => `void`
+Ƭ **GetAudioTextCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `text`: `string`) => `void`
 
 #### Type declaration
 
@@ -30,7 +30,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `text` | `string` |
 
 ##### Returns
@@ -39,13 +39,13 @@
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:16](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/tool_def.ts#L16)
+[ts/nim_def/tool_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L18)
 
 ___
 
 ### FilterClientAntispamCallback
 
-Ƭ **FilterClientAntispamCallback**: (`succeed`: `boolean`, `rescode`: `number`, `text`: `string`) => `void`
+Ƭ **FilterClientAntispamCallback**: (`succeed`: `boolean`, `rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `text`: `string`) => `void`
 
 #### Type declaration
 
@@ -56,7 +56,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `succeed` | `boolean` |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `text` | `string` |
 
 ##### Returns
@@ -65,4 +65,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:17](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/tool_def.ts#L17)
+[ts/nim_def/tool_def.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L19)

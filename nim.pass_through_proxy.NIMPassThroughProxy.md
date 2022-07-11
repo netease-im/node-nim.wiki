@@ -315,7 +315,7 @@ ___
 
 ### sendHttpRequest
 
-▸ **sendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `jsonExtension`, `cb`): `void`
+▸ **sendHttpRequest**(`host`, `path`, `method`, `headers`, `body`, `jsonExtension`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `string`, `string`]\>
 
 发送一个透传 HTTP 请求
 
@@ -333,7 +333,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `string`, `string`]\>
 
 void 无返回值
 
@@ -345,7 +345,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/pass_through_proxy.ts:11](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/pass_through_proxy.ts#L11)
+[ts/nim/pass_through_proxy.ts:12](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/pass_through_proxy.ts#L12)
 
 ## Constructors
 

@@ -321,7 +321,7 @@ ___
 
 ### setExceptionReportCallback
 
-▸ **setExceptionReportCallback**(`jsonExtension`, `cb`): `void`
+▸ **setExceptionReportCallback**(`jsonExtension`, `cb`): `Promise`<[[`kNIMSDKExceptionSpaceEmpty`](../wiki/nim_def.global_def.NIMSDKException#knimsdkexceptionspaceempty), `string`]\>
 
 注册输出系统环境异常的回调
 
@@ -334,7 +334,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`kNIMSDKExceptionSpaceEmpty`](../wiki/nim_def.global_def.NIMSDKException#knimsdkexceptionspaceempty), `string`]\>
 
 void 无返回值
 
@@ -366,7 +366,7 @@ ___
 
 ### detectProxy
 
-▸ **detectProxy**(`type`, `host`, `port`, `user`, `password`, `cb`): `void`
+▸ **detectProxy**(`type`, `host`, `port`, `user`, `password`, `cb`): `Promise`<[`boolean`, [`kNIMProxyDetectStepAllComplete`](../wiki/nim_def.global_def.NIMProxyDetectStep#knimproxydetectstepallcomplete), `string`]\>
 
 测试代理
 
@@ -383,7 +383,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`boolean`, [`kNIMProxyDetectStepAllComplete`](../wiki/nim_def.global_def.NIMProxyDetectStep#knimproxydetectstepallcomplete), `string`]\>
 
 void 无返回值
 
@@ -391,7 +391,7 @@ ___
 
 ### getSDKCachedFileInfoAsync
 
-▸ **getSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `jsonExtension`, `cb`): `void`
+▸ **getSDKCachedFileInfoAsync**(`loginId`, `fileType`, `endTimestamp`, `jsonExtension`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`CachedFileInfo`](../wiki/nim_def.global_def.CachedFileInfo)]\>
 
 获取sdk缓存文件信息
 
@@ -407,7 +407,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`CachedFileInfo`](../wiki/nim_def.global_def.CachedFileInfo)]\>
 
 void 无返回值
 
@@ -415,7 +415,7 @@ ___
 
 ### deleteSDKCachedFileAsync
 
-▸ **deleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `jsonExtension`, `cb`): `void`
+▸ **deleteSDKCachedFileAsync**(`loginId`, `fileType`, `endTimestamp`, `jsonExtension`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 删除sdk缓存文件
 
@@ -431,7 +431,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -439,7 +439,7 @@ ___
 
 ### sdkFeedbackAsync
 
-▸ **sdkFeedbackAsync**(`url`, `jsonExtension`, `cb`): `void`
+▸ **sdkFeedbackAsync**(`url`, `jsonExtension`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 SDK 反馈
 
@@ -453,7 +453,7 @@ SDK 反馈
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -461,7 +461,7 @@ ___
 
 ### uploadSDKLog
 
-▸ **uploadSDKLog**(`feedbackStr`, `cb`): `void`
+▸ **uploadSDKLog**(`feedbackStr`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 上传SDK日志到服务器
 
@@ -474,7 +474,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void
 
@@ -486,7 +486,7 @@ void
 
 #### Defined in
 
-[ts/nim/global.ts:22](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/global.ts#L22)
+[ts/nim/global.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/global.ts#L26)
 
 ## Constructors
 

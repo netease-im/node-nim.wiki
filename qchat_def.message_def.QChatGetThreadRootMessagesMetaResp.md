@@ -23,7 +23,7 @@ QChatGetThreadRootMessagesMetaResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:308](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L308)
+[ts/qchat_def/message_def.ts:308](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L308)
 
 ___
 
@@ -35,4 +35,4 @@ thread 消息元信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:310](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L310)
+[ts/qchat_def/message_def.ts:310](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L310)

@@ -23,7 +23,7 @@ QChatGetQuickCommentsResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:350](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L350)
+[ts/qchat_def/message_def.ts:350](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L350)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:352](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/message_def.ts#L352)
+[ts/qchat_def/message_def.ts:352](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L352)

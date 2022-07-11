@@ -325,7 +325,7 @@ ___
 
 ### addCollect
 
-▸ **addCollect**(`collect_info`, `cb`): `void`
+▸ **addCollect**(`collect_info`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)]\>
 
 添加收藏
 
@@ -338,7 +338,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)]\>
 
 void 无返回值
 
@@ -346,7 +346,7 @@ ___
 
 ### removeCollects
 
-▸ **removeCollects**(`collect_list`, `cb`): `void`
+▸ **removeCollects**(`collect_list`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 批量删除收藏
 
@@ -359,7 +359,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
 
@@ -367,7 +367,7 @@ ___
 
 ### updateCollectExt
 
-▸ **updateCollectExt**(`collect_match_param`, `ext`, `cb`): `void`
+▸ **updateCollectExt**(`collect_match_param`, `ext`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)]\>
 
 更新收藏扩展字段
 
@@ -381,7 +381,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)]\>
 
 void 无返回值
 
@@ -389,7 +389,7 @@ ___
 
 ### queryCollectList
 
-▸ **queryCollectList**(`query_collect_list_param`, `cb`): `void`
+▸ **queryCollectList**(`query_collect_list_param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`CollectInfoList`](../wiki/nim_def.talkex_def.CollectInfoList)]\>
 
 分页查询收藏列表
 
@@ -402,7 +402,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`CollectInfoList`](../wiki/nim_def.talkex_def.CollectInfoList)]\>
 
 void 无返回值
 
@@ -410,7 +410,7 @@ ___
 
 ### addQuickComment
 
-▸ **addQuickComment**(`msg`, `info`, `cb`): `void`
+▸ **addQuickComment**(`msg`, `info`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo)]\>
 
 添加快捷回复
 
@@ -424,7 +424,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo)]\>
 
 void 无返回值
 
@@ -432,7 +432,7 @@ ___
 
 ### removeQuickComment
 
-▸ **removeQuickComment**(`msg`, `param`, `cb`): `void`
+▸ **removeQuickComment**(`msg`, `param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 删除快捷回复
 
@@ -446,7 +446,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void 无返回值
 
@@ -454,7 +454,7 @@ ___
 
 ### queryQuickCommentList
 
-▸ **queryQuickCommentList**(`query_param`, `cb`): `void`
+▸ **queryQuickCommentList**(`query_param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QueryQuickCommentsResponse`](../wiki/nim_def.talkex_def.QueryQuickCommentsResponse)]\>
 
 查询快捷回复
 
@@ -467,7 +467,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QueryQuickCommentsResponse`](../wiki/nim_def.talkex_def.QueryQuickCommentsResponse)]\>
 
 void 无返回值
 
@@ -475,7 +475,7 @@ ___
 
 ### addPinMessage
 
-▸ **addPinMessage**(`msg`, `info`, `cb`): `void`
+▸ **addPinMessage**(`msg`, `info`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)]\>
 
 Pin某条消息
 
@@ -489,7 +489,7 @@ Pin某条消息
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)]\>
 
 void 无返回值
 
@@ -497,7 +497,7 @@ ___
 
 ### unPinMessage
 
-▸ **unPinMessage**(`modify_param`, `cb`): `void`
+▸ **unPinMessage**(`modify_param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, `string`]\>
 
 取消Pin某条消息
 
@@ -510,7 +510,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, `string`]\>
 
 void 无返回值
 
@@ -518,7 +518,7 @@ ___
 
 ### updatePinMessage
 
-▸ **updatePinMessage**(`modify_param`, `cb`): `void`
+▸ **updatePinMessage**(`modify_param`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)]\>
 
 更新 Pin Message ext字段
 
@@ -531,7 +531,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)]\>
 
 void 无返回值
 
@@ -539,7 +539,7 @@ ___
 
 ### queryAllPinMessage
 
-▸ **queryAllPinMessage**(`session`, `to_type`, `cb`): `void`
+▸ **queryAllPinMessage**(`session`, `to_type`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`QueryAllPinMessageResponse`](../wiki/nim_def.talkex_def.QueryAllPinMessageResponse)]\>
 
 查询会话的所有 Pin Message
 
@@ -553,7 +553,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`QueryAllPinMessageResponse`](../wiki/nim_def.talkex_def.QueryAllPinMessageResponse)]\>
 
 void 无返回值
 
@@ -565,7 +565,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/talkex.ts:42](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/talkex.ts#L42)
+[ts/nim/talkex.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L46)
 
 ## Constructors
 

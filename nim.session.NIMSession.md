@@ -333,7 +333,7 @@ ___
 
 ### queryStickTopSessionList
 
-▸ **queryStickTopSessionList**(`cb`): `void`
+▸ **queryStickTopSessionList**(`cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 查询置顶会话列表
 
@@ -351,7 +351,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void 无返回值
 
@@ -359,7 +359,7 @@ ___
 
 ### setToStickTopSession
 
-▸ **setToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `void`
+▸ **setToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 设置置顶会话
 
@@ -380,7 +380,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void 无返回值
 
@@ -388,7 +388,7 @@ ___
 
 ### updateToStickTopSession
 
-▸ **updateToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `void`
+▸ **updateToStickTopSession**(`session_id`, `to_type`, `ext`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 更新置顶会话列表
 
@@ -409,7 +409,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void 无返回值
 
@@ -417,7 +417,7 @@ ___
 
 ### cancelToStickTopSession
 
-▸ **cancelToStickTopSession**(`session_id`, `to_type`, `cb`): `void`
+▸ **cancelToStickTopSession**(`session_id`, `to_type`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 取消置顶会话列表
 
@@ -437,7 +437,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 void 无返回值
 
@@ -445,7 +445,7 @@ ___
 
 ### queryLastFewSessionAsync
 
-▸ **queryLastFewSessionAsync**(`limit`, `cb`, `jsonExtension`): `void`
+▸ **queryLastFewSessionAsync**(`limit`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionDataList`](../wiki/nim_def.session_def.SessionDataList)]\>
 
 查询指定数量的最后会话数据
 
@@ -459,7 +459,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionDataList`](../wiki/nim_def.session_def.SessionDataList)]\>
 
 void 无返回值
 
@@ -467,7 +467,7 @@ ___
 
 ### queryAllRecentSessionAsync
 
-▸ **queryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `jsonExtension`): `void`
+▸ **queryAllRecentSessionAsync**(`msg_excluded_type_list`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionDataList`](../wiki/nim_def.session_def.SessionDataList)]\>
 
 查询会话列表,可指定最后一条会话消息要排除掉的类型(列表)
 
@@ -481,7 +481,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionDataList`](../wiki/nim_def.session_def.SessionDataList)]\>
 
 void 无返回值
 
@@ -489,7 +489,7 @@ ___
 
 ### deleteRecentSession
 
-▸ **deleteRecentSession**(`type`, `id`, `cb`, `delete_roaming`): `void`
+▸ **deleteRecentSession**(`type`, `id`, `cb`, `delete_roaming`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 删除最近联系人
 
@@ -510,7 +510,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -518,7 +518,7 @@ ___
 
 ### deleteAllRecentSession
 
-▸ **deleteAllRecentSession**(`cb`, `jsonExtension`): `void`
+▸ **deleteAllRecentSession**(`cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 删除全部最近联系人
 
@@ -537,7 +537,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 void 无返回值
 
@@ -545,7 +545,7 @@ ___
 
 ### deleteSessionRoamingMessage
 
-▸ **deleteSessionRoamingMessage**(`to_type`, `session_id`, `cb`, `ext`): `boolean`
+▸ **deleteSessionRoamingMessage**(`to_type`, `session_id`, `cb`, `ext`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `string`]\>
 
 删除某会话的漫游消息
 
@@ -566,7 +566,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -574,7 +574,7 @@ ___
 
 ### setUnreadCountZeroAsync
 
-▸ **setUnreadCountZeroAsync**(`type`, `id`, `cb`, `jsonExtension`): `boolean`
+▸ **setUnreadCountZeroAsync**(`type`, `id`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 最近联系人项未读数清零
 
@@ -595,7 +595,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -603,7 +603,7 @@ ___
 
 ### setMultiUnreadCountZeroAsync
 
-▸ **setMultiUnreadCountZeroAsync**(`is_super_team`, `zero_list`, `cb`): `boolean`
+▸ **setMultiUnreadCountZeroAsync**(`is_super_team`, `zero_list`, `cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData)[], `number`]\>
 
 最近联系人项未读数清零
 
@@ -623,7 +623,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData)[], `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -631,7 +631,7 @@ ___
 
 ### setSessionTop
 
-▸ **setSessionTop**(`type`, `id`, `top`, `cb`, `jsonExtension`): `boolean`
+▸ **setSessionTop**(`type`, `id`, `top`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 设置会话项是否置顶(置顶属性只保存在本地)
 
@@ -653,7 +653,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -661,7 +661,7 @@ ___
 
 ### setSessionExtendData
 
-▸ **setSessionExtendData**(`type`, `id`, `data`, `cb`, `jsonExtension`): `boolean`
+▸ **setSessionExtendData**(`type`, `id`, `data`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 设置会话项扩展数据(扩展数据只保存在本地)
 
@@ -683,7 +683,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -691,7 +691,7 @@ ___
 
 ### setAllUnreadCountZeroAsync
 
-▸ **setAllUnreadCountZeroAsync**(`cb`, `jsonExtension`): `boolean`
+▸ **setAllUnreadCountZeroAsync**(`cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 最近联系人项全部未读数清零
 
@@ -710,7 +710,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -718,7 +718,7 @@ ___
 
 ### querySessionDataById
 
-▸ **querySessionDataById**(`type`, `id`, `cb`, `jsonExtension`): `void`
+▸ **querySessionDataById**(`type`, `id`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData)]\>
 
 根据给定的id查询相应会话的信息
 
@@ -739,7 +739,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData)]\>
 
 void 无返回值
 
@@ -747,7 +747,7 @@ ___
 
 ### queryHasmoreRoammsg
 
-▸ **queryHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `void`
+▸ **queryHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionRoamMsgHasMoreTagInfo`](../wiki/nim_def.session_def.SessionRoamMsgHasMoreTagInfo)]\>
 
 查询会话是漫游消息未拉取信息
 
@@ -767,7 +767,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionRoamMsgHasMoreTagInfo`](../wiki/nim_def.session_def.SessionRoamMsgHasMoreTagInfo)]\>
 
 void 无返回值
 
@@ -775,7 +775,7 @@ ___
 
 ### queryAllHasmoreRoammsg
 
-▸ **queryAllHasmoreRoammsg**(`cb`): `void`
+▸ **queryAllHasmoreRoammsg**(`cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionRoamMsgHasMoreTagInfo`](../wiki/nim_def.session_def.SessionRoamMsgHasMoreTagInfo)[]]\>
 
 查询所有漫游消息未拉取完全的会话
 
@@ -787,7 +787,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionRoamMsgHasMoreTagInfo`](../wiki/nim_def.session_def.SessionRoamMsgHasMoreTagInfo)[]]\>
 
 void 无返回值
 
@@ -795,7 +795,7 @@ ___
 
 ### updateHasmoreRoammsg
 
-▸ **updateHasmoreRoammsg**(`msg`, `cb`): `void`
+▸ **updateHasmoreRoammsg**(`msg`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 更新会话是漫游消息未拉取信息
 
@@ -808,7 +808,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -816,7 +816,7 @@ ___
 
 ### deleteHasmoreRoammsg
 
-▸ **deleteHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `void`
+▸ **deleteHasmoreRoammsg**(`session_id`, `to_type`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 删除会话是漫游消息未拉取信息
 
@@ -830,7 +830,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
 
@@ -842,7 +842,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/session.ts:36](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/session.ts#L36)
+[ts/nim/session.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/session.ts#L39)
 
 ## Constructors
 

@@ -25,7 +25,7 @@ QChatServerRejectApplyParam
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:371](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L371)
+[ts/qchat_def/server_def.ts:371](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L371)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:373](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L373)
+[ts/qchat_def/server_def.ts:373](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L373)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:375](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L375)
+[ts/qchat_def/server_def.ts:375](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L375)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:377](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/server_def.ts#L377)
+[ts/qchat_def/server_def.ts:377](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L377)

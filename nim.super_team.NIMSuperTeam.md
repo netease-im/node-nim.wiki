@@ -338,7 +338,7 @@ ___
 
 ### inviteAsync
 
-▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
+▸ **inviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 邀请
 
@@ -366,7 +366,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -374,7 +374,7 @@ ___
 
 ### kickAsync
 
-▸ **kickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
+▸ **kickAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 踢人
 
@@ -400,7 +400,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -408,7 +408,7 @@ ___
 
 ### leaveAsync
 
-▸ **leaveAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **leaveAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 离开群
 
@@ -432,7 +432,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -440,7 +440,7 @@ ___
 
 ### updateSuperTeamInfoAsync
 
-▸ **updateSuperTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `boolean`
+▸ **updateSuperTeamInfoAsync**(`tid`, `info`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 更新群信息
 
@@ -463,7 +463,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -471,7 +471,7 @@ ___
 
 ### applyJoinAsync
 
-▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `boolean`
+▸ **applyJoinAsync**(`tid`, `reason`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 申请入群
 
@@ -498,7 +498,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -506,7 +506,7 @@ ___
 
 ### passJoinApplyAsync
 
-▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `boolean`
+▸ **passJoinApplyAsync**(`tid`, `applicantId`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 同意入群申请
 
@@ -533,7 +533,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -541,7 +541,7 @@ ___
 
 ### rejectJoinApplyAsync
 
-▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `boolean`
+▸ **rejectJoinApplyAsync**(`tid`, `applicantId`, `reason`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 拒绝入群申请
 
@@ -567,7 +567,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -575,7 +575,7 @@ ___
 
 ### addManagersAsync
 
-▸ **addManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
+▸ **addManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 添加管理员
 
@@ -599,7 +599,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -607,7 +607,7 @@ ___
 
 ### removeManagersAsync
 
-▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `boolean`
+▸ **removeManagersAsync**(`tid`, `ids`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 删除管理员
 
@@ -631,7 +631,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -639,7 +639,7 @@ ___
 
 ### transferTeamAsync
 
-▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `boolean`
+▸ **transferTeamAsync**(`tid`, `newOwnerId`, `isLeave`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 移交群主
 
@@ -665,7 +665,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -673,7 +673,7 @@ ___
 
 ### updateMyPropertyAsync
 
-▸ **updateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
+▸ **updateMyPropertyAsync**(`prop`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 更新自己的群属性
 
@@ -695,7 +695,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -703,7 +703,7 @@ ___
 
 ### updateOtherNickAsync
 
-▸ **updateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `boolean`
+▸ **updateOtherNickAsync**(`prop`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 修改别人的群昵称
 
@@ -727,7 +727,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -735,7 +735,7 @@ ___
 
 ### acceptInvitationAsync
 
-▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `boolean`
+▸ **acceptInvitationAsync**(`tid`, `inviterId`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 接受邀请
 
@@ -759,7 +759,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -767,7 +767,7 @@ ___
 
 ### rejectInvitationAsync
 
-▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `boolean`
+▸ **rejectInvitationAsync**(`tid`, `inviterId`, `reason`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 拒绝邀请
 
@@ -792,7 +792,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -800,7 +800,7 @@ ___
 
 ### queryAllMySuperTeamsAsync
 
-▸ **queryAllMySuperTeamsAsync**(`cb`, `jsonExtension`): `void`
+▸ **queryAllMySuperTeamsAsync**(`cb`, `jsonExtension`): `Promise`<[`number`, `string`[]]\>
 
 查询所有群
 
@@ -813,7 +813,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, `string`[]]\>
 
 void 无返回值
 
@@ -821,7 +821,7 @@ ___
 
 ### queryAllMySuperTeamsInfoAsync
 
-▸ **queryAllMySuperTeamsInfoAsync**(`cb`, `jsonExtension`): `void`
+▸ **queryAllMySuperTeamsInfoAsync**(`cb`, `jsonExtension`): `Promise`<[`number`, [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo)[]]\>
 
 查询所有群信息
 
@@ -834,7 +834,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo)[]]\>
 
 void 无返回值
 
@@ -842,7 +842,7 @@ ___
 
 ### queryMyAllMemberInfosAsync
 
-▸ **queryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `void`
+▸ **queryMyAllMemberInfosAsync**(`cb`, `jsonExtension`): `Promise`<[`number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
 
 查询所有群里我的成员信息（使用场景：获取了所有群列表后，需要查询自己在每个群里自己的成员信息，使用成员信息里的bits字段，可以判断当某个群发来消息后，是否做消息通知）
 
@@ -855,7 +855,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
 
 void 无返回值
 
@@ -863,7 +863,7 @@ ___
 
 ### querySuperTeamMembersAsync
 
-▸ **querySuperTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **querySuperTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`string`, `number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
 
 查询群成员
 
@@ -885,7 +885,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`string`, `number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -893,7 +893,7 @@ ___
 
 ### querySuperTeamMemberAsync
 
-▸ **querySuperTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `void`
+▸ **querySuperTeamMemberAsync**(`tid`, `id`, `cb`, `jsonExtension`): `Promise`<[[`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)]\>
 
 查询(单个)群成员信息
 
@@ -908,7 +908,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[[`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -916,7 +916,7 @@ ___
 
 ### querySuperTeamInfoAsync
 
-▸ **querySuperTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **querySuperTeamInfoAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`string`, [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo)]\>
 
 查询群信息
 
@@ -930,7 +930,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [`string`, [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -938,7 +938,7 @@ ___
 
 ### querySuperTeamInfoOnlineAsync
 
-▸ **querySuperTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `boolean`
+▸ **querySuperTeamInfoOnlineAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 获取群信息（从服务器获取）
 
@@ -959,7 +959,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -967,7 +967,7 @@ ___
 
 ### muteMemberAsync
 
-▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `boolean`
+▸ **muteMemberAsync**(`tid`, `member_id`, `set_mute`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 禁言/解除禁言
 
@@ -993,7 +993,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1001,7 +1001,7 @@ ___
 
 ### muteAsync
 
-▸ **muteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `boolean`
+▸ **muteAsync**(`tid`, `set_mute`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 群禁言/解除群禁言
 
@@ -1023,7 +1023,7 @@ ___
 
 #### Returns
 
-`boolean`
+`Promise`<``null`` \| [[`SuperTeamEvent`](../wiki/nim_def.super_team_def.SuperTeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1031,7 +1031,7 @@ ___
 
 ### querySuperTeamsInfoByKeywordAsync
 
-▸ **querySuperTeamsInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `void`
+▸ **querySuperTeamsInfoByKeywordAsync**(`keyword`, `cb`, `jsonExtension`): `Promise`<[`number`, [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo)[]]\>
 
 查询所有群信息
 
@@ -1045,7 +1045,7 @@ ___
 
 #### Returns
 
-`void`
+`Promise`<[`number`, [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 
@@ -1057,7 +1057,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/nim/super_team.ts:23](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim/super_team.ts#L23)
+[ts/nim/super_team.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/super_team.ts#L23)
 
 ## Constructors
 

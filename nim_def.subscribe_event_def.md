@@ -32,7 +32,7 @@
 
 ### PushEventCallback
 
-Ƭ **PushEventCallback**: (`rescode`: `number`, `result`: [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)) => `void`
+Ƭ **PushEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)) => `void`
 
 #### Type declaration
 
@@ -42,7 +42,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`EventData`](../wiki/nim_def.subscribe_event_def.EventData) |
 
 ##### Returns
@@ -51,13 +51,13 @@
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:78](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L78)
+[ts/nim_def/subscribe_event_def.ts:80](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L80)
 
 ___
 
 ### BatchPushEventCallback
 
-Ƭ **BatchPushEventCallback**: (`rescode`: `number`, `result`: [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)[]) => `void`
+Ƭ **BatchPushEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `result`: [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)[]) => `void`
 
 #### Type declaration
 
@@ -67,7 +67,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `result` | [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)[] |
 
 ##### Returns
@@ -76,13 +76,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:79](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L79)
+[ts/nim_def/subscribe_event_def.ts:81](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L81)
 
 ___
 
 ### PublishEventCallback
 
-Ƭ **PublishEventCallback**: (`rescode`: `number`, `eventType`: `number`, `result`: [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)) => `void`
+Ƭ **PublishEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `eventType`: `number`, `result`: [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)) => `void`
 
 #### Type declaration
 
@@ -92,7 +92,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `eventType` | `number` |
 | `result` | [`EventData`](../wiki/nim_def.subscribe_event_def.EventData) |
 
@@ -102,13 +102,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:80](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L80)
+[ts/nim_def/subscribe_event_def.ts:82](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L82)
 
 ___
 
 ### SubscribeEventCallback
 
-Ƭ **SubscribeEventCallback**: (`rescode`: `number`, `eventType`: `number`, `failedList`: `string`[]) => `void`
+Ƭ **SubscribeEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `eventType`: `number`, `failedList`: `string`[]) => `void`
 
 #### Type declaration
 
@@ -118,7 +118,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `eventType` | `number` |
 | `failedList` | `string`[] |
 
@@ -128,13 +128,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:81](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L81)
+[ts/nim_def/subscribe_event_def.ts:83](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L83)
 
 ___
 
 ### UnSubscribeEventCallback
 
-Ƭ **UnSubscribeEventCallback**: (`rescode`: `number`, `eventType`: `number`, `failedList`: `string`[]) => `void`
+Ƭ **UnSubscribeEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `eventType`: `number`, `failedList`: `string`[]) => `void`
 
 #### Type declaration
 
@@ -144,7 +144,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `eventType` | `number` |
 | `failedList` | `string`[] |
 
@@ -154,13 +154,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:82](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L82)
+[ts/nim_def/subscribe_event_def.ts:84](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L84)
 
 ___
 
 ### BatchUnSubscribeEventCallback
 
-Ƭ **BatchUnSubscribeEventCallback**: (`rescode`: `number`, `eventType`: `number`) => `void`
+Ƭ **BatchUnSubscribeEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `eventType`: `number`) => `void`
 
 #### Type declaration
 
@@ -170,7 +170,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `eventType` | `number` |
 
 ##### Returns
@@ -179,13 +179,13 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:83](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L83)
+[ts/nim_def/subscribe_event_def.ts:85](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L85)
 
 ___
 
 ### QuerySubscribeEventCallback
 
-Ƭ **QuerySubscribeEventCallback**: (`rescode`: `number`, `eventType`: `number`, `result`: [`EventSubscribeData`](../wiki/nim_def.subscribe_event_def.EventSubscribeData)[]) => `void`
+Ƭ **QuerySubscribeEventCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `eventType`: `number`, `result`: [`EventSubscribeData`](../wiki/nim_def.subscribe_event_def.EventSubscribeData)[]) => `void`
 
 #### Type declaration
 
@@ -195,7 +195,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rescode` | `number` |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `eventType` | `number` |
 | `result` | [`EventSubscribeData`](../wiki/nim_def.subscribe_event_def.EventSubscribeData)[] |
 
@@ -205,4 +205,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:84](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/nim_def/subscribe_event_def.ts#L84)
+[ts/nim_def/subscribe_event_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L86)

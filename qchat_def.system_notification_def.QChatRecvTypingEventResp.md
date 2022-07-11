@@ -22,4 +22,4 @@ QChatRecvTypingEventResp
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:119](https://github.com/netease-im/node-nim/blob/f2a7b3b/ts/qchat_def/system_notification_def.ts#L119)
+[ts/qchat_def/system_notification_def.ts:119](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L119)
