@@ -43,7 +43,7 @@ QChatMarkReadSystemNotificationResp
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:111](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L111)
+ts/qchat_def/system_notification_def.ts:111
 
 ___
 
@@ -57,7 +57,7 @@ QChatMarkSystemNotificationsReadResp
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:114](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L114)
+ts/qchat_def/system_notification_def.ts:114
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:131](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L131)
+ts/qchat_def/system_notification_def.ts:131
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:133](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L133)
+ts/qchat_def/system_notification_def.ts:133
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:135](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L135)
+ts/qchat_def/system_notification_def.ts:135
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:137](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L137)
+ts/qchat_def/system_notification_def.ts:137
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:139](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L139)
+ts/qchat_def/system_notification_def.ts:139
 
 ___
 
@@ -213,7 +213,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:141](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L141)
+ts/qchat_def/system_notification_def.ts:141
 
 ___
 
@@ -239,4 +239,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:143](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L143)
+ts/qchat_def/system_notification_def.ts:143

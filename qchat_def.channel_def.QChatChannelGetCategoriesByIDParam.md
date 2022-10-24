@@ -16,10 +16,10 @@ QChatChannelGetCategoriesByIDParam
 
 ### category\_ids
 
-• **category\_ids**: `number`[]
+• `Optional` **category\_ids**: `number`[]
 
 分组ID列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:606](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L606)
+ts/qchat_def/channel_def.ts:604

@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/qchat/system_notification.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/system_notification.ts#L19)
+ts/qchat/system_notification.ts:19
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/qchat/system_notification.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/system_notification.ts#L21)
+ts/qchat/system_notification.ts:21
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/qchat/system_notification.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/system_notification.ts#L23)
+ts/qchat/system_notification.ts:23

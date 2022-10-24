@@ -54,6 +54,10 @@ keyof [`NIMSubscribeEventEvents`](../wiki/nim.subscribe_event.NIMSubscribeEventE
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -82,6 +86,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -103,6 +111,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -132,6 +144,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -163,6 +179,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -190,6 +210,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -220,6 +244,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -252,6 +280,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -281,6 +313,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -303,6 +339,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -314,6 +354,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/subscribe_event.ts:34
 
 ___
 
@@ -346,6 +390,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`EventData`](../wiki/nim_def.subscribe_event_def.EventData)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/subscribe_event.ts:52
 
 ___
 
@@ -380,6 +428,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/subscribe_event.ts:82
+
 ___
 
 ### unSubscribe
@@ -411,6 +463,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/subscribe_event.ts:124
+
 ___
 
 ### batchUnSubscribe
@@ -440,6 +496,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/subscribe_event.ts:161
 
 ___
 
@@ -472,6 +532,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/subscribe_event.ts:193
+
 ## Properties
 
 ### subscribeEvent
@@ -480,7 +544,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-[ts/nim/subscribe_event.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/subscribe_event.ts#L27)
+ts/nim/subscribe_event.ts:27
 
 ## Constructors
 
@@ -491,3 +555,7 @@ boolean 检查参数如果不符合要求则返回失败
 #### Overrides
 
 EventEmitter&lt;NIMSubscribeEventEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/subscribe_event.ts:28

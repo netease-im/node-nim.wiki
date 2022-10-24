@@ -20,6 +20,7 @@
 - [QChatGetExistingServerRolesByAccidsResp](../wiki/qchat_def.role_def.QChatGetExistingServerRolesByAccidsResp)
 - [QChatGetExistingAccidsOfMemberRolesResp](../wiki/qchat_def.role_def.QChatGetExistingAccidsOfMemberRolesResp)
 - [QChatCheckPermissionResp](../wiki/qchat_def.role_def.QChatCheckPermissionResp)
+- [QChatCheckPermissionsResp](../wiki/qchat_def.role_def.QChatCheckPermissionsResp)
 - [QChatCreateServerRoleParam](../wiki/qchat_def.role_def.QChatCreateServerRoleParam)
 - [QChatUpdateServerRoleParam](../wiki/qchat_def.role_def.QChatUpdateServerRoleParam)
 - [QChatUpdateServerRolePrioritiesParam](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesParam)
@@ -42,6 +43,7 @@
 - [QChatGetExistingAccidsOfMemberRolesParam](../wiki/qchat_def.role_def.QChatGetExistingAccidsOfMemberRolesParam)
 - [QChatGetExistingAccidsInServerRoleParam](../wiki/qchat_def.role_def.QChatGetExistingAccidsInServerRoleParam)
 - [QChatCheckPermissionParam](../wiki/qchat_def.role_def.QChatCheckPermissionParam)
+- [QChatCheckPermissionsParam](../wiki/qchat_def.role_def.QChatCheckPermissionsParam)
 - [QChatAddChannelCategoryRoleParam](../wiki/qchat_def.role_def.QChatAddChannelCategoryRoleParam)
 - [QChatUpdateChannelCategoryRoleParam](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryRoleParam)
 - [QChatRemoveChannelCategoryRoleParam](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryRoleParam)
@@ -89,6 +91,7 @@
 - [QChatGetExistingAccidsOfMemberRolesCallback](../wiki/qchat_def.role_def#qchatgetexistingaccidsofmemberrolescallback)
 - [QChatGetExistingAccidsInServerRoleCallback](../wiki/qchat_def.role_def#qchatgetexistingaccidsinserverrolecallback)
 - [QChatCheckPermissionCallback](../wiki/qchat_def.role_def#qchatcheckpermissioncallback)
+- [QChatCheckPermissionsCallback](../wiki/qchat_def.role_def#qchatcheckpermissionscallback)
 - [QChatAddChannelCategoryRoleCallback](../wiki/qchat_def.role_def#qchataddchannelcategoryrolecallback)
 - [QChatUpdateChannelCategoryRoleCallback](../wiki/qchat_def.role_def#qchatupdatechannelcategoryrolecallback)
 - [QChatRemoveChannelCategoryRoleCallback](../wiki/qchat_def.role_def#qchatremovechannelcategoryrolecallback)
@@ -110,7 +113,7 @@ QChatDeleteServerRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L31)
+ts/qchat_def/role_def.ts:32
 
 ___
 
@@ -124,7 +127,7 @@ QChatUpdateServerRolePrioritiesResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:44](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L44)
+ts/qchat_def/role_def.ts:45
 
 ___
 
@@ -138,7 +141,7 @@ QChatRemoveMembersFromServerRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L64)
+ts/qchat_def/role_def.ts:65
 
 ___
 
@@ -152,7 +155,7 @@ QChatUpdateChannelRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:74](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L74)
+ts/qchat_def/role_def.ts:75
 
 ___
 
@@ -166,7 +169,7 @@ QChatRemoveChannelRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:76](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L76)
+ts/qchat_def/role_def.ts:77
 
 ___
 
@@ -180,7 +183,7 @@ QChatUpdateChannelCategoryRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L86)
+ts/qchat_def/role_def.ts:87
 
 ___
 
@@ -194,7 +197,7 @@ QChatRemoveChannelCategoryRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L88)
+ts/qchat_def/role_def.ts:89
 
 ___
 
@@ -208,7 +211,7 @@ QChatUpdateMemberRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:112](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L112)
+ts/qchat_def/role_def.ts:113
 
 ___
 
@@ -222,7 +225,7 @@ QChatRemoveMemberRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:114](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L114)
+ts/qchat_def/role_def.ts:115
 
 ___
 
@@ -236,7 +239,7 @@ QChatUpdateChannelCategoryMemberRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:125](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L125)
+ts/qchat_def/role_def.ts:126
 
 ___
 
@@ -250,7 +253,7 @@ QChatRemoveChannelCategoryMemberRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:127](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L127)
+ts/qchat_def/role_def.ts:128
 
 ___
 
@@ -264,7 +267,7 @@ QChatGetRolesByAccidResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:144](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L144)
+ts/qchat_def/role_def.ts:145
 
 ___
 
@@ -278,7 +281,7 @@ QChatGetExistingChannelRolesByServerRoleIdsResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:154](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L154)
+ts/qchat_def/role_def.ts:155
 
 ___
 
@@ -292,7 +295,7 @@ QChatGetExistingAccidsInServerRoleResp
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:164](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L164)
+ts/qchat_def/role_def.ts:165
 
 ___
 
@@ -316,7 +319,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:176](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L176)
+ts/qchat_def/role_def.ts:182
 
 ___
 
@@ -340,7 +343,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:177](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L177)
+ts/qchat_def/role_def.ts:183
 
 ___
 
@@ -364,7 +367,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:178](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L178)
+ts/qchat_def/role_def.ts:184
 
 ___
 
@@ -374,7 +377,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:179](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L179)
+ts/qchat_def/role_def.ts:185
 
 ___
 
@@ -398,7 +401,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:180](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L180)
+ts/qchat_def/role_def.ts:186
 
 ___
 
@@ -422,7 +425,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L181)
+ts/qchat_def/role_def.ts:187
 
 ___
 
@@ -446,7 +449,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L182)
+ts/qchat_def/role_def.ts:188
 
 ___
 
@@ -470,7 +473,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:183](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L183)
+ts/qchat_def/role_def.ts:189
 
 ___
 
@@ -494,7 +497,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:184](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L184)
+ts/qchat_def/role_def.ts:190
 
 ___
 
@@ -518,7 +521,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:185](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L185)
+ts/qchat_def/role_def.ts:191
 
 ___
 
@@ -528,7 +531,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:186](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L186)
+ts/qchat_def/role_def.ts:192
 
 ___
 
@@ -552,7 +555,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:187](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L187)
+ts/qchat_def/role_def.ts:193
 
 ___
 
@@ -576,7 +579,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:188](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L188)
+ts/qchat_def/role_def.ts:194
 
 ___
 
@@ -600,7 +603,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:189](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L189)
+ts/qchat_def/role_def.ts:195
 
 ___
 
@@ -610,7 +613,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:190](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L190)
+ts/qchat_def/role_def.ts:196
 
 ___
 
@@ -634,7 +637,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:191](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L191)
+ts/qchat_def/role_def.ts:197
 
 ___
 
@@ -658,7 +661,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:192](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L192)
+ts/qchat_def/role_def.ts:198
 
 ___
 
@@ -682,7 +685,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:193](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L193)
+ts/qchat_def/role_def.ts:199
 
 ___
 
@@ -706,7 +709,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:194](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L194)
+ts/qchat_def/role_def.ts:200
 
 ___
 
@@ -730,7 +733,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:195](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L195)
+ts/qchat_def/role_def.ts:201
 
 ___
 
@@ -754,7 +757,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:196](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L196)
+ts/qchat_def/role_def.ts:202
 
 ___
 
@@ -778,7 +781,31 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:197](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L197)
+ts/qchat_def/role_def.ts:203
+
+___
+
+### QChatCheckPermissionsCallback
+
+Ƭ **QChatCheckPermissionsCallback**: (`resp`: [`QChatCheckPermissionsResp`](../wiki/qchat_def.role_def.QChatCheckPermissionsResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatCheckPermissionsResp`](../wiki/qchat_def.role_def.QChatCheckPermissionsResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/role_def.ts:204
 
 ___
 
@@ -802,7 +829,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:198](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L198)
+ts/qchat_def/role_def.ts:205
 
 ___
 
@@ -826,7 +853,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:199](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L199)
+ts/qchat_def/role_def.ts:206
 
 ___
 
@@ -836,7 +863,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:200](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L200)
+ts/qchat_def/role_def.ts:207
 
 ___
 
@@ -860,7 +887,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:201](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L201)
+ts/qchat_def/role_def.ts:208
 
 ___
 
@@ -884,7 +911,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:202](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L202)
+ts/qchat_def/role_def.ts:209
 
 ___
 
@@ -908,7 +935,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:203](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L203)
+ts/qchat_def/role_def.ts:210
 
 ___
 
@@ -918,7 +945,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:204](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L204)
+ts/qchat_def/role_def.ts:211
 
 ___
 
@@ -942,4 +969,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:205](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L205)
+ts/qchat_def/role_def.ts:212

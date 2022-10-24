@@ -13,18 +13,18 @@
 
 ### stick\_top\_info\_
 
-• **stick\_top\_info\_**: [`StickTopSessionInfo`](../wiki/nim_def.session_def.StickTopSessionInfo)
+• `Optional` **stick\_top\_info\_**: [`StickTopSessionInfo`](../wiki/nim_def.session_def.StickTopSessionInfo)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:62](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L62)
+ts/nim_def/session_def.ts:62
 
 ___
 
 ### session\_data\_
 
-• **session\_data\_**: [`SessionData`](../wiki/nim_def.session_def.SessionData)
+• `Optional` **session\_data\_**: [`SessionData`](../wiki/nim_def.session_def.SessionData)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L63)
+ts/nim_def/session_def.ts:63

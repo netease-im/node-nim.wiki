@@ -40,288 +40,288 @@
 
 ### resend\_flag\_
 
-• **resend\_flag\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **resend\_flag\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:174](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L174)
+ts/nim_def/msglog_def.ts:174
 
 ___
 
 ### server\_history\_saved\_
 
-• **server\_history\_saved\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **server\_history\_saved\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:175](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L175)
+ts/nim_def/msglog_def.ts:175
 
 ___
 
 ### roaming\_
 
-• **roaming\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **roaming\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:176](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L176)
+ts/nim_def/msglog_def.ts:176
 
 ___
 
 ### self\_sync\_
 
-• **self\_sync\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **self\_sync\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:177](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L177)
+ts/nim_def/msglog_def.ts:177
 
 ___
 
 ### need\_push\_
 
-• **need\_push\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **need\_push\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:178](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L178)
+ts/nim_def/msglog_def.ts:178
 
 ___
 
 ### push\_need\_badge\_
 
-• **push\_need\_badge\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **push\_need\_badge\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:179](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L179)
+ts/nim_def/msglog_def.ts:179
 
 ___
 
 ### push\_need\_prefix\_
 
-• **push\_need\_prefix\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **push\_need\_prefix\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:180](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L180)
+ts/nim_def/msglog_def.ts:180
 
 ___
 
 ### routable\_
 
-• **routable\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **routable\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L181)
+ts/nim_def/msglog_def.ts:181
 
 ___
 
 ### need\_offline\_
 
-• **need\_offline\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **need\_offline\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L182)
+ts/nim_def/msglog_def.ts:182
 
 ___
 
 ### push\_payload\_
 
-• **push\_payload\_**: `object`
+• `Optional` **push\_payload\_**: `object`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:183](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L183)
+ts/nim_def/msglog_def.ts:183
 
 ___
 
 ### push\_content\_
 
-• **push\_content\_**: `string`
+• `Optional` **push\_content\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:184](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L184)
+ts/nim_def/msglog_def.ts:184
 
 ___
 
 ### server\_ext\_
 
-• **server\_ext\_**: `object`
+• `Optional` **server\_ext\_**: `object`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:185](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L185)
+ts/nim_def/msglog_def.ts:185
 
 ___
 
 ### local\_ext\_
 
-• **local\_ext\_**: `string`
+• `Optional` **local\_ext\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:186](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L186)
+ts/nim_def/msglog_def.ts:186
 
 ___
 
 ### is\_force\_push\_
 
-• **is\_force\_push\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **is\_force\_push\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:187](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L187)
+ts/nim_def/msglog_def.ts:187
 
 ___
 
 ### force\_push\_ids\_list\_
 
-• **force\_push\_ids\_list\_**: `string`[]
+• `Optional` **force\_push\_ids\_list\_**: `string`[]
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:188](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L188)
+ts/nim_def/msglog_def.ts:188
 
 ___
 
 ### force\_push\_content\_
 
-• **force\_push\_content\_**: `string`
+• `Optional` **force\_push\_content\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:189](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L189)
+ts/nim_def/msglog_def.ts:189
 
 ___
 
 ### anti\_spam\_enable\_
 
-• **anti\_spam\_enable\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **anti\_spam\_enable\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:190](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L190)
+ts/nim_def/msglog_def.ts:190
 
 ___
 
 ### anti\_spam\_content\_
 
-• **anti\_spam\_content\_**: `string`
+• `Optional` **anti\_spam\_content\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:191](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L191)
+ts/nim_def/msglog_def.ts:191
 
 ___
 
 ### anti\_apam\_biz\_id\_
 
-• **anti\_apam\_biz\_id\_**: `string`
+• `Optional` **anti\_apam\_biz\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:192](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L192)
+ts/nim_def/msglog_def.ts:192
 
 ___
 
 ### anti\_apam\_using\_yidun\_
 
-• **anti\_apam\_using\_yidun\_**: `number`
+• `Optional` **anti\_apam\_using\_yidun\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:193](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L193)
+ts/nim_def/msglog_def.ts:193
 
 ___
 
 ### client\_anti\_spam\_hitting\_
 
-• **client\_anti\_spam\_hitting\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **client\_anti\_spam\_hitting\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:195](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L195)
+ts/nim_def/msglog_def.ts:195
 
 ___
 
 ### team\_msg\_need\_ack\_
 
-• **team\_msg\_need\_ack\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **team\_msg\_need\_ack\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:196](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L196)
+ts/nim_def/msglog_def.ts:196
 
 ___
 
 ### team\_msg\_ack\_sent\_
 
-• **team\_msg\_ack\_sent\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **team\_msg\_ack\_sent\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:197](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L197)
+ts/nim_def/msglog_def.ts:197
 
 ___
 
 ### team\_msg\_unread\_count\_
 
-• **team\_msg\_unread\_count\_**: `number`
+• `Optional` **team\_msg\_unread\_count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:198](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L198)
+ts/nim_def/msglog_def.ts:198
 
 ___
 
 ### is\_update\_session\_
 
-• **is\_update\_session\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
+• `Optional` **is\_update\_session\_**: [`BoolStatus`](../wiki/nim_def.msglog_def.BoolStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:199](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L199)
+ts/nim_def/msglog_def.ts:199
 
 ___
 
 ### yidun\_anti\_cheating\_
 
-• **yidun\_anti\_cheating\_**: `string`
+• `Optional` **yidun\_anti\_cheating\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:200](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L200)
+ts/nim_def/msglog_def.ts:200
 
 ___
 
 ### env\_config\_
 
-• **env\_config\_**: `string`
+• `Optional` **env\_config\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:201](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L201)
+ts/nim_def/msglog_def.ts:201
 
 ___
 
 ### anti\_spam\_ext
 
-• **anti\_spam\_ext**: `string`
+• `Optional` **anti\_spam\_ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:202](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L202)
+ts/nim_def/msglog_def.ts:202
 
 ___
 
 ### anti\_spam\_res
 
-• **anti\_spam\_res**: `string`
+• `Optional` **anti\_spam\_res**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:203](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L203)
+ts/nim_def/msglog_def.ts:203

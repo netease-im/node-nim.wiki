@@ -24,7 +24,7 @@ NIMClientType 客户端类型
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L25)
+ts/nim_def/client_def.ts:25
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L26)
+ts/nim_def/client_def.ts:26
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L27)
+ts/nim_def/client_def.ts:27
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L28)
+ts/nim_def/client_def.ts:28
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L29)
+ts/nim_def/client_def.ts:29
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:30](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L30)
+ts/nim_def/client_def.ts:30
 
 ___
 
@@ -84,4 +84,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L31)
+ts/nim_def/client_def.ts:31

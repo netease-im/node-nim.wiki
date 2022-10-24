@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/nim/team.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/team.ts#L28)
+ts/nim/team.ts:28

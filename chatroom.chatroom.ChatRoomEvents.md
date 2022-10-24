@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:45](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L45)
+ts/chatroom/chatroom.ts:47
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L47)
+ts/chatroom/chatroom.ts:49
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L49)
+ts/chatroom/chatroom.ts:51
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L51)
+ts/chatroom/chatroom.ts:53
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L53)
+ts/chatroom/chatroom.ts:55
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:55](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L55)
+ts/chatroom/chatroom.ts:57
 
 ___
 
@@ -96,4 +96,4 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:57](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L57)
+ts/chatroom/chatroom.ts:59

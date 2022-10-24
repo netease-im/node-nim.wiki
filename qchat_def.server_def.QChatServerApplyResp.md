@@ -18,34 +18,34 @@ QChatServerApplyResp
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:68](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L68)
+ts/qchat_def/server_def.ts:68
 
 ___
 
 ### request\_id
 
-• **request\_id**: `number`
+• `Optional` **request\_id**: `number`
 
 请求ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:70](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L70)
+ts/qchat_def/server_def.ts:70
 
 ___
 
 ### expire\_time
 
-• **expire\_time**: `number`
+• `Optional` **expire\_time**: `number`
 
 过期时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:72](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L72)
+ts/qchat_def/server_def.ts:72

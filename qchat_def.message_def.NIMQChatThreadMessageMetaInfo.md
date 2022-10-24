@@ -19,46 +19,46 @@ NIMQChatThreadMessageMetaInfo
 
 ### total
 
-• **total**: `number`
+• `Optional` **total**: `number`
 
 总数
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:284](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L284)
+ts/qchat_def/message_def.ts:291
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 最后一条消息时间戳
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:286](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L286)
+ts/qchat_def/message_def.ts:293
 
 ___
 
 ### thread\_msg\_server\_id
 
-• **thread\_msg\_server\_id**: `number`
+• `Optional` **thread\_msg\_server\_id**: `number`
 
 thread 消息服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:288](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L288)
+ts/qchat_def/message_def.ts:295
 
 ___
 
 ### thread\_msg\_timestamp
 
-• **thread\_msg\_timestamp**: `number`
+• `Optional` **thread\_msg\_timestamp**: `number`
 
 thread 消息时间戳
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:290](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L290)
+ts/qchat_def/message_def.ts:297

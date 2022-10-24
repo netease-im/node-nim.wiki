@@ -17,22 +17,22 @@ QChatGetLastMessagesParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:449](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L449)
+ts/qchat_def/message_def.ts:473
 
 ___
 
 ### channel\_ids
 
-• **channel\_ids**: `number`[]
+• `Optional` **channel\_ids**: `number`[]
 
 频道ID列表
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:451](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L451)
+ts/qchat_def/message_def.ts:475

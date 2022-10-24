@@ -29,6 +29,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:115
+
 ___
 
 ### AddCollect
@@ -46,6 +50,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:117
+
 ___
 
 ### RemoveCollects
@@ -62,6 +70,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talkex_def.ts:119
 
 ___
 
@@ -81,6 +93,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:121
+
 ___
 
 ### QueryCollectList
@@ -97,6 +113,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talkex_def.ts:123
 
 ___
 
@@ -116,6 +136,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:126
+
 ___
 
 ### RemoveQuickComment
@@ -134,6 +158,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:128
+
 ___
 
 ### QueryQuickCommentList
@@ -150,6 +178,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talkex_def.ts:130
 
 ___
 
@@ -169,6 +201,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:133
+
 ___
 
 ### UnPinMessage
@@ -185,6 +221,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talkex_def.ts:135
 
 ___
 
@@ -203,6 +243,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talkex_def.ts:137
+
 ___
 
 ### QueryAllPinMessage
@@ -220,3 +264,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talkex_def.ts:139

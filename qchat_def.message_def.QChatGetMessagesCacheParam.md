@@ -17,22 +17,22 @@ QChatGetMessagesCacheParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:459](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L459)
+ts/qchat_def/message_def.ts:483
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:461](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L461)
+ts/qchat_def/message_def.ts:485

@@ -78,642 +78,642 @@ SDK设置项
 
 ### push\_cer\_name\_
 
-• **push\_cer\_name\_**: `string`
+• `Optional` **push\_cer\_name\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:162](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L162)
+ts/nim_def/client_def.ts:164
 
 ___
 
 ### push\_token\_
 
-• **push\_token\_**: `string`
+• `Optional` **push\_token\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:163](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L163)
+ts/nim_def/client_def.ts:165
 
 ___
 
 ### database\_encrypt\_key\_
 
-• **database\_encrypt\_key\_**: `string`
+• `Optional` **database\_encrypt\_key\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:164](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L164)
+ts/nim_def/client_def.ts:166
 
 ___
 
 ### preload\_attach\_
 
-• **preload\_attach\_**: `boolean`
+• `Optional` **preload\_attach\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:165](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L165)
+ts/nim_def/client_def.ts:167
 
 ___
 
 ### preload\_image\_quality\_
 
-• **preload\_image\_quality\_**: `number`
+• `Optional` **preload\_image\_quality\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:168](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L168)
+ts/nim_def/client_def.ts:170
 
 ___
 
 ### preload\_image\_resize\_
 
-• **preload\_image\_resize\_**: `string`
+• `Optional` **preload\_image\_resize\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:169](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L169)
+ts/nim_def/client_def.ts:171
 
 ___
 
 ### preload\_image\_name\_template\_
 
-• **preload\_image\_name\_template\_**: `string`
+• `Optional` **preload\_image\_name\_template\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:170](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L170)
+ts/nim_def/client_def.ts:172
 
 ___
 
 ### sdk\_log\_level\_
 
-• **sdk\_log\_level\_**: [`NIMSDKLogLevel`](../wiki/nim_def.client_def.NIMSDKLogLevel)
+• `Optional` **sdk\_log\_level\_**: [`NIMSDKLogLevel`](../wiki/nim_def.client_def.NIMSDKLogLevel)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:171](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L171)
+ts/nim_def/client_def.ts:173
 
 ___
 
 ### sync\_session\_ack\_
 
-• **sync\_session\_ack\_**: `boolean`
+• `Optional` **sync\_session\_ack\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:172](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L172)
+ts/nim_def/client_def.ts:174
 
 ___
 
 ### login\_max\_retry\_times\_
 
-• **login\_max\_retry\_times\_**: `number`
+• `Optional` **login\_max\_retry\_times\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:173](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L173)
+ts/nim_def/client_def.ts:175
 
 ___
 
 ### custom\_timeout\_
 
-• **custom\_timeout\_**: `number`
+• `Optional` **custom\_timeout\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:174](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L174)
+ts/nim_def/client_def.ts:176
 
 ___
 
 ### use\_https\_
 
-• **use\_https\_**: `boolean`
+• `Optional` **use\_https\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:175](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L175)
+ts/nim_def/client_def.ts:177
 
 ___
 
 ### team\_notification\_unread\_count\_
 
-• **team\_notification\_unread\_count\_**: `boolean`
+• `Optional` **team\_notification\_unread\_count\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:176](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L176)
+ts/nim_def/client_def.ts:178
 
 ___
 
 ### vchat\_miss\_unread\_count\_
 
-• **vchat\_miss\_unread\_count\_**: `boolean`
+• `Optional` **vchat\_miss\_unread\_count\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:177](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L177)
+ts/nim_def/client_def.ts:179
 
 ___
 
 ### reset\_unread\_count\_when\_recall\_
 
-• **reset\_unread\_count\_when\_recall\_**: `boolean`
+• `Optional` **reset\_unread\_count\_when\_recall\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:178](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L178)
+ts/nim_def/client_def.ts:180
 
 ___
 
 ### upload\_sdk\_events\_after\_login\_
 
-• **upload\_sdk\_events\_after\_login\_**: `boolean`
+• `Optional` **upload\_sdk\_events\_after\_login\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:179](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L179)
+ts/nim_def/client_def.ts:181
 
 ___
 
 ### animated\_image\_thumbnail\_enabled\_
 
-• **animated\_image\_thumbnail\_enabled\_**: `boolean`
+• `Optional` **animated\_image\_thumbnail\_enabled\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:180](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L180)
+ts/nim_def/client_def.ts:182
 
 ___
 
 ### client\_antispam\_
 
-• **client\_antispam\_**: `boolean`
+• `Optional` **client\_antispam\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L182)
+ts/nim_def/client_def.ts:184
 
 ___
 
 ### team\_msg\_ack\_
 
-• **team\_msg\_ack\_**: `boolean`
+• `Optional` **team\_msg\_ack\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:183](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L183)
+ts/nim_def/client_def.ts:185
 
 ___
 
 ### need\_update\_lbs\_befor\_relogin\_
 
-• **need\_update\_lbs\_befor\_relogin\_**: `boolean`
+• `Optional` **need\_update\_lbs\_befor\_relogin\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:184](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L184)
+ts/nim_def/client_def.ts:186
 
 ___
 
 ### caching\_markread\_
 
-• **caching\_markread\_**: `boolean`
+• `Optional` **caching\_markread\_**: `boolean`
 
 *********消息“已接收回执”发送配置 begin***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:187](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L187)
+ts/nim_def/client_def.ts:189
 
 ___
 
 ### caching\_markread\_time\_
 
-• **caching\_markread\_time\_**: `number`
+• `Optional` **caching\_markread\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:188](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L188)
+ts/nim_def/client_def.ts:190
 
 ___
 
 ### caching\_markread\_count\_
 
-• **caching\_markread\_count\_**: `number`
+• `Optional` **caching\_markread\_count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:189](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L189)
+ts/nim_def/client_def.ts:191
 
 ___
 
 ### enable\_user\_datafile\_backup\_
 
-• **enable\_user\_datafile\_backup\_**: `boolean`
+• `Optional` **enable\_user\_datafile\_backup\_**: `boolean`
 
 *********用户数据本地备份与恢复 begin***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:193](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L193)
+ts/nim_def/client_def.ts:195
 
 ___
 
 ### enable\_user\_datafile\_restore\_
 
-• **enable\_user\_datafile\_restore\_**: `boolean`
+• `Optional` **enable\_user\_datafile\_restore\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:194](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L194)
+ts/nim_def/client_def.ts:196
 
 ___
 
 ### enable\_user\_datafile\_defrestoreproc\_
 
-• **enable\_user\_datafile\_defrestoreproc\_**: `boolean`
+• `Optional` **enable\_user\_datafile\_defrestoreproc\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:195](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L195)
+ts/nim_def/client_def.ts:197
 
 ___
 
 ### user\_datafile\_localbackup\_folder\_
 
-• **user\_datafile\_localbackup\_folder\_**: `string`
+• `Optional` **user\_datafile\_localbackup\_folder\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:196](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L196)
+ts/nim_def/client_def.ts:198
 
 ___
 
 ### ip\_protocol\_version\_
 
-• **ip\_protocol\_version\_**: `number`
+• `Optional` **ip\_protocol\_version\_**: `number`
 
 *********IP地址族相关设置 begin***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:200](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L200)
+ts/nim_def/client_def.ts:202
 
 ___
 
 ### dedicated\_cluste\_flag\_
 
-• **dedicated\_cluste\_flag\_**: `boolean`
+• `Optional` **dedicated\_cluste\_flag\_**: `boolean`
 
 *********地址族相关设置 end***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:203](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L203)
+ts/nim_def/client_def.ts:205
 
 ___
 
 ### hand\_shake\_type\_
 
-• **hand\_shake\_type\_**: `number`
+• `Optional` **hand\_shake\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:204](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L204)
+ts/nim_def/client_def.ts:206
 
 ___
 
 ### nego\_key\_neca\_
 
-• **nego\_key\_neca\_**: `number`
+• `Optional` **nego\_key\_neca\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:205](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L205)
+ts/nim_def/client_def.ts:207
 
 ___
 
 ### comm\_neca\_
 
-• **comm\_neca\_**: `number`
+• `Optional` **comm\_neca\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:206](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L206)
+ts/nim_def/client_def.ts:208
 
 ___
 
 ### server\_conf\_file\_path\_
 
-• **server\_conf\_file\_path\_**: `string`
+• `Optional` **server\_conf\_file\_path\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:207](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L207)
+ts/nim_def/client_def.ts:209
 
 ___
 
 ### use\_private\_server\_
 
-• **use\_private\_server\_**: `boolean`
+• `Optional` **use\_private\_server\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:209](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L209)
+ts/nim_def/client_def.ts:211
 
 ___
 
 ### lbs\_address\_
 
-• **lbs\_address\_**: `string`
+• `Optional` **lbs\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:210](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L210)
+ts/nim_def/client_def.ts:212
 
 ___
 
 ### lbs\_backup\_address\_
 
-• **lbs\_backup\_address\_**: `string`[]
+• `Optional` **lbs\_backup\_address\_**: `string`[]
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:211](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L211)
+ts/nim_def/client_def.ts:213
 
 ___
 
 ### nos\_lbs\_address\_
 
-• **nos\_lbs\_address\_**: `string`
+• `Optional` **nos\_lbs\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:212](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L212)
+ts/nim_def/client_def.ts:214
 
 ___
 
 ### default\_link\_address\_
 
-• **default\_link\_address\_**: `string`
+• `Optional` **default\_link\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:213](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L213)
+ts/nim_def/client_def.ts:215
 
 ___
 
 ### default\_link\_address\_ipv6\_
 
-• **default\_link\_address\_ipv6\_**: `string`
+• `Optional` **default\_link\_address\_ipv6\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:214](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L214)
+ts/nim_def/client_def.ts:216
 
 ___
 
 ### default\_nos\_upload\_address\_
 
-• **default\_nos\_upload\_address\_**: `string`
+• `Optional` **default\_nos\_upload\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:215](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L215)
+ts/nim_def/client_def.ts:217
 
 ___
 
 ### default\_nos\_upload\_host\_
 
-• **default\_nos\_upload\_host\_**: `string`
+• `Optional` **default\_nos\_upload\_host\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:216](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L216)
+ts/nim_def/client_def.ts:218
 
 ___
 
 ### rsa\_public\_key\_module\_
 
-• **rsa\_public\_key\_module\_**: `string`
+• `Optional` **rsa\_public\_key\_module\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:218](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L218)
+ts/nim_def/client_def.ts:220
 
 ___
 
 ### rsa\_version\_
 
-• **rsa\_version\_**: `number`
+• `Optional` **rsa\_version\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:219](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L219)
+ts/nim_def/client_def.ts:221
 
 ___
 
 ### nego\_key\_neca\_key\_parta\_
 
-• **nego\_key\_neca\_key\_parta\_**: `string`
+• `Optional` **nego\_key\_neca\_key\_parta\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:221](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L221)
+ts/nim_def/client_def.ts:223
 
 ___
 
 ### nego\_key\_neca\_key\_partb\_
 
-• **nego\_key\_neca\_key\_partb\_**: `string`
+• `Optional` **nego\_key\_neca\_key\_partb\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:222](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L222)
+ts/nim_def/client_def.ts:224
 
 ___
 
 ### nego\_key\_neca\_key\_version\_
 
-• **nego\_key\_neca\_key\_version\_**: `number`
+• `Optional` **nego\_key\_neca\_key\_version\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:223](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L223)
+ts/nim_def/client_def.ts:225
 
 ___
 
 ### nos\_download\_address\_
 
-• **nos\_download\_address\_**: `string`
+• `Optional` **nos\_download\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:225](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L225)
+ts/nim_def/client_def.ts:227
 
 ___
 
 ### nos\_accelerate\_host\_
 
-• **nos\_accelerate\_host\_**: `string`
+• `Optional` **nos\_accelerate\_host\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:226](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L226)
+ts/nim_def/client_def.ts:228
 
 ___
 
 ### nos\_accelerate\_host\_list\_
 
-• **nos\_accelerate\_host\_list\_**: `string`[]
+• `Optional` **nos\_accelerate\_host\_list\_**: `string`[]
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:227](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L227)
+ts/nim_def/client_def.ts:229
 
 ___
 
 ### nos\_accelerate\_address\_
 
-• **nos\_accelerate\_address\_**: `string`
+• `Optional` **nos\_accelerate\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:228](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L228)
+ts/nim_def/client_def.ts:230
 
 ___
 
 ### probe\_ipv4\_url\_
 
-• **probe\_ipv4\_url\_**: `string`
+• `Optional` **probe\_ipv4\_url\_**: `string`
 
 *********IP地址族相关设置 begin***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:231](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L231)
+ts/nim_def/client_def.ts:233
 
 ___
 
 ### probe\_ipv6\_url\_
 
-• **probe\_ipv6\_url\_**: `string`
+• `Optional` **probe\_ipv6\_url\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:232](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L232)
+ts/nim_def/client_def.ts:234
 
 ___
 
 ### sync\_data\_type\_list\_
 
-• **sync\_data\_type\_list\_**: `Map`<`number`, `number`\>
+• `Optional` **sync\_data\_type\_list\_**: `Map`<`number`, `number`\>
 
 *********地址族相关设置 end***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:235](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L235)
+ts/nim_def/client_def.ts:237
 
 ___
 
 ### http\_dns\_server\_interface\_
 
-• **http\_dns\_server\_interface\_**: `string`[]
+• `Optional` **http\_dns\_server\_interface\_**: `string`[]
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:236](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L236)
+ts/nim_def/client_def.ts:238
 
 ___
 
 ### priority\_use\_cdn\_host\_
 
-• **priority\_use\_cdn\_host\_**: `boolean`
+• `Optional` **priority\_use\_cdn\_host\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:237](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L237)
+ts/nim_def/client_def.ts:239
 
 ___
 
 ### disable\_app\_nap\_
 
-• **disable\_app\_nap\_**: `boolean`
+• `Optional` **disable\_app\_nap\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:238](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L238)
+ts/nim_def/client_def.ts:240
 
 ___
 
 ### cache\_session\_data\_when\_delete\_
 
-• **cache\_session\_data\_when\_delete\_**: `boolean`
+• `Optional` **cache\_session\_data\_when\_delete\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:239](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L239)
+ts/nim_def/client_def.ts:241
 
 ___
 
 ### sdk\_type
 
-• **sdk\_type**: [`NIMSDKType`](../wiki/nim_def.client_def.NIMSDKType)
+• `Optional` **sdk\_type**: [`NIMSDKType`](../wiki/nim_def.client_def.NIMSDKType)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:240](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L240)
+ts/nim_def/client_def.ts:242
 
 ___
 
 ### sdk\_human\_version
 
-• **sdk\_human\_version**: `string`
+• `Optional` **sdk\_human\_version**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:241](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L241)
+ts/nim_def/client_def.ts:243
 
 ___
 
 ### mock\_refer\_
 
-• **mock\_refer\_**: `string`
+• `Optional` **mock\_refer\_**: `string`
 
 *********融合存储相关***********
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:244](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L244)
+ts/nim_def/client_def.ts:246
 
 ___
 
 ### mock\_ua\_
 
-• **mock\_ua\_**: `string`
+• `Optional` **mock\_ua\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:245](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L245)
+ts/nim_def/client_def.ts:247
 
 ___
 
 ### fcs\_auth\_type\_
 
-• **fcs\_auth\_type\_**: `number`
+• `Optional` **fcs\_auth\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:246](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L246)
+ts/nim_def/client_def.ts:248
 
 ___
 
 ### custom\_enable\_fcs\_
 
-• **custom\_enable\_fcs\_**: `boolean`
+• `Optional` **custom\_enable\_fcs\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:247](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L247)
+ts/nim_def/client_def.ts:249

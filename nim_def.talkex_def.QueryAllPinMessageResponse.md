@@ -12,8 +12,8 @@
 
 ### pin\_list
 
-• **pin\_list**: [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)[]
+• `Optional` **pin\_list**: [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)[]
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:94](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L94)
+ts/nim_def/talkex_def.ts:94

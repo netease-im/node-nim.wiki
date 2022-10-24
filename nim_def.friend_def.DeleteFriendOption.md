@@ -16,8 +16,8 @@
 
 ### delete\_alias\_
 
-• **delete\_alias\_**: `boolean`
+• `Optional` **delete\_alias\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L39)
+ts/nim_def/friend_def.ts:39

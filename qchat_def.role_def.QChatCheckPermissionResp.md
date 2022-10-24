@@ -17,20 +17,20 @@ QChatCheckPermissionResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果，@see NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:169](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L169)
+ts/qchat_def/role_def.ts:170
 
 ___
 
 ### has\_permission
 
-• **has\_permission**: `boolean`
+• `Optional` **has\_permission**: `boolean`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:170](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L170)
+ts/qchat_def/role_def.ts:171

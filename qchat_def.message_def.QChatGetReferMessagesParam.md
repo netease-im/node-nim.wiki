@@ -18,28 +18,28 @@ QChatGetReferMessagesParam
 
 ### cb
 
-• **cb**: [`GetMessagesCallback`](../wiki/qchat_def.message_def#getmessagescallback)
+• `Optional` **cb**: [`GetMessagesCallback`](../wiki/qchat_def.message_def#getmessagescallback)
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:502](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L502)
+ts/qchat_def/message_def.ts:526
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatGetReferMessageType`](../wiki/qchat_def.public_def.NIMQChatGetReferMessageType)
+• `Optional` **type**: [`NIMQChatGetReferMessageType`](../wiki/qchat_def.public_def.NIMQChatGetReferMessageType)
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:503](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L503)
+ts/qchat_def/message_def.ts:527
 
 ___
 
 ### message
 
-• **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+• `Optional` **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:504](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L504)
+ts/qchat_def/message_def.ts:528

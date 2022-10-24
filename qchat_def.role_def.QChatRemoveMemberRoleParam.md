@@ -19,44 +19,44 @@ QChatRemoveMemberRoleParam
 
 ### cb
 
-• **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
+• `Optional` **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:350](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L350)
+ts/qchat_def/role_def.ts:357
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:352](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L352)
+ts/qchat_def/role_def.ts:359
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:354](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L354)
+ts/qchat_def/role_def.ts:361
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 用户账号列表
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:356](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L356)
+ts/qchat_def/role_def.ts:363

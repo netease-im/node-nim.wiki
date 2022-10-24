@@ -25,160 +25,160 @@
 
 ### nick
 
-• **nick**: `string`
+• `Optional` **nick**: `string`
 
 设置进入聊天室后展示的昵称
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:165](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L165)
+ts/chatroom_def/chatroom_def.ts:177
 
 ___
 
 ### avatar
 
-• **avatar**: `string`
+• `Optional` **avatar**: `string`
 
 设置进入聊天室后展示的头像
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:167](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L167)
+ts/chatroom_def/chatroom_def.ts:179
 
 ___
 
 ### ext
 
-• **ext**: `string`
+• `Optional` **ext**: `string`
 
 设置聊天室可用的扩展字段
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:169](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L169)
+ts/chatroom_def/chatroom_def.ts:181
 
 ___
 
 ### notify\_ext
 
-• **notify\_ext**: `string`
+• `Optional` **notify\_ext**: `string`
 
 设置进入聊天室通知开发者扩展字段
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:171](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L171)
+ts/chatroom_def/chatroom_def.ts:183
 
 ___
 
 ### login\_tags
 
-• **login\_tags**: `string`[]
+• `Optional` **login\_tags**: `string`[]
 
 设置登录携带的 tag 列表
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:173](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L173)
+ts/chatroom_def/chatroom_def.ts:185
 
 ___
 
 ### notify\_tags
 
-• **notify\_tags**: `string`
+• `Optional` **notify\_tags**: `string`
 
 登录时携带的 notify tag 表达式
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:175](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L175)
+ts/chatroom_def/chatroom_def.ts:187
 
 ___
 
 ### auth\_type
 
-• **auth\_type**: `number`
+• `Optional` **auth\_type**: `number`
 
 设置鉴权方式 0表示最初的loginToken的校验方式，1表示基于appSecret计算的token鉴权方式，2表示基于第三方回调的token鉴权方式
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:177](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L177)
+ts/chatroom_def/chatroom_def.ts:189
 
 ___
 
 ### login\_ext
 
-• **login\_ext**: `string`
+• `Optional` **login\_ext**: `string`
 
 登录自定义字段
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:179](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L179)
+ts/chatroom_def/chatroom_def.ts:191
 
 ___
 
 ### anti\_spam\_business\_id
 
-• **anti\_spam\_business\_id**: `string`
+• `Optional` **anti\_spam\_business\_id**: `string`
 
 配置反垃圾相关业务id
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L181)
+ts/chatroom_def/chatroom_def.ts:193
 
 ___
 
 ### enable\_location
 
-• **enable\_location**: `boolean`
+• `Optional` **enable\_location**: `boolean`
 
 是否启用聊天室空间位置信息功能，启用后 SetLocation 功能才生效，否则 SDK 不解析 Location 信息
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:183](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L183)
+ts/chatroom_def/chatroom_def.ts:195
 
 ___
 
 ### location\_x
 
-• **location\_x**: `number`
+• `Optional` **location\_x**: `number`
 
 登录聊天室时传递的位置信息
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:185](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L185)
+ts/chatroom_def/chatroom_def.ts:197
 
 ___
 
 ### location\_y
 
-• **location\_y**: `number`
+• `Optional` **location\_y**: `number`
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:186](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L186)
+ts/chatroom_def/chatroom_def.ts:198
 
 ___
 
 ### location\_z
 
-• **location\_z**: `number`
+• `Optional` **location\_z**: `number`
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:187](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L187)
+ts/chatroom_def/chatroom_def.ts:199
 
 ___
 
 ### location\_distance
 
-• **location\_distance**: `number`
+• `Optional` **location\_distance**: `number`
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:188](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L188)
+ts/chatroom_def/chatroom_def.ts:200

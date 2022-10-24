@@ -13,22 +13,22 @@
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L18)
+ts/qchat_def/server_def.ts:18
 
 ___
 
 ### server\_info
 
-• **server\_info**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)
+• `Optional` **server\_info**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L20)
+ts/qchat_def/server_def.ts:20

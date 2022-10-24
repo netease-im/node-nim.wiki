@@ -24,6 +24,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/friend_def.ts:69
+
 ___
 
 ### Request
@@ -44,6 +48,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/friend_def.ts:71
+
 ___
 
 ### Delete
@@ -61,6 +69,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/friend_def.ts:73
 
 ___
 
@@ -80,6 +92,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/friend_def.ts:75
+
 ___
 
 ### GetList
@@ -96,6 +112,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/friend_def.ts:77
 
 ___
 
@@ -115,6 +135,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/friend_def.ts:79
+
 ___
 
 ### QueryFriendListByKeyword
@@ -132,3 +156,7 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/friend_def.ts:81

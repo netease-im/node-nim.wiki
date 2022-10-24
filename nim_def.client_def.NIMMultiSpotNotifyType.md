@@ -19,7 +19,7 @@ NIMMultiSpotNotifyType 多点登录通知类型
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:144](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L144)
+ts/nim_def/client_def.ts:146
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:145](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L145)
+ts/nim_def/client_def.ts:147

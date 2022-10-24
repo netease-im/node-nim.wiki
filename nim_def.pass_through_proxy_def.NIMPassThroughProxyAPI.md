@@ -19,6 +19,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/pass_through_proxy_def.ts:14
+
 ___
 
 ### SendHttpRequest
@@ -40,3 +44,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/pass_through_proxy_def.ts:16

@@ -23,6 +23,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/subscribe_event_def.ts:89
+
 ___
 
 ### Publish
@@ -40,6 +44,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/subscribe_event_def.ts:91
 
 ___
 
@@ -62,6 +70,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/subscribe_event_def.ts:93
+
 ___
 
 ### UnSubscribe
@@ -81,6 +93,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/subscribe_event_def.ts:102
+
 ___
 
 ### BatchUnSubscribe
@@ -98,6 +114,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/subscribe_event_def.ts:104
 
 ___
 
@@ -117,3 +137,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/subscribe_event_def.ts:106

@@ -19,46 +19,46 @@ QChatChannelGetCategoryChannelsPageParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:626](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L626)
+ts/qchat_def/channel_def.ts:624
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 分组 id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:628](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L628)
+ts/qchat_def/channel_def.ts:626
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:630](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L630)
+ts/qchat_def/channel_def.ts:628
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:632](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L632)
+ts/qchat_def/channel_def.ts:630

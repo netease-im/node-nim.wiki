@@ -13,18 +13,18 @@
 
 ### delete\_session\_type
 
-• **delete\_session\_type**: `number`
+• `Optional` **delete\_session\_type**: `number`
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L20)
+ts/nim_def/online_session_def.ts:20
 
 ___
 
 ### delete\_session\_id
 
-• **delete\_session\_id**: `string`
+• `Optional` **delete\_session\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/online_session_def.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/online_session_def.ts#L21)
+ts/nim_def/online_session_def.ts:21

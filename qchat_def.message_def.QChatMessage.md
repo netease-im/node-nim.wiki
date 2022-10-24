@@ -20,6 +20,7 @@ QChatMessage 接收到的完整消息体
 - [resend\_flag](../wiki/qchat_def.message_def.QChatMessage#resend_flag)
 - [mention\_all](../wiki/qchat_def.message_def.QChatMessage#mention_all)
 - [mention\_accids](../wiki/qchat_def.message_def.QChatMessage#mention_accids)
+- [mention\_role\_ids](../wiki/qchat_def.message_def.QChatMessage#mention_role_ids)
 - [history\_enable](../wiki/qchat_def.message_def.QChatMessage#history_enable)
 - [push\_payload](../wiki/qchat_def.message_def.QChatMessage#push_payload)
 - [push\_content](../wiki/qchat_def.message_def.QChatMessage#push_content)
@@ -49,406 +50,418 @@ QChatMessage 接收到的完整消息体
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 必填，消息所属的server id
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:143](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L143)
+ts/qchat_def/message_def.ts:148
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 必填，消息所属的channel id
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:145](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L145)
+ts/qchat_def/message_def.ts:150
 
 ___
 
 ### msg\_type
 
-• **msg\_type**: [`NIMQChatMsgType`](../wiki/qchat_def.public_def.NIMQChatMsgType)
+• `Optional` **msg\_type**: [`NIMQChatMsgType`](../wiki/qchat_def.public_def.NIMQChatMsgType)
 
 必填，消息类型
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:147](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L147)
+ts/qchat_def/message_def.ts:152
 
 ___
 
 ### msg\_body
 
-• **msg\_body**: `string`
+• `Optional` **msg\_body**: `string`
 
 可选，消息内容
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:149](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L149)
+ts/qchat_def/message_def.ts:154
 
 ___
 
 ### msg\_attach
 
-• **msg\_attach**: `object`
+• `Optional` **msg\_attach**: `object`
 
 可选，消息附件
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:151](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L151)
+ts/qchat_def/message_def.ts:156
 
 ___
 
 ### msg\_ext
 
-• **msg\_ext**: `string`
+• `Optional` **msg\_ext**: `string`
 
 可选，消息扩展字段
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:153](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L153)
+ts/qchat_def/message_def.ts:158
 
 ___
 
 ### msg\_id
 
-• **msg\_id**: `string`
+• `Optional` **msg\_id**: `string`
 
 可选，消息重发时需要指定此参数
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:155](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L155)
+ts/qchat_def/message_def.ts:160
 
 ___
 
 ### resend\_flag
 
-• **resend\_flag**: `boolean`
+• `Optional` **resend\_flag**: `boolean`
 
 必填，重发标记，false:不是重发，true:是重发
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:157](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L157)
+ts/qchat_def/message_def.ts:162
 
 ___
 
 ### mention\_all
 
-• **mention\_all**: `boolean`
+• `Optional` **mention\_all**: `boolean`
 
 可选，是否艾特所有人，false:否，true:是
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:159](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L159)
+ts/qchat_def/message_def.ts:164
 
 ___
 
 ### mention\_accids
 
-• **mention\_accids**: `string`[]
+• `Optional` **mention\_accids**: `string`[]
 
 可选，被艾特的人的accid列表
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:161](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L161)
+ts/qchat_def/message_def.ts:166
+
+___
+
+### mention\_role\_ids
+
+• `Optional` **mention\_role\_ids**: `number`[]
+
+可选，被艾特的人的身份组id列表
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:168
 
 ___
 
 ### history\_enable
 
-• **history\_enable**: `boolean`
+• `Optional` **history\_enable**: `boolean`
 
 必填，该消息是否存储云端历史，0:不支持，1:支持
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:163](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L163)
+ts/qchat_def/message_def.ts:170
 
 ___
 
 ### push\_payload
 
-• **push\_payload**: `string`
+• `Optional` **push\_payload**: `string`
 
 可选，自定义的推送属性，限制json
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:165](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L165)
+ts/qchat_def/message_def.ts:172
 
 ___
 
 ### push\_content
 
-• **push\_content**: `string`
+• `Optional` **push\_content**: `string`
 
 可选，自定义的推送内容
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:167](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L167)
+ts/qchat_def/message_def.ts:174
 
 ___
 
 ### push\_enable
 
-• **push\_enable**: `boolean`
+• `Optional` **push\_enable**: `boolean`
 
 可选，是否需要推送, false: 不需要, true: 需要, 默认 false
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:169](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L169)
+ts/qchat_def/message_def.ts:176
 
 ___
 
 ### need\_badge
 
-• **need\_badge**: `boolean`
+• `Optional` **need\_badge**: `boolean`
 
 可选，是否需要消息计数, false: 不需要, true: 需要, 默认 true
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:171](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L171)
+ts/qchat_def/message_def.ts:178
 
 ___
 
 ### need\_push\_nick
 
-• **need\_push\_nick**: `boolean`
+• `Optional` **need\_push\_nick**: `boolean`
 
 可选，是否需要推送昵称, false: 不需要, true: 需要, 默认 true
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:173](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L173)
+ts/qchat_def/message_def.ts:180
 
 ___
 
 ### route\_enable
 
-• **route\_enable**: `boolean`
+• `Optional` **route\_enable**: `boolean`
 
 可选，是否需要抄送, false: 不需要, true: 需要, 默认 true
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:175](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L175)
+ts/qchat_def/message_def.ts:182
 
 ___
 
 ### thread\_info
 
-• **thread\_info**: [`QChatMessageThreadInfo`](../wiki/qchat_def.message_def.QChatMessageThreadInfo)
+• `Optional` **thread\_info**: [`QChatMessageThreadInfo`](../wiki/qchat_def.message_def.QChatMessageThreadInfo)
 
 可选，thread 消息相关信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:177](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L177)
+ts/qchat_def/message_def.ts:184
 
 ___
 
 ### anti\_spam\_info
 
-• **anti\_spam\_info**: [`QChatMessageAntiSpamInfo`](../wiki/qchat_def.message_def.QChatMessageAntiSpamInfo)
+• `Optional` **anti\_spam\_info**: [`QChatMessageAntiSpamInfo`](../wiki/qchat_def.message_def.QChatMessageAntiSpamInfo)
 
 可选，反垃圾信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:179](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L179)
+ts/qchat_def/message_def.ts:186
 
 ___
 
 ### env
 
-• **env**: `string`
+• `Optional` **env**: `string`
 
 可选，环境变量
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L181)
+ts/qchat_def/message_def.ts:188
 
 ___
 
 ### status
 
-• **status**: [`NIMQChatMessageStatus`](../wiki/qchat_def.public_def.NIMQChatMessageStatus)
+• `Optional` **status**: [`NIMQChatMessageStatus`](../wiki/qchat_def.public_def.NIMQChatMessageStatus)
 
 消息状态
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:184](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L184)
+ts/qchat_def/message_def.ts:191
 
 ___
 
 ### msg\_server\_id
 
-• **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `number`
 
 更新消息时必填，消息服务器端id
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:186](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L186)
+ts/qchat_def/message_def.ts:193
 
 ___
 
 ### from\_accid
 
-• **from\_accid**: `string`
+• `Optional` **from\_accid**: `string`
 
 消息发送者的accid
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:188](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L188)
+ts/qchat_def/message_def.ts:195
 
 ___
 
 ### from\_client\_type
 
-• **from\_client\_type**: `number`
+• `Optional` **from\_client\_type**: `number`
 
 消息发送者的客户端类型
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:190](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L190)
+ts/qchat_def/message_def.ts:197
 
 ___
 
 ### from\_device\_id
 
-• **from\_device\_id**: `string`
+• `Optional` **from\_device\_id**: `string`
 
 消息发送者的设备id
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:192](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L192)
+ts/qchat_def/message_def.ts:199
 
 ___
 
 ### from\_nick
 
-• **from\_nick**: `string`
+• `Optional` **from\_nick**: `string`
 
 消息发送者的昵称
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:194](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L194)
+ts/qchat_def/message_def.ts:201
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 更新消息时必填，消息创建的时间戳，以服务器返回信息为准
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:196](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L196)
+ts/qchat_def/message_def.ts:203
 
 ___
 
 ### update\_timestamp
 
-• **update\_timestamp**: `number`
+• `Optional` **update\_timestamp**: `number`
 
 消息更新时间戳
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:198](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L198)
+ts/qchat_def/message_def.ts:205
 
 ___
 
 ### notify\_reason
 
-• **notify\_reason**: [`NIMQChatMessageNotifyReason`](../wiki/qchat_def.public_def.NIMQChatMessageNotifyReason)
+• `Optional` **notify\_reason**: [`NIMQChatMessageNotifyReason`](../wiki/qchat_def.public_def.NIMQChatMessageNotifyReason)
 
 消息下发原因
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:200](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L200)
+ts/qchat_def/message_def.ts:207
 
 ___
 
 ### is\_anti\_spamed
 
-• **is\_anti\_spamed**: `boolean`
+• `Optional` **is\_anti\_spamed**: `boolean`
 
 是否被反垃圾
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:202](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L202)
+ts/qchat_def/message_def.ts:209
 
 ___
 
 ### anti\_spam\_result
 
-• **anti\_spam\_result**: `string`
+• `Optional` **anti\_spam\_result**: `string`
 
 反垃圾结果
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:204](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L204)
+ts/qchat_def/message_def.ts:211
 
 ___
 
 ### callback\_ext
 
-• **callback\_ext**: `string`
+• `Optional` **callback\_ext**: `string`
 
 可选，第三方回调扩展字段
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:206](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L206)
+ts/qchat_def/message_def.ts:213
 
 ___
 
 ### update\_content
 
-• **update\_content**: [`QChatMessageUpdateContent`](../wiki/qchat_def.message_def.QChatMessageUpdateContent)
+• `Optional` **update\_content**: [`QChatMessageUpdateContent`](../wiki/qchat_def.message_def.QChatMessageUpdateContent)
 
 上次消息变更内容
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:208](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L208)
+ts/qchat_def/message_def.ts:215
 
 ___
 
 ### update\_ope\_info
 
-• **update\_ope\_info**: [`QChatMessageUpdateOpeInfo`](../wiki/qchat_def.message_def.QChatMessageUpdateOpeInfo)
+• `Optional` **update\_ope\_info**: [`QChatMessageUpdateOpeInfo`](../wiki/qchat_def.message_def.QChatMessageUpdateOpeInfo)
 
 上次消息变更操作信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:210](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L210)
+ts/qchat_def/message_def.ts:217

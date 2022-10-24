@@ -17,20 +17,20 @@ QChatGetExistingServerRolesByAccidsResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果，@see NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:149](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L149)
+ts/qchat_def/role_def.ts:150
 
 ___
 
 ### roles\_of\_member\_ids
 
-• **roles\_of\_member\_ids**: `Map`<`string`, [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)[]\>
+• `Optional` **roles\_of\_member\_ids**: `Map`<`string`, [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)[]\>
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:150](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L150)
+ts/qchat_def/role_def.ts:151

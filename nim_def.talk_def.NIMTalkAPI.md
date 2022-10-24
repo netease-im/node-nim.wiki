@@ -25,6 +25,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talk_def.ts:47
+
 ___
 
 ### SendMsg
@@ -41,6 +45,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talk_def.ts:49
 
 ___
 
@@ -59,6 +67,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talk_def.ts:51
 
 ___
 
@@ -81,6 +93,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talk_def.ts:53
+
 ___
 
 ### GetAttachmentPathFromMsg
@@ -96,6 +112,10 @@ ___
 #### Returns
 
 `string`
+
+#### Defined in
+
+ts/nim_def/talk_def.ts:55
 
 ___
 
@@ -114,6 +134,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talk_def.ts:57
+
 ___
 
 ### RegMessageFilter
@@ -131,6 +155,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/talk_def.ts:59
+
 ___
 
 ### RegTeamNotificationFilter
@@ -147,3 +175,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/talk_def.ts:61

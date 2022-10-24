@@ -22,82 +22,82 @@ QChatGetMessagesParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:429](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L429)
+ts/qchat_def/message_def.ts:453
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:431](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L431)
+ts/qchat_def/message_def.ts:455
 
 ___
 
 ### from\_time
 
-• **from\_time**: `number`
+• `Optional` **from\_time**: `number`
 
 查询开始时间
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:433](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L433)
+ts/qchat_def/message_def.ts:457
 
 ___
 
 ### to\_time
 
-• **to\_time**: `number`
+• `Optional` **to\_time**: `number`
 
 查询结束时间
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:435](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L435)
+ts/qchat_def/message_def.ts:459
 
 ___
 
 ### exclude\_msg\_server\_id
 
-• **exclude\_msg\_server\_id**: `number`
+• `Optional` **exclude\_msg\_server\_id**: `number`
 
 排除某条消息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:437](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L437)
+ts/qchat_def/message_def.ts:461
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:439](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L439)
+ts/qchat_def/message_def.ts:463
 
 ___
 
 ### reverse
 
-• **reverse**: `boolean`
+• `Optional` **reverse**: `boolean`
 
 是否倒序, false: 否, true: 是
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:441](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L441)
+ts/qchat_def/message_def.ts:465

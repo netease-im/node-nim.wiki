@@ -27,6 +27,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/user_def.ts:57
+
 ___
 
 ### SetBlack
@@ -45,6 +49,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/user_def.ts:59
 
 ___
 
@@ -65,6 +73,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/user_def.ts:61
+
 ___
 
 ### GetMutelist
@@ -82,6 +94,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/user_def.ts:63
+
 ___
 
 ### GetBlacklist
@@ -98,6 +114,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/user_def.ts:65
 
 ___
 
@@ -117,6 +137,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/user_def.ts:67
+
 ___
 
 ### GetUserNameCardOnline
@@ -134,6 +158,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/user_def.ts:69
 
 ___
 
@@ -153,6 +181,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/user_def.ts:71
+
 ___
 
 ### QueryUserListByKeyword
@@ -171,6 +203,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/user_def.ts:73
+
 ___
 
 ### UpdatePushToken
@@ -188,3 +224,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/user_def.ts:75

@@ -13,22 +13,22 @@
 
 ### text\_bid
 
-• **text\_bid**: `string`
+• `Optional` **text\_bid**: `string`
 
 反垃圾文本业务id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:607](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L607)
+ts/qchat_def/public_def.ts:614
 
 ___
 
 ### pic\_bid
 
-• **pic\_bid**: `string`
+• `Optional` **pic\_bid**: `string`
 
 反垃圾图片业务id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:609](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L609)
+ts/qchat_def/public_def.ts:616

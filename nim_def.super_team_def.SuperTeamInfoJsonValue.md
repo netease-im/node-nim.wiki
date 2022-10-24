@@ -25,138 +25,138 @@
 
 ### tid
 
-• **tid**: `string`
+• `Optional` **tid**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:81](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L81)
+ts/nim_def/super_team_def.ts:81
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:82](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L82)
+ts/nim_def/super_team_def.ts:82
 
 ___
 
 ### member\_max\_count
 
-• **member\_max\_count**: `number`
+• `Optional` **member\_max\_count**: `number`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:83](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L83)
+ts/nim_def/super_team_def.ts:83
 
 ___
 
 ### prop
 
-• **prop**: `string`
+• `Optional` **prop**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:84](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L84)
+ts/nim_def/super_team_def.ts:84
 
 ___
 
 ### intro
 
-• **intro**: `string`
+• `Optional` **intro**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:85](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L85)
+ts/nim_def/super_team_def.ts:85
 
 ___
 
 ### announcement
 
-• **announcement**: `string`
+• `Optional` **announcement**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L86)
+ts/nim_def/super_team_def.ts:86
 
 ___
 
 ### join\_mode
 
-• **join\_mode**: [`NIMSuperTeamJoinMode`](../wiki/nim_def.super_team_def.NIMSuperTeamJoinMode)
+• `Optional` **join\_mode**: [`NIMSuperTeamJoinMode`](../wiki/nim_def.super_team_def.NIMSuperTeamJoinMode)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:87](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L87)
+ts/nim_def/super_team_def.ts:87
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L88)
+ts/nim_def/super_team_def.ts:88
 
 ___
 
 ### icon
 
-• **icon**: `string`
+• `Optional` **icon**: `string`
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:89](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L89)
+ts/nim_def/super_team_def.ts:89
 
 ___
 
 ### be\_invite\_mode
 
-• **be\_invite\_mode**: [`NIMSuperTeamBeInviteMode`](../wiki/nim_def.super_team_def.NIMSuperTeamBeInviteMode)
+• `Optional` **be\_invite\_mode**: [`NIMSuperTeamBeInviteMode`](../wiki/nim_def.super_team_def.NIMSuperTeamBeInviteMode)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:90](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L90)
+ts/nim_def/super_team_def.ts:90
 
 ___
 
 ### invite\_mode
 
-• **invite\_mode**: [`NIMSuperTeamInviteMode`](../wiki/nim_def.super_team_def.NIMSuperTeamInviteMode)
+• `Optional` **invite\_mode**: [`NIMSuperTeamInviteMode`](../wiki/nim_def.super_team_def.NIMSuperTeamInviteMode)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:91](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L91)
+ts/nim_def/super_team_def.ts:91
 
 ___
 
 ### update\_info\_mode
 
-• **update\_info\_mode**: [`NIMSuperTeamUpdateInfoMode`](../wiki/nim_def.super_team_def.NIMSuperTeamUpdateInfoMode)
+• `Optional` **update\_info\_mode**: [`NIMSuperTeamUpdateInfoMode`](../wiki/nim_def.super_team_def.NIMSuperTeamUpdateInfoMode)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:92](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L92)
+ts/nim_def/super_team_def.ts:92
 
 ___
 
 ### update\_custom\_mode
 
-• **update\_custom\_mode**: [`NIMSuperTeamUpdateCustomMode`](../wiki/nim_def.super_team_def.NIMSuperTeamUpdateCustomMode)
+• `Optional` **update\_custom\_mode**: [`NIMSuperTeamUpdateCustomMode`](../wiki/nim_def.super_team_def.NIMSuperTeamUpdateCustomMode)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:93](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L93)
+ts/nim_def/super_team_def.ts:93
 
 ___
 
 ### mute\_type
 
-• **mute\_type**: [`NIMSuperTeamMuteType`](../wiki/nim_def.super_team_def.NIMSuperTeamMuteType)
+• `Optional` **mute\_type**: [`NIMSuperTeamMuteType`](../wiki/nim_def.super_team_def.NIMSuperTeamMuteType)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:94](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L94)
+ts/nim_def/super_team_def.ts:94

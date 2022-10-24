@@ -15,46 +15,46 @@
 
 ### account\_id\_
 
-• **account\_id\_**: `string`
+• `Optional` **account\_id\_**: `string`
 
 成员ID
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:323](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L323)
+ts/chatroom_def/chatroom_def.ts:350
 
 ___
 
 ### attribute\_
 
-• **attribute\_**: [`NIMChatRoomMemberAttribute`](../wiki/chatroom_def.chatroom_def.NIMChatRoomMemberAttribute)
+• `Optional` **attribute\_**: [`NIMChatRoomMemberAttribute`](../wiki/chatroom_def.chatroom_def.NIMChatRoomMemberAttribute)
 
 身份标识
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:325](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L325)
+ts/chatroom_def/chatroom_def.ts:352
 
 ___
 
 ### opt\_
 
-• **opt\_**: `boolean`
+• `Optional` **opt\_**: `boolean`
 
 true:是,false:否
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:327](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L327)
+ts/chatroom_def/chatroom_def.ts:354
 
 ___
 
 ### notify\_ext\_
 
-• **notify\_ext\_**: `string`
+• `Optional` **notify\_ext\_**: `string`
 
 通知的扩展字段, 必须为可以解析为Json的非格式化的字符串
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:329](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L329)
+ts/chatroom_def/chatroom_def.ts:356

@@ -19,38 +19,38 @@ QChatAddChannelCategoryMemberRoleParam
 
 ### cb
 
-• **cb**: [`QChatAddChannelCategoryMemberRoleCallback`](../wiki/qchat_def.role_def#qchataddchannelcategorymemberrolecallback)
+• `Optional` **cb**: [`QChatAddChannelCategoryMemberRoleCallback`](../wiki/qchat_def.role_def#qchataddchannelcategorymemberrolecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:467](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L467)
+ts/qchat_def/role_def.ts:482
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:468](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L468)
+ts/qchat_def/role_def.ts:483
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:469](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L469)
+ts/qchat_def/role_def.ts:484
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:470](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L470)
+ts/qchat_def/role_def.ts:485

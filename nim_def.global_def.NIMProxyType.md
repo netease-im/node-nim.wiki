@@ -23,7 +23,7 @@ NIMProxyType 代理类型
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:15](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L15)
+ts/nim_def/global_def.ts:15
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:16](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L16)
+ts/nim_def/global_def.ts:16
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:17](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L17)
+ts/nim_def/global_def.ts:17
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L18)
+ts/nim_def/global_def.ts:18
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L19)
+ts/nim_def/global_def.ts:19
 
 ___
 
@@ -73,4 +73,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L20)
+ts/nim_def/global_def.ts:20

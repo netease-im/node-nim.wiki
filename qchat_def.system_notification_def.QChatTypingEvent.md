@@ -21,70 +21,70 @@ QChatTypingEvent
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 事件所属的server id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L64)
+ts/qchat_def/system_notification_def.ts:64
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 事件所属的channel id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:66](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L66)
+ts/qchat_def/system_notification_def.ts:66
 
 ___
 
 ### extension
 
-• **extension**: `string`
+• `Optional` **extension**: `string`
 
 事件扩展字段
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:68](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L68)
+ts/qchat_def/system_notification_def.ts:68
 
 ___
 
 ### from\_accid
 
-• **from\_accid**: `string`
+• `Optional` **from\_accid**: `string`
 
 事件发送者的accid
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:71](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L71)
+ts/qchat_def/system_notification_def.ts:71
 
 ___
 
 ### from\_nick
 
-• **from\_nick**: `string`
+• `Optional` **from\_nick**: `string`
 
 事件发送者的昵称
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:73](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L73)
+ts/qchat_def/system_notification_def.ts:73
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 事件发送时间戳
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:75](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L75)
+ts/qchat_def/system_notification_def.ts:75

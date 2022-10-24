@@ -17,22 +17,22 @@ QChatGetMessagesResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:251](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L251)
+ts/qchat_def/message_def.ts:258
 
 ___
 
 ### messages
 
-• **messages**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)[]
+• `Optional` **messages**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)[]
 
 消息列表
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:253](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L253)
+ts/qchat_def/message_def.ts:260

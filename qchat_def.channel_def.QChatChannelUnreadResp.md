@@ -6,29 +6,16 @@
 
 ### Properties
 
-- [subscribe\_type](../wiki/qchat_def.channel_def.QChatChannelUnreadResp#subscribe_type)
-- [unread\_info](../wiki/qchat_def.channel_def.QChatChannelUnreadResp#unread_info)
+- [unread\_infos](../wiki/qchat_def.channel_def.QChatChannelUnreadResp#unread_infos)
 
 ## Properties
 
-### subscribe\_type
+### unread\_infos
 
-• **subscribe\_type**: [`NIMQChatSubscribeType`](../wiki/qchat_def.public_def.NIMQChatSubscribeType)
-
-订阅类型
-
-#### Defined in
-
-[ts/qchat_def/channel_def.ts:144](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L144)
-
-___
-
-### unread\_info
-
-• **unread\_info**: [`NIMQChatUnreadInfo`](../wiki/qchat_def.public_def.NIMQChatUnreadInfo)
+• `Optional` **unread\_infos**: [`NIMQChatUnreadInfo`](../wiki/qchat_def.public_def.NIMQChatUnreadInfo)[]
 
 未读数信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:146](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L146)
+ts/qchat_def/channel_def.ts:144

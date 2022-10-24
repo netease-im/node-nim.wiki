@@ -17,20 +17,20 @@ QChatGetExistingAccidsOfMemberRolesResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果，@see NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:159](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L159)
+ts/qchat_def/role_def.ts:160
 
 ___
 
 ### member\_ids\_result
 
-• **member\_ids\_result**: `string`[]
+• `Optional` **member\_ids\_result**: `string`[]
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:160](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L160)
+ts/qchat_def/role_def.ts:161

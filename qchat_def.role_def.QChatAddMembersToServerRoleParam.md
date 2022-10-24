@@ -19,44 +19,44 @@ QChatAddMembersToServerRoleParam
 
 ### cb
 
-• **cb**: [`QChatAddMembersToServerRoleCallback`](../wiki/qchat_def.role_def#qchataddmemberstoserverrolecallback)
+• `Optional` **cb**: [`QChatAddMembersToServerRoleCallback`](../wiki/qchat_def.role_def#qchataddmemberstoserverrolecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:255](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L255)
+ts/qchat_def/role_def.ts:262
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:257](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L257)
+ts/qchat_def/role_def.ts:264
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 身份组 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:259](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L259)
+ts/qchat_def/role_def.ts:266
 
 ___
 
 ### members\_accids
 
-• **members\_accids**: `string`[]
+• `Optional` **members\_accids**: `string`[]
 
 要添加的成员列表
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:261](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L261)
+ts/qchat_def/role_def.ts:268

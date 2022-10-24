@@ -15,38 +15,38 @@
 
 ### file\_type\_
 
-• **file\_type\_**: `string`
+• `Optional` **file\_type\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L40)
+ts/nim_def/global_def.ts:40
 
 ___
 
 ### file\_path\_
 
-• **file\_path\_**: `string`
+• `Optional` **file\_path\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:41](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L41)
+ts/nim_def/global_def.ts:41
 
 ___
 
 ### file\_count\_
 
-• **file\_count\_**: `number`
+• `Optional` **file\_count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L42)
+ts/nim_def/global_def.ts:42
 
 ___
 
 ### file\_total\_size\_
 
-• **file\_total\_size\_**: `number`
+• `Optional` **file\_total\_size\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:43](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L43)
+ts/nim_def/global_def.ts:43

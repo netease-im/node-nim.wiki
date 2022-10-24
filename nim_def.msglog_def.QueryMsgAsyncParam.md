@@ -17,58 +17,58 @@
 
 ### to\_type\_
 
-• **to\_type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
+• `Optional` **to\_type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:248](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L248)
+ts/nim_def/msglog_def.ts:248
 
 ___
 
 ### from\_account
 
-• **from\_account**: `string`
+• `Optional` **from\_account**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:249](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L249)
+ts/nim_def/msglog_def.ts:249
 
 ___
 
 ### to\_account
 
-• **to\_account**: `string`
+• `Optional` **to\_account**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:250](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L250)
+ts/nim_def/msglog_def.ts:250
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:251](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L251)
+ts/nim_def/msglog_def.ts:251
 
 ___
 
 ### client\_id
 
-• **client\_id**: `string`
+• `Optional` **client\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:252](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L252)
+ts/nim_def/msglog_def.ts:252
 
 ___
 
 ### time
 
-• **time**: `number`
+• `Optional` **time**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:253](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L253)
+ts/nim_def/msglog_def.ts:253

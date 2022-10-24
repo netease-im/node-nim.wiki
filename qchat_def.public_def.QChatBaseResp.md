@@ -12,10 +12,10 @@
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:593](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L593)
+ts/qchat_def/public_def.ts:600

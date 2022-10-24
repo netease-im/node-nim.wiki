@@ -16,10 +16,10 @@ QChatRecvMsgResp
 
 ### message
 
-• **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+• `Optional` **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
 
 消息体
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:216](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L216)
+ts/qchat_def/message_def.ts:223

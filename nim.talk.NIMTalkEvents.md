@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[ts/nim/talk.ts:17](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L17)
+ts/nim/talk.ts:17
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[ts/nim/talk.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L19)
+ts/nim/talk.ts:19
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[ts/nim/talk.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L21)
+ts/nim/talk.ts:21
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[ts/nim/talk.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L23)
+ts/nim/talk.ts:23
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[ts/nim/talk.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L25)
+ts/nim/talk.ts:25
 
 ___
 
@@ -83,4 +83,4 @@ ___
 
 #### Defined in
 
-[ts/nim/talk.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L27)
+ts/nim/talk.ts:27

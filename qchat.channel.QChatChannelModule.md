@@ -69,6 +69,10 @@ listeners.
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -97,6 +101,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -118,6 +126,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -147,6 +159,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -178,6 +194,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -205,6 +225,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -235,6 +259,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -267,6 +295,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -296,6 +328,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -318,6 +354,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -330,6 +370,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/qchat/channel.ts:59
+
 ___
 
 ### createChannel
@@ -340,6 +384,7 @@ ___
 
 createChannel(param: QChatChannelCreateParam)
 创建频道
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -353,6 +398,10 @@ createChannel(param: QChatChannelCreateParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:67
+
 ___
 
 ### deleteChannel
@@ -363,6 +412,7 @@ ___
 
 deleteChannel(param: QChatChannelDeleteParam)
 删除频道
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -376,6 +426,10 @@ deleteChannel(param: QChatChannelDeleteParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:86
+
 ___
 
 ### updateChannel
@@ -386,6 +440,7 @@ ___
 
 updateChannel(param: QChatChannelUpdateParam)
 更新频道
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -399,6 +454,10 @@ updateChannel(param: QChatChannelUpdateParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:105
+
 ___
 
 ### updateCategoryInfo
@@ -409,6 +468,7 @@ ___
 
 updateCategoryInfo(param: QChatChannelUpdateCategoryInfoParam)
 更新频道的分组信息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -422,6 +482,10 @@ updateCategoryInfo(param: QChatChannelUpdateCategoryInfoParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:124
+
 ___
 
 ### subscribe
@@ -432,6 +496,7 @@ ___
 
 subscribe(param: QChatChannelSubscribeParam)
 订阅频道未读状态、未读数或未读消息、事件
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -445,6 +510,10 @@ subscribe(param: QChatChannelSubscribeParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:143
+
 ___
 
 ### queryUnreadInfo
@@ -455,6 +524,7 @@ ___
 
 queryUnreadInfo(param: QChatChannelQueryUnreadInfoParam)
 查询消息未读数
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -468,6 +538,10 @@ queryUnreadInfo(param: QChatChannelQueryUnreadInfoParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:162
+
 ___
 
 ### getChannels
@@ -478,6 +552,7 @@ ___
 
 getChannels(param: QChatChannelGetChannelsParam)
 查询频道列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -491,6 +566,10 @@ getChannels(param: QChatChannelGetChannelsParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:181
+
 ___
 
 ### getChannelsByPage
@@ -501,6 +580,7 @@ ___
 
 getChannelsByPage(param: QChatChannelGetChannelsPageParam)
 查询频道列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -514,6 +594,10 @@ getChannelsByPage(param: QChatChannelGetChannelsPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:200
+
 ___
 
 ### getMembersByPage
@@ -525,6 +609,7 @@ ___
 getMembersByPage(param: QChatChannelGetMembersPageParam)
 查询频道用户列表(分页)，与查询服务器成员不同，查询频道成员指可以查看该频道的成员信息，取决于频道的白/黑名单设置
 私有频道设置的白名单用户为该频道下的成员，公共频道除了黑名单中的成员均可以访问该频道
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -538,6 +623,10 @@ getMembersByPage(param: QChatChannelGetMembersPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:220
+
 ___
 
 ### updateWhiteBlackRole
@@ -548,6 +637,7 @@ ___
 
 updateWhiteBlackRole(param: QChatChannelUpdateWhiteBlackRoleParam)
 更新频道白/黑名单身份组，公开频道:黑名单，私有频道:白名单
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -561,6 +651,10 @@ updateWhiteBlackRole(param: QChatChannelUpdateWhiteBlackRoleParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:239
+
 ___
 
 ### updateWhiteBlackMembers
@@ -571,6 +665,7 @@ ___
 
 updateWhiteBlackMembers(param: QChatChannelUpdateWhiteBlackMembersParam)
 更新频道白/黑名单成员，公开频道:黑名单，私有频道:白名单
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -584,6 +679,10 @@ updateWhiteBlackMembers(param: QChatChannelUpdateWhiteBlackMembersParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:258
+
 ___
 
 ### getWhiteBlackRolesPage
@@ -594,6 +693,7 @@ ___
 
 getWhiteBlackRolesPage(param: QChatChannelGetWhiteBlackRolesPageParam)
 查询频道白/黑名单身份组列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -607,6 +707,10 @@ getWhiteBlackRolesPage(param: QChatChannelGetWhiteBlackRolesPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:277
+
 ___
 
 ### getWhiteBlackMembersPage
@@ -617,6 +721,7 @@ ___
 
 getWhiteBlackMembersPage(param: QChatChannelGetWhiteBlackMembersPageParam)
 查询频道白/黑名单成员列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -630,6 +735,10 @@ getWhiteBlackMembersPage(param: QChatChannelGetWhiteBlackMembersPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:296
+
 ___
 
 ### getExistingWhiteBlackRoles
@@ -640,6 +749,7 @@ ___
 
 getExistingWhiteBlackRoles(param: QChatChannelGetExistingWhiteBlackRolesParam)
 根据身份组ID查询已存在的白/黑名单身份组
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -653,6 +763,10 @@ getExistingWhiteBlackRoles(param: QChatChannelGetExistingWhiteBlackRolesParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:315
+
 ___
 
 ### getExistingWhiteBlackMembers
@@ -663,6 +777,7 @@ ___
 
 getExistingWhiteBlackMembers(param: QChatChannelGetExistingWhiteBlackMembersParam)
 根据成员ID查询已存在的白/黑名单成员
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -676,6 +791,10 @@ getExistingWhiteBlackMembers(param: QChatChannelGetExistingWhiteBlackMembersPara
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:334
+
 ___
 
 ### channelSearchByPage
@@ -686,6 +805,7 @@ ___
 
 channelSearchByPage(param: QChatChannelSearchByPageParam)
 根据关键字搜索频道列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -699,6 +819,10 @@ channelSearchByPage(param: QChatChannelSearchByPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:353
+
 ___
 
 ### channelMemberSearch
@@ -709,6 +833,7 @@ ___
 
 channelMemberSearch(param: QChatChannelMemberSearchParam)
 根据关键字搜索频道成员列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -722,6 +847,10 @@ channelMemberSearch(param: QChatChannelMemberSearchParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:372
+
 ___
 
 ### updateRTCInfo
@@ -732,6 +861,7 @@ ___
 
 updateRTCInfo(param: QChatChannelUpdateRTCInfoParam)
 更新频道RTC信息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -745,6 +875,10 @@ updateRTCInfo(param: QChatChannelUpdateRTCInfoParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:391
+
 ___
 
 ### getRTCInfo
@@ -755,6 +889,7 @@ ___
 
 getRTCInfo(param: QChatChannelGetRTCInfoParam)
 查询频道RTC信息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -768,6 +903,10 @@ getRTCInfo(param: QChatChannelGetRTCInfoParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:410
+
 ___
 
 ### getRTCOnlineMembers
@@ -778,6 +917,7 @@ ___
 
 getRTCOnlineMembers(param: QChatChannelGetRTCOnlineMembersParam)
 查询频道RTC在线成员列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -791,6 +931,10 @@ getRTCOnlineMembers(param: QChatChannelGetRTCOnlineMembersParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel.ts:429
+
 ## Properties
 
 ### instance
@@ -799,7 +943,7 @@ void
 
 #### Defined in
 
-[ts/qchat/channel.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/channel.ts#L53)
+ts/qchat/channel.ts:53
 
 ## Constructors
 
@@ -810,3 +954,7 @@ void
 #### Overrides
 
 EventEmitter&lt;QChatChannelEvents\&gt;.constructor
+
+#### Defined in
+
+ts/qchat/channel.ts:54

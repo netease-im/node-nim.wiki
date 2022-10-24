@@ -37,6 +37,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:105
+
 ___
 
 ### QueryStickTopSessionList
@@ -52,6 +56,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:107
 
 ___
 
@@ -72,6 +80,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:109
+
 ___
 
 ### UpdateToStickTopSession
@@ -91,6 +103,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:111
+
 ___
 
 ### CancelToStickTopSession
@@ -108,6 +124,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:113
 
 ___
 
@@ -127,6 +147,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:115
+
 ___
 
 ### QueryAllRecentSessionAsync
@@ -144,6 +168,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:117
 
 ___
 
@@ -164,6 +192,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:119
+
 ___
 
 ### DeleteAllRecentSession
@@ -180,6 +212,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:121
 
 ___
 
@@ -200,6 +236,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:123
+
 ___
 
 ### SetUnreadCountZeroAsync
@@ -219,6 +259,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:125
+
 ___
 
 ### SetMultiUnreadCountZeroAsync
@@ -236,6 +280,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:127
 
 ___
 
@@ -257,6 +305,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:129
+
 ___
 
 ### SetSessionExtendData
@@ -277,6 +329,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:131
+
 ___
 
 ### SetAllUnreadCountZeroAsync
@@ -293,6 +349,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:133
 
 ___
 
@@ -313,6 +373,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:135
+
 ___
 
 ### QueryHasmoreRoammsg
@@ -331,6 +395,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:137
+
 ___
 
 ### QueryAllHasmoreRoammsg
@@ -346,6 +414,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:139
 
 ___
 
@@ -364,6 +436,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/session_def.ts:141
+
 ___
 
 ### DeleteHasmoreRoammsg
@@ -381,3 +457,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/session_def.ts:143

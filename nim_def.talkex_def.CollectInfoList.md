@@ -12,8 +12,8 @@
 
 ### list
 
-• **list**: [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)[]
+• `Optional` **list**: [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo)[]
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:16](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L16)
+ts/nim_def/talkex_def.ts:16

@@ -19,46 +19,46 @@ QChatServerRejectApplyParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:371](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L371)
+ts/qchat_def/server_def.ts:395
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 申请人id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:373](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L373)
+ts/qchat_def/server_def.ts:397
 
 ___
 
 ### postscript
 
-• **postscript**: `string`
+• `Optional` **postscript**: `string`
 
 附言
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:375](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L375)
+ts/qchat_def/server_def.ts:399
 
 ___
 
 ### request\_id
 
-• **request\_id**: `number`
+• `Optional` **request\_id**: `number`
 
 请求ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:377](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L377)
+ts/qchat_def/server_def.ts:401

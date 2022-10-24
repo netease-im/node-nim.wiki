@@ -20,58 +20,58 @@ QChatChannelUpdateWhiteBlackRoleParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:442](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L442)
+ts/qchat_def/channel_def.ts:440
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:444](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L444)
+ts/qchat_def/channel_def.ts:442
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 身份组id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:446](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L446)
+ts/qchat_def/channel_def.ts:444
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
+• `Optional` **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 
 白/黑名单类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:448](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L448)
+ts/qchat_def/channel_def.ts:446
 
 ___
 
 ### ope\_type
 
-• **ope\_type**: [`NIMQChatChannelWhiteBlackOpeType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackOpeType)
+• `Optional` **ope\_type**: [`NIMQChatChannelWhiteBlackOpeType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackOpeType)
 
 操作类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:450](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L450)
+ts/qchat_def/channel_def.ts:448

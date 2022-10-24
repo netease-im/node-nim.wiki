@@ -17,22 +17,22 @@ QChatUpdateMessageResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:243](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L243)
+ts/qchat_def/message_def.ts:250
 
 ___
 
 ### message
 
-• **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+• `Optional` **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
 
 消息体
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:245](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L245)
+ts/qchat_def/message_def.ts:252

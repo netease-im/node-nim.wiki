@@ -18,34 +18,34 @@ QChatServerApplyParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:347](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L347)
+ts/qchat_def/server_def.ts:371
 
 ___
 
 ### ttl
 
-• **ttl**: `number`
+• `Optional` **ttl**: `number`
 
 请求生存时间 ms
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:349](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L349)
+ts/qchat_def/server_def.ts:373
 
 ___
 
 ### postscript
 
-• **postscript**: `string`
+• `Optional` **postscript**: `string`
 
 附言
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:351](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L351)
+ts/qchat_def/server_def.ts:375

@@ -25,6 +25,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/global_def.ts:63
+
 ___
 
 ### SetExceptionReportCallback
@@ -41,6 +45,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/global_def.ts:65
 
 ___
 
@@ -61,6 +69,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/global_def.ts:67
 
 ___
 
@@ -83,6 +95,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/global_def.ts:69
+
 ___
 
 ### GetSDKCachedFileInfoAsync
@@ -102,6 +118,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/global_def.ts:71
 
 ___
 
@@ -123,6 +143,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/global_def.ts:73
+
 ___
 
 ### SDKFeedbackAsync
@@ -141,6 +165,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/global_def.ts:75
+
 ___
 
 ### UploadSDKLog
@@ -157,3 +185,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/global_def.ts:77

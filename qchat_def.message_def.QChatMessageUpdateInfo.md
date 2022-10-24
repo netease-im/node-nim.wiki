@@ -23,90 +23,90 @@ QChatMessageUpdateInfo 更新消息时需要指定的参数
 
 ### postscript
 
-• **postscript**: `string`
+• `Optional` **postscript**: `string`
 
 操作附言
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:16](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L16)
+ts/qchat_def/message_def.ts:19
 
 ___
 
 ### extension
 
-• **extension**: `string`
+• `Optional` **extension**: `string`
 
 操作扩展字段
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L18)
+ts/qchat_def/message_def.ts:21
 
 ___
 
 ### push\_content
 
-• **push\_content**: `string`
+• `Optional` **push\_content**: `string`
 
 推送文案
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L20)
+ts/qchat_def/message_def.ts:23
 
 ___
 
 ### push\_payload
 
-• **push\_payload**: `string`
+• `Optional` **push\_payload**: `string`
 
 推送payload
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:22](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L22)
+ts/qchat_def/message_def.ts:25
 
 ___
 
 ### env
 
-• **env**: `string`
+• `Optional` **env**: `string`
 
 环境变量，用于指向不同的抄送、第三方回调等配置
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L24)
+ts/qchat_def/message_def.ts:27
 
 ___
 
 ### route\_enable
 
-• **route\_enable**: `boolean`
+• `Optional` **route\_enable**: `boolean`
 
 是否需要抄送
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L26)
+ts/qchat_def/message_def.ts:29
 
 ___
 
 ### operator\_id
 
-• **operator\_id**: `string`
+• `Optional` **operator\_id**: `string`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L28)
+ts/qchat_def/message_def.ts:31
 
 ___
 
 ### operator\_client\_type
 
-• **operator\_client\_type**: `number`
+• `Optional` **operator\_client\_type**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L29)
+ts/qchat_def/message_def.ts:32

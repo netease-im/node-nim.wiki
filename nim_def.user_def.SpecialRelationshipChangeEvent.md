@@ -13,18 +13,18 @@
 
 ### type\_
 
-• **type\_**: [`NIMUserSpecialRelationshipChangeType`](../wiki/nim_def.user_def.NIMUserSpecialRelationshipChangeType)
+• `Optional` **type\_**: [`NIMUserSpecialRelationshipChangeType`](../wiki/nim_def.user_def.NIMUserSpecialRelationshipChangeType)
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:45](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L45)
+ts/nim_def/user_def.ts:45
 
 ___
 
 ### content\_
 
-• **content\_**: `object`
+• `Optional` **content\_**: `object`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L46)
+ts/nim_def/user_def.ts:46

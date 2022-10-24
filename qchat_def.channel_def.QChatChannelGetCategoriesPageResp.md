@@ -14,34 +14,34 @@
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:207](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L207)
+ts/qchat_def/channel_def.ts:205
 
 ___
 
 ### page\_info
 
-• **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
+• `Optional` **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
 
 分页信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:209](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L209)
+ts/qchat_def/channel_def.ts:207
 
 ___
 
 ### categories
 
-• **categories**: [`QChatChannelCategoryInfo`](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo)[]
+• `Optional` **categories**: [`QChatChannelCategoryInfo`](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo)[]
 
 分类信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:211](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L211)
+ts/qchat_def/channel_def.ts:209

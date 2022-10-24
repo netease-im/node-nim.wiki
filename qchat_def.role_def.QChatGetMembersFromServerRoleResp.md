@@ -17,20 +17,20 @@ QChatGetMembersFromServerRoleResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果，@see NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L49)
+ts/qchat_def/role_def.ts:50
 
 ___
 
 ### members
 
-• **members**: [`QChatRoleMemberInfo`](../wiki/qchat_def.public_def.QChatRoleMemberInfo)[]
+• `Optional` **members**: [`QChatRoleMemberInfo`](../wiki/qchat_def.public_def.QChatRoleMemberInfo)[]
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L50)
+ts/qchat_def/role_def.ts:51

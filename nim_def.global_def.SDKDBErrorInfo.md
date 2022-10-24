@@ -16,48 +16,48 @@
 
 ### db\_name\_
 
-• **db\_name\_**: `string`
+• `Optional` **db\_name\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L47)
+ts/nim_def/global_def.ts:47
 
 ___
 
 ### error\_code\_
 
-• **error\_code\_**: `number`
+• `Optional` **error\_code\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:48](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L48)
+ts/nim_def/global_def.ts:48
 
 ___
 
 ### operation\_
 
-• **operation\_**: [`NIMDBOperation`](../wiki/nim_def.global_def.NIMDBOperation)
+• `Optional` **operation\_**: [`NIMDBOperation`](../wiki/nim_def.global_def.NIMDBOperation)
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L49)
+ts/nim_def/global_def.ts:49
 
 ___
 
 ### description\_
 
-• **description\_**: `string`
+• `Optional` **description\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L50)
+ts/nim_def/global_def.ts:50
 
 ___
 
 ### attach\_
 
-• **attach\_**: `string`
+• `Optional` **attach\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L51)
+ts/nim_def/global_def.ts:51

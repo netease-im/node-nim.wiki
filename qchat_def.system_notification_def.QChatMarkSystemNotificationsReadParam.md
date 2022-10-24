@@ -17,18 +17,18 @@ QChatMarkSystemNotificationsReadParam
 
 ### cb
 
-• **cb**: [`MarkReadSystemNotificationCallback`](../wiki/qchat_def.system_notification_def#markreadsystemnotificationcallback)
+• `Optional` **cb**: [`MarkReadSystemNotificationCallback`](../wiki/qchat_def.system_notification_def#markreadsystemnotificationcallback)
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L181)
+ts/qchat_def/system_notification_def.ts:181
 
 ___
 
 ### mark\_read\_infos
 
-• **mark\_read\_infos**: [`NIMQChatSystemNotificationMarkReadInfo`](../wiki/qchat_def.system_notification_def.NIMQChatSystemNotificationMarkReadInfo)[]
+• `Optional` **mark\_read\_infos**: [`NIMQChatSystemNotificationMarkReadInfo`](../wiki/qchat_def.system_notification_def.NIMQChatSystemNotificationMarkReadInfo)[]
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:182](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L182)
+ts/qchat_def/system_notification_def.ts:182

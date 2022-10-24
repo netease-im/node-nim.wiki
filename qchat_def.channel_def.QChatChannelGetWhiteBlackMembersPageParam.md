@@ -20,58 +20,58 @@ QChatChannelGetWhiteBlackMembersPageParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:490](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L490)
+ts/qchat_def/channel_def.ts:488
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:492](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L492)
+ts/qchat_def/channel_def.ts:490
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
+• `Optional` **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 
 白/黑名单类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:494](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L494)
+ts/qchat_def/channel_def.ts:492
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:496](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L496)
+ts/qchat_def/channel_def.ts:494
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:498](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L498)
+ts/qchat_def/channel_def.ts:496

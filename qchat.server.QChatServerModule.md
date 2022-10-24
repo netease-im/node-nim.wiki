@@ -27,6 +27,8 @@
 - [deleteServer](../wiki/qchat.server.QChatServerModule#deleteserver)
 - [updateServer](../wiki/qchat.server.QChatServerModule#updateserver)
 - [subscribe](../wiki/qchat.server.QChatServerModule#subscribe)
+- [subscribeAllChannel](../wiki/qchat.server.QChatServerModule#subscribeallchannel)
+- [markRead](../wiki/qchat.server.QChatServerModule#markread)
 - [getServers](../wiki/qchat.server.QChatServerModule#getservers)
 - [getServersByPage](../wiki/qchat.server.QChatServerModule#getserversbypage)
 - [invite](../wiki/qchat.server.QChatServerModule#invite)
@@ -75,6 +77,10 @@ listeners.
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -103,6 +109,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -124,6 +134,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -153,6 +167,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -184,6 +202,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -211,6 +233,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -241,6 +267,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -273,6 +303,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -302,6 +336,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -324,6 +362,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -336,6 +378,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/qchat/server.ts:75
+
 ___
 
 ### createServer
@@ -346,6 +392,7 @@ ___
 
 createServer(param: QChatServerCreateParam)
 创建服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -359,6 +406,10 @@ createServer(param: QChatServerCreateParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:83
+
 ___
 
 ### deleteServer
@@ -369,6 +420,7 @@ ___
 
 deleteServer(param: QChatServerDeleteParam)
 删除服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -382,6 +434,10 @@ deleteServer(param: QChatServerDeleteParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:102
+
 ___
 
 ### updateServer
@@ -392,6 +448,7 @@ ___
 
 updateServer(param: QChatServerUpdateParam)
 更新服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -405,6 +462,10 @@ updateServer(param: QChatServerUpdateParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:121
+
 ___
 
 ### subscribe
@@ -415,6 +476,7 @@ ___
 
 subscribe(param: QChatServerSubscribeParam)
 订阅指定服务器下的系统通知消息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -428,6 +490,66 @@ subscribe(param: QChatServerSubscribeParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:140
+
+___
+
+### subscribeAllChannel
+
+▸ **subscribeAllChannel**(`param`): `Promise`<[`QChatServerSubscribeAllChannelResp`](../wiki/qchat_def.server_def.QChatServerSubscribeAllChannelResp)\>
+
+**`Fn`**
+
+subscribeAllChannel(param: QChatServerSubscribeAllChannelParam)
+订阅服务器下所有频道的消息
+@param[in] param 接口参数
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`QChatServerSubscribeAllChannelParam`](../wiki/qchat_def.server_def.QChatServerSubscribeAllChannelParam) |
+
+#### Returns
+
+`Promise`<[`QChatServerSubscribeAllChannelResp`](../wiki/qchat_def.server_def.QChatServerSubscribeAllChannelResp)\>
+
+void
+
+#### Defined in
+
+ts/qchat/server.ts:159
+
+___
+
+### markRead
+
+▸ **markRead**(`param`): `Promise`<[`QChatServerMarkReadResp`](../wiki/qchat_def.server_def.QChatServerMarkReadResp)\>
+
+**`Fn`**
+
+void MarkRead(const QChatServerMarkReadParam& param)
+标记服务器下所有频道的消息为已读
+@param[in] param 接口参数
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`QChatServerMarkReadParam`](../wiki/qchat_def.server_def.QChatServerMarkReadParam) |
+
+#### Returns
+
+`Promise`<[`QChatServerMarkReadResp`](../wiki/qchat_def.server_def.QChatServerMarkReadResp)\>
+
+void
+
+#### Defined in
+
+ts/qchat/server.ts:178
+
 ___
 
 ### getServers
@@ -438,6 +560,7 @@ ___
 
 getServers(param: QChatServerGetServersParam)
 查询服务器列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -451,6 +574,10 @@ getServers(param: QChatServerGetServersParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:197
+
 ___
 
 ### getServersByPage
@@ -461,6 +588,7 @@ ___
 
 getServersByPage(param: QChatServerGetServersPageParam)
 查询服务器列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -474,6 +602,10 @@ getServersByPage(param: QChatServerGetServersPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:216
+
 ___
 
 ### invite
@@ -484,6 +616,7 @@ ___
 
 invite(param: QChatServerInviteParam)
 邀请用户加入服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -497,6 +630,10 @@ invite(param: QChatServerInviteParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:235
+
 ___
 
 ### acceptInvite
@@ -507,6 +644,7 @@ ___
 
 acceptInvite(param: QChatServerAcceptInviteParam)
 接受加入服务器邀请
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -520,6 +658,10 @@ acceptInvite(param: QChatServerAcceptInviteParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:254
+
 ___
 
 ### rejectInvite
@@ -530,6 +672,7 @@ ___
 
 rejectInvite(param: QChatServerRejectInviteParam)
 拒绝加入服务器邀请
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -543,6 +686,10 @@ rejectInvite(param: QChatServerRejectInviteParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:273
+
 ___
 
 ### apply
@@ -553,6 +700,7 @@ ___
 
 apply(param: QChatServerApplyParam)
 申请加入服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -566,6 +714,10 @@ apply(param: QChatServerApplyParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:292
+
 ___
 
 ### acceptApply
@@ -576,6 +728,7 @@ ___
 
 acceptApply(param: QChatServerAcceptApplyParam)
 同意加入服务器申请
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -589,6 +742,10 @@ acceptApply(param: QChatServerAcceptApplyParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:311
+
 ___
 
 ### rejectApply
@@ -599,6 +756,7 @@ ___
 
 rejectApply(param: QChatServerRejectApplyParam)
 拒绝加入服务器申请
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -612,6 +770,10 @@ rejectApply(param: QChatServerRejectApplyParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:330
+
 ___
 
 ### kick
@@ -622,6 +784,7 @@ ___
 
 kick(param: QChatServerKickParam)
 将指定用户踢出服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -635,6 +798,10 @@ kick(param: QChatServerKickParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:349
+
 ___
 
 ### leave
@@ -645,6 +812,7 @@ ___
 
 leave(param: QChatServerLeaveParam)
 离开指定服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -658,6 +826,10 @@ leave(param: QChatServerLeaveParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:368
+
 ___
 
 ### updateMemberInfo
@@ -668,6 +840,7 @@ ___
 
 updateMemberInfo(param: QChatServerUpdateMemberInfoParam)
 更新服务器成员信息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -681,6 +854,10 @@ updateMemberInfo(param: QChatServerUpdateMemberInfoParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:387
+
 ___
 
 ### getServerMembers
@@ -691,6 +868,7 @@ ___
 
 getServerMembers(param: QChatServerGetMembersParam)
 查询服务器成员列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -704,6 +882,10 @@ getServerMembers(param: QChatServerGetMembersParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:406
+
 ___
 
 ### getServerMembersByPage
@@ -714,6 +896,7 @@ ___
 
 getServerMembersByPage(param: QChatServerGetMembersPageParam)
 查询服务器成员列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -727,6 +910,10 @@ getServerMembersByPage(param: QChatServerGetMembersPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:425
+
 ___
 
 ### banMember
@@ -737,6 +924,7 @@ ___
 
 banMember(param: QChatServerBanMemberParam)
 封禁服务器成员
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -750,6 +938,10 @@ banMember(param: QChatServerBanMemberParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:444
+
 ___
 
 ### unbanMember
@@ -760,6 +952,7 @@ ___
 
 unbanMember(param: QChatServerUnbanMemberParam)
 解封服务器成员
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -773,6 +966,10 @@ unbanMember(param: QChatServerUnbanMemberParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:463
+
 ___
 
 ### getBannedMembersByPage
@@ -783,6 +980,7 @@ ___
 
 getBannedMembersByPage(param: QChatServerGetBannedMembersPageParam)
 查询服务器封禁成员列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -796,6 +994,10 @@ getBannedMembersByPage(param: QChatServerGetBannedMembersPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:482
+
 ___
 
 ### serverSearchByPage
@@ -806,6 +1008,7 @@ ___
 
 serverSearchByPage(param: QChatServerSearchPageParam)
 根据关键字搜索服务器(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -819,6 +1022,10 @@ serverSearchByPage(param: QChatServerSearchPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:501
+
 ___
 
 ### serverMemberSearch
@@ -829,6 +1036,7 @@ ___
 
 serverMemberSearch(param: QChatServerMemberSearchParam)
 根据关键字搜索服务器成员
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -842,6 +1050,10 @@ serverMemberSearch(param: QChatServerMemberSearchParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:520
+
 ___
 
 ### generateInviteCode
@@ -852,6 +1064,7 @@ ___
 
 generateInviteCode(param: QChatServerGenerateInviteCodeParam)
 生成服务器邀请码
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -865,6 +1078,10 @@ generateInviteCode(param: QChatServerGenerateInviteCodeParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:539
+
 ___
 
 ### joinByInviteCode
@@ -875,6 +1092,7 @@ ___
 
 joinByInviteCode(param: QChatServerJoinByInviteCodeParam)
 通过邀请码加入服务器
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -888,6 +1106,10 @@ joinByInviteCode(param: QChatServerJoinByInviteCodeParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:558
+
 ___
 
 ### getInviteApplyRecordOfServer
@@ -898,6 +1120,7 @@ ___
 
 getInviteApplyRecordOfServer(param: QChatServerGetInviteApplyRecordOfServerParam)
 查询服务器下邀请申请历史
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -911,6 +1134,10 @@ getInviteApplyRecordOfServer(param: QChatServerGetInviteApplyRecordOfServerParam
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:577
+
 ___
 
 ### getInviteApplyRecordOfSelf
@@ -921,6 +1148,7 @@ ___
 
 getInviteApplyRecordOfSelf(param: QChatServerGetInviteApplyRecordOfSelfParam)
 查询自己邀请申请历史
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -934,6 +1162,10 @@ getInviteApplyRecordOfSelf(param: QChatServerGetInviteApplyRecordOfSelfParam)
 
 void
 
+#### Defined in
+
+ts/qchat/server.ts:596
+
 ## Properties
 
 ### instance
@@ -942,7 +1174,7 @@ void
 
 #### Defined in
 
-[ts/qchat/server.ts:65](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/server.ts#L65)
+ts/qchat/server.ts:69
 
 ## Constructors
 
@@ -953,3 +1185,7 @@ void
 #### Overrides
 
 EventEmitter&lt;QChatServerEvents\&gt;.constructor
+
+#### Defined in
+
+ts/qchat/server.ts:70

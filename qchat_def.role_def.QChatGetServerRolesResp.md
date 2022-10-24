@@ -18,34 +18,34 @@ QChatGetServerRolesResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果，@see NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L36)
+ts/qchat_def/role_def.ts:37
 
 ___
 
 ### role\_infos
 
-• **role\_infos**: [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)[]
+• `Optional` **role\_infos**: [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)[]
 
 返回查询的所有身份组信息
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L38)
+ts/qchat_def/role_def.ts:39
 
 ___
 
 ### joined\_roles
 
-• **joined\_roles**: [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)[]
+• `Optional` **joined\_roles**: [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)[]
 
 自己已经加入的身份组列表
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L40)
+ts/qchat_def/role_def.ts:41

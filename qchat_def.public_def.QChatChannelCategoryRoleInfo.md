@@ -23,142 +23,142 @@
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:689](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L689)
+ts/qchat_def/public_def.ts:696
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 身份组id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:691](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L691)
+ts/qchat_def/public_def.ts:698
 
 ___
 
 ### role\_name
 
-• **role\_name**: `string`
+• `Optional` **role\_name**: `string`
 
 身份组名称
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:693](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L693)
+ts/qchat_def/public_def.ts:700
 
 ___
 
 ### role\_icon
 
-• **role\_icon**: `string`
+• `Optional` **role\_icon**: `string`
 
 身份组图片 URL
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:695](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L695)
+ts/qchat_def/public_def.ts:702
 
 ___
 
 ### extension
 
-• **extension**: `string`
+• `Optional` **extension**: `string`
 
 身份组扩展字段
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:697](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L697)
+ts/qchat_def/public_def.ts:704
 
 ___
 
 ### permissions
 
-• **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
+• `Optional` **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
 
 身份组权限设定
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:699](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L699)
+ts/qchat_def/public_def.ts:706
 
 ___
 
 ### role\_type
 
-• **role\_type**: [`NIMQChatRoleType`](../wiki/qchat_def.public_def.NIMQChatRoleType)
+• `Optional` **role\_type**: [`NIMQChatRoleType`](../wiki/qchat_def.public_def.NIMQChatRoleType)
 
 身份组类型 1 表示 Everyone，2 表示定制身份组
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:701](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L701)
+ts/qchat_def/public_def.ts:708
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 身份组创建时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:703](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L703)
+ts/qchat_def/public_def.ts:710
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 身份组修改时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:705](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L705)
+ts/qchat_def/public_def.ts:712
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 频道分组 ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:707](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L707)
+ts/qchat_def/public_def.ts:714
 
 ___
 
 ### parent\_role\_id
 
-• **parent\_role\_id**: `number`
+• `Optional` **parent\_role\_id**: `number`
 
 继承的服务器身份组 ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:709](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L709)
+ts/qchat_def/public_def.ts:716
 
 ___
 
 ### valid\_flag
 
-• **valid\_flag**: `boolean`
+• `Optional` **valid\_flag**: `boolean`
 
 有效标志
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:711](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L711)
+ts/qchat_def/public_def.ts:718

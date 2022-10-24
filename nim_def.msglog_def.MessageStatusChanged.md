@@ -14,28 +14,28 @@
 
 ### status\_
 
-• **status\_**: [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus)
+• `Optional` **status\_**: [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:303](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L303)
+ts/nim_def/msglog_def.ts:303
 
 ___
 
 ### talk\_id\_
 
-• **talk\_id\_**: `string`
+• `Optional` **talk\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:304](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L304)
+ts/nim_def/msglog_def.ts:304
 
 ___
 
 ### msg\_timetag\_
 
-• **msg\_timetag\_**: `number`
+• `Optional` **msg\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:305](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L305)
+ts/nim_def/msglog_def.ts:305

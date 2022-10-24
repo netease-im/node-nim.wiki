@@ -24,128 +24,128 @@
 
 ### low\_limit
 
-• **low\_limit**: `number`
+• `Optional` **low\_limit**: `number`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L18)
+ts/nim_def/nos_def.ts:18
 
 ___
 
 ### low\_time
 
-• **low\_time**: `number`
+• `Optional` **low\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L19)
+ts/nim_def/nos_def.ts:19
 
 ___
 
 ### timeout
 
-• **timeout**: `number`
+• `Optional` **timeout**: `number`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L20)
+ts/nim_def/nos_def.ts:20
 
 ___
 
 ### task\_id
 
-• **task\_id**: `string`
+• `Optional` **task\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L21)
+ts/nim_def/nos_def.ts:21
 
 ___
 
 ### continue\_trans
 
-• **continue\_trans**: `boolean`
+• `Optional` **continue\_trans**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:22](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L22)
+ts/nim_def/nos_def.ts:22
 
 ___
 
 ### download\_filesize
 
-• **download\_filesize**: `number`
+• `Optional` **download\_filesize**: `number`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L23)
+ts/nim_def/nos_def.ts:23
 
 ___
 
 ### saveas\_filepath
 
-• **saveas\_filepath**: `string`
+• `Optional` **saveas\_filepath**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L24)
+ts/nim_def/nos_def.ts:24
 
 ___
 
 ### upload\_type
 
-• **upload\_type**: [`NIMNosUploadType`](../wiki/nim_def.nos_def.NIMNosUploadType)
+• `Optional` **upload\_type**: [`NIMNosUploadType`](../wiki/nim_def.nos_def.NIMNosUploadType)
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L25)
+ts/nim_def/nos_def.ts:25
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L26)
+ts/nim_def/nos_def.ts:26
 
 ___
 
 ### source\_type
 
-• **source\_type**: [`NIMDocTranscodingFileType`](../wiki/nim_def.doc_trans_def.NIMDocTranscodingFileType)
+• `Optional` **source\_type**: [`NIMDocTranscodingFileType`](../wiki/nim_def.doc_trans_def.NIMDocTranscodingFileType)
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L27)
+ts/nim_def/nos_def.ts:27
 
 ___
 
 ### pic\_type
 
-• **pic\_type**: [`NIMDocTranscodingImageType`](../wiki/nim_def.doc_trans_def.NIMDocTranscodingImageType)
+• `Optional` **pic\_type**: [`NIMDocTranscodingImageType`](../wiki/nim_def.doc_trans_def.NIMDocTranscodingImageType)
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L28)
+ts/nim_def/nos_def.ts:28
 
 ___
 
 ### doc\_trans\_ext
 
-• **doc\_trans\_ext**: `string`
+• `Optional` **doc\_trans\_ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L29)
+ts/nim_def/nos_def.ts:29
 
 ___
 
 ### upload\_tag
 
-• **upload\_tag**: `string`
+• `Optional` **upload\_tag**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:30](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L30)
+ts/nim_def/nos_def.ts:30

@@ -20,48 +20,48 @@ QChatGetChannelCategoryMemberRolesPageParam
 
 ### cb
 
-• **cb**: [`QChatGetChannelCategoryMemberRolesPageCallback`](../wiki/qchat_def.role_def#qchatgetchannelcategorymemberrolespagecallback)
+• `Optional` **cb**: [`QChatGetChannelCategoryMemberRolesPageCallback`](../wiki/qchat_def.role_def#qchatgetchannelcategorymemberrolespagecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:496](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L496)
+ts/qchat_def/role_def.ts:511
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:497](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L497)
+ts/qchat_def/role_def.ts:512
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:498](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L498)
+ts/qchat_def/role_def.ts:513
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:499](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L499)
+ts/qchat_def/role_def.ts:514
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:500](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L500)
+ts/qchat_def/role_def.ts:515

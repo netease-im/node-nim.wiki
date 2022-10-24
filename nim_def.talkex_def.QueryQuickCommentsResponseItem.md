@@ -13,18 +13,18 @@
 
 ### message\_client\_id
 
-• **message\_client\_id**: `string`
+• `Optional` **message\_client\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L63)
+ts/nim_def/talkex_def.ts:63
 
 ___
 
 ### quick\_comment\_list
 
-• **quick\_comment\_list**: [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo)[]
+• `Optional` **quick\_comment\_list**: [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo)[]
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L64)
+ts/nim_def/talkex_def.ts:64

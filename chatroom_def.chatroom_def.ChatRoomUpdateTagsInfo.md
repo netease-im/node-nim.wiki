@@ -15,46 +15,46 @@
 
 ### tags\_
 
-• **tags\_**: `string`[]
+• `Optional` **tags\_**: `string`[]
 
 标签
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:387](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L387)
+ts/chatroom_def/chatroom_def.ts:414
 
 ___
 
 ### notify\_target\_tags\_
 
-• **notify\_target\_tags\_**: `string`
+• `Optional` **notify\_target\_tags\_**: `string`
 
 更新标签的通知的目标标签，是一个标签表达式
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:389](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L389)
+ts/chatroom_def/chatroom_def.ts:416
 
 ___
 
 ### need\_notify\_
 
-• **need\_notify\_**: `number`
+• `Optional` **need\_notify\_**: `number`
 
 1表示需要通知，如果需要通知，则会产生一条通知
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:391](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L391)
+ts/chatroom_def/chatroom_def.ts:418
 
 ___
 
 ### ext\_
 
-• **ext\_**: `string`
+• `Optional` **ext\_**: `string`
 
 通知扩展字段
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:393](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L393)
+ts/chatroom_def/chatroom_def.ts:420

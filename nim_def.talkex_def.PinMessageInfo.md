@@ -23,118 +23,118 @@
 
 ### id
 
-• **id**: `string`
+• `Optional` **id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:72](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L72)
+ts/nim_def/talkex_def.ts:72
 
 ___
 
 ### session\_id
 
-• **session\_id**: `string`
+• `Optional` **session\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:73](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L73)
+ts/nim_def/talkex_def.ts:73
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:74](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L74)
+ts/nim_def/talkex_def.ts:74
 
 ___
 
 ### client\_id
 
-• **client\_id**: `string`
+• `Optional` **client\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:75](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L75)
+ts/nim_def/talkex_def.ts:75
 
 ___
 
 ### to\_type
 
-• **to\_type**: `number`
+• `Optional` **to\_type**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:76](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L76)
+ts/nim_def/talkex_def.ts:76
 
 ___
 
 ### from\_account
 
-• **from\_account**: `string`
+• `Optional` **from\_account**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:77](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L77)
+ts/nim_def/talkex_def.ts:77
 
 ___
 
 ### to\_account
 
-• **to\_account**: `string`
+• `Optional` **to\_account**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:78](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L78)
+ts/nim_def/talkex_def.ts:78
 
 ___
 
 ### message\_time
 
-• **message\_time**: `number`
+• `Optional` **message\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:79](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L79)
+ts/nim_def/talkex_def.ts:79
 
 ___
 
 ### operator\_account
 
-• **operator\_account**: `string`
+• `Optional` **operator\_account**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:80](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L80)
+ts/nim_def/talkex_def.ts:80
 
 ___
 
 ### ext
 
-• **ext**: `string`
+• `Optional` **ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:81](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L81)
+ts/nim_def/talkex_def.ts:81
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:82](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L82)
+ts/nim_def/talkex_def.ts:82
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:83](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L83)
+ts/nim_def/talkex_def.ts:83

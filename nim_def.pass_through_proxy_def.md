@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[ts/nim_def/pass_through_proxy_def.ts:10](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/pass_through_proxy_def.ts#L10)
+ts/nim_def/pass_through_proxy_def.ts:10
 
 ___
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/pass_through_proxy_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/pass_through_proxy_def.ts#L11)
+ts/nim_def/pass_through_proxy_def.ts:11

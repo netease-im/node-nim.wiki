@@ -55,6 +55,10 @@ listeners.
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -83,6 +87,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -104,6 +112,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -133,6 +145,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -164,6 +180,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -191,6 +211,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -221,6 +245,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -253,6 +281,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -282,6 +314,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -304,6 +340,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -316,11 +356,15 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim/friend.ts:28
+
 ___
 
 ### request
 
-▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+▸ **request**(`accid`, `verify_type`, `msg`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 添加、验证好友
 
@@ -344,15 +388,19 @@ ___
 
 #### Returns
 
-`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/friend.ts:46
 
 ___
 
 ### delete
 
-▸ **delete**(`accid`, `option`, `cb`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+▸ **delete**(`accid`, `option`, `cb`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 删除好友
 
@@ -374,15 +422,19 @@ ___
 
 #### Returns
 
-`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/friend.ts:79
 
 ___
 
 ### update
 
-▸ **update**(`profile`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+▸ **update**(`profile`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 更新好友资料
 
@@ -404,9 +456,13 @@ ___
 
 #### Returns
 
-`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/friend.ts:106
 
 ___
 
@@ -435,6 +491,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/friend.ts:134
+
 ___
 
 ### getFriendProfile
@@ -457,11 +517,15 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/friend.ts:151
+
 ___
 
 ### queryFriendListByKeyword
 
-▸ **queryFriendListByKeyword**(`keyword`, `cb`, `jsonExtension`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
+▸ **queryFriendListByKeyword**(`keyword`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
 
 增量获取好友列表
 
@@ -481,9 +545,13 @@ ___
 
 #### Returns
 
-`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
+`Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile)[]]\>
 
 boolean 返回 true 表示发送查询请求成功，返回 false 表示关键字为空
+
+#### Defined in
+
+ts/nim/friend.ts:176
 
 ## Properties
 
@@ -493,7 +561,7 @@ boolean 返回 true 表示发送查询请求成功，返回 false 表示关键�
 
 #### Defined in
 
-[ts/nim/friend.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/friend.ts#L21)
+ts/nim/friend.ts:21
 
 ## Constructors
 
@@ -504,3 +572,7 @@ boolean 返回 true 表示发送查询请求成功，返回 false 表示关键�
 #### Overrides
 
 EventEmitter&lt;NIMFriendEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/friend.ts:22

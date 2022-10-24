@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:322](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L322)
+ts/qchat_def/public_def.ts:329
 
 ___
 
@@ -32,7 +32,7 @@ app secret鉴权方式
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:324](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L324)
+ts/qchat_def/public_def.ts:331
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:326](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L326)
+ts/qchat_def/public_def.ts:333

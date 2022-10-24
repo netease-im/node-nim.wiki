@@ -14,28 +14,28 @@
 
 ### file\_path\_
 
-• **file\_path\_**: `string`
+• `Optional` **file\_path\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:45](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L45)
+ts/nim_def/nos_def.ts:45
 
 ___
 
 ### call\_id\_
 
-• **call\_id\_**: `string`
+• `Optional` **call\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L46)
+ts/nim_def/nos_def.ts:46
 
 ___
 
 ### res\_id\_
 
-• **res\_id\_**: `string`
+• `Optional` **res\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L47)
+ts/nim_def/nos_def.ts:47

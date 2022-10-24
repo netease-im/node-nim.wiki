@@ -17,22 +17,22 @@ QChatServerGenerateInviteCodeParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:524](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L524)
+ts/qchat_def/server_def.ts:548
 
 ___
 
 ### ttl
 
-• **ttl**: `number`
+• `Optional` **ttl**: `number`
 
 请求生存时间 ms
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:526](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L526)
+ts/qchat_def/server_def.ts:550

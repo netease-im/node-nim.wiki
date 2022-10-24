@@ -20,106 +20,106 @@
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 server id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:80](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L80)
+ts/qchat_def/channel_def.ts:80
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 category id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:82](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L82)
+ts/qchat_def/channel_def.ts:82
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 名称
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:84](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L84)
+ts/qchat_def/channel_def.ts:84
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 自定义字段
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L86)
+ts/qchat_def/channel_def.ts:86
 
 ___
 
 ### owner
 
-• **owner**: `string`
+• `Optional` **owner**: `string`
 
 拥有者
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L88)
+ts/qchat_def/channel_def.ts:88
 
 ___
 
 ### view\_mode
 
-• **view\_mode**: [`NIMQChatChannelViewMode`](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
+• `Optional` **view\_mode**: [`NIMQChatChannelViewMode`](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
 
 查看模式
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:90](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L90)
+ts/qchat_def/channel_def.ts:90
 
 ___
 
 ### valid\_flag
 
-• **valid\_flag**: `boolean`
+• `Optional` **valid\_flag**: `boolean`
 
 有效标记，false:无效 true:有效
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:92](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L92)
+ts/qchat_def/channel_def.ts:92
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 创建时间
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:94](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L94)
+ts/qchat_def/channel_def.ts:94
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 更新时间
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:96](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L96)
+ts/qchat_def/channel_def.ts:96

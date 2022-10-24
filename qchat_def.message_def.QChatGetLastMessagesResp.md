@@ -17,22 +17,22 @@ QChatGetLastMessagesResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:259](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L259)
+ts/qchat_def/message_def.ts:266
 
 ___
 
 ### messages
 
-• **messages**: `Map`<`number`, [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)\>
+• `Optional` **messages**: `Map`<`number`, [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)\>
 
 消息列表, key为channel_id
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:261](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L261)
+ts/qchat_def/message_def.ts:268

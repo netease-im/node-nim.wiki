@@ -17,3 +17,7 @@
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/data_sync_def.ts:21

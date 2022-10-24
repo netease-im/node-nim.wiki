@@ -27,6 +27,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/nos_def.ts:71
+
 ___
 
 ### InitConfig
@@ -43,6 +47,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/nos_def.ts:73
 
 ___
 
@@ -65,6 +73,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/nos_def.ts:75
+
 ___
 
 ### StopFetchMedia
@@ -80,6 +92,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/nos_def.ts:84
 
 ___
 
@@ -103,6 +119,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/nos_def.ts:86
+
 ___
 
 ### StopUploadResource
@@ -119,6 +139,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/nos_def.ts:96
 
 ___
 
@@ -141,6 +165,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/nos_def.ts:98
+
 ___
 
 ### StopDownloadResource
@@ -157,6 +185,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/nos_def.ts:107
 
 ___
 
@@ -176,6 +208,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/nos_def.ts:109
+
 ___
 
 ### SetSupportQuickTrans
@@ -191,3 +227,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/nos_def.ts:111

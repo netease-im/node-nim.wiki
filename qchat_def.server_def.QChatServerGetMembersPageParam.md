@@ -18,34 +18,34 @@ QChatServerGetMembersPageParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:428](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L428)
+ts/qchat_def/server_def.ts:452
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:430](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L430)
+ts/qchat_def/server_def.ts:454
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:432](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L432)
+ts/qchat_def/server_def.ts:456

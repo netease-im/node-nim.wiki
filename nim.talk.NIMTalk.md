@@ -56,6 +56,10 @@ keyof [`NIMTalkEvents`](../wiki/nim.talk.NIMTalkEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -84,6 +88,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -105,6 +113,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -134,6 +146,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -165,6 +181,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -192,6 +212,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -222,6 +246,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -254,6 +282,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -283,6 +315,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -305,6 +341,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -316,6 +356,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/talk.ts:38
 
 ___
 
@@ -338,6 +382,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talk.ts:48
+
 ___
 
 ### stopSendMsg
@@ -359,6 +407,10 @@ ___
 `void`
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/talk.ts:58
 
 ___
 
@@ -393,6 +445,10 @@ ___
 
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`RecallMsgNotify`](../wiki/nim_def.talk_def.RecallMsgNotify)[]]\>
 
+#### Defined in
+
+ts/nim/talk.ts:76
+
 ___
 
 ### getAttachmentPathFromMsg
@@ -412,6 +468,10 @@ ___
 `string`
 
 string	消息如果有附件，不管是否已下载，返回附件的本地路径；消息如果没有附件，返回空字符串。
+
+#### Defined in
+
+ts/nim/talk.ts:105
 
 ___
 
@@ -434,6 +494,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talk.ts:115
+
 ___
 
 ### regMessageFilter
@@ -441,6 +505,8 @@ ___
 ▸ **regMessageFilter**(`cb`, `jsonExtension`): `void`
 
 (全局回调)注册消息过滤接口 （堵塞线程，谨慎使用，避免耗时行为）
+@param[in] filter    过滤接口
+@param[in] json_extension json扩展参数（备用,目前不需要）
 
 #### Parameters
 
@@ -455,6 +521,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talk.ts:124
+
 ___
 
 ### regTeamNotificationFilter
@@ -462,6 +532,8 @@ ___
 ▸ **regTeamNotificationFilter**(`cb`, `jsonExtension`): `void`
 
 (全局回调)注册群通知过滤接口 （堵塞线程，谨慎使用，避免耗时行为）
+@param[in] json_extension json扩展参数（备用,目前不需要）
+@param[in] filter    过滤接口
 
 #### Parameters
 
@@ -476,6 +548,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talk.ts:133
+
 ## Properties
 
 ### talk
@@ -484,7 +560,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/talk.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talk.ts#L31)
+ts/nim/talk.ts:31
 
 ## Constructors
 
@@ -495,3 +571,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMTalkEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/talk.ts:32

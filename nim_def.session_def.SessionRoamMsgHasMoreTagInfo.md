@@ -14,28 +14,28 @@
 
 ### session\_tag\_info
 
-• **session\_tag\_info**: [`SessionMainTagInfo`](../wiki/nim_def.session_def.SessionMainTagInfo)
+• `Optional` **session\_tag\_info**: [`SessionMainTagInfo`](../wiki/nim_def.session_def.SessionMainTagInfo)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:81](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L81)
+ts/nim_def/session_def.ts:81
 
 ___
 
 ### message\_time\_tag
 
-• **message\_time\_tag**: `number`
+• `Optional` **message\_time\_tag**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:82](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L82)
+ts/nim_def/session_def.ts:82
 
 ___
 
 ### message\_server\_id
 
-• **message\_server\_id**: `number`
+• `Optional` **message\_server\_id**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:83](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L83)
+ts/nim_def/session_def.ts:83

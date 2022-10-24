@@ -15,38 +15,38 @@
 
 ### session
 
-• **session**: `string`
+• `Optional` **session**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:87](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L87)
+ts/nim_def/talkex_def.ts:87
 
 ___
 
 ### to\_type
 
-• **to\_type**: `number`
+• `Optional` **to\_type**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L88)
+ts/nim_def/talkex_def.ts:88
 
 ___
 
 ### id
 
-• **id**: `string`
+• `Optional` **id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:89](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L89)
+ts/nim_def/talkex_def.ts:89
 
 ___
 
 ### ext
 
-• **ext**: `string`
+• `Optional` **ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:90](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L90)
+ts/nim_def/talkex_def.ts:90

@@ -20,7 +20,7 @@ NIMSuperTeamQueryType 根据关键字查询群组信息类型
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L54)
+ts/nim_def/super_team_def.ts:54
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:55](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L55)
+ts/nim_def/super_team_def.ts:55
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:56](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L56)
+ts/nim_def/super_team_def.ts:56

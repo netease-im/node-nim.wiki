@@ -12,8 +12,8 @@
 
 ### team\_info\_json\_value\_
 
-• **team\_info\_json\_value\_**: [`TeamInfoJsonValue`](../wiki/nim_def.team_def.TeamInfoJsonValue)
+• `Optional` **team\_info\_json\_value\_**: [`TeamInfoJsonValue`](../wiki/nim_def.team_def.TeamInfoJsonValue)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:111](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L111)
+ts/nim_def/team_def.ts:111

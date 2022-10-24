@@ -36,6 +36,7 @@
 - [getMembersByTagOnlineAsync](../wiki/chatroom.chatroom.ChatRoomModule#getmembersbytagonlineasync)
 - [getMembersCountByTagOnlineAsync](../wiki/chatroom.chatroom.ChatRoomModule#getmemberscountbytagonlineasync)
 - [getMessageHistoryOnlineAsync](../wiki/chatroom.chatroom.ChatRoomModule#getmessagehistoryonlineasync)
+- [getMessageHistoryByTagsOnlineAsync](../wiki/chatroom.chatroom.ChatRoomModule#getmessagehistorybytagsonlineasync)
 - [setMemberAttributeOnlineAsync](../wiki/chatroom.chatroom.ChatRoomModule#setmemberattributeonlineasync)
 - [getInfoAsync](../wiki/chatroom.chatroom.ChatRoomModule#getinfoasync)
 - [getMemberInfoByIDsAsync](../wiki/chatroom.chatroom.ChatRoomModule#getmemberinfobyidsasync)
@@ -79,6 +80,10 @@ keyof [`ChatRoomEvents`](../wiki/chatroom.chatroom.ChatRoomEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -107,6 +112,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -128,6 +137,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -157,6 +170,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -188,6 +205,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -215,6 +236,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -245,6 +270,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -277,6 +306,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -306,6 +339,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -328,6 +365,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -337,6 +378,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:69
 
 ___
 
@@ -355,6 +400,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:73
+
 ___
 
 ### cleanup
@@ -371,11 +420,15 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:77
+
 ___
 
 ### independentEnter
 
-▸ **independentEnter**(`room_id`, `info`): `boolean`
+▸ **independentEnter**(`room_id`, `info`, `config`): `boolean`
 
 #### Parameters
 
@@ -383,16 +436,21 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `info` | [`ChatRoomIndependentEnterInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomIndependentEnterInfo) |
+| `config` | [`ChatRoomConfig`](../wiki/chatroom_def.chatroom_def.ChatRoomConfig) |
 
 #### Returns
 
 `boolean`
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:81
+
 ___
 
 ### anonymousEnter
 
-▸ **anonymousEnter**(`room_id`, `anonymity_info`, `info`, `json_extension`): `boolean`
+▸ **anonymousEnter**(`room_id`, `anonymity_info`, `info`, `config`): `boolean`
 
 #### Parameters
 
@@ -401,11 +459,15 @@ ___
 | `room_id` | `number` |
 | `anonymity_info` | [`ChatRoomAnoymityEnterInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomAnoymityEnterInfo) |
 | `info` | [`ChatRoomEnterInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomEnterInfo) |
-| `json_extension` | `string` |
+| `config` | [`ChatRoomConfig`](../wiki/chatroom_def.chatroom_def.ChatRoomConfig) |
 
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:85
 
 ___
 
@@ -426,6 +488,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:89
+
 ___
 
 ### exit
@@ -442,6 +508,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:93
 
 ___
 
@@ -460,6 +530,10 @@ ___
 
 [`NIMChatRoomLoginState`](../wiki/chatroom_def.chatroom_def.NIMChatRoomLoginState)
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:97
+
 ___
 
 ### setMsgsBatchReport
@@ -476,6 +550,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:101
 
 ___
 
@@ -494,6 +572,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:105
 
 ___
 
@@ -514,6 +596,10 @@ ___
 
 `Promise`<[`number`, `number`, [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:109
+
 ___
 
 ### getMembersByTagOnlineAsync
@@ -532,6 +618,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, `number`, [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:130
 
 ___
 
@@ -552,6 +642,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:151
+
 ___
 
 ### getMessageHistoryOnlineAsync
@@ -570,6 +664,33 @@ ___
 #### Returns
 
 `Promise`<[`number`, `number`, [`ChatRoomMessage`](../wiki/chatroom_def.chatroom_def.ChatRoomMessage)[]]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:172
+
+___
+
+### getMessageHistoryByTagsOnlineAsync
+
+▸ **getMessageHistoryByTagsOnlineAsync**(`room_id`, `parameters`, `cb`, `json_extension`): `Promise`<[`number`, `number`, [`ChatRoomMessage`](../wiki/chatroom_def.chatroom_def.ChatRoomMessage)[]]\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `room_id` | `number` |
+| `parameters` | [`ChatRoomGetMsgHistoryByTagsParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMsgHistoryByTagsParameters) |
+| `cb` | [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
+| `json_extension` | `string` |
+
+#### Returns
+
+`Promise`<[`number`, `number`, [`ChatRoomMessage`](../wiki/chatroom_def.chatroom_def.ChatRoomMessage)[]]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:193
 
 ___
 
@@ -590,6 +711,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:214
+
 ___
 
 ### getInfoAsync
@@ -607,6 +732,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomInfo)]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:235
 
 ___
 
@@ -626,6 +755,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)[]]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:250
 
 ___
 
@@ -647,6 +780,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:271
+
 ___
 
 ### setProxy
@@ -666,6 +803,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:288
 
 ___
 
@@ -688,6 +829,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:292
 
 ___
 
@@ -712,6 +857,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:319
+
 ___
 
 ### updateRoomInfoAsync
@@ -732,6 +881,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:348
 
 ___
 
@@ -754,6 +907,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:373
+
 ___
 
 ### queueOfferAsync
@@ -774,6 +931,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:398
+
 ___
 
 ### queuePollAsync
@@ -793,6 +954,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:421
+
 ___
 
 ### queueListAsync
@@ -810,6 +975,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)[]]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:437
 
 ___
 
@@ -829,6 +998,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:452
+
 ___
 
 ### queueDropAsync
@@ -846,6 +1019,10 @@ ___
 #### Returns
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:467
 
 ___
 
@@ -868,6 +1045,10 @@ ___
 
 `Promise`<[`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:482
+
 ___
 
 ### updateLocation
@@ -886,6 +1067,10 @@ ___
 #### Returns
 
 `Promise`<``null`` \| [`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:507
 
 ___
 
@@ -906,6 +1091,10 @@ ___
 
 `Promise`<``null`` \| [`number`, [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
+#### Defined in
+
+ts/chatroom/chatroom.ts:527
+
 ## Properties
 
 ### chatroom
@@ -914,7 +1103,7 @@ ___
 
 #### Defined in
 
-[ts/chatroom/chatroom.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom/chatroom.ts#L61)
+ts/chatroom/chatroom.ts:63
 
 ## Constructors
 
@@ -925,3 +1114,7 @@ ___
 #### Overrides
 
 EventEmitter&lt;ChatRoomEvents\&gt;.constructor
+
+#### Defined in
+
+ts/chatroom/chatroom.ts:64

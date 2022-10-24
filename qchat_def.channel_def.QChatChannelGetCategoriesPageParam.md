@@ -18,34 +18,34 @@ QChatChannelGetCategoriesPageParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:614](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L614)
+ts/qchat_def/channel_def.ts:612
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:616](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L616)
+ts/qchat_def/channel_def.ts:614
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:618](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L618)
+ts/qchat_def/channel_def.ts:616

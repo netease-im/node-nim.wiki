@@ -19,46 +19,46 @@ QChatChannelGetExistingWhiteBlackRolesParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:506](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L506)
+ts/qchat_def/channel_def.ts:504
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:508](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L508)
+ts/qchat_def/channel_def.ts:506
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
+• `Optional` **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 
 白/黑名单类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:510](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L510)
+ts/qchat_def/channel_def.ts:508
 
 ___
 
 ### role\_ids
 
-• **role\_ids**: `number`[]
+• `Optional` **role\_ids**: `number`[]
 
 身份组id列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:512](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L512)
+ts/qchat_def/channel_def.ts:510

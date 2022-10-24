@@ -21,7 +21,7 @@ NIMFriendChangeType 好友数据变化类型
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L31)
+ts/nim_def/friend_def.ts:31
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L32)
+ts/nim_def/friend_def.ts:32
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L33)
+ts/nim_def/friend_def.ts:33
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L34)
+ts/nim_def/friend_def.ts:34

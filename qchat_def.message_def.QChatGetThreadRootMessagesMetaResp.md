@@ -17,22 +17,22 @@ QChatGetThreadRootMessagesMetaResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:308](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L308)
+ts/qchat_def/message_def.ts:315
 
 ___
 
 ### meta\_infos
 
-• **meta\_infos**: [`NIMQChatThreadMessageMetaInfo`](../wiki/qchat_def.message_def.NIMQChatThreadMessageMetaInfo)[]
+• `Optional` **meta\_infos**: [`NIMQChatThreadMessageMetaInfo`](../wiki/qchat_def.message_def.NIMQChatThreadMessageMetaInfo)[]
 
 thread 消息元信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:310](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L310)
+ts/qchat_def/message_def.ts:317

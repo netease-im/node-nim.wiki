@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L18)
+ts/nim_def/tool_def.ts:18
 
 ___
 
@@ -65,4 +65,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L19)
+ts/nim_def/tool_def.ts:19

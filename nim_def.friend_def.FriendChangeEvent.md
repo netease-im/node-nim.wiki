@@ -17,18 +17,18 @@
 
 ### type\_
 
-• **type\_**: [`NIMFriendChangeType`](../wiki/nim_def.friend_def.NIMFriendChangeType)
+• `Optional` **type\_**: [`NIMFriendChangeType`](../wiki/nim_def.friend_def.NIMFriendChangeType)
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:59](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L59)
+ts/nim_def/friend_def.ts:59
 
 ___
 
 ### content\_
 
-• **content\_**: `string`
+• `Optional` **content\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:60](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L60)
+ts/nim_def/friend_def.ts:60

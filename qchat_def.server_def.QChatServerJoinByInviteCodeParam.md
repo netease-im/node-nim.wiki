@@ -18,34 +18,34 @@ QChatServerJoinByInviteCodeParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:534](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L534)
+ts/qchat_def/server_def.ts:558
 
 ___
 
 ### invite\_code
 
-• **invite\_code**: `string`
+• `Optional` **invite\_code**: `string`
 
 邀请码
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:536](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L536)
+ts/qchat_def/server_def.ts:560
 
 ___
 
 ### postscript
 
-• **postscript**: `string`
+• `Optional` **postscript**: `string`
 
 附言
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:538](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L538)
+ts/qchat_def/server_def.ts:562

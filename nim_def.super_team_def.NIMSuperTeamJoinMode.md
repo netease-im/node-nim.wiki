@@ -20,7 +20,7 @@ NIMSuperTeamJoinMode 群允许加入类型
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L47)
+ts/nim_def/super_team_def.ts:47
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:48](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L48)
+ts/nim_def/super_team_def.ts:48
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L49)
+ts/nim_def/super_team_def.ts:49

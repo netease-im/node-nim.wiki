@@ -82,6 +82,10 @@ keyof [`NIMMsgLogEvents`](../wiki/nim.msglog.NIMMsgLogEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -110,6 +114,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -131,6 +139,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -160,6 +172,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -191,6 +207,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -218,6 +238,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -248,6 +272,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -280,6 +308,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -309,6 +341,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -331,6 +367,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -342,6 +382,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/msglog.ts:57
 
 ___
 
@@ -370,6 +414,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:71
 
 ___
 
@@ -402,6 +450,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:104
+
 ___
 
 ### queryMsgOnlineAsync
@@ -431,6 +483,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:144
+
 ___
 
 ### queryMsgByKeywordOnlineAsync
@@ -459,6 +515,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:170
 
 ___
 
@@ -495,6 +555,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:205
+
 ___
 
 ### queryMsgByOptionsAsync
@@ -521,6 +585,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType), [`QueryMsglogResult`](../wiki/nim_def.msglog_def.QueryMsglogResult)]\>
 
 boolean  检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:251
 
 ___
 
@@ -550,6 +618,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:277
 
 ___
 
@@ -581,6 +653,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:314
+
 ___
 
 ### setStatusAsync
@@ -610,6 +686,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:352
+
 ___
 
 ### setSubStatusAsync
@@ -638,6 +718,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:383
 
 ___
 
@@ -670,6 +754,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:416
+
 ___
 
 ### deleteBySessionTypeAsync
@@ -699,6 +787,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:450
 
 ___
 
@@ -730,6 +822,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:489
+
 ___
 
 ### deleteAllAsync
@@ -758,6 +854,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:530
 
 ___
 
@@ -791,6 +891,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:564
+
 ___
 
 ### exportDbAsync
@@ -818,6 +922,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/msglog.ts:605
 
 ___
 
@@ -850,6 +958,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:633
+
 ___
 
 ### sendReceiptAsync
@@ -880,6 +992,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/msglog.ts:661
+
 ___
 
 ### querySentMessageBeReaded
@@ -900,6 +1016,10 @@ ___
 
 boolean 是否被已读
 
+#### Defined in
+
+ts/nim/msglog.ts:676
+
 ___
 
 ### queryReceivedMsgReceiptSent
@@ -919,6 +1039,10 @@ ___
 `boolean`
 
 boolean 是否已发送过
+
+#### Defined in
+
+ts/nim/msglog.ts:684
 
 ___
 
@@ -949,6 +1073,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:699
+
 ___
 
 ### readAllAsync
@@ -976,6 +1104,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/msglog.ts:724
+
 ___
 
 ### exportBackupToRemote
@@ -995,6 +1127,10 @@ ___
 `boolean`
 
 boolean false : 当前有导入/导出操作正在进行中
+
+#### Defined in
+
+ts/nim/msglog.ts:739
 
 ___
 
@@ -1016,6 +1152,10 @@ ___
 
 boolean false : 当前有导入/导出操作正在进行中
 
+#### Defined in
+
+ts/nim/msglog.ts:747
+
 ___
 
 ### cancelImportBackupFromRemote
@@ -1030,6 +1170,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/msglog.ts:754
+
 ___
 
 ### cancelExportBackupToRemote
@@ -1043,6 +1187,10 @@ ___
 `void`
 
 void
+
+#### Defined in
+
+ts/nim/msglog.ts:761
 
 ___
 
@@ -1073,6 +1221,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/msglog.ts:776
+
 ___
 
 ### deleteHistoryOnlineAsyncEx
@@ -1100,6 +1252,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, `number`, `string`]\>
 
 void
+
+#### Defined in
+
+ts/nim/msglog.ts:796
 
 ___
 
@@ -1129,6 +1285,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/msglog.ts:823
+
 ___
 
 ### queryMessageIsThreadRoot
@@ -1156,6 +1316,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/msglog.ts:843
+
 ___
 
 ### queryMessageOnline
@@ -1182,6 +1346,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/msglog.ts:863
 
 ___
 
@@ -1211,6 +1379,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/msglog.ts:884
+
 ___
 
 ### fullTextSearchOnlineAsync
@@ -1238,6 +1410,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/msglog.ts:908
+
 ## Properties
 
 ### msglog
@@ -1246,7 +1422,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/msglog.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/msglog.ts#L50)
+ts/nim/msglog.ts:50
 
 ## Constructors
 
@@ -1257,3 +1433,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMMsgLogEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/msglog.ts:51

@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/nim/msglog.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/msglog.ts#L42)
+ts/nim/msglog.ts:42
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/nim/msglog.ts:44](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/msglog.ts#L44)
+ts/nim/msglog.ts:44
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/nim/msglog.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/msglog.ts#L46)
+ts/nim/msglog.ts:46

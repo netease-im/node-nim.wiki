@@ -22,8 +22,8 @@
 - [removeListener](../wiki/nim.client.NIMClient#removelistener)
 - [off](../wiki/nim.client.NIMClient#off)
 - [removeAllListeners](../wiki/nim.client.NIMClient#removealllisteners)
-- [init](../wiki/nim.client.NIMClient#init)
 - [initEventHandlers](../wiki/nim.client.NIMClient#initeventhandlers)
+- [init](../wiki/nim.client.NIMClient#init)
 - [login](../wiki/nim.client.NIMClient#login)
 - [logout](../wiki/nim.client.NIMClient#logout)
 - [cleanup](../wiki/nim.client.NIMClient#cleanup)
@@ -62,6 +62,10 @@ keyof [`NIMClientEvents`](../wiki/nim.client.NIMClientEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -90,6 +94,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -111,6 +119,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -140,6 +152,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -171,6 +187,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -198,6 +218,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -228,6 +252,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -260,6 +288,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -289,6 +321,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -311,6 +347,26 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
+___
+
+### initEventHandlers
+
+▸ **initEventHandlers**(): `void`
+
+注册全局回调
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+ts/nim/client.ts:43
+
 ___
 
 ### init
@@ -325,7 +381,7 @@ NIM SDK初始化
 | :------ | :------ | :------ |
 | `appKey` | `string` | 应用注册的APP KEY |
 | `appDataDir` | `string` | 推荐用户目录放置在系统目录AppData\Local，默认只需要传入目录名，SDK会默认在系统目录下创建该级用户目录。如果要使用其他自定义路径，需传入绝对路径路径，并确保该目录有正确的读写权限。 |
-| `appInstallDir` | `string` | SDK动态库所在的目录全路径（如果传入为空，则按照默认规则搜索该动态库） |
+| `appInstallDir` | `string` | Deprecated |
 | `config` | [`SDKConfig`](../wiki/nim_def.client_def.SDKConfig) | 初始化参数 |
 
 #### Returns
@@ -334,17 +390,9 @@ NIM SDK初始化
 
 bool 返回值true: 成功， false: 失败
 
-___
+#### Defined in
 
-### initEventHandlers
-
-▸ **initEventHandlers**(): `void`
-
-注册全局回调
-
-#### Returns
-
-`void`
+ts/nim/client.ts:54
 
 ___
 
@@ -383,6 +431,10 @@ NIM客户端登录
 
 bool 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/client.ts:77
+
 ___
 
 ### logout
@@ -412,6 +464,10 @@ NIM客户端注销/退出
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/client.ts:107
+
 ___
 
 ### cleanup
@@ -432,6 +488,10 @@ NIM SDK清理
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/client.ts:126
+
 ___
 
 ### getSDKConfig
@@ -445,6 +505,10 @@ ___
 [`SDKConfig`](../wiki/nim_def.client_def.SDKConfig)
 
 SDKConfig 返回值SDKConfig的引用 const类型，不可试图修改
+
+#### Defined in
+
+ts/nim/client.ts:133
 
 ___
 
@@ -466,6 +530,10 @@ ___
 
 NIMLoginState 登录状态
 
+#### Defined in
+
+ts/nim/client.ts:141
+
 ___
 
 ### relogin
@@ -486,6 +554,10 @@ NIM客户端手动重连（注意 APP需要统一处理自动重连/手动重连
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/client.ts:149
+
 ___
 
 ### kickOtherClient
@@ -505,6 +577,10 @@ ___
 `void`
 
 bool 检查参数如果不符合要求则返回失败, 接口调用成功后的结果通过注册RegKickOtherClientCb回调得到
+
+#### Defined in
+
+ts/nim/client.ts:157
 
 ___
 
@@ -534,6 +610,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/client.ts:171
+
 ___
 
 ### getMultiportPushConfigAsync
@@ -555,6 +635,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/client.ts:191
+
 ___
 
 ### getSDKVersion
@@ -568,6 +652,10 @@ ___
 `string`
 
 string 版本号
+
+#### Defined in
+
+ts/nim/client.ts:205
 
 ___
 
@@ -598,6 +686,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/client.ts:220
+
 ___
 
 ### getCurrentUserAccount
@@ -616,6 +708,10 @@ ___
 
 string 当前登录的用户账号(accid)
 
+#### Defined in
+
+ts/nim/client.ts:234
+
 ## Properties
 
 ### client
@@ -624,7 +720,7 @@ string 当前登录的用户账号(accid)
 
 #### Defined in
 
-[ts/nim/client.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/client.ts#L36)
+ts/nim/client.ts:36
 
 ## Constructors
 
@@ -635,3 +731,7 @@ string 当前登录的用户账号(accid)
 #### Overrides
 
 EventEmitter&lt;NIMClientEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/client.ts:37

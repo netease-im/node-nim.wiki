@@ -18,34 +18,34 @@ QChatChannelUpdateCategoryInfoParam
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:396](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L396)
+ts/qchat_def/channel_def.ts:394
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 频道分组ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:398](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L398)
+ts/qchat_def/channel_def.ts:396
 
 ___
 
 ### sync\_mode
 
-• **sync\_mode**: [`NIMQChatChannelSyncMode`](../wiki/qchat_def.public_def.NIMQChatChannelSyncMode)
+• `Optional` **sync\_mode**: [`NIMQChatChannelSyncMode`](../wiki/qchat_def.public_def.NIMQChatChannelSyncMode)
 
 频道分组同步模式
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:400](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L400)
+ts/qchat_def/channel_def.ts:398

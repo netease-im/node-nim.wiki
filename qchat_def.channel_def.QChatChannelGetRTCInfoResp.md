@@ -13,22 +13,22 @@
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:256](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L256)
+ts/qchat_def/channel_def.ts:254
 
 ___
 
 ### rtc\_info
 
-• **rtc\_info**: [`QChatChannelRTCInfo`](../wiki/qchat_def.channel_def.QChatChannelRTCInfo)
+• `Optional` **rtc\_info**: [`QChatChannelRTCInfo`](../wiki/qchat_def.channel_def.QChatChannelRTCInfo)
 
 RTC信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:258](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L258)
+ts/qchat_def/channel_def.ts:256

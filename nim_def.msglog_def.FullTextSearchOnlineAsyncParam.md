@@ -22,130 +22,130 @@
 
 ### keyword\_
 
-• **keyword\_**: `string`
+• `Optional` **keyword\_**: `string`
 
 要搜索的关键字
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:264](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L264)
+ts/nim_def/msglog_def.ts:264
 
 ___
 
 ### from\_time\_
 
-• **from\_time\_**: `number`
+• `Optional` **from\_time\_**: `number`
 
 查询的起始时间，0 为从最开始查询
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:266](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L266)
+ts/nim_def/msglog_def.ts:266
 
 ___
 
 ### to\_time\_
 
-• **to\_time\_**: `number`
+• `Optional` **to\_time\_**: `number`
 
 查询的结束时间
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:268](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L268)
+ts/nim_def/msglog_def.ts:268
 
 ___
 
 ### session\_limit\_
 
-• **session\_limit\_**: `number`
+• `Optional` **session\_limit\_**: `number`
 
 限制会话的返回数量
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:270](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L270)
+ts/nim_def/msglog_def.ts:270
 
 ___
 
 ### msglog\_limit\_
 
-• **msglog\_limit\_**: `number`
+• `Optional` **msglog\_limit\_**: `number`
 
 限制每个会话返回的消息数量
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:272](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L272)
+ts/nim_def/msglog_def.ts:272
 
 ___
 
 ### search\_rule\_
 
-• **search\_rule\_**: `number`
+• `Optional` **search\_rule\_**: `number`
 
 设置查找规则, 例如升序不分组: kNIMFullTextSearchOrderByAsc | kNIMFullTextSearchNoGroupBySession
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:274](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L274)
+ts/nim_def/msglog_def.ts:274
 
 ___
 
 ### p2p\_filter\_list\_
 
-• **p2p\_filter\_list\_**: `string`[]
+• `Optional` **p2p\_filter\_list\_**: `string`[]
 
 P2P 会话过滤列表
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:276](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L276)
+ts/nim_def/msglog_def.ts:276
 
 ___
 
 ### team\_filter\_list\_
 
-• **team\_filter\_list\_**: `string`[]
+• `Optional` **team\_filter\_list\_**: `string`[]
 
 Team 群租会话过滤列表
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:278](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L278)
+ts/nim_def/msglog_def.ts:278
 
 ___
 
 ### sender\_filter\_list\_
 
-• **sender\_filter\_list\_**: `string`[]
+• `Optional` **sender\_filter\_list\_**: `string`[]
 
 发送者过滤列表
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:280](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L280)
+ts/nim_def/msglog_def.ts:280
 
 ___
 
 ### msg\_type\_filter\_list\_
 
-• **msg\_type\_filter\_list\_**: [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[]
+• `Optional` **msg\_type\_filter\_list\_**: [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[]
 
 消息类型过滤
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:282](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L282)
+ts/nim_def/msglog_def.ts:282
 
 ___
 
 ### msg\_sub\_type\_filter\_list\_
 
-• **msg\_sub\_type\_filter\_list\_**: `number`[]
+• `Optional` **msg\_sub\_type\_filter\_list\_**: `number`[]
 
 消息子类型过滤
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:284](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L284)
+ts/nim_def/msglog_def.ts:284

@@ -14,28 +14,28 @@
 
 ### session\_id\_
 
-• **session\_id\_**: `string`
+• `Optional` **session\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:318](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L318)
+ts/nim_def/msglog_def.ts:318
 
 ___
 
 ### client\_id\_
 
-• **client\_id\_**: `string`
+• `Optional` **client\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:319](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L319)
+ts/nim_def/msglog_def.ts:319
 
 ___
 
 ### ext\_
 
-• **ext\_**: `string`
+• `Optional` **ext\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:320](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L320)
+ts/nim_def/msglog_def.ts:320

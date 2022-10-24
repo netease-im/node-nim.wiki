@@ -22,7 +22,7 @@ NIMTeamUserType 群成员类型
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L50)
+ts/nim_def/team_def.ts:50
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L51)
+ts/nim_def/team_def.ts:51
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:52](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L52)
+ts/nim_def/team_def.ts:52
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L53)
+ts/nim_def/team_def.ts:53
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L54)
+ts/nim_def/team_def.ts:54

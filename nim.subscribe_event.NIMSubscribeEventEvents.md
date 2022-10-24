@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/nim/subscribe_event.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/subscribe_event.ts#L21)
+ts/nim/subscribe_event.ts:21
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-[ts/nim/subscribe_event.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/subscribe_event.ts#L23)
+ts/nim/subscribe_event.ts:23

@@ -19,46 +19,46 @@ QChatChannelGetExistingWhiteBlackMembersParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:520](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L520)
+ts/qchat_def/channel_def.ts:518
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:522](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L522)
+ts/qchat_def/channel_def.ts:520
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
+• `Optional` **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 
 白/黑名单类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:524](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L524)
+ts/qchat_def/channel_def.ts:522
 
 ___
 
 ### accids
 
-• **accids**: `string`[]
+• `Optional` **accids**: `string`[]
 
 用户accid列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:526](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L526)
+ts/qchat_def/channel_def.ts:524

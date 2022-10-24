@@ -16,48 +16,48 @@
 
 ### accid\_
 
-• **accid\_**: `string`
+• `Optional` **accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L23)
+ts/nim_def/user_def.ts:23
 
 ___
 
 ### set\_black\_
 
-• **set\_black\_**: `boolean`
+• `Optional` **set\_black\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L24)
+ts/nim_def/user_def.ts:24
 
 ___
 
 ### set\_mute\_
 
-• **set\_mute\_**: `boolean`
+• `Optional` **set\_mute\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L25)
+ts/nim_def/user_def.ts:25
 
 ___
 
 ### create\_timetag\_
 
-• **create\_timetag\_**: `number`
+• `Optional` **create\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L26)
+ts/nim_def/user_def.ts:26
 
 ___
 
 ### update\_timetag\_
 
-• **update\_timetag\_**: `number`
+• `Optional` **update\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L27)
+ts/nim_def/user_def.ts:27

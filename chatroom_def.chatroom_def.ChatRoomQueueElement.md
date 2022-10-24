@@ -13,22 +13,22 @@
 
 ### key\_
 
-• **key\_**: `string`
+• `Optional` **key\_**: `string`
 
 元素的UniqKey,长度限制128字节
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:373](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L373)
+ts/chatroom_def/chatroom_def.ts:400
 
 ___
 
 ### value\_
 
-• **value\_**: `string`
+• `Optional` **value\_**: `string`
 
 元素的内容，长度限制4096字节
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:375](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L375)
+ts/chatroom_def/chatroom_def.ts:402

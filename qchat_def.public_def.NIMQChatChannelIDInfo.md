@@ -13,22 +13,22 @@
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 server id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:586](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L586)
+ts/qchat_def/public_def.ts:593
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 channel id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:588](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L588)
+ts/qchat_def/public_def.ts:595

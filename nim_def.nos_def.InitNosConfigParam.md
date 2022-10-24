@@ -12,8 +12,8 @@
 
 ### tag\_list\_
 
-• **tag\_list\_**: `Record`<`string`, `number`\>[]
+• `Optional` **tag\_list\_**: `Record`<`string`, `number`\>[]
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L34)
+ts/nim_def/nos_def.ts:34

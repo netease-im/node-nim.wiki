@@ -17,22 +17,22 @@ QChatMarkMessageReadParam
 
 ### id\_info
 
-• **id\_info**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)
+• `Optional` **id\_info**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)
 
 标记已读channel ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:469](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L469)
+ts/qchat_def/message_def.ts:493
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 标记消息已读时间戳
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:471](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L471)
+ts/qchat_def/message_def.ts:495

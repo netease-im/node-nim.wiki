@@ -13,22 +13,22 @@
 
 ### member\_info
 
-• **member\_info**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)
+• `Optional` **member\_info**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)
 
 member_info
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:763](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L763)
+ts/qchat_def/public_def.ts:770
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 所在身份组role id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:765](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L765)
+ts/qchat_def/public_def.ts:772

@@ -19,46 +19,46 @@ QChatGetThreadMessagesResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:296](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L296)
+ts/qchat_def/message_def.ts:303
 
 ___
 
 ### meta\_info
 
-• **meta\_info**: [`NIMQChatThreadMessageMetaInfo`](../wiki/qchat_def.message_def.NIMQChatThreadMessageMetaInfo)
+• `Optional` **meta\_info**: [`NIMQChatThreadMessageMetaInfo`](../wiki/qchat_def.message_def.NIMQChatThreadMessageMetaInfo)
 
 thread 消息元信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:298](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L298)
+ts/qchat_def/message_def.ts:305
 
 ___
 
 ### root\_message
 
-• **root\_message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+• `Optional` **root\_message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
 
 消息体
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:300](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L300)
+ts/qchat_def/message_def.ts:307
 
 ___
 
 ### messages
 
-• **messages**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)[]
+• `Optional` **messages**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)[]
 
 消息列表
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:302](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L302)
+ts/qchat_def/message_def.ts:309

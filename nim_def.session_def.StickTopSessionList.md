@@ -12,8 +12,8 @@
 
 ### sessions\_
 
-• **sessions\_**: [`StickTopSession`](../wiki/nim_def.session_def.StickTopSession)[]
+• `Optional` **sessions\_**: [`StickTopSession`](../wiki/nim_def.session_def.StickTopSession)[]
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:72](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L72)
+ts/nim_def/session_def.ts:72

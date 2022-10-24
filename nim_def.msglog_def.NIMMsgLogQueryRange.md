@@ -25,7 +25,7 @@ NIMMsgLogQueryRange 消息历史的检索范围
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:120](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L120)
+ts/nim_def/msglog_def.ts:120
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:121](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L121)
+ts/nim_def/msglog_def.ts:121
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:122](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L122)
+ts/nim_def/msglog_def.ts:122
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:124](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L124)
+ts/nim_def/msglog_def.ts:124
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:125](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L125)
+ts/nim_def/msglog_def.ts:125
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:126](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L126)
+ts/nim_def/msglog_def.ts:126
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:127](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L127)
+ts/nim_def/msglog_def.ts:127
 
 ___
 
@@ -95,4 +95,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:128](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L128)
+ts/nim_def/msglog_def.ts:128

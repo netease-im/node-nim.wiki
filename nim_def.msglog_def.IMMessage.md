@@ -34,228 +34,228 @@
 
 ### rescode\_
 
-• **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
+• `Optional` **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:222](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L222)
+ts/nim_def/msglog_def.ts:222
 
 ___
 
 ### feature\_
 
-• **feature\_**: [`NIMMessageFeature`](../wiki/nim_def.msglog_def.NIMMessageFeature)
+• `Optional` **feature\_**: [`NIMMessageFeature`](../wiki/nim_def.msglog_def.NIMMessageFeature)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:223](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L223)
+ts/nim_def/msglog_def.ts:223
 
 ___
 
 ### session\_type\_
 
-• **session\_type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
+• `Optional` **session\_type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:224](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L224)
+ts/nim_def/msglog_def.ts:224
 
 ___
 
 ### receiver\_accid\_
 
-• **receiver\_accid\_**: `string`
+• `Optional` **receiver\_accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:225](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L225)
+ts/nim_def/msglog_def.ts:225
 
 ___
 
 ### sender\_accid\_
 
-• **sender\_accid\_**: `string`
+• `Optional` **sender\_accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:226](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L226)
+ts/nim_def/msglog_def.ts:226
 
 ___
 
 ### timetag\_
 
-• **timetag\_**: `number`
+• `Optional` **timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:227](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L227)
+ts/nim_def/msglog_def.ts:227
 
 ___
 
 ### content\_
 
-• **content\_**: `string`
+• `Optional` **content\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:228](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L228)
+ts/nim_def/msglog_def.ts:228
 
 ___
 
 ### type\_
 
-• **type\_**: [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)
+• `Optional` **type\_**: [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:229](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L229)
+ts/nim_def/msglog_def.ts:229
 
 ___
 
 ### attach\_
 
-• **attach\_**: `string`
+• `Optional` **attach\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:230](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L230)
+ts/nim_def/msglog_def.ts:230
 
 ___
 
 ### client\_msg\_id\_
 
-• **client\_msg\_id\_**: `string`
+• `Optional` **client\_msg\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:231](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L231)
+ts/nim_def/msglog_def.ts:231
 
 ___
 
 ### msg\_setting\_
 
-• **msg\_setting\_**: [`MessageSetting`](../wiki/nim_def.msglog_def.MessageSetting)
+• `Optional` **msg\_setting\_**: [`MessageSetting`](../wiki/nim_def.msglog_def.MessageSetting)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:232](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L232)
+ts/nim_def/msglog_def.ts:232
 
 ___
 
 ### third\_party\_callback\_ext\_
 
-• **third\_party\_callback\_ext\_**: `string`
+• `Optional` **third\_party\_callback\_ext\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:233](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L233)
+ts/nim_def/msglog_def.ts:233
 
 ___
 
 ### sub\_type\_
 
-• **sub\_type\_**: `number`
+• `Optional` **sub\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:234](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L234)
+ts/nim_def/msglog_def.ts:234
 
 ___
 
 ### local\_res\_path\_
 
-• **local\_res\_path\_**: `string`
+• `Optional` **local\_res\_path\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:235](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L235)
+ts/nim_def/msglog_def.ts:235
 
 ___
 
 ### local\_talk\_id\_
 
-• **local\_talk\_id\_**: `string`
+• `Optional` **local\_talk\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:236](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L236)
+ts/nim_def/msglog_def.ts:236
 
 ___
 
 ### local\_res\_id\_
 
-• **local\_res\_id\_**: `string`
+• `Optional` **local\_res\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:237](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L237)
+ts/nim_def/msglog_def.ts:237
 
 ___
 
 ### status\_
 
-• **status\_**: [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus)
+• `Optional` **status\_**: [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:238](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L238)
+ts/nim_def/msglog_def.ts:238
 
 ___
 
 ### sub\_status\_
 
-• **sub\_status\_**: [`NIMMsgLogSubStatus`](../wiki/nim_def.msglog_def.NIMMsgLogSubStatus)
+• `Optional` **sub\_status\_**: [`NIMMsgLogSubStatus`](../wiki/nim_def.msglog_def.NIMMsgLogSubStatus)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:239](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L239)
+ts/nim_def/msglog_def.ts:239
 
 ___
 
 ### thread\_info\_
 
-• **thread\_info\_**: [`IMMessageThreadInfo`](../wiki/nim_def.msglog_def.IMMessageThreadInfo)
+• `Optional` **thread\_info\_**: [`IMMessageThreadInfo`](../wiki/nim_def.msglog_def.IMMessageThreadInfo)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:240](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L240)
+ts/nim_def/msglog_def.ts:240
 
 ___
 
 ### readonly\_sender\_client\_type\_
 
-• **readonly\_sender\_client\_type\_**: [`NIMClientType`](../wiki/nim_def.client_def.NIMClientType)
+• `Optional` **readonly\_sender\_client\_type\_**: [`NIMClientType`](../wiki/nim_def.client_def.NIMClientType)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:241](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L241)
+ts/nim_def/msglog_def.ts:241
 
 ___
 
 ### readonly\_sender\_device\_id\_
 
-• **readonly\_sender\_device\_id\_**: `string`
+• `Optional` **readonly\_sender\_device\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:242](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L242)
+ts/nim_def/msglog_def.ts:242
 
 ___
 
 ### readonly\_sender\_nickname\_
 
-• **readonly\_sender\_nickname\_**: `string`
+• `Optional` **readonly\_sender\_nickname\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:243](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L243)
+ts/nim_def/msglog_def.ts:243
 
 ___
 
 ### readonly\_server\_id\_
 
-• **readonly\_server\_id\_**: `number`
+• `Optional` **readonly\_server\_id\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:244](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L244)
+ts/nim_def/msglog_def.ts:244

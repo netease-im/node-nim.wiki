@@ -23,118 +23,118 @@
 
 ### id
 
-• **id**: `string`
+• `Optional` **id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L38)
+ts/nim_def/talkex_def.ts:38
 
 ___
 
 ### from\_account
 
-• **from\_account**: `string`
+• `Optional` **from\_account**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L39)
+ts/nim_def/talkex_def.ts:39
 
 ___
 
 ### reply\_type
 
-• **reply\_type**: `number`
+• `Optional` **reply\_type**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L40)
+ts/nim_def/talkex_def.ts:40
 
 ___
 
 ### client\_id
 
-• **client\_id**: `string`
+• `Optional` **client\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:41](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L41)
+ts/nim_def/talkex_def.ts:41
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L42)
+ts/nim_def/talkex_def.ts:42
 
 ___
 
 ### time
 
-• **time**: `number`
+• `Optional` **time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:43](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L43)
+ts/nim_def/talkex_def.ts:43
 
 ___
 
 ### ext
 
-• **ext**: `string`
+• `Optional` **ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:44](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L44)
+ts/nim_def/talkex_def.ts:44
 
 ___
 
 ### need\_push
 
-• **need\_push**: `boolean`
+• `Optional` **need\_push**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:45](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L45)
+ts/nim_def/talkex_def.ts:45
 
 ___
 
 ### need\_badge
 
-• **need\_badge**: `boolean`
+• `Optional` **need\_badge**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L46)
+ts/nim_def/talkex_def.ts:46
 
 ___
 
 ### push\_title
 
-• **push\_title**: `string`
+• `Optional` **push\_title**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L47)
+ts/nim_def/talkex_def.ts:47
 
 ___
 
 ### push\_content
 
-• **push\_content**: `string`
+• `Optional` **push\_content**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:48](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L48)
+ts/nim_def/talkex_def.ts:48
 
 ___
 
 ### push\_payload
 
-• **push\_payload**: `string`
+• `Optional` **push\_payload**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L49)
+ts/nim_def/talkex_def.ts:49

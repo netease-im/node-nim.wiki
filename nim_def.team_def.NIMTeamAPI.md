@@ -51,6 +51,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:148
+
 ___
 
 ### CreateTeamAsync
@@ -70,6 +74,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:150
 
 ___
 
@@ -92,6 +100,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:152
+
 ___
 
 ### KickAsync
@@ -111,6 +123,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:161
+
 ___
 
 ### LeaveAsync
@@ -129,6 +145,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:163
+
 ___
 
 ### DismissAsync
@@ -146,6 +166,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:165
 
 ___
 
@@ -166,6 +190,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:167
+
 ___
 
 ### ApplyJoinAsync
@@ -185,6 +213,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:169
+
 ___
 
 ### PassJoinApplyAsync
@@ -203,6 +235,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:171
 
 ___
 
@@ -224,6 +260,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:173
+
 ___
 
 ### AddManagersAsync
@@ -243,6 +283,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:175
+
 ___
 
 ### RemoveManagersAsync
@@ -261,6 +305,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:177
 
 ___
 
@@ -282,6 +330,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:179
+
 ___
 
 ### UpdateMyPropertyAsync
@@ -299,6 +351,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:181
 
 ___
 
@@ -318,6 +374,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:183
+
 ___
 
 ### AcceptInvitationAsync
@@ -336,6 +396,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:185
 
 ___
 
@@ -357,6 +421,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:187
+
 ___
 
 ### QueryAllMyTeamsAsync
@@ -373,6 +441,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:189
 
 ___
 
@@ -391,6 +463,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:191
+
 ___
 
 ### QueryMyAllMemberInfosAsync
@@ -407,6 +483,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:193
 
 ___
 
@@ -425,6 +505,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:195
 
 ___
 
@@ -445,6 +529,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:197
+
 ___
 
 ### QueryTeamInfoAsync
@@ -463,6 +551,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:199
+
 ___
 
 ### QueryTeamInfoOnlineAsync
@@ -480,6 +572,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:201
 
 ___
 
@@ -501,6 +597,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:203
+
 ___
 
 ### QueryMuteListOnlineAsync
@@ -518,6 +618,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:205
 
 ___
 
@@ -538,6 +642,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:207
+
 ___
 
 ### TeamMsgAckRead
@@ -556,6 +664,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:209
 
 ___
 
@@ -577,6 +689,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:211
+
 ___
 
 ### QueryTeamMembersInvitor
@@ -594,6 +710,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:213
 
 ___
 
@@ -613,6 +733,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:215
+
 ___
 
 ### UpdateTInfoLocal
@@ -630,6 +754,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:217
 
 ___
 
@@ -649,6 +777,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/team_def.ts:219
+
 ___
 
 ### GetTeaminfoList
@@ -665,3 +797,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:221

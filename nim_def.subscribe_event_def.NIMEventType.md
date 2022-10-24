@@ -19,7 +19,7 @@ NIMEventType 服务器预定义的事件类型
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L23)
+ts/nim_def/subscribe_event_def.ts:23
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L25)
+ts/nim_def/subscribe_event_def.ts:25

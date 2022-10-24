@@ -19,7 +19,7 @@ NIMSuperTeamUpdateInfoMode 谁可以修改群资料
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:35](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L35)
+ts/nim_def/super_team_def.ts:35
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L36)
+ts/nim_def/super_team_def.ts:36

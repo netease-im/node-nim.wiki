@@ -24,106 +24,106 @@ QChatServerSearchPageParam
 
 ### keyword
 
-• **keyword**: `string`
+• `Optional` **keyword**: `string`
 
 搜索内容
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:488](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L488)
+ts/qchat_def/server_def.ts:512
 
 ___
 
 ### start\_time
 
-• **start\_time**: `number`
+• `Optional` **start\_time**: `number`
 
 起始时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:490](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L490)
+ts/qchat_def/server_def.ts:514
 
 ___
 
 ### end\_time
 
-• **end\_time**: `number`
+• `Optional` **end\_time**: `number`
 
 结束时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:492](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L492)
+ts/qchat_def/server_def.ts:516
 
 ___
 
 ### order
 
-• **order**: [`NIMQChatSearchOrder`](../wiki/qchat_def.public_def.NIMQChatSearchOrder)
+• `Optional` **order**: [`NIMQChatSearchOrder`](../wiki/qchat_def.public_def.NIMQChatSearchOrder)
 
 排序规则
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:494](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L494)
+ts/qchat_def/server_def.ts:518
 
 ___
 
 ### sort
 
-• **sort**: [`NIMQChatServerSearchSort`](../wiki/qchat_def.public_def.NIMQChatServerSearchSort)
+• `Optional` **sort**: [`NIMQChatServerSearchSort`](../wiki/qchat_def.public_def.NIMQChatServerSearchSort)
 
 排序条件
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:496](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L496)
+ts/qchat_def/server_def.ts:520
 
 ___
 
 ### server\_types
 
-• **server\_types**: `number`[]
+• `Optional` **server\_types**: `number`[]
 
 搜索的服务器类型, 为空表示搜索所有类型
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:498](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L498)
+ts/qchat_def/server_def.ts:522
 
 ___
 
 ### search\_type
 
-• **search\_type**: [`NIMQChatServerSearchType`](../wiki/qchat_def.public_def.NIMQChatServerSearchType)
+• `Optional` **search\_type**: [`NIMQChatServerSearchType`](../wiki/qchat_def.public_def.NIMQChatServerSearchType)
 
 搜索类型
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:500](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L500)
+ts/qchat_def/server_def.ts:524
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:502](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L502)
+ts/qchat_def/server_def.ts:526
 
 ___
 
 ### cursor
 
-• **cursor**: `string`
+• `Optional` **cursor**: `string`
 
 查询游标, 查询的起始位置
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:504](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L504)
+ts/qchat_def/server_def.ts:528

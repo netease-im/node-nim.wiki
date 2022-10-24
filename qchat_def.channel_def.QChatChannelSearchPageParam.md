@@ -23,94 +23,94 @@ QChatChannelSearchPageParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id, 若为空则表示在所有服务器下可见频道中搜索
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:534](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L534)
+ts/qchat_def/channel_def.ts:532
 
 ___
 
 ### keyword
 
-• **keyword**: `string`
+• `Optional` **keyword**: `string`
 
 搜索内容
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:536](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L536)
+ts/qchat_def/channel_def.ts:534
 
 ___
 
 ### start\_time
 
-• **start\_time**: `number`
+• `Optional` **start\_time**: `number`
 
 起始时间
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:538](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L538)
+ts/qchat_def/channel_def.ts:536
 
 ___
 
 ### end\_time
 
-• **end\_time**: `number`
+• `Optional` **end\_time**: `number`
 
 结束时间
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:540](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L540)
+ts/qchat_def/channel_def.ts:538
 
 ___
 
 ### order
 
-• **order**: [`NIMQChatSearchOrder`](../wiki/qchat_def.public_def.NIMQChatSearchOrder)
+• `Optional` **order**: [`NIMQChatSearchOrder`](../wiki/qchat_def.public_def.NIMQChatSearchOrder)
 
 排序规则
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:542](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L542)
+ts/qchat_def/channel_def.ts:540
 
 ___
 
 ### sort
 
-• **sort**: [`NIMQChatChannelSearchSort`](../wiki/qchat_def.public_def.NIMQChatChannelSearchSort)
+• `Optional` **sort**: [`NIMQChatChannelSearchSort`](../wiki/qchat_def.public_def.NIMQChatChannelSearchSort)
 
 排序条件
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:544](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L544)
+ts/qchat_def/channel_def.ts:542
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:546](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L546)
+ts/qchat_def/channel_def.ts:544
 
 ___
 
 ### cursor
 
-• **cursor**: `string`
+• `Optional` **cursor**: `string`
 
 查询游标, 查询的起始位置
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:548](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L548)
+ts/qchat_def/channel_def.ts:546

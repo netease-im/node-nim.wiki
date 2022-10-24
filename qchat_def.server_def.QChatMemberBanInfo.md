@@ -22,82 +22,82 @@ QChatMemberBanInfo 圈组服务器成员封禁信息
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 server id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:124](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L124)
+ts/qchat_def/server_def.ts:144
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 用户accid
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:126](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L126)
+ts/qchat_def/server_def.ts:146
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 自定义字段
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:128](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L128)
+ts/qchat_def/server_def.ts:148
 
 ___
 
 ### ban\_time
 
-• **ban\_time**: `number`
+• `Optional` **ban\_time**: `number`
 
 封禁时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:130](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L130)
+ts/qchat_def/server_def.ts:150
 
 ___
 
 ### valid\_flag
 
-• **valid\_flag**: `boolean`
+• `Optional` **valid\_flag**: `boolean`
 
 有效标记，false:无效 true:有效
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:132](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L132)
+ts/qchat_def/server_def.ts:152
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 创建时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:134](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L134)
+ts/qchat_def/server_def.ts:154
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 更新时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:136](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L136)
+ts/qchat_def/server_def.ts:156

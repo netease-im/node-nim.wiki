@@ -23,78 +23,78 @@
 
 ### app\_account\_
 
-• **app\_account\_**: `string`
+• `Optional` **app\_account\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:261](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L261)
+ts/nim_def/client_def.ts:263
 
 ___
 
 ### client\_type\_
 
-• **client\_type\_**: [`NIMClientType`](../wiki/nim_def.client_def.NIMClientType)
+• `Optional` **client\_type\_**: [`NIMClientType`](../wiki/nim_def.client_def.NIMClientType)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:262](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L262)
+ts/nim_def/client_def.ts:264
 
 ___
 
 ### client\_os\_
 
-• **client\_os\_**: `string`
+• `Optional` **client\_os\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:263](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L263)
+ts/nim_def/client_def.ts:265
 
 ___
 
 ### mac\_address\_
 
-• **mac\_address\_**: `string`
+• `Optional` **mac\_address\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:264](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L264)
+ts/nim_def/client_def.ts:266
 
 ___
 
 ### device\_id\_
 
-• **device\_id\_**: `string`
+• `Optional` **device\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:265](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L265)
+ts/nim_def/client_def.ts:267
 
 ___
 
 ### login\_time\_
 
-• **login\_time\_**: `number`
+• `Optional` **login\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:266](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L266)
+ts/nim_def/client_def.ts:268
 
 ___
 
 ### custom\_data\_
 
-• **custom\_data\_**: `string`
+• `Optional` **custom\_data\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:267](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L267)
+ts/nim_def/client_def.ts:269
 
 ___
 
 ### custom\_client\_type\_
 
-• **custom\_client\_type\_**: `number`
+• `Optional` **custom\_client\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:268](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L268)
+ts/nim_def/client_def.ts:270

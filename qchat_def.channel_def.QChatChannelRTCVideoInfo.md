@@ -14,34 +14,34 @@
 
 ### width
 
-• **width**: `number`
+• `Optional` **width**: `number`
 
 分辨率宽
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:62](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L62)
+ts/qchat_def/channel_def.ts:62
 
 ___
 
 ### height
 
-• **height**: `number`
+• `Optional` **height**: `number`
 
 分辨率高
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L64)
+ts/qchat_def/channel_def.ts:64
 
 ___
 
 ### fps
 
-• **fps**: `number`
+• `Optional` **fps**: `number`
 
 帧率
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:66](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L66)
+ts/qchat_def/channel_def.ts:66

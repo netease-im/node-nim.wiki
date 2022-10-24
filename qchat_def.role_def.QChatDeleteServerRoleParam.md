@@ -18,32 +18,32 @@ QChatDeleteServerRoleParam
 
 ### cb
 
-• **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
+• `Optional` **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:233](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L233)
+ts/qchat_def/role_def.ts:240
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:235](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L235)
+ts/qchat_def/role_def.ts:242
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 身份组 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:237](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L237)
+ts/qchat_def/role_def.ts:244

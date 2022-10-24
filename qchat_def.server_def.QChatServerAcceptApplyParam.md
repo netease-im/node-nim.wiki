@@ -18,34 +18,34 @@ QChatServerAcceptApplyParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:359](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L359)
+ts/qchat_def/server_def.ts:383
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 申请人id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:361](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L361)
+ts/qchat_def/server_def.ts:385
 
 ___
 
 ### request\_id
 
-• **request\_id**: `number`
+• `Optional` **request\_id**: `number`
 
 请求ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:363](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L363)
+ts/qchat_def/server_def.ts:387

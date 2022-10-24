@@ -13,22 +13,22 @@
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:108](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L108)
+ts/qchat_def/channel_def.ts:108
 
 ___
 
 ### unread\_infos
 
-• **unread\_infos**: [`NIMQChatUnreadInfo`](../wiki/qchat_def.public_def.NIMQChatUnreadInfo)[]
+• `Optional` **unread\_infos**: [`NIMQChatUnreadInfo`](../wiki/qchat_def.public_def.NIMQChatUnreadInfo)[]
 
 未读信息列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:110](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L110)
+ts/qchat_def/channel_def.ts:110

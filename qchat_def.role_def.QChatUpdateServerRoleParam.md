@@ -18,30 +18,30 @@ QChatUpdateServerRoleParam
 
 ### cb
 
-• **cb**: [`QChatUpdateServerRoleCallback`](../wiki/qchat_def.role_def#qchatupdateserverrolecallback)
+• `Optional` **cb**: [`QChatUpdateServerRoleCallback`](../wiki/qchat_def.role_def#qchatupdateserverrolecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:217](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L217)
+ts/qchat_def/role_def.ts:224
 
 ___
 
 ### info
 
-• **info**: [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)
+• `Optional` **info**: [`QChatServerRoleInfo`](../wiki/qchat_def.public_def.QChatServerRoleInfo)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:218](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L218)
+ts/qchat_def/role_def.ts:225
 
 ___
 
 ### anti\_spam\_info
 
-• **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
+• `Optional` **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
 
 反垃圾信息
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:220](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L220)
+ts/qchat_def/role_def.ts:227

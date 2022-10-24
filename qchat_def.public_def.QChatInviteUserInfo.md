@@ -15,46 +15,46 @@
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 accid
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:805](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L805)
+ts/qchat_def/public_def.ts:812
 
 ___
 
 ### update\_postscript
 
-• **update\_postscript**: `string`
+• `Optional` **update\_postscript**: `string`
 
 更新附言
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:807](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L807)
+ts/qchat_def/public_def.ts:814
 
 ___
 
 ### status
 
-• **status**: [`NIMQChatInviteApplyRecordStatus`](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordStatus)
+• `Optional` **status**: [`NIMQChatInviteApplyRecordStatus`](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordStatus)
 
 状态
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:809](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L809)
+ts/qchat_def/public_def.ts:816
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 更新时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:811](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L811)
+ts/qchat_def/public_def.ts:818

@@ -20,7 +20,7 @@ NIMFriendQueryType 查询好友信息的依据条件
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L24)
+ts/nim_def/friend_def.ts:24
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L25)
+ts/nim_def/friend_def.ts:25
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L26)
+ts/nim_def/friend_def.ts:26

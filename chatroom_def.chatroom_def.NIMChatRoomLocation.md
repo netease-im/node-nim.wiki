@@ -15,46 +15,46 @@
 
 ### x\_
 
-• **x\_**: `number`
+• `Optional` **x\_**: `number`
 
 位置信息 x 坐标
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:111](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L111)
+ts/chatroom_def/chatroom_def.ts:111
 
 ___
 
 ### y\_
 
-• **y\_**: `number`
+• `Optional` **y\_**: `number`
 
 位置信息 y 坐标
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:113](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L113)
+ts/chatroom_def/chatroom_def.ts:113
 
 ___
 
 ### z\_
 
-• **z\_**: `number`
+• `Optional` **z\_**: `number`
 
 位置信息 z 坐标
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:115](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L115)
+ts/chatroom_def/chatroom_def.ts:115
 
 ___
 
 ### distance\_
 
-• **distance\_**: `number`
+• `Optional` **distance\_**: `number`
 
 距离信息，仅在更新位置信息时会用到，发送消息、加入房间不需要填写
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:117](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L117)
+ts/chatroom_def/chatroom_def.ts:117

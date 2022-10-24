@@ -27,190 +27,190 @@
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 server id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:770](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L770)
+ts/qchat_def/public_def.ts:777
 
 ___
 
 ### server\_type
 
-• **server\_type**: `number`
+• `Optional` **server\_type**: `number`
 
 用户自定义服务器类别, 0表示无类别
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:772](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L772)
+ts/qchat_def/public_def.ts:779
 
 ___
 
 ### searchable
 
-• **searchable**: `boolean`
+• `Optional` **searchable**: `boolean`
 
 是否能被搜索
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:774](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L774)
+ts/qchat_def/public_def.ts:781
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 名称
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:776](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L776)
+ts/qchat_def/public_def.ts:783
 
 ___
 
 ### icon
 
-• **icon**: `string`
+• `Optional` **icon**: `string`
 
 图标url
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:778](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L778)
+ts/qchat_def/public_def.ts:785
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 自定义字段
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:780](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L780)
+ts/qchat_def/public_def.ts:787
 
 ___
 
 ### owner\_id
 
-• **owner\_id**: `string`
+• `Optional` **owner\_id**: `string`
 
 所有者id
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:782](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L782)
+ts/qchat_def/public_def.ts:789
 
 ___
 
 ### member\_count
 
-• **member\_count**: `number`
+• `Optional` **member\_count**: `number`
 
 成员数量
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:784](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L784)
+ts/qchat_def/public_def.ts:791
 
 ___
 
 ### invite\_mode
 
-• **invite\_mode**: [`NIMQChatServerInviteMode`](../wiki/qchat_def.public_def.NIMQChatServerInviteMode)
+• `Optional` **invite\_mode**: [`NIMQChatServerInviteMode`](../wiki/qchat_def.public_def.NIMQChatServerInviteMode)
 
 邀请模式
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:786](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L786)
+ts/qchat_def/public_def.ts:793
 
 ___
 
 ### apply\_mode
 
-• **apply\_mode**: [`NIMQChatServerApplyMode`](../wiki/qchat_def.public_def.NIMQChatServerApplyMode)
+• `Optional` **apply\_mode**: [`NIMQChatServerApplyMode`](../wiki/qchat_def.public_def.NIMQChatServerApplyMode)
 
 申请模式
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:788](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L788)
+ts/qchat_def/public_def.ts:795
 
 ___
 
 ### valid\_flag
 
-• **valid\_flag**: `boolean`
+• `Optional` **valid\_flag**: `boolean`
 
 有效标记，false:无效 true:有效
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:790](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L790)
+ts/qchat_def/public_def.ts:797
 
 ___
 
 ### channel\_count
 
-• **channel\_count**: `number`
+• `Optional` **channel\_count**: `number`
 
 总频道数量
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:792](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L792)
+ts/qchat_def/public_def.ts:799
 
 ___
 
 ### channel\_category\_count
 
-• **channel\_category\_count**: `number`
+• `Optional` **channel\_category\_count**: `number`
 
 总频道分组数量
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:794](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L794)
+ts/qchat_def/public_def.ts:801
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 创建时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:796](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L796)
+ts/qchat_def/public_def.ts:803
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 更新时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:798](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L798)
+ts/qchat_def/public_def.ts:805
 
 ___
 
 ### reorder\_weight
 
-• **reorder\_weight**: `number`
+• `Optional` **reorder\_weight**: `number`
 
 自定义排序权重值
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:800](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L800)
+ts/qchat_def/public_def.ts:807

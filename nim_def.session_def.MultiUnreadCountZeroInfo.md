@@ -13,18 +13,18 @@
 
 ### id\_
 
-• **id\_**: `string`
+• `Optional` **id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:67](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L67)
+ts/nim_def/session_def.ts:67
 
 ___
 
 ### type\_
 
-• **type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
+• `Optional` **type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:68](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L68)
+ts/nim_def/session_def.ts:68

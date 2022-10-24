@@ -58,6 +58,10 @@ keyof [`NIMNOSEvents`](../wiki/nim.nos.NIMNOSEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -86,6 +90,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -107,6 +115,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -136,6 +148,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -167,6 +183,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -194,6 +214,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -224,6 +248,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -256,6 +284,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -285,6 +317,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -307,6 +343,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -318,6 +358,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/nos.ts:38
 
 ___
 
@@ -339,6 +383,10 @@ Nos模块初始化接口，对上传资源时使用的各场景资源生命周�
 `Promise`<[[`InitNosResult`](../wiki/nim_def.nos_def.InitNosResult)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/nos.ts:47
 
 ___
 
@@ -374,6 +422,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/nos.ts:74
+
 ___
 
 ### stopFetchMedia
@@ -397,6 +449,10 @@ ___
 `boolean`
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/nos.ts:108
 
 ___
 
@@ -433,6 +489,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/nos.ts:130
+
 ___
 
 ### stopUploadResource
@@ -459,6 +519,10 @@ ___
 `boolean`
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/nos.ts:170
 
 ___
 
@@ -494,6 +558,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/nos.ts:190
+
 ___
 
 ### stopDownloadResource
@@ -520,6 +588,10 @@ ___
 `boolean`
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/nos.ts:228
 
 ___
 
@@ -550,6 +622,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/nos.ts:243
+
 ___
 
 ### setSupportQuickTrans
@@ -570,6 +646,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/nos.ts:262
+
 ## Properties
 
 ### nos
@@ -578,7 +658,7 @@ void
 
 #### Defined in
 
-[ts/nim/nos.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/nos.ts#L31)
+ts/nim/nos.ts:31
 
 ## Constructors
 
@@ -589,3 +669,7 @@ void
 #### Overrides
 
 EventEmitter&lt;NIMNOSEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/nos.ts:32

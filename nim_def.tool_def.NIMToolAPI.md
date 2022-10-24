@@ -27,6 +27,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/tool_def.ts:22
+
 ___
 
 ### GetUserAppdataDir
@@ -42,6 +46,10 @@ ___
 #### Returns
 
 `string`
+
+#### Defined in
+
+ts/nim_def/tool_def.ts:24
 
 ___
 
@@ -60,6 +68,10 @@ ___
 
 `string`
 
+#### Defined in
+
+ts/nim_def/tool_def.ts:26
+
 ___
 
 ### GetLocalAppdataDir
@@ -70,6 +82,10 @@ ___
 
 `string`
 
+#### Defined in
+
+ts/nim_def/tool_def.ts:28
+
 ___
 
 ### GetCurModuleDir
@@ -79,6 +95,10 @@ ___
 #### Returns
 
 `string`
+
+#### Defined in
+
+ts/nim_def/tool_def.ts:30
 
 ___
 
@@ -96,6 +116,10 @@ ___
 
 `string`
 
+#### Defined in
+
+ts/nim_def/tool_def.ts:32
+
 ___
 
 ### GetFileMd5
@@ -112,6 +136,10 @@ ___
 
 `string`
 
+#### Defined in
+
+ts/nim_def/tool_def.ts:34
+
 ___
 
 ### GetUuid
@@ -121,6 +149,10 @@ ___
 #### Returns
 
 `string`
+
+#### Defined in
+
+ts/nim_def/tool_def.ts:36
 
 ___
 
@@ -140,6 +172,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/tool_def.ts:38
+
 ___
 
 ### FilterClientAntispam
@@ -158,3 +194,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/tool_def.ts:40

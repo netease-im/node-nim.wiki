@@ -22,6 +22,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/online_session_def.ts:35
+
 ___
 
 ### QuerySessionList
@@ -42,6 +46,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/online_session_def.ts:37
+
 ___
 
 ### QuerySession
@@ -59,6 +67,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/online_session_def.ts:39
 
 ___
 
@@ -79,6 +91,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/online_session_def.ts:41
+
 ___
 
 ### DeleteSession
@@ -95,3 +111,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/online_session_def.ts:43

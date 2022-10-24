@@ -18,68 +18,68 @@
 
 ### id
 
-• **id**: `number`
+• `Optional` **id**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:6](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L6)
+ts/nim_def/talkex_def.ts:6
 
 ___
 
 ### type
 
-• **type**: `number`
+• `Optional` **type**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L7)
+ts/nim_def/talkex_def.ts:7
 
 ___
 
 ### data
 
-• **data**: `string`
+• `Optional` **data**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:8](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L8)
+ts/nim_def/talkex_def.ts:8
 
 ___
 
 ### ext
 
-• **ext**: `string`
+• `Optional` **ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L9)
+ts/nim_def/talkex_def.ts:9
 
 ___
 
 ### unique\_id
 
-• **unique\_id**: `string`
+• `Optional` **unique\_id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:10](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L10)
+ts/nim_def/talkex_def.ts:10
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L11)
+ts/nim_def/talkex_def.ts:11
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:12](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L12)
+ts/nim_def/talkex_def.ts:12

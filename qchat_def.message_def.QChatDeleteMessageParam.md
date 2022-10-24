@@ -19,38 +19,38 @@ QChatDeleteMessageParam
 
 ### id\_info
 
-• **id\_info**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)
+• `Optional` **id\_info**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:418](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L418)
+ts/qchat_def/message_def.ts:442
 
 ___
 
 ### msg\_server\_id
 
-• **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:419](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L419)
+ts/qchat_def/message_def.ts:443
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:420](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L420)
+ts/qchat_def/message_def.ts:444
 
 ___
 
 ### update\_info
 
-• **update\_info**: [`QChatMessageUpdateInfo`](../wiki/qchat_def.message_def.QChatMessageUpdateInfo)
+• `Optional` **update\_info**: [`QChatMessageUpdateInfo`](../wiki/qchat_def.message_def.QChatMessageUpdateInfo)
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:421](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L421)
+ts/qchat_def/message_def.ts:445

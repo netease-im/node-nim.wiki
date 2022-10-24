@@ -19,7 +19,7 @@ NIMMsglogQuerySource 消息历史查询来源
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:139](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L139)
+ts/nim_def/msglog_def.ts:139
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:140](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L140)
+ts/nim_def/msglog_def.ts:140

@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/nim/pass_through_proxy.ts:8](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/pass_through_proxy.ts#L8)
+ts/nim/pass_through_proxy.ts:8

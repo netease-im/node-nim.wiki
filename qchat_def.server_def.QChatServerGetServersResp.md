@@ -17,22 +17,22 @@ QChatServerGetServersResp
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L32)
+ts/qchat_def/server_def.ts:32
 
 ___
 
 ### server\_list
 
-• **server\_list**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)[]
+• `Optional` **server\_list**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)[]
 
 服务器列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L34)
+ts/qchat_def/server_def.ts:34

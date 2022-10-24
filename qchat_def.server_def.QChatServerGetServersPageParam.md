@@ -17,22 +17,22 @@ QChatServerGetServersPageParam
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:297](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L297)
+ts/qchat_def/server_def.ts:321
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:299](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L299)
+ts/qchat_def/server_def.ts:323

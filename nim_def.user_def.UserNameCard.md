@@ -22,108 +22,108 @@
 
 ### accid\_
 
-• **accid\_**: `string`
+• `Optional` **accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L31)
+ts/nim_def/user_def.ts:31
 
 ___
 
 ### nickname\_
 
-• **nickname\_**: `string`
+• `Optional` **nickname\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L32)
+ts/nim_def/user_def.ts:32
 
 ___
 
 ### icon\_url\_
 
-• **icon\_url\_**: `string`
+• `Optional` **icon\_url\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L33)
+ts/nim_def/user_def.ts:33
 
 ___
 
 ### signature\_
 
-• **signature\_**: `string`
+• `Optional` **signature\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L34)
+ts/nim_def/user_def.ts:34
 
 ___
 
 ### gender\_
 
-• **gender\_**: `number`
+• `Optional` **gender\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:35](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L35)
+ts/nim_def/user_def.ts:35
 
 ___
 
 ### email\_
 
-• **email\_**: `string`
+• `Optional` **email\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L36)
+ts/nim_def/user_def.ts:36
 
 ___
 
 ### birth\_
 
-• **birth\_**: `string`
+• `Optional` **birth\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:37](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L37)
+ts/nim_def/user_def.ts:37
 
 ___
 
 ### mobile\_
 
-• **mobile\_**: `string`
+• `Optional` **mobile\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L38)
+ts/nim_def/user_def.ts:38
 
 ___
 
 ### expand\_
 
-• **expand\_**: `string`
+• `Optional` **expand\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L39)
+ts/nim_def/user_def.ts:39
 
 ___
 
 ### create\_timetag\_
 
-• **create\_timetag\_**: `number`
+• `Optional` **create\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L40)
+ts/nim_def/user_def.ts:40
 
 ___
 
 ### update\_timetag\_
 
-• **update\_timetag\_**: `number`
+• `Optional` **update\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/user_def.ts:41](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/user_def.ts#L41)
+ts/nim_def/user_def.ts:41

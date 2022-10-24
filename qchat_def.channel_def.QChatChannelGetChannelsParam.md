@@ -16,10 +16,10 @@ QChatChannelGetChannelsParam
 
 ### channel\_ids
 
-• **channel\_ids**: `number`[]
+• `Optional` **channel\_ids**: `number`[]
 
 频道id列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:408](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L408)
+ts/qchat_def/channel_def.ts:406

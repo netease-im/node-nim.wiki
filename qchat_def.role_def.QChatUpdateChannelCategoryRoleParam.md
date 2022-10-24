@@ -20,56 +20,56 @@ QChatUpdateChannelCategoryRoleParam
 
 ### cb
 
-• **cb**: [`QChatUpdateChannelCategoryRoleCallback`](../wiki/qchat_def.role_def#qchatupdatechannelcategoryrolecallback)
+• `Optional` **cb**: [`QChatUpdateChannelCategoryRoleCallback`](../wiki/qchat_def.role_def#qchatupdatechannelcategoryrolecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:437](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L437)
+ts/qchat_def/role_def.ts:452
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:439](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L439)
+ts/qchat_def/role_def.ts:454
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 频道分组 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:441](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L441)
+ts/qchat_def/role_def.ts:456
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 身份组 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:443](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L443)
+ts/qchat_def/role_def.ts:458
 
 ___
 
 ### permissions
 
-• **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
+• `Optional` **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
 
 权限
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:445](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L445)
+ts/qchat_def/role_def.ts:460

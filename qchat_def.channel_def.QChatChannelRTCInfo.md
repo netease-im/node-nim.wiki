@@ -14,34 +14,34 @@
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 在线人数限制
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:71](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L71)
+ts/qchat_def/channel_def.ts:71
 
 ___
 
 ### audio
 
-• **audio**: [`QChatChannelRTCAudioInfo`](../wiki/qchat_def.channel_def.QChatChannelRTCAudioInfo)
+• `Optional` **audio**: [`QChatChannelRTCAudioInfo`](../wiki/qchat_def.channel_def.QChatChannelRTCAudioInfo)
 
 音频配置
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:73](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L73)
+ts/qchat_def/channel_def.ts:73
 
 ___
 
 ### video
 
-• **video**: [`QChatChannelRTCVideoInfo`](../wiki/qchat_def.channel_def.QChatChannelRTCVideoInfo)
+• `Optional` **video**: [`QChatChannelRTCVideoInfo`](../wiki/qchat_def.channel_def.QChatChannelRTCVideoInfo)
 
 视频配置
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:75](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L75)
+ts/qchat_def/channel_def.ts:75

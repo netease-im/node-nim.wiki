@@ -16,10 +16,10 @@ QChatChannelQueryUnreadInfoParam
 
 ### id\_infos
 
-• **id\_infos**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)[]
+• `Optional` **id\_infos**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)[]
 
 待查询的ID列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:352](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L352)
+ts/qchat_def/channel_def.ts:350

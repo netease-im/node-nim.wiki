@@ -19,38 +19,38 @@ QChatGetMessageHistoryByIdsParam
 
 ### cb
 
-• **cb**: [`GetMessagesCallback`](../wiki/qchat_def.message_def#getmessagescallback)
+• `Optional` **cb**: [`GetMessagesCallback`](../wiki/qchat_def.message_def#getmessagescallback)
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:494](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L494)
+ts/qchat_def/message_def.ts:518
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:495](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L495)
+ts/qchat_def/message_def.ts:519
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:496](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L496)
+ts/qchat_def/message_def.ts:520
 
 ___
 
 ### columns
 
-• **columns**: [`NIMQChatGetMessageColumns`](../wiki/qchat_def.message_def.NIMQChatGetMessageColumns)[]
+• `Optional` **columns**: [`NIMQChatGetMessageColumns`](../wiki/qchat_def.message_def.NIMQChatGetMessageColumns)[]
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:497](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L497)
+ts/qchat_def/message_def.ts:521

@@ -27,6 +27,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:66
+
 ___
 
 ### SendCustomNotificationMsg
@@ -42,6 +46,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:68
 
 ___
 
@@ -62,6 +70,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:70
+
 ___
 
 ### QueryUnreadCount
@@ -78,6 +90,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:72
 
 ___
 
@@ -98,6 +114,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:74
+
 ___
 
 ### ReadAllAsync
@@ -114,6 +134,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:76
 
 ___
 
@@ -133,6 +157,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:78
+
 ___
 
 ### DeleteAllAsync
@@ -149,6 +177,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:80
 
 ___
 
@@ -169,6 +201,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:82
+
 ___
 
 ### DeleteByTypeAsync
@@ -186,3 +222,7 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/sysmsg_def.ts:84

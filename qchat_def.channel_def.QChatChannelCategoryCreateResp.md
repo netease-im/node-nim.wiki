@@ -13,22 +13,22 @@
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:189](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L189)
+ts/qchat_def/channel_def.ts:187
 
 ___
 
 ### category\_info
 
-• **category\_info**: [`QChatChannelCategoryInfo`](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo)
+• `Optional` **category\_info**: [`QChatChannelCategoryInfo`](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo)
 
 分类信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:191](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L191)
+ts/qchat_def/channel_def.ts:189

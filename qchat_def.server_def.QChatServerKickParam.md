@@ -17,22 +17,22 @@ QChatServerKickParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:385](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L385)
+ts/qchat_def/server_def.ts:409
 
 ___
 
 ### accids
 
-• **accids**: `string`[]
+• `Optional` **accids**: `string`[]
 
 被踢人id列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:387](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L387)
+ts/qchat_def/server_def.ts:411

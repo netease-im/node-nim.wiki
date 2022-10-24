@@ -16,10 +16,10 @@ QChatSendSystemNotificationParam
 
 ### notification
 
-• **notification**: [`QChatSystemNotification`](../wiki/qchat_def.system_notification_def.QChatSystemNotification)
+• `Optional` **notification**: [`QChatSystemNotification`](../wiki/qchat_def.system_notification_def.QChatSystemNotification)
 
 系统消息体
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:150](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L150)
+ts/qchat_def/system_notification_def.ts:150

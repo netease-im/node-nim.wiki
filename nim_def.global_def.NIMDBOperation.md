@@ -21,7 +21,7 @@ NIMDBOperation 对DB进行的操作类型
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L33)
+ts/nim_def/global_def.ts:33
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L34)
+ts/nim_def/global_def.ts:34
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:35](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L35)
+ts/nim_def/global_def.ts:35
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L36)
+ts/nim_def/global_def.ts:36

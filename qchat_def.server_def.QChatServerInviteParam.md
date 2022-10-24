@@ -19,46 +19,46 @@ QChatServerInviteParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:307](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L307)
+ts/qchat_def/server_def.ts:331
 
 ___
 
 ### invite\_ids
 
-• **invite\_ids**: `string`[]
+• `Optional` **invite\_ids**: `string`[]
 
 受邀人id列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:309](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L309)
+ts/qchat_def/server_def.ts:333
 
 ___
 
 ### ttl
 
-• **ttl**: `number`
+• `Optional` **ttl**: `number`
 
 请求生存时间 ms
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:311](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L311)
+ts/qchat_def/server_def.ts:335
 
 ___
 
 ### postscript
 
-• **postscript**: `string`
+• `Optional` **postscript**: `string`
 
 附言
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:313](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L313)
+ts/qchat_def/server_def.ts:337

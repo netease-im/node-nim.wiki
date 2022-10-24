@@ -17,22 +17,22 @@ QChatChannelCreateParam
 
 ### channel\_info
 
-• **channel\_info**: [`QChatChannelInfo`](../wiki/qchat_def.channel_def.QChatChannelInfo)
+• `Optional` **channel\_info**: [`QChatChannelInfo`](../wiki/qchat_def.channel_def.QChatChannelInfo)
 
 频道信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:360](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L360)
+ts/qchat_def/channel_def.ts:358
 
 ___
 
 ### anti\_spam\_info
 
-• **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
+• `Optional` **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
 
 反垃圾信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:362](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L362)
+ts/qchat_def/channel_def.ts:360

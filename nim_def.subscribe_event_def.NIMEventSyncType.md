@@ -19,7 +19,7 @@ NIMEventSyncType 事件同步类型
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L11)
+ts/nim_def/subscribe_event_def.ts:11
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:12](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L12)
+ts/nim_def/subscribe_event_def.ts:12

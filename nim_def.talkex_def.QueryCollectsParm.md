@@ -17,58 +17,58 @@
 
 ### from\_time
 
-• **from\_time**: `number`
+• `Optional` **from\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L29)
+ts/nim_def/talkex_def.ts:29
 
 ___
 
 ### to\_time
 
-• **to\_time**: `number`
+• `Optional` **to\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:30](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L30)
+ts/nim_def/talkex_def.ts:30
 
 ___
 
 ### exclude\_id
 
-• **exclude\_id**: `number`
+• `Optional` **exclude\_id**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L31)
+ts/nim_def/talkex_def.ts:31
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L32)
+ts/nim_def/talkex_def.ts:32
 
 ___
 
 ### reverse
 
-• **reverse**: `boolean`
+• `Optional` **reverse**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L33)
+ts/nim_def/talkex_def.ts:33
 
 ___
 
 ### type
 
-• **type**: `number`
+• `Optional` **type**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L34)
+ts/nim_def/talkex_def.ts:34

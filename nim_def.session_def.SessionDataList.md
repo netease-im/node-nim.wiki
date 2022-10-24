@@ -14,28 +14,28 @@
 
 ### count\_
 
-• **count\_**: `number`
+• `Optional` **count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:56](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L56)
+ts/nim_def/session_def.ts:56
 
 ___
 
 ### unread\_count\_
 
-• **unread\_count\_**: `number`
+• `Optional` **unread\_count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:57](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L57)
+ts/nim_def/session_def.ts:57
 
 ___
 
 ### sessions\_
 
-• **sessions\_**: [`SessionData`](../wiki/nim_def.session_def.SessionData)[]
+• `Optional` **sessions\_**: [`SessionData`](../wiki/nim_def.session_def.SessionData)[]
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:58](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L58)
+ts/nim_def/session_def.ts:58

@@ -21,70 +21,70 @@ QChatServerGetInviteApplyRecordOfServerParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:546](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L546)
+ts/qchat_def/server_def.ts:570
 
 ___
 
 ### start\_time
 
-• **start\_time**: `number`
+• `Optional` **start\_time**: `number`
 
 起始时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:548](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L548)
+ts/qchat_def/server_def.ts:572
 
 ___
 
 ### end\_time
 
-• **end\_time**: `number`
+• `Optional` **end\_time**: `number`
 
 结束时间
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:550](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L550)
+ts/qchat_def/server_def.ts:574
 
 ___
 
 ### reverse
 
-• **reverse**: `boolean`
+• `Optional` **reverse**: `boolean`
 
 是否倒序, false: 否, true: 是
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:552](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L552)
+ts/qchat_def/server_def.ts:576
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:554](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L554)
+ts/qchat_def/server_def.ts:578
 
 ___
 
 ### exclude\_record\_id
 
-• **exclude\_record\_id**: `number`
+• `Optional` **exclude\_record\_id**: `number`
 
 要排除的记录id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:556](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L556)
+ts/qchat_def/server_def.ts:580

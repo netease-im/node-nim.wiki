@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:330](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L330)
+ts/qchat_def/public_def.ts:337
 
 ___
 
@@ -34,7 +34,7 @@ Android
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:332](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L332)
+ts/qchat_def/public_def.ts:339
 
 ___
 
@@ -46,7 +46,7 @@ iOS
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:334](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L334)
+ts/qchat_def/public_def.ts:341
 
 ___
 
@@ -58,7 +58,7 @@ Desktop PC (Windows/macOS/Linux)
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:336](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L336)
+ts/qchat_def/public_def.ts:343
 
 ___
 
@@ -70,7 +70,7 @@ WP
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:338](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L338)
+ts/qchat_def/public_def.ts:345
 
 ___
 
@@ -82,7 +82,7 @@ Web
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:340](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L340)
+ts/qchat_def/public_def.ts:347
 
 ___
 
@@ -94,4 +94,4 @@ macOS
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:342](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L342)
+ts/qchat_def/public_def.ts:349

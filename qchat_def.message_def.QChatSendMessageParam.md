@@ -16,10 +16,10 @@ QChatSendMessageParam
 
 ### message
 
-• **message**: [`QChatMessageSend`](../wiki/qchat_def.message_def.QChatMessageSend)
+• `Optional` **message**: [`QChatMessageSend`](../wiki/qchat_def.message_def.QChatMessageSend)
 
 圈组消息体
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:386](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L386)
+ts/qchat_def/message_def.ts:410

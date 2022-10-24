@@ -18,34 +18,34 @@ QChatMsgUpdatedResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:222](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L222)
+ts/qchat_def/message_def.ts:229
 
 ___
 
 ### update\_info
 
-• **update\_info**: [`QChatMessageUpdateInfo`](../wiki/qchat_def.message_def.QChatMessageUpdateInfo)
+• `Optional` **update\_info**: [`QChatMessageUpdateInfo`](../wiki/qchat_def.message_def.QChatMessageUpdateInfo)
 
 消息更新信息
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:224](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L224)
+ts/qchat_def/message_def.ts:231
 
 ___
 
 ### message
 
-• **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+• `Optional` **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
 
 消息体
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:226](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L226)
+ts/qchat_def/message_def.ts:233

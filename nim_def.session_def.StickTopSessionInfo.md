@@ -17,58 +17,58 @@
 
 ### top\_
 
-• **top\_**: `boolean`
+• `Optional` **top\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L47)
+ts/nim_def/session_def.ts:47
 
 ___
 
 ### id\_
 
-• **id\_**: `string`
+• `Optional` **id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:48](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L48)
+ts/nim_def/session_def.ts:48
 
 ___
 
 ### type\_
 
-• **type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
+• `Optional` **type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L49)
+ts/nim_def/session_def.ts:49
 
 ___
 
 ### ext\_
 
-• **ext\_**: `string`
+• `Optional` **ext\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L50)
+ts/nim_def/session_def.ts:50
 
 ___
 
 ### create\_time\_
 
-• **create\_time\_**: `number`
+• `Optional` **create\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L51)
+ts/nim_def/session_def.ts:51
 
 ___
 
 ### update\_time\_
 
-• **update\_time\_**: `number`
+• `Optional` **update\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:52](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L52)
+ts/nim_def/session_def.ts:52

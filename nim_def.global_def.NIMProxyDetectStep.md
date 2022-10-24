@@ -18,4 +18,4 @@ NIMProxyDetectStep 代理测试步骤
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:10](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L10)
+ts/nim_def/global_def.ts:10

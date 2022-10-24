@@ -18,34 +18,34 @@ QChatServerGetBannedMembersPageResp
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:142](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L142)
+ts/qchat_def/server_def.ts:162
 
 ___
 
 ### page\_info
 
-• **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
+• `Optional` **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
 
 分页信息
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:144](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L144)
+ts/qchat_def/server_def.ts:164
 
 ___
 
 ### ban\_list
 
-• **ban\_list**: [`QChatMemberBanInfo`](../wiki/qchat_def.server_def.QChatMemberBanInfo)[]
+• `Optional` **ban\_list**: [`QChatMemberBanInfo`](../wiki/qchat_def.server_def.QChatMemberBanInfo)[]
 
 成员封禁列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:146](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L146)
+ts/qchat_def/server_def.ts:166

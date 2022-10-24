@@ -12,8 +12,8 @@
 
 ### team\_info\_json\_value\_
 
-• **team\_info\_json\_value\_**: [`SuperTeamInfoJsonValue`](../wiki/nim_def.super_team_def.SuperTeamInfoJsonValue)
+• `Optional` **team\_info\_json\_value\_**: [`SuperTeamInfoJsonValue`](../wiki/nim_def.super_team_def.SuperTeamInfoJsonValue)
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:98](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L98)
+ts/nim_def/super_team_def.ts:98

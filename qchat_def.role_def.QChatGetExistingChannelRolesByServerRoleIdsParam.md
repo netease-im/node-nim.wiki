@@ -19,38 +19,38 @@ QChatGetExistingChannelRolesByServerRoleIdsParam
 
 ### cb
 
-• **cb**: [`QChatGetExistingRolesInChannelCallback`](../wiki/qchat_def.role_def#qchatgetexistingrolesinchannelcallback)
+• `Optional` **cb**: [`QChatGetExistingRolesInChannelCallback`](../wiki/qchat_def.role_def#qchatgetexistingrolesinchannelcallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:394](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L394)
+ts/qchat_def/role_def.ts:401
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:395](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L395)
+ts/qchat_def/role_def.ts:402
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:396](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L396)
+ts/qchat_def/role_def.ts:403
 
 ___
 
 ### role\_ids
 
-• **role\_ids**: `number`[]
+• `Optional` **role\_ids**: `number`[]
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:397](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L397)
+ts/qchat_def/role_def.ts:404

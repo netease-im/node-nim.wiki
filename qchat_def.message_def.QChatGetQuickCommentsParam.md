@@ -18,34 +18,34 @@ QChatGetQuickCommentsParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:557](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L557)
+ts/qchat_def/message_def.ts:581
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:559](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L559)
+ts/qchat_def/message_def.ts:583
 
 ___
 
 ### msg\_server\_id\_list
 
-• **msg\_server\_id\_list**: `number`[]
+• `Optional` **msg\_server\_id\_list**: `number`[]
 
 要查询的服务器消息 ID 列表
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:561](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L561)
+ts/qchat_def/message_def.ts:585

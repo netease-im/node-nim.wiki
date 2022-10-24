@@ -19,46 +19,46 @@ QChatChannelMemberSearchParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:556](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L556)
+ts/qchat_def/channel_def.ts:554
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:558](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L558)
+ts/qchat_def/channel_def.ts:556
 
 ___
 
 ### keyword
 
-• **keyword**: `string`
+• `Optional` **keyword**: `string`
 
 搜索内容
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:560](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L560)
+ts/qchat_def/channel_def.ts:558
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:562](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L562)
+ts/qchat_def/channel_def.ts:560

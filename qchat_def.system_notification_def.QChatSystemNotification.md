@@ -41,310 +41,310 @@ QChatSystemNotification
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 消息所属的server id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L7)
+ts/qchat_def/system_notification_def.ts:7
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 消息所属的channel id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L9)
+ts/qchat_def/system_notification_def.ts:9
 
 ___
 
 ### msg\_id
 
-• **msg\_id**: `string`
+• `Optional` **msg\_id**: `string`
 
 消息id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L11)
+ts/qchat_def/system_notification_def.ts:11
 
 ___
 
 ### msg\_type
 
-• **msg\_type**: [`NIMQChatSystemNotificationType`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType)
+• `Optional` **msg\_type**: [`NIMQChatSystemNotificationType`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType)
 
 系统消息类型
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:13](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L13)
+ts/qchat_def/system_notification_def.ts:13
 
 ___
 
 ### msg\_body
 
-• **msg\_body**: `string`
+• `Optional` **msg\_body**: `string`
 
 消息内容
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:15](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L15)
+ts/qchat_def/system_notification_def.ts:15
 
 ___
 
 ### msg\_attach
 
-• **msg\_attach**: `string`
+• `Optional` **msg\_attach**: `string`
 
 消息附件
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:17](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L17)
+ts/qchat_def/system_notification_def.ts:17
 
 ___
 
 ### msg\_ext
 
-• **msg\_ext**: `string`
+• `Optional` **msg\_ext**: `string`
 
 消息扩展字段
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L19)
+ts/qchat_def/system_notification_def.ts:19
 
 ___
 
 ### resend\_flag
 
-• **resend\_flag**: `boolean`
+• `Optional` **resend\_flag**: `boolean`
 
 重发标记，false:不是重发，true:是重发
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:21](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L21)
+ts/qchat_def/system_notification_def.ts:21
 
 ___
 
 ### to\_accids
 
-• **to\_accids**: `string`[]
+• `Optional` **to\_accids**: `string`[]
 
 通知接受者账号列表
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L23)
+ts/qchat_def/system_notification_def.ts:23
 
 ___
 
 ### history\_enable
 
-• **history\_enable**: `boolean`
+• `Optional` **history\_enable**: `boolean`
 
 false 或者 true, 是否存离线，只有 to_accids 不为空，才能设置为存离线，默认 false
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L25)
+ts/qchat_def/system_notification_def.ts:25
 
 ___
 
 ### push\_payload
 
-• **push\_payload**: `string`
+• `Optional` **push\_payload**: `string`
 
 自定义的推送属性，限制json
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L27)
+ts/qchat_def/system_notification_def.ts:27
 
 ___
 
 ### push\_content
 
-• **push\_content**: `string`
+• `Optional` **push\_content**: `string`
 
 自定义的推送内容
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L29)
+ts/qchat_def/system_notification_def.ts:29
 
 ___
 
 ### push\_enable
 
-• **push\_enable**: `boolean`
+• `Optional` **push\_enable**: `boolean`
 
 是否需要推送, false: 不需要, true: 需要, 默认 false
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L31)
+ts/qchat_def/system_notification_def.ts:31
 
 ___
 
 ### need\_badge
 
-• **need\_badge**: `boolean`
+• `Optional` **need\_badge**: `boolean`
 
 是否需要消息计数, false: 不需要, true: 需要, 默认 true
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L33)
+ts/qchat_def/system_notification_def.ts:33
 
 ___
 
 ### need\_push\_nick
 
-• **need\_push\_nick**: `boolean`
+• `Optional` **need\_push\_nick**: `boolean`
 
 是否需要推送昵称, false: 不需要, true: 需要, 默认 true
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:35](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L35)
+ts/qchat_def/system_notification_def.ts:35
 
 ___
 
 ### route\_enable
 
-• **route\_enable**: `boolean`
+• `Optional` **route\_enable**: `boolean`
 
 是否需要抄送, false: 不需要, true: 需要, 默认 true
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:37](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L37)
+ts/qchat_def/system_notification_def.ts:37
 
 ___
 
 ### env
 
-• **env**: `string`
+• `Optional` **env**: `string`
 
 环境变量，用于指向不同的抄送、第三方回调等配置
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L39)
+ts/qchat_def/system_notification_def.ts:39
 
 ___
 
 ### status
 
-• **status**: [`NIMQChatSystemNotificationStatus`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationStatus)
+• `Optional` **status**: [`NIMQChatSystemNotificationStatus`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationStatus)
 
 消息状态
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L42)
+ts/qchat_def/system_notification_def.ts:42
 
 ___
 
 ### msg\_server\_id
 
-• **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `number`
 
 消息服务器端id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:44](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L44)
+ts/qchat_def/system_notification_def.ts:44
 
 ___
 
 ### from\_accid
 
-• **from\_accid**: `string`
+• `Optional` **from\_accid**: `string`
 
 消息发送者的accid
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L46)
+ts/qchat_def/system_notification_def.ts:46
 
 ___
 
 ### from\_client\_type
 
-• **from\_client\_type**: `number`
+• `Optional` **from\_client\_type**: `number`
 
 消息发送者的客户端类型
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:48](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L48)
+ts/qchat_def/system_notification_def.ts:48
 
 ___
 
 ### from\_device\_id
 
-• **from\_device\_id**: `string`
+• `Optional` **from\_device\_id**: `string`
 
 消息发送者的设备id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L50)
+ts/qchat_def/system_notification_def.ts:50
 
 ___
 
 ### from\_nick
 
-• **from\_nick**: `string`
+• `Optional` **from\_nick**: `string`
 
 消息发送者的昵称
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:52](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L52)
+ts/qchat_def/system_notification_def.ts:52
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 消息发送时间戳
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L54)
+ts/qchat_def/system_notification_def.ts:54
 
 ___
 
 ### update\_timestamp
 
-• **update\_timestamp**: `number`
+• `Optional` **update\_timestamp**: `number`
 
 消息更新时间戳
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:56](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L56)
+ts/qchat_def/system_notification_def.ts:56
 
 ___
 
 ### callback\_ext
 
-• **callback\_ext**: `string`
+• `Optional` **callback\_ext**: `string`
 
 回调扩展字段
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:58](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L58)
+ts/qchat_def/system_notification_def.ts:58

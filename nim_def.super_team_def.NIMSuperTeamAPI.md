@@ -42,6 +42,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:124
+
 ___
 
 ### InviteAsync
@@ -63,6 +67,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:126
+
 ___
 
 ### KickAsync
@@ -82,6 +90,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:135
+
 ___
 
 ### LeaveAsync
@@ -99,6 +111,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:137
 
 ___
 
@@ -119,6 +135,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:139
+
 ___
 
 ### ApplyJoinAsync
@@ -138,6 +158,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:141
+
 ___
 
 ### PassJoinApplyAsync
@@ -156,6 +180,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:143
 
 ___
 
@@ -177,6 +205,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:145
+
 ___
 
 ### AddManagersAsync
@@ -196,6 +228,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:147
+
 ___
 
 ### RemoveManagersAsync
@@ -214,6 +250,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:149
 
 ___
 
@@ -235,6 +275,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:151
+
 ___
 
 ### UpdateMyPropertyAsync
@@ -252,6 +296,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:153
 
 ___
 
@@ -271,6 +319,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:155
+
 ___
 
 ### AcceptInvitationAsync
@@ -289,6 +341,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:157
 
 ___
 
@@ -310,6 +366,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:159
+
 ___
 
 ### QueryAllMySuperTeamsAsync
@@ -326,6 +386,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:161
 
 ___
 
@@ -344,6 +408,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:163
+
 ___
 
 ### QueryMyAllMemberInfosAsync
@@ -360,6 +428,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:165
 
 ___
 
@@ -378,6 +450,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:167
 
 ___
 
@@ -398,6 +474,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:169
+
 ___
 
 ### QuerySuperTeamInfoAsync
@@ -416,6 +496,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:171
+
 ___
 
 ### QuerySuperTeamInfoOnlineAsync
@@ -433,6 +517,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:173
 
 ___
 
@@ -454,6 +542,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:175
+
 ___
 
 ### MuteAsync
@@ -473,6 +565,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/super_team_def.ts:177
+
 ___
 
 ### QuerySuperTeamsInfoByKeywordAsync
@@ -490,3 +586,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/super_team_def.ts:179

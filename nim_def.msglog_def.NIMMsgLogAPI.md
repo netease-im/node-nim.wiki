@@ -51,6 +51,10 @@
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:360
+
 ___
 
 ### QueryMsgByIDAysnc
@@ -68,6 +72,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:362
 
 ___
 
@@ -90,6 +98,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:364
+
 ___
 
 ### QueryMsgOnlineAsync
@@ -107,6 +119,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:366
+
 ___
 
 ### QueryMsgByKeywordOnlineAsync
@@ -123,6 +139,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:368
 
 ___
 
@@ -149,6 +169,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:370
+
 ___
 
 ### QueryMsgByOptionsAsync
@@ -165,6 +189,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:383
 
 ___
 
@@ -184,6 +212,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:385
 
 ___
 
@@ -205,6 +237,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:387
+
 ___
 
 ### SetStatusAsync
@@ -224,6 +260,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:395
+
 ___
 
 ### SetSubStatusAsync
@@ -242,6 +282,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:397
 
 ___
 
@@ -264,6 +308,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:399
+
 ___
 
 ### DeleteBySessionTypeAsync
@@ -283,6 +331,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:408
 
 ___
 
@@ -304,6 +356,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:416
+
 ___
 
 ### DeleteAllAsync
@@ -322,6 +378,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:418
 
 ___
 
@@ -345,6 +405,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:420
+
 ___
 
 ### ExportDbAsync
@@ -362,6 +426,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:430
 
 ___
 
@@ -382,6 +450,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:432
+
 ___
 
 ### SendReceiptAsync
@@ -399,6 +471,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:434
+
 ___
 
 ### QuerySentMessageBeReaded
@@ -415,6 +491,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:436
+
 ___
 
 ### QueryReceivedMsgReceiptSent
@@ -430,6 +510,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:438
 
 ___
 
@@ -450,6 +534,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:440
+
 ___
 
 ### ReadAllAsync
@@ -467,6 +555,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:442
+
 ___
 
 ### ExportBackupToRemote
@@ -482,6 +574,10 @@ ___
 #### Returns
 
 `boolean`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:444
 
 ___
 
@@ -499,6 +595,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:446
+
 ___
 
 ### CancelImportBackupFromRemote
@@ -509,6 +609,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:448
+
 ___
 
 ### CancelExportBackupToRemote
@@ -518,6 +622,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:450
 
 ___
 
@@ -537,6 +645,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:452
 
 ___
 
@@ -558,6 +670,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:454
+
 ___
 
 ### DeleteMessageSelfAsync
@@ -576,6 +692,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:456
+
 ___
 
 ### QueryMessageIsThreadRoot
@@ -593,6 +713,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:458
+
 ___
 
 ### QueryMessageOnline
@@ -609,6 +733,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:460
 
 ___
 
@@ -628,6 +756,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/msglog_def.ts:462
+
 ___
 
 ### FullTextSearchOnlineAsync
@@ -644,3 +776,7 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:464

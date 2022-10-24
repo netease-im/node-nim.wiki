@@ -14,34 +14,34 @@
 
 ### tag\_
 
-• **tag\_**: `string`
+• `Optional` **tag\_**: `string`
 
 成员 tag
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:303](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L303)
+ts/chatroom_def/chatroom_def.ts:315
 
 ___
 
 ### timestamp\_offset\_
 
-• **timestamp\_offset\_**: `number`
+• `Optional` **timestamp\_offset\_**: `number`
 
 成员时间戳偏移量
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:305](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L305)
+ts/chatroom_def/chatroom_def.ts:317
 
 ___
 
 ### limit\_
 
-• **limit\_**: `number`
+• `Optional` **limit\_**: `number`
 
 数量
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:307](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L307)
+ts/chatroom_def/chatroom_def.ts:319

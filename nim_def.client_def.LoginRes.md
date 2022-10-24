@@ -20,48 +20,48 @@
 
 ### res\_code\_
 
-• **res\_code\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
+• `Optional` **res\_code\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:252](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L252)
+ts/nim_def/client_def.ts:254
 
 ___
 
 ### relogin\_
 
-• **relogin\_**: `boolean`
+• `Optional` **relogin\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:253](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L253)
+ts/nim_def/client_def.ts:255
 
 ___
 
 ### login\_step\_
 
-• **login\_step\_**: [`NIMLoginStep`](../wiki/nim_def.client_def.NIMLoginStep)
+• `Optional` **login\_step\_**: [`NIMLoginStep`](../wiki/nim_def.client_def.NIMLoginStep)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:254](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L254)
+ts/nim_def/client_def.ts:256
 
 ___
 
 ### other\_clients\_
 
-• **other\_clients\_**: [`OtherClientPres`](../wiki/nim_def.client_def.OtherClientPres)[]
+• `Optional` **other\_clients\_**: [`OtherClientPres`](../wiki/nim_def.client_def.OtherClientPres)[]
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:255](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L255)
+ts/nim_def/client_def.ts:257
 
 ___
 
 ### retrying\_
 
-• **retrying\_**: `boolean`
+• `Optional` **retrying\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:256](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L256)
+ts/nim_def/client_def.ts:258

@@ -19,46 +19,46 @@ NIMQChatServerUnreadInfo
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:158](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L158)
+ts/qchat_def/server_def.ts:178
 
 ___
 
 ### unread\_count
 
-• **unread\_count**: `number`
+• `Optional` **unread\_count**: `number`
 
 未读数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:160](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L160)
+ts/qchat_def/server_def.ts:180
 
 ___
 
 ### mentioned\_unread\_count
 
-• **mentioned\_unread\_count**: `number`
+• `Optional` **mentioned\_unread\_count**: `number`
 
 被@未读数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:162](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L162)
+ts/qchat_def/server_def.ts:182
 
 ___
 
 ### max\_unread\_count
 
-• **max\_unread\_count**: `number`
+• `Optional` **max\_unread\_count**: `number`
 
 订阅未读数时的最大未读数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:164](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L164)
+ts/qchat_def/server_def.ts:184

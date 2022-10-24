@@ -13,22 +13,22 @@
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:179](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L179)
+ts/qchat_def/channel_def.ts:177
 
 ___
 
 ### members
 
-• **members**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)[]
+• `Optional` **members**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)[]
 
 身份组列表，结果中不包含成员有效属性 vaild_flag
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:181](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L181)
+ts/qchat_def/channel_def.ts:179

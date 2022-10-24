@@ -19,46 +19,46 @@ QChatChannelCategoryCreateParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:570](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L570)
+ts/qchat_def/channel_def.ts:568
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 名称
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:572](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L572)
+ts/qchat_def/channel_def.ts:570
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 自定义字段
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:574](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L574)
+ts/qchat_def/channel_def.ts:572
 
 ___
 
 ### view\_mode
 
-• **view\_mode**: [`NIMQChatChannelViewMode`](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
+• `Optional` **view\_mode**: [`NIMQChatChannelViewMode`](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
 
 查看模式
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:576](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L576)
+ts/qchat_def/channel_def.ts:574

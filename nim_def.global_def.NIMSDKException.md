@@ -18,4 +18,4 @@ NIMSDKException 异常
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:5](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L5)
+ts/nim_def/global_def.ts:5

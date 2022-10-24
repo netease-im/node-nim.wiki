@@ -18,34 +18,34 @@ QChatServerBanMemberParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:452](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L452)
+ts/qchat_def/server_def.ts:476
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 用户id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:454](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L454)
+ts/qchat_def/server_def.ts:478
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 自定义字段
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:456](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L456)
+ts/qchat_def/server_def.ts:480

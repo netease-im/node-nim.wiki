@@ -20,56 +20,56 @@ QChatGetMemberRolesParam
 
 ### cb
 
-• **cb**: [`QChatGetMemberRoleInChannelCallback`](../wiki/qchat_def.role_def#qchatgetmemberroleinchannelcallback)
+• `Optional` **cb**: [`QChatGetMemberRoleInChannelCallback`](../wiki/qchat_def.role_def#qchatgetmemberroleinchannelcallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:361](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L361)
+ts/qchat_def/role_def.ts:368
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:363](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L363)
+ts/qchat_def/role_def.ts:370
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:365](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L365)
+ts/qchat_def/role_def.ts:372
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳，查询最新指定为 0
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:367](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L367)
+ts/qchat_def/role_def.ts:374
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 限制返回数量
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:369](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L369)
+ts/qchat_def/role_def.ts:376

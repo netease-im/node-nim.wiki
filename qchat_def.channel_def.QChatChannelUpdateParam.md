@@ -21,70 +21,70 @@ QChatChannelUpdateParam
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:378](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L378)
+ts/qchat_def/channel_def.ts:376
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 名称
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:380](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L380)
+ts/qchat_def/channel_def.ts:378
 
 ___
 
 ### topic
 
-• **topic**: `string`
+• `Optional` **topic**: `string`
 
 主题
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:382](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L382)
+ts/qchat_def/channel_def.ts:380
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 自定义字段
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:384](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L384)
+ts/qchat_def/channel_def.ts:382
 
 ___
 
 ### view\_mode
 
-• **view\_mode**: [`NIMQChatChannelViewMode`](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
+• `Optional` **view\_mode**: [`NIMQChatChannelViewMode`](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
 
 查看模式
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:386](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L386)
+ts/qchat_def/channel_def.ts:384
 
 ___
 
 ### anti\_spam\_info
 
-• **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
+• `Optional` **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
 
 反垃圾信息
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:388](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L388)
+ts/qchat_def/channel_def.ts:386

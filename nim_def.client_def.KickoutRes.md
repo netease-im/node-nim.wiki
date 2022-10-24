@@ -19,38 +19,38 @@
 
 ### client\_type\_
 
-• **client\_type\_**: [`NIMClientType`](../wiki/nim_def.client_def.NIMClientType)
+• `Optional` **client\_type\_**: [`NIMClientType`](../wiki/nim_def.client_def.NIMClientType)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:273](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L273)
+ts/nim_def/client_def.ts:275
 
 ___
 
 ### kick\_reason\_
 
-• **kick\_reason\_**: [`NIMKickReason`](../wiki/nim_def.client_def.NIMKickReason)
+• `Optional` **kick\_reason\_**: [`NIMKickReason`](../wiki/nim_def.client_def.NIMKickReason)
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:274](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L274)
+ts/nim_def/client_def.ts:276
 
 ___
 
 ### kickout\_description\_
 
-• **kickout\_description\_**: `string`
+• `Optional` **kickout\_description\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:275](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L275)
+ts/nim_def/client_def.ts:277
 
 ___
 
 ### custom\_client\_type\_
 
-• **custom\_client\_type\_**: `number`
+• `Optional` **custom\_client\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:276](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L276)
+ts/nim_def/client_def.ts:278

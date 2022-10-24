@@ -21,118 +21,118 @@
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 accid
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:816](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L816)
+ts/qchat_def/public_def.ts:823
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatInviteApplyRecordType`](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordType)
+• `Optional` **type**: [`NIMQChatInviteApplyRecordType`](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordType)
 
 type
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:818](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L818)
+ts/qchat_def/public_def.ts:825
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:820](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L820)
+ts/qchat_def/public_def.ts:827
 
 ___
 
 ### status
 
-• **status**: [`NIMQChatInviteApplyRecordStatus`](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordStatus)
+• `Optional` **status**: [`NIMQChatInviteApplyRecordStatus`](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordStatus)
 
 状态
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:822](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L822)
+ts/qchat_def/public_def.ts:829
 
 ___
 
 ### request\_id
 
-• **request\_id**: `number`
+• `Optional` **request\_id**: `number`
 
 请求ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:824](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L824)
+ts/qchat_def/public_def.ts:831
 
 ___
 
 ### record\_id
 
-• **record\_id**: `number`
+• `Optional` **record\_id**: `number`
 
 记录ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:826](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L826)
+ts/qchat_def/public_def.ts:833
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 创建时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:828](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L828)
+ts/qchat_def/public_def.ts:835
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 更新时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:830](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L830)
+ts/qchat_def/public_def.ts:837
 
 ___
 
 ### expire\_time
 
-• **expire\_time**: `number`
+• `Optional` **expire\_time**: `number`
 
 过期时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:832](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L832)
+ts/qchat_def/public_def.ts:839
 
 ___
 
 ### raw\_data
 
-• **raw\_data**: `string`
+• `Optional` **raw\_data**: `string`
 
 邀请申请信息原始Json数据
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:834](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L834)
+ts/qchat_def/public_def.ts:841

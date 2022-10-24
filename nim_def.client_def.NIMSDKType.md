@@ -24,7 +24,7 @@ NIMSDKType 封装层客户端类型
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:150](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L150)
+ts/nim_def/client_def.ts:152
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:151](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L151)
+ts/nim_def/client_def.ts:153
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:152](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L152)
+ts/nim_def/client_def.ts:154
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:153](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L153)
+ts/nim_def/client_def.ts:155
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:154](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L154)
+ts/nim_def/client_def.ts:156
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:155](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L155)
+ts/nim_def/client_def.ts:157
 
 ___
 
@@ -84,4 +84,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:156](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L156)
+ts/nim_def/client_def.ts:158

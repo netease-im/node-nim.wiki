@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:249](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L249)
+ts/qchat_def/public_def.ts:256
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:251](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L251)
+ts/qchat_def/public_def.ts:258
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:253](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L253)
+ts/qchat_def/public_def.ts:260
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:255](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L255)
+ts/qchat_def/public_def.ts:262
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:257](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L257)
+ts/qchat_def/public_def.ts:264
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:259](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L259)
+ts/qchat_def/public_def.ts:266
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:261](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L261)
+ts/qchat_def/public_def.ts:268
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:263](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L263)
+ts/qchat_def/public_def.ts:270
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:265](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L265)
+ts/qchat_def/public_def.ts:272
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:267](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L267)
+ts/qchat_def/public_def.ts:274
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:269](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L269)
+ts/qchat_def/public_def.ts:276
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:271](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L271)
+ts/qchat_def/public_def.ts:278
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:273](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L273)
+ts/qchat_def/public_def.ts:280
 
 ___
 
@@ -199,7 +199,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:275](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L275)
+ts/qchat_def/public_def.ts:282
 
 ___
 
@@ -211,7 +211,7 @@ RTC频道: 连接的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:277](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L277)
+ts/qchat_def/public_def.ts:284
 
 ___
 
@@ -223,7 +223,7 @@ RTC频道: 断开他人连接的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:279](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L279)
+ts/qchat_def/public_def.ts:286
 
 ___
 
@@ -235,7 +235,7 @@ RTC频道: 开启自己麦克风的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:281](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L281)
+ts/qchat_def/public_def.ts:288
 
 ___
 
@@ -247,7 +247,7 @@ RTC频道: 开启自己摄像头的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:283](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L283)
+ts/qchat_def/public_def.ts:290
 
 ___
 
@@ -259,7 +259,7 @@ RTC频道: 禁用/解禁他人麦克风的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:285](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L285)
+ts/qchat_def/public_def.ts:292
 
 ___
 
@@ -271,7 +271,7 @@ RTC频道: 禁用/解禁他人摄像头的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:287](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L287)
+ts/qchat_def/public_def.ts:294
 
 ___
 
@@ -283,7 +283,7 @@ RTC频道: 禁用/解禁全员麦克风的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:289](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L289)
+ts/qchat_def/public_def.ts:296
 
 ___
 
@@ -295,7 +295,7 @@ RTC频道: 禁用/解禁全员摄像头的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:291](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L291)
+ts/qchat_def/public_def.ts:298
 
 ___
 
@@ -307,7 +307,7 @@ RTC频道: 打开自己共享屏幕的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:293](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L293)
+ts/qchat_def/public_def.ts:300
 
 ___
 
@@ -319,7 +319,7 @@ RTC频道: 关闭他人共享屏幕的权限，Server/Channel
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:295](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L295)
+ts/qchat_def/public_def.ts:302
 
 ___
 
@@ -331,7 +331,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:297](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L297)
+ts/qchat_def/public_def.ts:304
 
 ___
 
@@ -343,4 +343,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:299](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L299)
+ts/qchat_def/public_def.ts:306

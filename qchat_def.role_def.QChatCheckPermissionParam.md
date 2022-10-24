@@ -19,38 +19,38 @@ QChatCheckPermissionParam
 
 ### cb
 
-• **cb**: [`QChatCheckPermissionCallback`](../wiki/qchat_def.role_def#qchatcheckpermissioncallback)
+• `Optional` **cb**: [`QChatCheckPermissionCallback`](../wiki/qchat_def.role_def#qchatcheckpermissioncallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:418](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L418)
+ts/qchat_def/role_def.ts:425
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:419](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L419)
+ts/qchat_def/role_def.ts:426
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:420](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L420)
+ts/qchat_def/role_def.ts:427
 
 ___
 
 ### permission
 
-• **permission**: [`NIMQChatPermissions`](../wiki/qchat_def.public_def.NIMQChatPermissions)
+• `Optional` **permission**: [`NIMQChatPermissions`](../wiki/qchat_def.public_def.NIMQChatPermissions)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:421](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L421)
+ts/qchat_def/role_def.ts:428

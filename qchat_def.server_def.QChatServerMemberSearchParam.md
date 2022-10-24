@@ -18,34 +18,34 @@ QChatServerMemberSearchParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 id
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:512](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L512)
+ts/qchat_def/server_def.ts:536
 
 ___
 
 ### keyword
 
-• **keyword**: `string`
+• `Optional` **keyword**: `string`
 
 搜索内容
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:514](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L514)
+ts/qchat_def/server_def.ts:538
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:516](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L516)
+ts/qchat_def/server_def.ts:540

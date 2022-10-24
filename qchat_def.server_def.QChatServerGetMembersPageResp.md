@@ -14,34 +14,34 @@
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:100](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L100)
+ts/qchat_def/server_def.ts:100
 
 ___
 
 ### page\_info
 
-• **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
+• `Optional` **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
 
 分页信息
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:102](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L102)
+ts/qchat_def/server_def.ts:102
 
 ___
 
 ### member\_list
 
-• **member\_list**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)[]
+• `Optional` **member\_list**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)[]
 
 成员信息列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:104](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L104)
+ts/qchat_def/server_def.ts:104

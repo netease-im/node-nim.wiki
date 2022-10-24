@@ -18,28 +18,28 @@ QChatGetThreadRootMessagesMetaParam
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:547](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L547)
+ts/qchat_def/message_def.ts:571
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:548](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L548)
+ts/qchat_def/message_def.ts:572
 
 ___
 
 ### thread\_root\_messages
 
-• **thread\_root\_messages**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)[]
+• `Optional` **thread\_root\_messages**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)[]
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:549](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L549)
+ts/qchat_def/message_def.ts:573

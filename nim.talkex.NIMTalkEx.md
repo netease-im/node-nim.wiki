@@ -60,6 +60,10 @@ keyof [`NIMTalkExEvents`](../wiki/nim.talkex.NIMTalkExEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -88,6 +92,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -109,6 +117,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -138,6 +150,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -169,6 +185,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -196,6 +216,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -226,6 +250,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -258,6 +286,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -287,6 +319,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -309,6 +345,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -320,6 +360,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/talkex.ts:53
 
 ___
 
@@ -342,6 +386,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:63
+
 ___
 
 ### removeCollects
@@ -362,6 +410,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/talkex.ts:79
 
 ___
 
@@ -385,6 +437,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:96
+
 ___
 
 ### queryCollectList
@@ -405,6 +461,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`, [`CollectInfoList`](../wiki/nim_def.talkex_def.CollectInfoList)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/talkex.ts:112
 
 ___
 
@@ -428,6 +488,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:129
+
 ___
 
 ### removeQuickComment
@@ -450,6 +514,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:146
+
 ___
 
 ### queryQuickCommentList
@@ -470,6 +538,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`QueryQuickCommentsResponse`](../wiki/nim_def.talkex_def.QueryQuickCommentsResponse)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/talkex.ts:162
 
 ___
 
@@ -493,6 +565,10 @@ Pin某条消息
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:180
+
 ___
 
 ### unPinMessage
@@ -514,6 +590,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:196
+
 ___
 
 ### updatePinMessage
@@ -534,6 +614,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`, `number`, [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/talkex.ts:212
 
 ___
 
@@ -557,6 +641,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/talkex.ts:229
+
 ## Properties
 
 ### talkex
@@ -565,7 +653,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/talkex.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/talkex.ts#L46)
+ts/nim/talkex.ts:46
 
 ## Constructors
 
@@ -576,3 +664,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMTalkExEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/talkex.ts:47

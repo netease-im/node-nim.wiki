@@ -17,22 +17,22 @@ QChatGetQuickCommentsResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:350](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L350)
+ts/qchat_def/message_def.ts:357
 
 ___
 
 ### comments
 
-• **comments**: [`QChatQuickCommentInfo`](../wiki/qchat_def.message_def.QChatQuickCommentInfo)[]
+• `Optional` **comments**: [`QChatQuickCommentInfo`](../wiki/qchat_def.message_def.QChatQuickCommentInfo)[]
 
 快捷评论列表
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:352](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L352)
+ts/qchat_def/message_def.ts:359

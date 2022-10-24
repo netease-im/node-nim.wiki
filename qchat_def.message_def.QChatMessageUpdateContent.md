@@ -18,34 +18,34 @@ QChatMessageUpdateContent
 
 ### status
 
-• **status**: [`NIMQChatMessageStatus`](../wiki/qchat_def.public_def.NIMQChatMessageStatus)
+• `Optional` **status**: [`NIMQChatMessageStatus`](../wiki/qchat_def.public_def.NIMQChatMessageStatus)
 
 消息状态
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:117](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L117)
+ts/qchat_def/message_def.ts:122
 
 ___
 
 ### msg\_body
 
-• **msg\_body**: `string`
+• `Optional` **msg\_body**: `string`
 
 消息内容
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:119](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L119)
+ts/qchat_def/message_def.ts:124
 
 ___
 
 ### msg\_ext
 
-• **msg\_ext**: `string`
+• `Optional` **msg\_ext**: `string`
 
 消息扩展字段
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:121](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L121)
+ts/qchat_def/message_def.ts:126

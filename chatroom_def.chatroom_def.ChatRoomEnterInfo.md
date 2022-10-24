@@ -12,8 +12,8 @@
 
 ### values\_
 
-• **values\_**: [`ChatRoomEnterInfoValue`](../wiki/chatroom_def.chatroom_def.ChatRoomEnterInfoValue)
+• `Optional` **values\_**: [`ChatRoomEnterInfoValue`](../wiki/chatroom_def.chatroom_def.ChatRoomEnterInfoValue)
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:191](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L191)
+ts/chatroom_def/chatroom_def.ts:203

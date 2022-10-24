@@ -18,28 +18,28 @@ QChatGetExistingServerRolesByAccidsParam
 
 ### cb
 
-• **cb**: [`QChatGetRolesByMemberIdsCallback`](../wiki/qchat_def.role_def#qchatgetrolesbymemberidscallback)
+• `Optional` **cb**: [`QChatGetRolesByMemberIdsCallback`](../wiki/qchat_def.role_def#qchatgetrolesbymemberidscallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:387](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L387)
+ts/qchat_def/role_def.ts:394
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:388](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L388)
+ts/qchat_def/role_def.ts:395
 
 ___
 
 ### accids
 
-• **accids**: `string`[]
+• `Optional` **accids**: `string`[]
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:389](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L389)
+ts/qchat_def/role_def.ts:396

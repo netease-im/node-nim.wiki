@@ -19,46 +19,46 @@ QChatServerInviteResp
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L50)
+ts/qchat_def/server_def.ts:50
 
 ___
 
 ### request\_id
 
-• **request\_id**: `number`
+• `Optional` **request\_id**: `number`
 
 请求ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:52](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L52)
+ts/qchat_def/server_def.ts:52
 
 ___
 
 ### expire\_time
 
-• **expire\_time**: `number`
+• `Optional` **expire\_time**: `number`
 
 请求失效时间戳
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L54)
+ts/qchat_def/server_def.ts:54
 
 ___
 
 ### fail\_map
 
-• **fail\_map**: `Map`<`string`, [`NIMQChatServerInviteFailReason`](../wiki/qchat_def.public_def.NIMQChatServerInviteFailReason)\>
+• `Optional` **fail\_map**: `Map`<`string`, [`NIMQChatServerInviteFailReason`](../wiki/qchat_def.public_def.NIMQChatServerInviteFailReason)\>
 
 邀请失败的成员id和失败原因
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:56](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L56)
+ts/qchat_def/server_def.ts:56

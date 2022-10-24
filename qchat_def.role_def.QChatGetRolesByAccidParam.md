@@ -20,56 +20,56 @@ QChatGetRolesByAccidParam
 
 ### cb
 
-• **cb**: [`QChatGetRolesByMemberIdCallback`](../wiki/qchat_def.role_def#qchatgetrolesbymemberidcallback)
+• `Optional` **cb**: [`QChatGetRolesByMemberIdCallback`](../wiki/qchat_def.role_def#qchatgetrolesbymemberidcallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:374](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L374)
+ts/qchat_def/role_def.ts:381
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:376](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L376)
+ts/qchat_def/role_def.ts:383
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 用户账号
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:378](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L378)
+ts/qchat_def/role_def.ts:385
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 起查时间戳，返回最新传入 0
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:380](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L380)
+ts/qchat_def/role_def.ts:387
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 限制返回数量
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:382](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L382)
+ts/qchat_def/role_def.ts:389

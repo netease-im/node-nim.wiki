@@ -12,8 +12,8 @@
 
 ### list
 
-• **list**: [`MatchCollectParm`](../wiki/nim_def.talkex_def.MatchCollectParm)[]
+• `Optional` **list**: [`MatchCollectParm`](../wiki/nim_def.talkex_def.MatchCollectParm)[]
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:20](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L20)
+ts/nim_def/talkex_def.ts:20

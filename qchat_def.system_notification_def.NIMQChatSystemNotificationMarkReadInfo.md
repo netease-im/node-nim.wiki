@@ -17,22 +17,22 @@ NIMQChatSystemNotificationMarkReadInfo
 
 ### msg\_server\_id
 
-• **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `number`
 
 消息服务器 id
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:174](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L174)
+ts/qchat_def/system_notification_def.ts:174
 
 ___
 
 ### msg\_type
 
-• **msg\_type**: [`NIMQChatSystemNotificationType`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType)
+• `Optional` **msg\_type**: [`NIMQChatSystemNotificationType`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType)
 
 系统通知类型
 
 #### Defined in
 
-[ts/qchat_def/system_notification_def.ts:176](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/system_notification_def.ts#L176)
+ts/qchat_def/system_notification_def.ts:176

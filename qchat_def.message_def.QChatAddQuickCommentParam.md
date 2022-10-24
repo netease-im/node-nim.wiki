@@ -13,22 +13,22 @@
 
 ### message
 
-• **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
+• `Optional` **message**: [`QChatMessage`](../wiki/qchat_def.message_def.QChatMessage)
 
 快速评论内容
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:529](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L529)
+ts/qchat_def/message_def.ts:553
 
 ___
 
 ### type
 
-• **type**: `number`
+• `Optional` **type**: `number`
 
 快速评论类型，是一个数组，大于 0
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:531](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L531)
+ts/qchat_def/message_def.ts:555

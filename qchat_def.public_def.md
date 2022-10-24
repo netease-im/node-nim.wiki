@@ -16,6 +16,7 @@
 - [NIMQChatDownloadResType](../wiki/qchat_def.public_def.NIMQChatDownloadResType)
 - [NIMQChatBanMemberOpeType](../wiki/qchat_def.public_def.NIMQChatBanMemberOpeType)
 - [NIMQChatSearchOrder](../wiki/qchat_def.public_def.NIMQChatSearchOrder)
+- [NIMQChatMessageSearchSort](../wiki/qchat_def.public_def.NIMQChatMessageSearchSort)
 - [NIMQChatServerSearchSort](../wiki/qchat_def.public_def.NIMQChatServerSearchSort)
 - [NIMQChatChannelSearchSort](../wiki/qchat_def.public_def.NIMQChatChannelSearchSort)
 - [NIMResCode](../wiki/qchat_def.public_def.NIMResCode)
@@ -75,7 +76,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:581](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L581)
+ts/qchat_def/public_def.ts:588
 
 ___
 
@@ -99,4 +100,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:582](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L582)
+ts/qchat_def/public_def.ts:589

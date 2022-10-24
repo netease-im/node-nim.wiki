@@ -13,18 +13,18 @@
 
 ### encrypt\_key\_
 
-• **encrypt\_key\_**: `string`
+• `Optional` **encrypt\_key\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:309](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L309)
+ts/nim_def/msglog_def.ts:309
 
 ___
 
 ### cloned\_
 
-• **cloned\_**: `boolean`
+• `Optional` **cloned\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:310](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L310)
+ts/nim_def/msglog_def.ts:310

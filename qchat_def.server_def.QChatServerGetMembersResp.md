@@ -17,22 +17,22 @@ QChatServerGetMembersResp
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:93](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L93)
+ts/qchat_def/server_def.ts:93
 
 ___
 
 ### member\_list
 
-• **member\_list**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)[]
+• `Optional` **member\_list**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)[]
 
 成员信息列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:95](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L95)
+ts/qchat_def/server_def.ts:95

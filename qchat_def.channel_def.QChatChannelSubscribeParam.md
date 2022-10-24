@@ -18,34 +18,34 @@ QChatChannelSubscribeParam
 
 ### ope\_type
 
-• **ope\_type**: [`NIMQChatSubscribeOpeType`](../wiki/qchat_def.public_def.NIMQChatSubscribeOpeType)
+• `Optional` **ope\_type**: [`NIMQChatSubscribeOpeType`](../wiki/qchat_def.public_def.NIMQChatSubscribeOpeType)
 
 操作类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:340](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L340)
+ts/qchat_def/channel_def.ts:338
 
 ___
 
 ### sub\_type
 
-• **sub\_type**: [`NIMQChatSubscribeType`](../wiki/qchat_def.public_def.NIMQChatSubscribeType)
+• `Optional` **sub\_type**: [`NIMQChatSubscribeType`](../wiki/qchat_def.public_def.NIMQChatSubscribeType)
 
 订阅类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:342](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L342)
+ts/qchat_def/channel_def.ts:340
 
 ___
 
 ### id\_infos
 
-• **id\_infos**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)[]
+• `Optional` **id\_infos**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)[]
 
 ID 列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:344](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L344)
+ts/qchat_def/channel_def.ts:342

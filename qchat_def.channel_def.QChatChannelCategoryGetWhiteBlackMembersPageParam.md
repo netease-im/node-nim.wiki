@@ -21,70 +21,70 @@ QChatChannelCategoryGetWhiteBlackMembersPageParam
 
 ### cb
 
-• **cb**: [`ChannelCategoryGetWhiteBlackMembersPageCallback`](../wiki/qchat_def.channel_def#channelcategorygetwhiteblackmemberspagecallback)
+• `Optional` **cb**: [`ChannelCategoryGetWhiteBlackMembersPageCallback`](../wiki/qchat_def.channel_def#channelcategorygetwhiteblackmemberspagecallback)
 
 获取频道分组白/黑名单成员回调
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:700](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L700)
+ts/qchat_def/channel_def.ts:698
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:702](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L702)
+ts/qchat_def/channel_def.ts:700
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 分组ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:704](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L704)
+ts/qchat_def/channel_def.ts:702
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
+• `Optional` **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 
 白/黑名单类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:706](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L706)
+ts/qchat_def/channel_def.ts:704
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 时间戳
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:708](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L708)
+ts/qchat_def/channel_def.ts:706
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 查询条数
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:710](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L710)
+ts/qchat_def/channel_def.ts:708

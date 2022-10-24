@@ -16,10 +16,10 @@ QChatChannelCategoryRemoveParam
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 频道分组 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:584](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L584)
+ts/qchat_def/channel_def.ts:582

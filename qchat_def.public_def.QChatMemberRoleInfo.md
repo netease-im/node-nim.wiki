@@ -17,70 +17,70 @@
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 该定制权限所在的频道 ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:716](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L716)
+ts/qchat_def/public_def.ts:723
 
 ___
 
 ### role\_id
 
-• **role\_id**: `number`
+• `Optional` **role\_id**: `number`
 
 该定制权限所在的身份组 ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:718](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L718)
+ts/qchat_def/public_def.ts:725
 
 ___
 
 ### member\_info
 
-• **member\_info**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)
+• `Optional` **member\_info**: [`QChatMemberInfo`](../wiki/qchat_def.public_def.QChatMemberInfo)
 
 定制权限的用户信息
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:720](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L720)
+ts/qchat_def/public_def.ts:727
 
 ___
 
 ### permissions
 
-• **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
+• `Optional` **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
 
 身份组权限设定
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:722](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L722)
+ts/qchat_def/public_def.ts:729
 
 ___
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 身份组创建时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:724](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L724)
+ts/qchat_def/public_def.ts:731
 
 ___
 
 ### update\_time
 
-• **update\_time**: `number`
+• `Optional` **update\_time**: `number`
 
 身份组修改时间
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:726](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L726)
+ts/qchat_def/public_def.ts:733

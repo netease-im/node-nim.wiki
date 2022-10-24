@@ -21,7 +21,7 @@ NIMCachedFileType 查询/删除SDK文件缓存信息文件类型
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L25)
+ts/nim_def/global_def.ts:25
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:26](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L26)
+ts/nim_def/global_def.ts:26
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L27)
+ts/nim_def/global_def.ts:27
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/global_def.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/global_def.ts#L28)
+ts/nim_def/global_def.ts:28

@@ -13,18 +13,18 @@
 
 ### rescode\_
 
-• **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
+• `Optional` **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:298](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L298)
+ts/nim_def/msglog_def.ts:298
 
 ___
 
 ### results\_
 
-• **results\_**: [`MessageStatusChanged`](../wiki/nim_def.msglog_def.MessageStatusChanged)[]
+• `Optional` **results\_**: [`MessageStatusChanged`](../wiki/nim_def.msglog_def.MessageStatusChanged)[]
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:299](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L299)
+ts/nim_def/msglog_def.ts:299

@@ -13,22 +13,22 @@
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:410](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L410)
+ts/qchat_def/server_def.ts:434
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 accid
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:412](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L412)
+ts/qchat_def/server_def.ts:436

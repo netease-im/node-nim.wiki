@@ -17,58 +17,58 @@
 
 ### talk\_id\_
 
-• **talk\_id\_**: `string`
+• `Optional` **talk\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:6](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L6)
+ts/nim_def/talk_def.ts:6
 
 ___
 
 ### msg\_id\_
 
-• **msg\_id\_**: `string`
+• `Optional` **msg\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:7](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L7)
+ts/nim_def/talk_def.ts:7
 
 ___
 
 ### rescode\_
 
-• **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
+• `Optional` **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:8](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L8)
+ts/nim_def/talk_def.ts:8
 
 ___
 
 ### msg\_timetag\_
 
-• **msg\_timetag\_**: `number`
+• `Optional` **msg\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L9)
+ts/nim_def/talk_def.ts:9
 
 ___
 
 ### third\_party\_callback\_ext\_
 
-• **third\_party\_callback\_ext\_**: `string`
+• `Optional` **third\_party\_callback\_ext\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:10](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L10)
+ts/nim_def/talk_def.ts:10
 
 ___
 
 ### anti\_spam\_res\_
 
-• **anti\_spam\_res\_**: `string`
+• `Optional` **anti\_spam\_res\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:11](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L11)
+ts/nim_def/talk_def.ts:11

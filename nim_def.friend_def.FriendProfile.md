@@ -26,108 +26,108 @@
 
 ### accid\_
 
-• **accid\_**: `string`
+• `Optional` **accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:44](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L44)
+ts/nim_def/friend_def.ts:44
 
 ___
 
 ### relationship\_
 
-• **relationship\_**: [`NIMFriendFlag`](../wiki/nim_def.friend_def.NIMFriendFlag)
+• `Optional` **relationship\_**: [`NIMFriendFlag`](../wiki/nim_def.friend_def.NIMFriendFlag)
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:45](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L45)
+ts/nim_def/friend_def.ts:45
 
 ___
 
 ### passive\_relationship\_
 
-• **passive\_relationship\_**: [`NIMFriendFlag`](../wiki/nim_def.friend_def.NIMFriendFlag)
+• `Optional` **passive\_relationship\_**: [`NIMFriendFlag`](../wiki/nim_def.friend_def.NIMFriendFlag)
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L46)
+ts/nim_def/friend_def.ts:46
 
 ___
 
 ### source\_
 
-• **source\_**: [`kNIMFriendSourceDefault`](../wiki/nim_def.friend_def.NIMFriendSource#knimfriendsourcedefault)
+• `Optional` **source\_**: [`kNIMFriendSourceDefault`](../wiki/nim_def.friend_def.NIMFriendSource#knimfriendsourcedefault)
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:47](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L47)
+ts/nim_def/friend_def.ts:47
 
 ___
 
 ### alias\_
 
-• **alias\_**: `string`
+• `Optional` **alias\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:48](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L48)
+ts/nim_def/friend_def.ts:48
 
 ___
 
 ### bits\_
 
-• **bits\_**: `number`
+• `Optional` **bits\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:49](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L49)
+ts/nim_def/friend_def.ts:49
 
 ___
 
 ### expand\_
 
-• **expand\_**: `string`
+• `Optional` **expand\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:50](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L50)
+ts/nim_def/friend_def.ts:50
 
 ___
 
 ### value\_available\_flag\_
 
-• **value\_available\_flag\_**: `number`
+• `Optional` **value\_available\_flag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:51](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L51)
+ts/nim_def/friend_def.ts:51
 
 ___
 
 ### server\_expand\_
 
-• **server\_expand\_**: `string`
+• `Optional` **server\_expand\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:52](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L52)
+ts/nim_def/friend_def.ts:52
 
 ___
 
 ### create\_timetag\_
 
-• **create\_timetag\_**: `number`
+• `Optional` **create\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L53)
+ts/nim_def/friend_def.ts:53
 
 ___
 
 ### update\_timetag\_
 
-• **update\_timetag\_**: `number`
+• `Optional` **update\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L54)
+ts/nim_def/friend_def.ts:54

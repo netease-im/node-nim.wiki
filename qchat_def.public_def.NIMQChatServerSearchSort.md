@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:91](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L91)
+ts/qchat_def/public_def.ts:96
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:93](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L93)
+ts/qchat_def/public_def.ts:98
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:95](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L95)
+ts/qchat_def/public_def.ts:100

@@ -45,6 +45,7 @@
 - [getExistingAccidsOfMemberRoles](../wiki/qchat.role.QChatRoleModule#getexistingaccidsofmemberroles)
 - [getExistingAccidsInServerRole](../wiki/qchat.role.QChatRoleModule#getexistingaccidsinserverrole)
 - [checkPermission](../wiki/qchat.role.QChatRoleModule#checkpermission)
+- [checkPermissions](../wiki/qchat.role.QChatRoleModule#checkpermissions)
 - [addChannelCategoryRole](../wiki/qchat.role.QChatRoleModule#addchannelcategoryrole)
 - [removeChannelCategoryRole](../wiki/qchat.role.QChatRoleModule#removechannelcategoryrole)
 - [updateChannelCategoryRole](../wiki/qchat.role.QChatRoleModule#updatechannelcategoryrole)
@@ -79,6 +80,10 @@ listeners.
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -107,6 +112,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -128,6 +137,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -157,6 +170,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -188,6 +205,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -215,6 +236,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -245,6 +270,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -277,6 +306,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -306,6 +339,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -328,6 +365,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -339,6 +380,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/qchat/role.ts:77
 
 ___
 
@@ -368,6 +413,10 @@ QChatCreateServerRoleParam
 
 `Promise`<[`QChatCreateServerRoleResp`](../wiki/qchat_def.role_def.QChatCreateServerRoleResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:84
+
 ___
 
 ### updateServerRole
@@ -395,6 +444,10 @@ QChatUpdateServerRoleParam
 #### Returns
 
 `Promise`<[`QChatUpdateServerRoleResp`](../wiki/qchat_def.role_def.QChatUpdateServerRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:102
 
 ___
 
@@ -425,6 +478,10 @@ QChatUpdateServerRolePrioritiesParam
 
 `Promise`<[`QChatGetServerRolesResp`](../wiki/qchat_def.role_def.QChatGetServerRolesResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:121
+
 ___
 
 ### deleteServerRole
@@ -452,6 +509,10 @@ QChatDeleteServerRoleParam
 #### Returns
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:139
 
 ___
 
@@ -481,6 +542,10 @@ QChatGetServerRolesParam
 
 `Promise`<[`QChatGetServerRolesResp`](../wiki/qchat_def.role_def.QChatGetServerRolesResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:157
+
 ___
 
 ### addMembersToServerRole
@@ -508,6 +573,10 @@ QChatAddMembersToServerRoleParam
 #### Returns
 
 `Promise`<[`QChatAddMembersToServerRoleResp`](../wiki/qchat_def.role_def.QChatAddMembersToServerRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:175
 
 ___
 
@@ -537,6 +606,10 @@ QChatRemoveMembersFromServerRoleParam
 
 `Promise`<[`QChatAddMembersToServerRoleResp`](../wiki/qchat_def.role_def.QChatAddMembersToServerRoleResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:193
+
 ___
 
 ### getMembersFromServerRole
@@ -564,6 +637,10 @@ QChatGetMembersFromServerRoleParam
 #### Returns
 
 `Promise`<[`QChatGetMembersFromServerRoleResp`](../wiki/qchat_def.role_def.QChatGetMembersFromServerRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:211
 
 ___
 
@@ -593,6 +670,10 @@ QChatAddChannelRoleParam
 
 `Promise`<[`QChatAddChannelRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelRoleResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:229
+
 ___
 
 ### updateChannelRole
@@ -620,6 +701,10 @@ QChatUpdateChannelRoleParam
 #### Returns
 
 `Promise`<[`QChatAddChannelRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:247
 
 ___
 
@@ -649,6 +734,10 @@ QChatRemoveChannelRoleParam
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:265
+
 ___
 
 ### getChannelRoles
@@ -676,6 +765,10 @@ QChatGetChannelRolesParam
 #### Returns
 
 `Promise`<[`QChatGetChannelRolesResp`](../wiki/qchat_def.role_def.QChatGetChannelRolesResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:283
 
 ___
 
@@ -705,6 +798,10 @@ QChatAddMemberRoleParam
 
 `Promise`<[`QChatAddMemberRoleResp`](../wiki/qchat_def.role_def.QChatAddMemberRoleResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:301
+
 ___
 
 ### updateMemberRole
@@ -732,6 +829,10 @@ QChatUpdateMemberRoleParam
 #### Returns
 
 `Promise`<[`QChatAddMemberRoleResp`](../wiki/qchat_def.role_def.QChatAddMemberRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:319
 
 ___
 
@@ -761,6 +862,10 @@ QChatRemoveMemberRoleParam
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:337
+
 ___
 
 ### getMemberRoles
@@ -788,6 +893,10 @@ QChatGetMemberRolesParam
 #### Returns
 
 `Promise`<[`QChatGetMemberRolesResp`](../wiki/qchat_def.role_def.QChatGetMemberRolesResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:355
 
 ___
 
@@ -817,6 +926,10 @@ QChatGetRolesByAccidParam
 
 `Promise`<[`QChatGetServerRolesResp`](../wiki/qchat_def.role_def.QChatGetServerRolesResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:373
+
 ___
 
 ### getExistingServerRolesByAccids
@@ -844,6 +957,10 @@ QChatGetExistingServerRolesByAccidsParam
 #### Returns
 
 `Promise`<[`QChatGetExistingServerRolesByAccidsResp`](../wiki/qchat_def.role_def.QChatGetExistingServerRolesByAccidsResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:391
 
 ___
 
@@ -873,6 +990,10 @@ QChatGetExistingChannelRolesByServerRoleIdsParam
 
 `Promise`<[`QChatGetChannelRolesResp`](../wiki/qchat_def.role_def.QChatGetChannelRolesResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:409
+
 ___
 
 ### getExistingAccidsOfMemberRoles
@@ -901,6 +1022,10 @@ QChatGetExistingAccidsOfMemberRolesParam
 
 `Promise`<[`QChatGetExistingAccidsOfMemberRolesResp`](../wiki/qchat_def.role_def.QChatGetExistingAccidsOfMemberRolesResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:427
+
 ___
 
 ### getExistingAccidsInServerRole
@@ -926,6 +1051,10 @@ QChatGetExistingAccidsInServerRoleParam
 #### Returns
 
 `Promise`<[`QChatGetExistingAccidsOfMemberRolesResp`](../wiki/qchat_def.role_def.QChatGetExistingAccidsOfMemberRolesResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:445
 
 ___
 
@@ -955,6 +1084,42 @@ QChatGetRolesByAccidParam
 
 `Promise`<[`QChatCheckPermissionResp`](../wiki/qchat_def.role_def.QChatCheckPermissionResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:463
+
+___
+
+### checkPermissions
+
+▸ **checkPermissions**(`param`): `Promise`<[`QChatCheckPermissionsResp`](../wiki/qchat_def.role_def.QChatCheckPermissionsResp)\>
+
+**`Fn`**
+
+checkPermissions(param: QChatCheckPermissionsParam)
+
+**`Brief`**
+
+查询当前登录用户是否拥有特定权限
+
+**`See`**
+
+QChatGetRolesByAccidParam
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `param` | [`QChatCheckPermissionsParam`](../wiki/qchat_def.role_def.QChatCheckPermissionsParam) | 参数见 |
+
+#### Returns
+
+`Promise`<[`QChatCheckPermissionsResp`](../wiki/qchat_def.role_def.QChatCheckPermissionsResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:481
+
 ___
 
 ### addChannelCategoryRole
@@ -982,6 +1147,10 @@ QChatAddChannelCategoryRoleParam
 #### Returns
 
 `Promise`<[`QChatAddChannelCategoryRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelCategoryRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:499
 
 ___
 
@@ -1011,6 +1180,10 @@ QChatRemoveChannelCategoryRoleParam
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:517
+
 ___
 
 ### updateChannelCategoryRole
@@ -1038,6 +1211,10 @@ QChatUpdateChannelCategoryRoleParam
 #### Returns
 
 `Promise`<[`QChatAddChannelCategoryRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelCategoryRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:535
 
 ___
 
@@ -1067,6 +1244,10 @@ QChatGetChannelCategoryRolesPageParam
 
 `Promise`<[`QChatGetChannelCategoryRolesPageResp`](../wiki/qchat_def.role_def.QChatGetChannelCategoryRolesPageResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:553
+
 ___
 
 ### addChannelCategoryMemberRole
@@ -1094,6 +1275,10 @@ QChatAddChannelCategoryMemberRoleParam
 #### Returns
 
 `Promise`<[`QChatAddChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelCategoryMemberRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:571
 
 ___
 
@@ -1123,6 +1308,10 @@ QChatRemoveChannelCategoryMemberRoleParam
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:589
+
 ___
 
 ### updateChannelCategoryMemberRole
@@ -1150,6 +1339,10 @@ QChatUpdateChannelCategoryMemberRoleParam
 #### Returns
 
 `Promise`<[`QChatAddChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelCategoryMemberRoleResp)\>
+
+#### Defined in
+
+ts/qchat/role.ts:607
 
 ___
 
@@ -1179,6 +1372,10 @@ QChatGetChannelCategoryMemberRolesPageParam
 
 `Promise`<[`QChatGetChannelCategoryMemberRolesPageResp`](../wiki/qchat_def.role_def.QChatGetChannelCategoryMemberRolesPageResp)\>
 
+#### Defined in
+
+ts/qchat/role.ts:625
+
 ## Properties
 
 ### instance
@@ -1187,7 +1384,7 @@ QChatGetChannelCategoryMemberRolesPageParam
 
 #### Defined in
 
-[ts/qchat/role.ts:69](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/role.ts#L69)
+ts/qchat/role.ts:71
 
 ## Constructors
 
@@ -1198,3 +1395,7 @@ QChatGetChannelCategoryMemberRolesPageParam
 #### Overrides
 
 EventEmitter&lt;QChatRoleEvents\&gt;.constructor
+
+#### Defined in
+
+ts/qchat/role.ts:72

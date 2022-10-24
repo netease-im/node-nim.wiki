@@ -18,34 +18,34 @@ QChatChannelGetRTCInfoParam
 
 ### cb
 
-• **cb**: [`ChannelGetRTCInfoCallback`](../wiki/qchat_def.channel_def#channelgetrtcinfocallback)
+• `Optional` **cb**: [`ChannelGetRTCInfoCallback`](../wiki/qchat_def.channel_def#channelgetrtcinfocallback)
 
 查询RTC频道参数回调
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:742](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L742)
+ts/qchat_def/channel_def.ts:740
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:744](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L744)
+ts/qchat_def/channel_def.ts:742
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:746](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L746)
+ts/qchat_def/channel_def.ts:744

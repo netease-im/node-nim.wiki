@@ -21,7 +21,7 @@ NIMLoginStep 登录步骤
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:129](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L129)
+ts/nim_def/client_def.ts:131
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:130](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L130)
+ts/nim_def/client_def.ts:132
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:131](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L131)
+ts/nim_def/client_def.ts:133
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:132](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L132)
+ts/nim_def/client_def.ts:134

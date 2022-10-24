@@ -28,168 +28,168 @@
 
 ### id\_
 
-• **id\_**: `string`
+• `Optional` **id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L27)
+ts/nim_def/session_def.ts:27
 
 ___
 
 ### type\_
 
-• **type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
+• `Optional` **type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:28](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L28)
+ts/nim_def/session_def.ts:28
 
 ___
 
 ### unread\_count\_
 
-• **unread\_count\_**: `number`
+• `Optional` **unread\_count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:29](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L29)
+ts/nim_def/session_def.ts:29
 
 ___
 
 ### command\_
 
-• **command\_**: [`NIMSessionCommand`](../wiki/nim_def.session_def.NIMSessionCommand)
+• `Optional` **command\_**: [`NIMSessionCommand`](../wiki/nim_def.session_def.NIMSessionCommand)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:30](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L30)
+ts/nim_def/session_def.ts:30
 
 ___
 
 ### msg\_id\_
 
-• **msg\_id\_**: `string`
+• `Optional` **msg\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:31](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L31)
+ts/nim_def/session_def.ts:31
 
 ___
 
 ### msg\_sender\_accid\_
 
-• **msg\_sender\_accid\_**: `string`
+• `Optional` **msg\_sender\_accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L32)
+ts/nim_def/session_def.ts:32
 
 ___
 
 ### msg\_timetag\_
 
-• **msg\_timetag\_**: `number`
+• `Optional` **msg\_timetag\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L33)
+ts/nim_def/session_def.ts:33
 
 ___
 
 ### msg\_type\_
 
-• **msg\_type\_**: [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)
+• `Optional` **msg\_type\_**: [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:34](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L34)
+ts/nim_def/session_def.ts:34
 
 ___
 
 ### msg\_content\_
 
-• **msg\_content\_**: `string`
+• `Optional` **msg\_content\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:35](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L35)
+ts/nim_def/session_def.ts:35
 
 ___
 
 ### msg\_attach\_
 
-• **msg\_attach\_**: `string`
+• `Optional` **msg\_attach\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:36](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L36)
+ts/nim_def/session_def.ts:36
 
 ___
 
 ### msg\_status\_
 
-• **msg\_status\_**: [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus)
+• `Optional` **msg\_status\_**: [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:37](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L37)
+ts/nim_def/session_def.ts:37
 
 ___
 
 ### msg\_sub\_status\_
 
-• **msg\_sub\_status\_**: [`NIMMsgLogSubStatus`](../wiki/nim_def.msglog_def.NIMMsgLogSubStatus)
+• `Optional` **msg\_sub\_status\_**: [`NIMMsgLogSubStatus`](../wiki/nim_def.msglog_def.NIMMsgLogSubStatus)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L38)
+ts/nim_def/session_def.ts:38
 
 ___
 
 ### last\_updated\_msg\_
 
-• **last\_updated\_msg\_**: `boolean`
+• `Optional` **last\_updated\_msg\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L39)
+ts/nim_def/session_def.ts:39
 
 ___
 
 ### placed\_on\_top\_
 
-• **placed\_on\_top\_**: `boolean`
+• `Optional` **placed\_on\_top\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L40)
+ts/nim_def/session_def.ts:40
 
 ___
 
 ### extend\_data\_
 
-• **extend\_data\_**: `string`
+• `Optional` **extend\_data\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:41](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L41)
+ts/nim_def/session_def.ts:41
 
 ___
 
 ### is\_robot\_session\_
 
-• **is\_robot\_session\_**: `boolean`
+• `Optional` **is\_robot\_session\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:42](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L42)
+ts/nim_def/session_def.ts:42
 
 ___
 
 ### stick\_top\_info\_
 
-• **stick\_top\_info\_**: [`StickTopSessionInfo`](../wiki/nim_def.session_def.StickTopSessionInfo)
+• `Optional` **stick\_top\_info\_**: [`StickTopSessionInfo`](../wiki/nim_def.session_def.StickTopSessionInfo)
 
 #### Defined in
 
-[ts/nim_def/session_def.ts:43](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/session_def.ts#L43)
+ts/nim_def/session_def.ts:43

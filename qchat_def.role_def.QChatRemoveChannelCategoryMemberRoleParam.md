@@ -19,38 +19,38 @@ QChatRemoveChannelCategoryMemberRoleParam
 
 ### cb
 
-• **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
+• `Optional` **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:488](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L488)
+ts/qchat_def/role_def.ts:503
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:489](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L489)
+ts/qchat_def/role_def.ts:504
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:490](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L490)
+ts/qchat_def/role_def.ts:505
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:491](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L491)
+ts/qchat_def/role_def.ts:506

@@ -34,31 +34,31 @@
 
 ### tid
 
-• **tid**: `string`
+• `Optional` **tid**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:85](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L85)
+ts/nim_def/team_def.ts:85
 
 ___
 
 ### name
 
-• **name**: `string`
+• `Optional` **name**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:86](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L86)
+ts/nim_def/team_def.ts:86
 
 ___
 
 ### type
 
-• **type**: [`NIMTeamType`](../wiki/nim_def.team_def.NIMTeamType)
+• `Optional` **type**: [`NIMTeamType`](../wiki/nim_def.team_def.NIMTeamType)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:87](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L87)
+ts/nim_def/team_def.ts:87
 
 ___
 
@@ -68,27 +68,27 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:88](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L88)
+ts/nim_def/team_def.ts:88
 
 ___
 
 ### member\_max\_count
 
-• **member\_max\_count**: `number`
+• `Optional` **member\_max\_count**: `number`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:89](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L89)
+ts/nim_def/team_def.ts:89
 
 ___
 
 ### prop
 
-• **prop**: `string`
+• `Optional` **prop**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:90](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L90)
+ts/nim_def/team_def.ts:90
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:91](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L91)
+ts/nim_def/team_def.ts:91
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:92](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L92)
+ts/nim_def/team_def.ts:92
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:93](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L93)
+ts/nim_def/team_def.ts:93
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:94](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L94)
+ts/nim_def/team_def.ts:94
 
 ___
 
@@ -138,57 +138,57 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:95](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L95)
+ts/nim_def/team_def.ts:95
 
 ___
 
 ### member\_valid
 
-• **member\_valid**: `number`
+• `Optional` **member\_valid**: `number`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:96](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L96)
+ts/nim_def/team_def.ts:96
 
 ___
 
 ### intro
 
-• **intro**: `string`
+• `Optional` **intro**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:97](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L97)
+ts/nim_def/team_def.ts:97
 
 ___
 
 ### announcement
 
-• **announcement**: `string`
+• `Optional` **announcement**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:98](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L98)
+ts/nim_def/team_def.ts:98
 
 ___
 
 ### join\_mode
 
-• **join\_mode**: [`NIMTeamJoinMode`](../wiki/nim_def.team_def.NIMTeamJoinMode)
+• `Optional` **join\_mode**: [`NIMTeamJoinMode`](../wiki/nim_def.team_def.NIMTeamJoinMode)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:99](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L99)
+ts/nim_def/team_def.ts:99
 
 ___
 
 ### custom
 
-• **custom**: `string`
+• `Optional` **custom**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:100](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L100)
+ts/nim_def/team_def.ts:100
 
 ___
 
@@ -198,64 +198,64 @@ ___
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:101](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L101)
+ts/nim_def/team_def.ts:101
 
 ___
 
 ### icon
 
-• **icon**: `string`
+• `Optional` **icon**: `string`
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:102](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L102)
+ts/nim_def/team_def.ts:102
 
 ___
 
 ### be\_invite\_mode
 
-• **be\_invite\_mode**: [`NIMTeamBeInviteMode`](../wiki/nim_def.team_def.NIMTeamBeInviteMode)
+• `Optional` **be\_invite\_mode**: [`NIMTeamBeInviteMode`](../wiki/nim_def.team_def.NIMTeamBeInviteMode)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:103](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L103)
+ts/nim_def/team_def.ts:103
 
 ___
 
 ### invite\_mode
 
-• **invite\_mode**: [`NIMTeamInviteMode`](../wiki/nim_def.team_def.NIMTeamInviteMode)
+• `Optional` **invite\_mode**: [`NIMTeamInviteMode`](../wiki/nim_def.team_def.NIMTeamInviteMode)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:104](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L104)
+ts/nim_def/team_def.ts:104
 
 ___
 
 ### update\_info\_mode
 
-• **update\_info\_mode**: [`NIMTeamUpdateInfoMode`](../wiki/nim_def.team_def.NIMTeamUpdateInfoMode)
+• `Optional` **update\_info\_mode**: [`NIMTeamUpdateInfoMode`](../wiki/nim_def.team_def.NIMTeamUpdateInfoMode)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:105](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L105)
+ts/nim_def/team_def.ts:105
 
 ___
 
 ### update\_custom\_mode
 
-• **update\_custom\_mode**: [`NIMTeamUpdateCustomMode`](../wiki/nim_def.team_def.NIMTeamUpdateCustomMode)
+• `Optional` **update\_custom\_mode**: [`NIMTeamUpdateCustomMode`](../wiki/nim_def.team_def.NIMTeamUpdateCustomMode)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:106](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L106)
+ts/nim_def/team_def.ts:106
 
 ___
 
 ### mute\_type
 
-• **mute\_type**: [`NIMTeamMuteType`](../wiki/nim_def.team_def.NIMTeamMuteType)
+• `Optional` **mute\_type**: [`NIMTeamMuteType`](../wiki/nim_def.team_def.NIMTeamMuteType)
 
 #### Defined in
 
-[ts/nim_def/team_def.ts:107](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/team_def.ts#L107)
+ts/nim_def/team_def.ts:107

@@ -18,82 +18,82 @@
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:746](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L746)
+ts/qchat_def/public_def.ts:753
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道ID
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:748](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L748)
+ts/qchat_def/public_def.ts:755
 
 ___
 
 ### ack\_timestamp
 
-• **ack\_timestamp**: `number`
+• `Optional` **ack\_timestamp**: `number`
 
 已读时间戳
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:750](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L750)
+ts/qchat_def/public_def.ts:757
 
 ___
 
 ### unread\_count
 
-• **unread\_count**: `number`
+• `Optional` **unread\_count**: `number`
 
 未读数
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:752](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L752)
+ts/qchat_def/public_def.ts:759
 
 ___
 
 ### mentioned\_unread\_count
 
-• **mentioned\_unread\_count**: `number`
+• `Optional` **mentioned\_unread\_count**: `number`
 
 被@未读数
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:754](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L754)
+ts/qchat_def/public_def.ts:761
 
 ___
 
 ### max\_unread\_count
 
-• **max\_unread\_count**: `number`
+• `Optional` **max\_unread\_count**: `number`
 
 订阅未读数时的最大未读数
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:756](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L756)
+ts/qchat_def/public_def.ts:763
 
 ___
 
 ### last\_msg\_timestamp
 
-• **last\_msg\_timestamp**: `number`
+• `Optional` **last\_msg\_timestamp**: `number`
 
 最后一条消息时间戳
 
 #### Defined in
 
-[ts/qchat_def/public_def.ts:758](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/public_def.ts#L758)
+ts/qchat_def/public_def.ts:765

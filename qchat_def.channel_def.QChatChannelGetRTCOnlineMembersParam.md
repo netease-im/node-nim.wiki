@@ -18,34 +18,34 @@ QChatChannelGetRTCOnlineMembersParam
 
 ### cb
 
-• **cb**: [`ChannelGetRTCOnlineMembersCallback`](../wiki/qchat_def.channel_def#channelgetrtconlinememberscallback)
+• `Optional` **cb**: [`ChannelGetRTCOnlineMembersCallback`](../wiki/qchat_def.channel_def#channelgetrtconlinememberscallback)
 
 获取RTC在线成员列表回调
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:752](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L752)
+ts/qchat_def/channel_def.ts:750
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:754](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L754)
+ts/qchat_def/channel_def.ts:752
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 频道 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:756](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L756)
+ts/qchat_def/channel_def.ts:754

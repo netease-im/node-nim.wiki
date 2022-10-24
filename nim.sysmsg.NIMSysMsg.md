@@ -58,6 +58,10 @@ keyof [`NIMSysMsgEvents`](../wiki/nim.sysmsg.NIMSysMsgEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -86,6 +90,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -107,6 +115,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -136,6 +148,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -167,6 +183,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -194,6 +214,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -224,6 +248,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -256,6 +284,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -285,6 +317,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -307,6 +343,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -318,6 +358,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/sysmsg.ts:30
 
 ___
 
@@ -338,6 +382,10 @@ ___
 `void`
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/sysmsg.ts:38
 
 ___
 
@@ -361,6 +409,10 @@ ___
 `Promise`<``null`` \| [`number`, `number`, [`SysMessage`](../wiki/nim_def.sysmsg_def.SysMessage)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/sysmsg.ts:49
 
 ___
 
@@ -388,6 +440,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/sysmsg.ts:78
 
 ___
 
@@ -418,6 +474,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/sysmsg.ts:100
+
 ___
 
 ### readAllAsync
@@ -444,6 +504,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/sysmsg.ts:134
 
 ___
 
@@ -473,6 +537,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/sysmsg.ts:155
+
 ___
 
 ### deleteAllAsync
@@ -499,6 +567,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `number`]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/sysmsg.ts:183
 
 ___
 
@@ -529,6 +601,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/sysmsg.ts:209
+
 ___
 
 ### deleteByTypeAsync
@@ -557,6 +633,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/sysmsg.ts:244
+
 ## Properties
 
 ### sysmsg
@@ -565,7 +645,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/sysmsg.ts:23](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/sysmsg.ts#L23)
+ts/nim/sysmsg.ts:23
 
 ## Constructors
 
@@ -576,3 +656,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMSysMsgEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/sysmsg.ts:24

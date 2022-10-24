@@ -21,70 +21,70 @@ QChatQuickCommentInfo
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 评论所在服务器
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:334](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L334)
+ts/qchat_def/message_def.ts:341
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 评论所在频道
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:336](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L336)
+ts/qchat_def/message_def.ts:343
 
 ___
 
 ### msg\_server\_id
 
-• **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `number`
 
 评论所属的消息服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:338](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L338)
+ts/qchat_def/message_def.ts:345
 
 ___
 
 ### count
 
-• **count**: `number`
+• `Optional` **count**: `number`
 
 总的评论数量
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:340](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L340)
+ts/qchat_def/message_def.ts:347
 
 ___
 
 ### timestamp
 
-• **timestamp**: `number`
+• `Optional` **timestamp**: `number`
 
 最后一次操作的时间
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:342](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L342)
+ts/qchat_def/message_def.ts:349
 
 ___
 
 ### details
 
-• **details**: [`QChatQuickCommentDetail`](../wiki/qchat_def.message_def.QChatQuickCommentDetail)[]
+• `Optional` **details**: [`QChatQuickCommentDetail`](../wiki/qchat_def.message_def.QChatQuickCommentDetail)[]
 
 评论详情
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:344](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L344)
+ts/qchat_def/message_def.ts:351

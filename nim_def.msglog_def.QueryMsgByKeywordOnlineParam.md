@@ -18,68 +18,68 @@
 
 ### id\_
 
-• **id\_**: `string`
+• `Optional` **id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:164](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L164)
+ts/nim_def/msglog_def.ts:164
 
 ___
 
 ### keyword\_
 
-• **keyword\_**: `string`
+• `Optional` **keyword\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:165](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L165)
+ts/nim_def/msglog_def.ts:165
 
 ___
 
 ### to\_type\_
 
-• **to\_type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
+• `Optional` **to\_type\_**: [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType)
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:166](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L166)
+ts/nim_def/msglog_def.ts:166
 
 ___
 
 ### limit\_count\_
 
-• **limit\_count\_**: `number`
+• `Optional` **limit\_count\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:167](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L167)
+ts/nim_def/msglog_def.ts:167
 
 ___
 
 ### from\_time\_
 
-• **from\_time\_**: `number`
+• `Optional` **from\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:168](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L168)
+ts/nim_def/msglog_def.ts:168
 
 ___
 
 ### end\_time\_
 
-• **end\_time\_**: `number`
+• `Optional` **end\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:169](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L169)
+ts/nim_def/msglog_def.ts:169
 
 ___
 
 ### reverse\_
 
-• **reverse\_**: `boolean`
+• `Optional` **reverse\_**: `boolean`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:170](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L170)
+ts/nim_def/msglog_def.ts:170

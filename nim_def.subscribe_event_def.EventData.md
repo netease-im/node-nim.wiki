@@ -27,158 +27,158 @@
 
 ### event\_type\_
 
-• **event\_type\_**: `number`
+• `Optional` **event\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L53)
+ts/nim_def/subscribe_event_def.ts:53
 
 ___
 
 ### event\_value\_
 
-• **event\_value\_**: `number`
+• `Optional` **event\_value\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L54)
+ts/nim_def/subscribe_event_def.ts:54
 
 ___
 
 ### client\_msg\_id\_
 
-• **client\_msg\_id\_**: `string`
+• `Optional` **client\_msg\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:55](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L55)
+ts/nim_def/subscribe_event_def.ts:55
 
 ___
 
 ### config\_
 
-• **config\_**: `string`
+• `Optional` **config\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:56](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L56)
+ts/nim_def/subscribe_event_def.ts:56
 
 ___
 
 ### ttl\_
 
-• **ttl\_**: `number`
+• `Optional` **ttl\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:57](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L57)
+ts/nim_def/subscribe_event_def.ts:57
 
 ___
 
 ### broadcast\_type\_
 
-• **broadcast\_type\_**: [`NIMEventBroadcastType`](../wiki/nim_def.subscribe_event_def.NIMEventBroadcastType)
+• `Optional` **broadcast\_type\_**: [`NIMEventBroadcastType`](../wiki/nim_def.subscribe_event_def.NIMEventBroadcastType)
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:58](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L58)
+ts/nim_def/subscribe_event_def.ts:58
 
 ___
 
 ### sync\_self\_
 
-• **sync\_self\_**: [`NIMEventSyncType`](../wiki/nim_def.subscribe_event_def.NIMEventSyncType)
+• `Optional` **sync\_self\_**: [`NIMEventSyncType`](../wiki/nim_def.subscribe_event_def.NIMEventSyncType)
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:59](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L59)
+ts/nim_def/subscribe_event_def.ts:59
 
 ___
 
 ### readonly\_ttl\_type
 
-• **readonly\_ttl\_type**: `number`
+• `Optional` **readonly\_ttl\_type**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:60](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L60)
+ts/nim_def/subscribe_event_def.ts:60
 
 ___
 
 ### readonly\_durable\_
 
-• **readonly\_durable\_**: `number`
+• `Optional` **readonly\_durable\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L61)
+ts/nim_def/subscribe_event_def.ts:61
 
 ___
 
 ### readonly\_event\_time\_
 
-• **readonly\_event\_time\_**: `number`
+• `Optional` **readonly\_event\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:62](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L62)
+ts/nim_def/subscribe_event_def.ts:62
 
 ___
 
 ### readonly\_server\_msg\_id\_
 
-• **readonly\_server\_msg\_id\_**: `string`
+• `Optional` **readonly\_server\_msg\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L63)
+ts/nim_def/subscribe_event_def.ts:63
 
 ___
 
 ### readonly\_client\_type\_
 
-• **readonly\_client\_type\_**: `number`
+• `Optional` **readonly\_client\_type\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:64](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L64)
+ts/nim_def/subscribe_event_def.ts:64
 
 ___
 
 ### readonly\_nim\_config\_
 
-• **readonly\_nim\_config\_**: `string`
+• `Optional` **readonly\_nim\_config\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:65](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L65)
+ts/nim_def/subscribe_event_def.ts:65
 
 ___
 
 ### readonly\_multi\_config\_
 
-• **readonly\_multi\_config\_**: `string`
+• `Optional` **readonly\_multi\_config\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:66](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L66)
+ts/nim_def/subscribe_event_def.ts:66
 
 ___
 
 ### readonly\_publisher\_accid\_
 
-• **readonly\_publisher\_accid\_**: `string`
+• `Optional` **readonly\_publisher\_accid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:67](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L67)
+ts/nim_def/subscribe_event_def.ts:67
 
 ___
 
 ### readonly\_consid\_
 
-• **readonly\_consid\_**: `string`
+• `Optional` **readonly\_consid\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/subscribe_event_def.ts:68](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/subscribe_event_def.ts#L68)
+ts/nim_def/subscribe_event_def.ts:68

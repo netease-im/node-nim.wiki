@@ -13,18 +13,18 @@
 
 ### create\_time
 
-• **create\_time**: `number`
+• `Optional` **create\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:24](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L24)
+ts/nim_def/talkex_def.ts:24
 
 ___
 
 ### id
 
-• **id**: `number`
+• `Optional` **id**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:25](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L25)
+ts/nim_def/talkex_def.ts:25

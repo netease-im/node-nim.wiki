@@ -21,70 +21,70 @@ QChatChannelCategoryUpdateWhiteBlackMembersParam
 
 ### cb
 
-• **cb**: [`ChannelCategoryUpdateWhiteBlackMembersCallback`](../wiki/qchat_def.channel_def#channelcategoryupdatewhiteblackmemberscallback)
+• `Optional` **cb**: [`ChannelCategoryUpdateWhiteBlackMembersCallback`](../wiki/qchat_def.channel_def#channelcategoryupdatewhiteblackmemberscallback)
 
 更新频道分组白/黑名单成员回调
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:684](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L684)
+ts/qchat_def/channel_def.ts:682
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:686](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L686)
+ts/qchat_def/channel_def.ts:684
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 分组ID
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:688](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L688)
+ts/qchat_def/channel_def.ts:686
 
 ___
 
 ### accids
 
-• **accids**: `string`[]
+• `Optional` **accids**: `string`[]
 
 成员ID列表
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:690](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L690)
+ts/qchat_def/channel_def.ts:688
 
 ___
 
 ### type
 
-• **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
+• `Optional` **type**: [`NIMQChatChannelWhiteBlackType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 
 白/黑名单类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:692](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L692)
+ts/qchat_def/channel_def.ts:690
 
 ___
 
 ### ope\_type
 
-• **ope\_type**: [`NIMQChatChannelWhiteBlackOpeType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackOpeType)
+• `Optional` **ope\_type**: [`NIMQChatChannelWhiteBlackOpeType`](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackOpeType)
 
 操作类型
 
 #### Defined in
 
-[ts/qchat_def/channel_def.ts:694](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/channel_def.ts#L694)
+ts/qchat_def/channel_def.ts:692

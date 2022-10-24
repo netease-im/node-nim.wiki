@@ -18,30 +18,30 @@ QChatUpdateServerRolePrioritiesParam
 
 ### cb
 
-• **cb**: [`QChatBatchUpdateServerRolePrioritiesCallback`](../wiki/qchat_def.role_def#qchatbatchupdateserverroleprioritiescallback)
+• `Optional` **cb**: [`QChatBatchUpdateServerRolePrioritiesCallback`](../wiki/qchat_def.role_def#qchatbatchupdateserverroleprioritiescallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:225](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L225)
+ts/qchat_def/role_def.ts:232
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:226](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L226)
+ts/qchat_def/role_def.ts:233
 
 ___
 
 ### priority\_map
 
-• **priority\_map**: `Map`<`number`, `number`\>
+• `Optional` **priority\_map**: `Map`<`number`, `number`\>
 
 要批量更新的身份组信息，key: role_id, value: priority
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:228](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L228)
+ts/qchat_def/role_def.ts:235

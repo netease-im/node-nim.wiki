@@ -15,38 +15,38 @@
 
 ### result\_
 
-• **result\_**: [`NIMNosInitConfigResultType`](../wiki/nim_def.nos_def.NIMNosInitConfigResultType)
+• `Optional` **result\_**: [`NIMNosInitConfigResultType`](../wiki/nim_def.nos_def.NIMNosInitConfigResultType)
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:38](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L38)
+ts/nim_def/nos_def.ts:38
 
 ___
 
 ### success\_req\_tags\_
 
-• **success\_req\_tags\_**: `string`[]
+• `Optional` **success\_req\_tags\_**: `string`[]
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L39)
+ts/nim_def/nos_def.ts:39
 
 ___
 
 ### failure\_req\_tags\_
 
-• **failure\_req\_tags\_**: `Map`<`string`, `number`\>
+• `Optional` **failure\_req\_tags\_**: `Map`<`string`, `number`\>
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:40](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L40)
+ts/nim_def/nos_def.ts:40
 
 ___
 
 ### ignore\_req\_tags\_
 
-• **ignore\_req\_tags\_**: `string`[]
+• `Optional` **ignore\_req\_tags\_**: `string`[]
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:41](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L41)
+ts/nim_def/nos_def.ts:41

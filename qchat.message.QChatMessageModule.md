@@ -39,6 +39,7 @@
 - [addQuickComment](../wiki/qchat.message.QChatMessageModule#addquickcomment)
 - [removeQuickComment](../wiki/qchat.message.QChatMessageModule#removequickcomment)
 - [getQuickComments](../wiki/qchat.message.QChatMessageModule#getquickcomments)
+- [searchMsgByPage](../wiki/qchat.message.QChatMessageModule#searchmsgbypage)
 
 ### Properties
 
@@ -64,6 +65,10 @@ keyof [`QChatMessageEvents`](../wiki/qchat.message.QChatMessageEvents)[]
 #### Inherited from
 
 EventEmitter.eventNames
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
 
 ___
 
@@ -93,6 +98,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -114,6 +123,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -143,6 +156,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -174,6 +191,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -201,6 +222,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -231,6 +256,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -263,6 +292,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -292,6 +325,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -314,6 +351,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -326,6 +367,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/qchat/message.ts:54
+
 ___
 
 ### send
@@ -336,6 +381,7 @@ ___
 
 send(param: QChatSendMessageParam)
 发送消息
+@param[in] param 接口参数
 
 **`See`**
 
@@ -353,6 +399,10 @@ QChatSendMessageParam
 
 void
 
+#### Defined in
+
+ts/qchat/message.ts:62
+
 ___
 
 ### update
@@ -363,6 +413,7 @@ ___
 
 update(param: QChatUpdateMessageParam)
 更新消息
+@param[in] param 接口参数
 
 **`See`**
 
@@ -378,6 +429,10 @@ QChatUpdateMessageParam
 
 `Promise`<[`QChatUpdateMessageResp`](../wiki/qchat_def.message_def.QChatUpdateMessageResp)\>
 
+#### Defined in
+
+ts/qchat/message.ts:80
+
 ___
 
 ### revoke
@@ -388,6 +443,7 @@ ___
 
 revoke(param: QChatRevokeMessageParam)
 撤回消息，撤回未读消息不影响未读数
+@param[in] param 接口参数
 
 **`See`**
 
@@ -405,6 +461,10 @@ QChatRevokeMessageParam
 
 void
 
+#### Defined in
+
+ts/qchat/message.ts:99
+
 ___
 
 ### delete
@@ -415,6 +475,7 @@ ___
 
 delete(param: QChatDeleteMessageParam)
 删除消息，删除未读消息影响未读数
+@param[in] param 接口参数
 
 **`See`**
 
@@ -432,6 +493,10 @@ QChatDeleteMessageParam
 
 void
 
+#### Defined in
+
+ts/qchat/message.ts:118
+
 ___
 
 ### getMessages
@@ -442,6 +507,7 @@ ___
 
 getMessages(param: QChatGetMessagesParam)
 查询历史消息
+@param[in] param 接口参数
 
 **`See`**
 
@@ -458,6 +524,10 @@ QChatGetMessagesParam
 `Promise`<[`QChatGetMessagesResp`](../wiki/qchat_def.message_def.QChatGetMessagesResp)\>
 
 void
+
+#### Defined in
+
+ts/qchat/message.ts:137
 
 ___
 
@@ -489,6 +559,10 @@ QChatGetMessagesCacheParam
 
 void
 
+#### Defined in
+
+ts/qchat/message.ts:157
+
 ___
 
 ### getLastMessages
@@ -499,6 +573,7 @@ ___
 
 getLastMessages(param: QChatGetLastMessagesParam)
 查询频道最后一条消息
+@param[in] param 接口参数
 
 **`See`**
 
@@ -516,6 +591,10 @@ QChatGetLastMessagesParam
 
 void
 
+#### Defined in
+
+ts/qchat/message.ts:176
+
 ___
 
 ### markRead
@@ -526,6 +605,7 @@ ___
 
 markRead(param: QChatMarkMessageReadParam)
 标记消息已读
+@param[in] param 接口参数
 
 **`See`**
 
@@ -542,6 +622,10 @@ QChatMarkMessageReadParam
 `Promise`<[`QChatMarkMessageReadResp`](../wiki/qchat_def.message_def.QChatMarkMessageReadResp)\>
 
 void
+
+#### Defined in
+
+ts/qchat/message.ts:195
 
 ___
 
@@ -560,6 +644,7 @@ reply(param: QChatReplyMessageParam)
 **`Since`**
 
 v9.1.0
+@param[in] param 接口参数
 
 **`See`**
 
@@ -574,6 +659,10 @@ QChatReplyMessageParam
 #### Returns
 
 `Promise`<[`QChatSendMessageResp`](../wiki/qchat_def.message_def.QChatSendMessageResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:214
 
 ___
 
@@ -607,6 +696,10 @@ QChatGetMessageHistoryByIdsParam
 
 `Promise`<[`QChatGetMessagesResp`](../wiki/qchat_def.message_def.QChatGetMessagesResp)\>
 
+#### Defined in
+
+ts/qchat/message.ts:233
+
 ___
 
 ### getReferMessages
@@ -638,6 +731,10 @@ QChatGetReferMessagesParam
 #### Returns
 
 `Promise`<[`QChatGetMessagesResp`](../wiki/qchat_def.message_def.QChatGetMessagesResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:252
 
 ___
 
@@ -671,6 +768,10 @@ QChatGetThreadMessagesParam
 
 `Promise`<[`QChatGetThreadMessagesResp`](../wiki/qchat_def.message_def.QChatGetThreadMessagesResp)\>
 
+#### Defined in
+
+ts/qchat/message.ts:271
+
 ___
 
 ### getThreadRootMessagesMeta
@@ -702,6 +803,10 @@ QChatGetThreadRootMessagesMetaParam
 #### Returns
 
 `Promise`<[`QChatGetThreadRootMessagesMetaResp`](../wiki/qchat_def.message_def.QChatGetThreadRootMessagesMetaResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:290
 
 ___
 
@@ -735,6 +840,10 @@ QChatAddQuickCommentParam
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
 
+#### Defined in
+
+ts/qchat/message.ts:309
+
 ___
 
 ### removeQuickComment
@@ -766,6 +875,10 @@ QChatRemoveQuickComm entParam
 #### Returns
 
 `Promise`<[`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:328
 
 ___
 
@@ -799,6 +912,46 @@ QChatGetQuickCommentsParam
 
 `Promise`<[`QChatGetQuickCommentsResp`](../wiki/qchat_def.message_def.QChatGetQuickCommentsResp)\>
 
+#### Defined in
+
+ts/qchat/message.ts:347
+
+___
+
+### searchMsgByPage
+
+▸ **searchMsgByPage**(`param`): `Promise`<[`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)\>
+
+**`Fn`**
+
+searchMsgByPage(param: QChatMessageSearchPageParam)
+
+**`Brief`**
+
+分页搜索消息
+
+**`Since`**
+
+v9.4.0
+
+**`See`**
+
+QChatSearchMsgByPageParam
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `param` | [`QChatMessageSearchPageParam`](../wiki/qchat_def.message_def.QChatMessageSearchPageParam) | 接口参数 |
+
+#### Returns
+
+`Promise`<[`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:366
+
 ## Properties
 
 ### instance
@@ -807,7 +960,7 @@ QChatGetQuickCommentsParam
 
 #### Defined in
 
-[ts/qchat/message.ts:46](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/message.ts#L46)
+ts/qchat/message.ts:48
 
 ## Constructors
 
@@ -818,3 +971,7 @@ QChatGetQuickCommentsParam
 #### Overrides
 
 EventEmitter&lt;QChatMessageEvents\&gt;.constructor
+
+#### Defined in
+
+ts/qchat/message.ts:49

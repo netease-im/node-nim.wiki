@@ -24,6 +24,7 @@
 - [QChatQuickCommentDetail](../wiki/qchat_def.message_def.QChatQuickCommentDetail)
 - [QChatQuickCommentInfo](../wiki/qchat_def.message_def.QChatQuickCommentInfo)
 - [QChatGetQuickCommentsResp](../wiki/qchat_def.message_def.QChatGetQuickCommentsResp)
+- [QChatMessageSearchPageResp](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)
 - [QChatSendMessageParam](../wiki/qchat_def.message_def.QChatSendMessageParam)
 - [QChatUpdateMessageParam](../wiki/qchat_def.message_def.QChatUpdateMessageParam)
 - [QChatRevokeMessageParam](../wiki/qchat_def.message_def.QChatRevokeMessageParam)
@@ -41,6 +42,7 @@
 - [QChatRemoveQuickCommentParam](../wiki/qchat_def.message_def.QChatRemoveQuickCommentParam)
 - [QChatGetThreadRootMessagesMetaParam](../wiki/qchat_def.message_def.QChatGetThreadRootMessagesMetaParam)
 - [QChatGetQuickCommentsParam](../wiki/qchat_def.message_def.QChatGetQuickCommentsParam)
+- [QChatMessageSearchPageParam](../wiki/qchat_def.message_def.QChatMessageSearchPageParam)
 
 ### Type Aliases
 
@@ -65,6 +67,7 @@
 - [GetThreadRootMessagesMetaCallback](../wiki/qchat_def.message_def#getthreadrootmessagesmetacallback)
 - [QuickCommentCallback](../wiki/qchat_def.message_def#quickcommentcallback)
 - [GetQuickCommentsCallback](../wiki/qchat_def.message_def#getquickcommentscallback)
+- [MessageSearchPageCallback](../wiki/qchat_def.message_def#messagesearchpagecallback)
 
 ## Type Aliases
 
@@ -78,7 +81,7 @@ QChatReplyMessageResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:238](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L238)
+ts/qchat_def/message_def.ts:245
 
 ___
 
@@ -92,7 +95,7 @@ QChatGetMessagesCacheResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:265](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L265)
+ts/qchat_def/message_def.ts:272
 
 ___
 
@@ -106,7 +109,7 @@ QChatGetMessageHistoryByIdsResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:268](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L268)
+ts/qchat_def/message_def.ts:275
 
 ___
 
@@ -120,7 +123,7 @@ QChatGetReferMessagesResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:271](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L271)
+ts/qchat_def/message_def.ts:278
 
 ___
 
@@ -134,7 +137,7 @@ QChatAddQuickCommentResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:314](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L314)
+ts/qchat_def/message_def.ts:321
 
 ___
 
@@ -148,7 +151,7 @@ QChatRemoveQuickCommentResp
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:317](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L317)
+ts/qchat_def/message_def.ts:324
 
 ___
 
@@ -174,7 +177,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:356](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L356)
+ts/qchat_def/message_def.ts:373
 
 ___
 
@@ -200,7 +203,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:358](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L358)
+ts/qchat_def/message_def.ts:375
 
 ___
 
@@ -226,7 +229,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:360](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L360)
+ts/qchat_def/message_def.ts:377
 
 ___
 
@@ -252,7 +255,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:362](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L362)
+ts/qchat_def/message_def.ts:379
 
 ___
 
@@ -278,7 +281,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:364](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L364)
+ts/qchat_def/message_def.ts:381
 
 ___
 
@@ -304,7 +307,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:366](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L366)
+ts/qchat_def/message_def.ts:383
 
 ___
 
@@ -316,7 +319,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:368](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L368)
+ts/qchat_def/message_def.ts:385
 
 ___
 
@@ -342,7 +345,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:370](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L370)
+ts/qchat_def/message_def.ts:387
 
 ___
 
@@ -368,7 +371,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:372](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L372)
+ts/qchat_def/message_def.ts:389
 
 ___
 
@@ -376,9 +379,11 @@ ___
 
 Ƭ **GetMessageHistoryByIdsCallback**: [`GetMessagesCallback`](../wiki/qchat_def.message_def#getmessagescallback)
 
+根据消息 ID 查询消息回调
+
 #### Defined in
 
-[ts/qchat_def/message_def.ts:373](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L373)
+ts/qchat_def/message_def.ts:391
 
 ___
 
@@ -386,9 +391,11 @@ ___
 
 Ƭ **GetReferMessagesCallback**: [`GetMessagesCallback`](../wiki/qchat_def.message_def#getmessagescallback)
 
+获取关联消息回调
+
 #### Defined in
 
-[ts/qchat_def/message_def.ts:374](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L374)
+ts/qchat_def/message_def.ts:393
 
 ___
 
@@ -414,7 +421,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:376](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L376)
+ts/qchat_def/message_def.ts:395
 
 ___
 
@@ -425,6 +432,8 @@ ___
 #### Type declaration
 
 ▸ (`resp`): `void`
+
+查询Thread消息元信息回调
 
 ##### Parameters
 
@@ -438,7 +447,7 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:377](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L377)
+ts/qchat_def/message_def.ts:397
 
 ___
 
@@ -446,9 +455,11 @@ ___
 
 Ƭ **QuickCommentCallback**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
 
+添加快捷回复回调
+
 #### Defined in
 
-[ts/qchat_def/message_def.ts:378](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L378)
+ts/qchat_def/message_def.ts:399
 
 ___
 
@@ -459,6 +470,8 @@ ___
 #### Type declaration
 
 ▸ (`resp`): `void`
+
+查询快捷回复回调
 
 ##### Parameters
 
@@ -472,4 +485,30 @@ ___
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:379](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L379)
+ts/qchat_def/message_def.ts:401
+
+___
+
+### MessageSearchPageCallback
+
+Ƭ **MessageSearchPageCallback**: (`resp`: [`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+消息分页搜索回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:403

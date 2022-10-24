@@ -18,4 +18,4 @@ SDK DB操作出错
 
 #### Defined in
 
-[ts/nim/global.ts:22](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/global.ts#L22)
+ts/nim/global.ts:22

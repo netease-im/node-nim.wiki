@@ -17,22 +17,22 @@ QChatServerCreateParam
 
 ### server\_info
 
-• **server\_info**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)
+• `Optional` **server\_info**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)
 
 服务器信息
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:261](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L261)
+ts/qchat_def/server_def.ts:285
 
 ___
 
 ### anti\_spam\_info
 
-• **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
+• `Optional` **anti\_spam\_info**: [`QChatBusinessAntiSpamInfo`](../wiki/qchat_def.public_def.QChatBusinessAntiSpamInfo)
 
 反垃圾信息
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:263](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L263)
+ts/qchat_def/server_def.ts:287

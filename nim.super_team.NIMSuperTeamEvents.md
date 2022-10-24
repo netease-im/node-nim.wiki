@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/nim/super_team.ts:19](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/super_team.ts#L19)
+ts/nim/super_team.ts:19

@@ -14,28 +14,28 @@
 
 ### id
 
-• **id**: `string`
+• `Optional` **id**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L53)
+ts/nim_def/talkex_def.ts:53
 
 ___
 
 ### reply\_type
 
-• **reply\_type**: `number`
+• `Optional` **reply\_type**: `number`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:54](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L54)
+ts/nim_def/talkex_def.ts:54
 
 ___
 
 ### ext
 
-• **ext**: `string`
+• `Optional` **ext**: `string`
 
 #### Defined in
 
-[ts/nim_def/talkex_def.ts:55](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talkex_def.ts#L55)
+ts/nim_def/talkex_def.ts:55

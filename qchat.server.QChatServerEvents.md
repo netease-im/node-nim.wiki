@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/qchat/server.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/server.ts#L61)
+ts/qchat/server.ts:65

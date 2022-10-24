@@ -15,38 +15,38 @@
 
 ### body\_
 
-• **body\_**: `string`
+• `Optional` **body\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:15](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L15)
+ts/nim_def/talk_def.ts:15
 
 ___
 
 ### time\_
 
-• **time\_**: `number`
+• `Optional` **time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:16](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L16)
+ts/nim_def/talk_def.ts:16
 
 ___
 
 ### id\_
 
-• **id\_**: `number`
+• `Optional` **id\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:17](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L17)
+ts/nim_def/talk_def.ts:17
 
 ___
 
 ### from\_id\_
 
-• **from\_id\_**: `string`
+• `Optional` **from\_id\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/talk_def.ts:18](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/talk_def.ts#L18)
+ts/nim_def/talk_def.ts:18

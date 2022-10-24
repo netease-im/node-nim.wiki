@@ -61,6 +61,10 @@ listeners.
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -89,6 +93,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -110,6 +118,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -139,6 +151,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -170,6 +186,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -197,6 +217,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -227,6 +251,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -259,6 +287,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -288,6 +320,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -310,6 +346,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -322,6 +362,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/qchat/channel_category.ts:39
+
 ___
 
 ### createChannelCategory
@@ -332,6 +376,7 @@ ___
 
 createChannelCategory(param: QChatChannelCategoryCreateParam)
 创建频道分组
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -345,6 +390,10 @@ createChannelCategory(param: QChatChannelCategoryCreateParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:47
+
 ___
 
 ### updateChannelCategory
@@ -355,6 +404,7 @@ ___
 
 updateChannelCategory(param: QChatChannelCategoryUpdateParam)
 更新频道分组
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -368,6 +418,10 @@ updateChannelCategory(param: QChatChannelCategoryUpdateParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:66
+
 ___
 
 ### removeChannelCategory
@@ -378,6 +432,7 @@ ___
 
 removeChannelCategory(param: QChatChannelCategoryRemoveParam)
 删除频道分组
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -391,6 +446,10 @@ removeChannelCategory(param: QChatChannelCategoryRemoveParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:85
+
 ___
 
 ### getChannelCategoriesByID
@@ -401,6 +460,7 @@ ___
 
 getChannelCategoriesByID(param: QChatChannelGetCategoriesByIDParam)
 根据分组ID查询频道分组
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -414,6 +474,10 @@ getChannelCategoriesByID(param: QChatChannelGetCategoriesByIDParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:104
+
 ___
 
 ### getChannelCategoriesPage
@@ -424,6 +488,7 @@ ___
 
 getChannelCategoriesPage(param: QChatChannelGetCategoriesPageParam)
 查询频道分组列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -437,6 +502,10 @@ getChannelCategoriesPage(param: QChatChannelGetCategoriesPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:123
+
 ___
 
 ### getChannelCategoryChannelsPage
@@ -447,6 +516,7 @@ ___
 
 getChannelCategoryChannelsPage(param: QChatChannelGetCategoryChannelsPageParam)
 查询频道分组下频道列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -460,6 +530,10 @@ getChannelCategoryChannelsPage(param: QChatChannelGetCategoryChannelsPageParam)
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:142
+
 ___
 
 ### updateChannelCategoryWhiteBlackRole
@@ -470,6 +544,7 @@ ___
 
 updateChannelCategoryWhiteBlackRole(param: QChatChannelCategoryUpdateWhiteBlackRoleParam)
 更新频道分组白/黑名单身份组
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -483,6 +558,10 @@ updateChannelCategoryWhiteBlackRole(param: QChatChannelCategoryUpdateWhiteBlackR
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:161
+
 ___
 
 ### getExistingChannelCategoryWhiteBlackRoles
@@ -493,6 +572,7 @@ ___
 
 getExistingChannelCategoryWhiteBlackRoles(param: QChatChannelCategoryGetExistingWhiteBlackRolesParam)
 根据身份组ID查询频道分组白/黑名单身份组列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -506,6 +586,10 @@ getExistingChannelCategoryWhiteBlackRoles(param: QChatChannelCategoryGetExisting
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:180
+
 ___
 
 ### getChannelCategoryWhiteBlackRolesPage
@@ -516,6 +600,7 @@ ___
 
 getChannelCategoryWhiteBlackRolesPage(param: QChatChannelCategoryGetWhiteBlackRolesPageParam)
 查询频道分组白/黑名单身份组列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -529,6 +614,10 @@ getChannelCategoryWhiteBlackRolesPage(param: QChatChannelCategoryGetWhiteBlackRo
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:201
+
 ___
 
 ### updateChannelCategoryWhiteBlackMembers
@@ -539,6 +628,7 @@ ___
 
 updateChannelCategoryWhiteBlackMembers(param: QChatChannelCategoryUpdateWhiteBlackMembersParam)
 更新频道分组白/黑名单成员
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -552,6 +642,10 @@ updateChannelCategoryWhiteBlackMembers(param: QChatChannelCategoryUpdateWhiteBla
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:220
+
 ___
 
 ### getExistingChannelCategoryWhiteBlackMembers
@@ -562,6 +656,7 @@ ___
 
 getExistingChannelCategoryWhiteBlackMembers(param: QChatChannelCategoryGetExistingWhiteBlackMembersParam)
 根据成员ID查询频道分组白/黑名单成员列表
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -575,6 +670,10 @@ getExistingChannelCategoryWhiteBlackMembers(param: QChatChannelCategoryGetExisti
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:239
+
 ___
 
 ### getChannelCategoryWhiteBlackMembersPage
@@ -585,6 +684,7 @@ ___
 
 getChannelCategoryWhiteBlackMembersPage(param: QChatChannelCategoryGetWhiteBlackMembersPageParam)
 查询频道分组白/黑名单成员列表(分页)
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -598,6 +698,10 @@ getChannelCategoryWhiteBlackMembersPage(param: QChatChannelCategoryGetWhiteBlack
 
 void
 
+#### Defined in
+
+ts/qchat/channel_category.ts:260
+
 ## Properties
 
 ### instance
@@ -606,7 +710,7 @@ void
 
 #### Defined in
 
-[ts/qchat/channel_category.ts:33](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/channel_category.ts#L33)
+ts/qchat/channel_category.ts:33
 
 ## Constructors
 
@@ -617,3 +721,7 @@ void
 #### Overrides
 
 EventEmitter&lt;QChatChannelCategoryEvents\&gt;.constructor
+
+#### Defined in
+
+ts/qchat/channel_category.ts:34

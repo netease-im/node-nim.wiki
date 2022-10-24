@@ -19,46 +19,46 @@ QChatQuickCommentDetail
 
 ### type
 
-• **type**: `number`
+• `Optional` **type**: `number`
 
 表示评论类型
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:322](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L322)
+ts/qchat_def/message_def.ts:329
 
 ___
 
 ### count
 
-• **count**: `number`
+• `Optional` **count**: `number`
 
 表示这个评论的数量
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:324](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L324)
+ts/qchat_def/message_def.ts:331
 
 ___
 
 ### include\_yourself
 
-• **include\_yourself**: `boolean`
+• `Optional` **include\_yourself**: `boolean`
 
 表示自己是否添加过这个标签
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:326](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L326)
+ts/qchat_def/message_def.ts:333
 
 ___
 
 ### accids
 
-• **accids**: `string`[]
+• `Optional` **accids**: `string`[]
 
 若干个添加过表情的 account ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:328](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L328)
+ts/qchat_def/message_def.ts:335

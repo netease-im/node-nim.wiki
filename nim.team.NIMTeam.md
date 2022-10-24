@@ -82,6 +82,10 @@ listeners.
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -110,6 +114,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -131,6 +139,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -160,6 +172,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -191,6 +207,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -218,6 +238,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -248,6 +272,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -280,6 +308,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -309,6 +341,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -331,6 +367,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -342,6 +382,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/team.ts:39
 
 ___
 
@@ -377,6 +421,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:59
+
 ___
 
 ### dismissAsync
@@ -406,6 +454,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:98
 
 ___
 
@@ -443,6 +495,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:135
+
 ___
 
 ### kickAsync
@@ -477,6 +533,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:180
+
 ___
 
 ### leaveAsync
@@ -509,6 +569,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:214
+
 ___
 
 ### updateTeamInfoAsync
@@ -539,6 +603,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:246
 
 ___
 
@@ -575,6 +643,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:283
+
 ___
 
 ### passJoinApplyAsync
@@ -610,6 +682,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:320
+
 ___
 
 ### rejectJoinApplyAsync
@@ -644,6 +720,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:356
+
 ___
 
 ### addManagersAsync
@@ -676,6 +756,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:391
+
 ___
 
 ### removeManagersAsync
@@ -707,6 +791,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:425
 
 ___
 
@@ -742,6 +830,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:461
+
 ___
 
 ### updateMyPropertyAsync
@@ -772,6 +864,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:495
 
 ___
 
@@ -805,6 +901,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:528
+
 ___
 
 ### acceptInvitationAsync
@@ -836,6 +936,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:561
 
 ___
 
@@ -870,6 +974,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:596
+
 ___
 
 ### queryAllMyTeamsAsync
@@ -890,6 +998,10 @@ ___
 `Promise`<[`number`, `string`[]]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/team.ts:622
 
 ___
 
@@ -912,6 +1024,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/team.ts:638
+
 ___
 
 ### queryMyAllMemberInfosAsync
@@ -932,6 +1048,10 @@ ___
 `Promise`<[`number`, [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty)[]]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/team.ts:654
 
 ___
 
@@ -963,6 +1083,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:677
+
 ___
 
 ### queryTeamMemberAsync
@@ -986,6 +1110,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:703
+
 ___
 
 ### queryTeamInfoAsync
@@ -1007,6 +1135,10 @@ ___
 `Promise`<``null`` \| [`string`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:725
 
 ___
 
@@ -1036,6 +1168,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:755
 
 ___
 
@@ -1071,6 +1207,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:790
+
 ___
 
 ### muteAsync
@@ -1100,6 +1240,10 @@ ___
 `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:823
 
 ___
 
@@ -1131,6 +1275,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/team.ts:855
+
 ___
 
 ### teamMsgAckRead
@@ -1161,6 +1309,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/team.ts:890
+
 ___
 
 ### teamMsgQueryUnreadList
@@ -1168,6 +1320,11 @@ ___
 ▸ **teamMsgQueryUnreadList**(`tid`, `msg`, `accids`, `cb`, `jsonExtension`): `Promise`<[[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 根据指定 ID 获取群组消息已读未读情况
+@param[in] tid		群组id
+@param[in] msg		群消息
+@param[in] accids    要查询的 ID 列表
+@param[in] jsonExtension json扩展参数（备用，目前不需要）
+@param[in] cb		回调函数
 
 **`Note`**
 
@@ -1191,6 +1348,10 @@ ___
 `Promise`<[[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/team.ts:924
 
 ___
 
@@ -1220,6 +1381,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/team.ts:951
+
 ___
 
 ### queryTeamInfoByKeywordAsync
@@ -1241,6 +1406,10 @@ ___
 `Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:968
 
 ___
 
@@ -1264,6 +1433,10 @@ ___
 
 void
 
+#### Defined in
+
+ts/nim/team.ts:991
+
 ___
 
 ### getTeamInfoBatchTrans
@@ -1285,6 +1458,10 @@ ___
 `Promise`<[`number`, [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[]]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/team.ts:1012
 
 ___
 
@@ -1315,6 +1492,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/team.ts:1038
+
 ## Properties
 
 ### team
@@ -1323,7 +1504,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/team.ts:32](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/team.ts#L32)
+ts/nim/team.ts:32
 
 ## Constructors
 
@@ -1334,3 +1515,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMTeamEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/team.ts:33

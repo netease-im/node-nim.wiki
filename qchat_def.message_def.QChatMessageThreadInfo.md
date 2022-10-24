@@ -23,94 +23,94 @@ QChatMessageThreadInfo thread 消息结构信息
 
 ### reply\_from\_accid
 
-• **reply\_from\_accid**: `string`
+• `Optional` **reply\_from\_accid**: `string`
 
 被回复的消息所有者 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:53](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L53)
+ts/qchat_def/message_def.ts:56
 
 ___
 
 ### reply\_msg\_timestamp
 
-• **reply\_msg\_timestamp**: `number`
+• `Optional` **reply\_msg\_timestamp**: `number`
 
 被回复消息得创建时间
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:55](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L55)
+ts/qchat_def/message_def.ts:58
 
 ___
 
 ### reply\_msg\_server\_id
 
-• **reply\_msg\_server\_id**: `number`
+• `Optional` **reply\_msg\_server\_id**: `number`
 
 被回复消息得服务器消息 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:57](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L57)
+ts/qchat_def/message_def.ts:60
 
 ___
 
 ### reply\_msg\_client\_id
 
-• **reply\_msg\_client\_id**: `string`
+• `Optional` **reply\_msg\_client\_id**: `string`
 
 被回复消息得客户端消息 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:59](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L59)
+ts/qchat_def/message_def.ts:62
 
 ___
 
 ### thread\_root\_accid
 
-• **thread\_root\_accid**: `string`
+• `Optional` **thread\_root\_accid**: `string`
 
 thread 根消息的所有者 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L61)
+ts/qchat_def/message_def.ts:64
 
 ___
 
 ### thread\_root\_msg\_timestamp
 
-• **thread\_root\_msg\_timestamp**: `number`
+• `Optional` **thread\_root\_msg\_timestamp**: `number`
 
 thread 根消息的创建时间
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L63)
+ts/qchat_def/message_def.ts:66
 
 ___
 
 ### thread\_root\_msg\_server\_id
 
-• **thread\_root\_msg\_server\_id**: `number`
+• `Optional` **thread\_root\_msg\_server\_id**: `number`
 
 thread 根消息的服务器消息 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:65](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L65)
+ts/qchat_def/message_def.ts:68
 
 ___
 
 ### thread\_root\_msg\_client\_id
 
-• **thread\_root\_msg\_client\_id**: `string`
+• `Optional` **thread\_root\_msg\_client\_id**: `string`
 
 thread 根消息的客户端消息 ID
 
 #### Defined in
 
-[ts/qchat_def/message_def.ts:67](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/message_def.ts#L67)
+ts/qchat_def/message_def.ts:70

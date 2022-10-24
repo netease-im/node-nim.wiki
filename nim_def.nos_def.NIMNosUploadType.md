@@ -19,7 +19,7 @@ NIMNosUploadType NOS扩展类型
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:13](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L13)
+ts/nim_def/nos_def.ts:13
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/nos_def.ts:14](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/nos_def.ts#L14)
+ts/nim_def/nos_def.ts:14

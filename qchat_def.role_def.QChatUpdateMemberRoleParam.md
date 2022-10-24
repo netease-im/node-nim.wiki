@@ -20,48 +20,48 @@ QChatUpdateMemberRoleParam
 
 ### cb
 
-• **cb**: [`QChatUpdateMemberRoleCallback`](../wiki/qchat_def.role_def#qchatupdatememberrolecallback)
+• `Optional` **cb**: [`QChatUpdateMemberRoleCallback`](../wiki/qchat_def.role_def#qchatupdatememberrolecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:341](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L341)
+ts/qchat_def/role_def.ts:348
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:342](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L342)
+ts/qchat_def/role_def.ts:349
 
 ___
 
 ### channel\_id
 
-• **channel\_id**: `number`
+• `Optional` **channel\_id**: `number`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:343](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L343)
+ts/qchat_def/role_def.ts:350
 
 ___
 
 ### accid
 
-• **accid**: `string`
+• `Optional` **accid**: `string`
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:344](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L344)
+ts/qchat_def/role_def.ts:351
 
 ___
 
 ### permissions
 
-• **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
+• `Optional` **permissions**: [`QChatPermission`](../wiki/qchat_def.public_def#qchatpermission)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:345](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L345)
+ts/qchat_def/role_def.ts:352

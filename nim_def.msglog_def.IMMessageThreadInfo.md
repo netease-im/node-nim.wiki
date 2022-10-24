@@ -22,108 +22,108 @@
 
 ### reply\_msg\_from\_account\_
 
-• **reply\_msg\_from\_account\_**: `string`
+• `Optional` **reply\_msg\_from\_account\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:207](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L207)
+ts/nim_def/msglog_def.ts:207
 
 ___
 
 ### reply\_msg\_to\_account\_
 
-• **reply\_msg\_to\_account\_**: `string`
+• `Optional` **reply\_msg\_to\_account\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:208](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L208)
+ts/nim_def/msglog_def.ts:208
 
 ___
 
 ### reply\_msg\_time\_
 
-• **reply\_msg\_time\_**: `number`
+• `Optional` **reply\_msg\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:209](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L209)
+ts/nim_def/msglog_def.ts:209
 
 ___
 
 ### reply\_msg\_id\_server\_
 
-• **reply\_msg\_id\_server\_**: `number`
+• `Optional` **reply\_msg\_id\_server\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:210](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L210)
+ts/nim_def/msglog_def.ts:210
 
 ___
 
 ### reply\_msg\_id\_client\_
 
-• **reply\_msg\_id\_client\_**: `string`
+• `Optional` **reply\_msg\_id\_client\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:211](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L211)
+ts/nim_def/msglog_def.ts:211
 
 ___
 
 ### thread\_msg\_from\_account\_
 
-• **thread\_msg\_from\_account\_**: `string`
+• `Optional` **thread\_msg\_from\_account\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:213](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L213)
+ts/nim_def/msglog_def.ts:213
 
 ___
 
 ### thread\_msg\_to\_account\_
 
-• **thread\_msg\_to\_account\_**: `string`
+• `Optional` **thread\_msg\_to\_account\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:214](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L214)
+ts/nim_def/msglog_def.ts:214
 
 ___
 
 ### thread\_msg\_time\_
 
-• **thread\_msg\_time\_**: `number`
+• `Optional` **thread\_msg\_time\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:215](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L215)
+ts/nim_def/msglog_def.ts:215
 
 ___
 
 ### thread\_msg\_id\_server\_
 
-• **thread\_msg\_id\_server\_**: `number`
+• `Optional` **thread\_msg\_id\_server\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:216](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L216)
+ts/nim_def/msglog_def.ts:216
 
 ___
 
 ### thread\_msg\_id\_client\_
 
-• **thread\_msg\_id\_client\_**: `string`
+• `Optional` **thread\_msg\_id\_client\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:217](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L217)
+ts/nim_def/msglog_def.ts:217
 
 ___
 
 ### deleted\_
 
-• **deleted\_**: `number`
+• `Optional` **deleted\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:218](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L218)
+ts/nim_def/msglog_def.ts:218

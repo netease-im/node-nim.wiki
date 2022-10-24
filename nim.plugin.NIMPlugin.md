@@ -24,7 +24,6 @@
 - [removeAllListeners](../wiki/nim.plugin.NIMPlugin#removealllisteners)
 - [initEventHandlers](../wiki/nim.plugin.NIMPlugin#initeventhandlers)
 - [chatRoomRequestEnterAsync](../wiki/nim.plugin.NIMPlugin#chatroomrequestenterasync)
-- [qchatRequestLinkAddress](../wiki/nim.plugin.NIMPlugin#qchatrequestlinkaddress)
 
 ### Properties
 
@@ -50,6 +49,10 @@ listeners.
 #### Inherited from
 
 EventEmitter.eventNames
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
 
 ___
 
@@ -79,6 +82,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -100,6 +107,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -129,6 +140,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -160,6 +175,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -187,6 +206,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -217,6 +240,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -249,6 +276,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -278,6 +309,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -300,6 +335,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -311,6 +350,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/plugin.ts:16
 
 ___
 
@@ -345,34 +388,9 @@ ___
 
 void 无返回值
 
-___
+#### Defined in
 
-### qchatRequestLinkAddress
-
-▸ **qchatRequestLinkAddress**(`ip_version`, `cb`, `ext`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
-
-异步获取圈组link地址
-
-**`Note`**
-
-<pre>
-200:成功
-414:参数错误
-</pre>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `ip_version` | `number` |
-| `cb` | [`QChatRequestLinkAddressCallback`](../wiki/nim_def.plugin_def#qchatrequestlinkaddresscallback) |
-| `ext` | `string` |
-
-#### Returns
-
-`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
-
-void 无返回值
+ts/nim/plugin.ts:35
 
 ## Properties
 
@@ -382,7 +400,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/plugin.ts:9](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/plugin.ts#L9)
+ts/nim/plugin.ts:9
 
 ## Constructors
 
@@ -393,3 +411,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMPluginEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/plugin.ts:10

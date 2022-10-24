@@ -18,4 +18,4 @@ NIMDataSyncStatus 数据同步状态
 
 #### Defined in
 
-[ts/nim_def/data_sync_def.ts:15](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/data_sync_def.ts#L15)
+ts/nim_def/data_sync_def.ts:15

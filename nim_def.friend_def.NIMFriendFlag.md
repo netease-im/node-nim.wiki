@@ -19,7 +19,7 @@ NIMFriendFlag 好友类型
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:5](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L5)
+ts/nim_def/friend_def.ts:5
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/friend_def.ts:6](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/friend_def.ts#L6)
+ts/nim_def/friend_def.ts:6

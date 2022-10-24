@@ -68,6 +68,10 @@ keyof [`NIMSessionEvents`](../wiki/nim.session.NIMSessionEvents)[]
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -96,6 +100,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -117,6 +125,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -146,6 +158,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -177,6 +193,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -204,6 +224,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -234,6 +258,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -266,6 +294,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -295,6 +327,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -317,6 +353,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -328,6 +368,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim/session.ts:46
 
 ___
 
@@ -354,6 +398,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/session.ts:58
 
 ___
 
@@ -384,6 +432,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:80
+
 ___
 
 ### updateToStickTopSession
@@ -413,6 +465,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:102
+
 ___
 
 ### cancelToStickTopSession
@@ -441,6 +497,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:123
+
 ___
 
 ### queryLastFewSessionAsync
@@ -463,6 +523,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:140
+
 ___
 
 ### queryAllRecentSessionAsync
@@ -484,6 +548,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionDataList`](../wiki/nim_def.session_def.SessionDataList)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/session.ts:161
 
 ___
 
@@ -514,6 +582,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/session.ts:191
+
 ___
 
 ### deleteAllRecentSession
@@ -540,6 +612,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/session.ts:216
 
 ___
 
@@ -570,6 +646,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/session.ts:238
+
 ___
 
 ### setUnreadCountZeroAsync
@@ -599,6 +679,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/session.ts:270
+
 ___
 
 ### setMultiUnreadCountZeroAsync
@@ -626,6 +710,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData)[], `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/session.ts:305
 
 ___
 
@@ -657,6 +745,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/session.ts:336
+
 ___
 
 ### setSessionExtendData
@@ -687,6 +779,10 @@ ___
 
 boolean 检查参数如果不符合要求则返回失败
 
+#### Defined in
+
+ts/nim/session.ts:375
+
 ___
 
 ### setAllUnreadCountZeroAsync
@@ -713,6 +809,10 @@ ___
 `Promise`<``null`` \| [[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionData`](../wiki/nim_def.session_def.SessionData), `number`]\>
 
 boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/session.ts:411
 
 ___
 
@@ -743,6 +843,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:437
+
 ___
 
 ### queryHasmoreRoammsg
@@ -771,6 +875,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:463
+
 ___
 
 ### queryAllHasmoreRoammsg
@@ -790,6 +898,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), [`SessionRoamMsgHasMoreTagInfo`](../wiki/nim_def.session_def.SessionRoamMsgHasMoreTagInfo)[]]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/session.ts:478
 
 ___
 
@@ -811,6 +923,10 @@ ___
 `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)]\>
 
 void 无返回值
+
+#### Defined in
+
+ts/nim/session.ts:494
 
 ___
 
@@ -834,6 +950,10 @@ ___
 
 void 无返回值
 
+#### Defined in
+
+ts/nim/session.ts:511
+
 ## Properties
 
 ### session
@@ -842,7 +962,7 @@ void 无返回值
 
 #### Defined in
 
-[ts/nim/session.ts:39](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim/session.ts#L39)
+ts/nim/session.ts:39
 
 ## Constructors
 
@@ -853,3 +973,7 @@ void 无返回值
 #### Overrides
 
 EventEmitter&lt;NIMSessionEvents\&gt;.constructor
+
+#### Defined in
+
+ts/nim/session.ts:40

@@ -19,44 +19,44 @@ QChatAddChannelCategoryRoleParam
 
 ### cb
 
-• **cb**: [`QChatAddChannelCategoryRoleCallback`](../wiki/qchat_def.role_def#qchataddchannelcategoryrolecallback)
+• `Optional` **cb**: [`QChatAddChannelCategoryRoleCallback`](../wiki/qchat_def.role_def#qchataddchannelcategoryrolecallback)
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:426](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L426)
+ts/qchat_def/role_def.ts:441
 
 ___
 
 ### server\_id
 
-• **server\_id**: `number`
+• `Optional` **server\_id**: `number`
 
 服务器 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:428](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L428)
+ts/qchat_def/role_def.ts:443
 
 ___
 
 ### category\_id
 
-• **category\_id**: `number`
+• `Optional` **category\_id**: `number`
 
 频道分组 ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:430](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L430)
+ts/qchat_def/role_def.ts:445
 
 ___
 
 ### parent\_role\_id
 
-• **parent\_role\_id**: `number`
+• `Optional` **parent\_role\_id**: `number`
 
 服务器身份组ID
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:432](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L432)
+ts/qchat_def/role_def.ts:447

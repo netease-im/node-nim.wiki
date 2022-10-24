@@ -16,10 +16,10 @@ QChatServerGetServersParam
 
 ### server\_ids
 
-• **server\_ids**: `number`[]
+• `Optional` **server\_ids**: `number`[]
 
 服务器id列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:289](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L289)
+ts/qchat_def/server_def.ts:313

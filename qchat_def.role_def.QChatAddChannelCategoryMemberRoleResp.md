@@ -17,22 +17,22 @@ QChatAddChannelCategoryMemberRoleResp
 
 ### res\_code
 
-• **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
 
 操作结果，@see NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:119](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L119)
+ts/qchat_def/role_def.ts:120
 
 ___
 
 ### role\_info
 
-• **role\_info**: [`QChatChannelCategoryMemberRoleInfo`](../wiki/qchat_def.public_def.QChatChannelCategoryMemberRoleInfo)
+• `Optional` **role\_info**: [`QChatChannelCategoryMemberRoleInfo`](../wiki/qchat_def.public_def.QChatChannelCategoryMemberRoleInfo)
 
 频道分组成员身份组信息
 
 #### Defined in
 
-[ts/qchat_def/role_def.ts:121](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/role_def.ts#L121)
+ts/qchat_def/role_def.ts:122

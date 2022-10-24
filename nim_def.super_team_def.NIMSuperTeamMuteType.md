@@ -20,7 +20,7 @@ NIMSuperTeamMuteType 群信息kNIMSuperTeamInfoKeyMuteType的配置定义
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:61](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L61)
+ts/nim_def/super_team_def.ts:61
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:62](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L62)
+ts/nim_def/super_team_def.ts:62
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/super_team_def.ts:63](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/super_team_def.ts#L63)
+ts/nim_def/super_team_def.ts:63

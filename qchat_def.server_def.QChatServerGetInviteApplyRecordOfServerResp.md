@@ -17,22 +17,22 @@ QChatServerGetInviteApplyRecordOfServerResp
 
 ### res\_code
 
-• **res\_code**: `number`
+• `Optional` **res\_code**: `number`
 
 操作结果, 参考NIMResCode
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:193](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L193)
+ts/qchat_def/server_def.ts:213
 
 ___
 
 ### invite\_apply\_records
 
-• **invite\_apply\_records**: [`QChatInviteApplyRecord`](../wiki/qchat_def.public_def.QChatInviteApplyRecord)[]
+• `Optional` **invite\_apply\_records**: [`QChatInviteApplyRecord`](../wiki/qchat_def.public_def.QChatInviteApplyRecord)[]
 
 邀请申请历史列表
 
 #### Defined in
 
-[ts/qchat_def/server_def.ts:195](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat_def/server_def.ts#L195)
+ts/qchat_def/server_def.ts:215

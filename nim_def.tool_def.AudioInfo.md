@@ -15,38 +15,38 @@
 
 ### mime\_type\_
 
-• **mime\_type\_**: `string`
+• `Optional` **mime\_type\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:12](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L12)
+ts/nim_def/tool_def.ts:12
 
 ___
 
 ### samplerate\_
 
-• **samplerate\_**: `string`
+• `Optional` **samplerate\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:13](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L13)
+ts/nim_def/tool_def.ts:13
 
 ___
 
 ### url\_
 
-• **url\_**: `string`
+• `Optional` **url\_**: `string`
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:14](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L14)
+ts/nim_def/tool_def.ts:14
 
 ___
 
 ### duration\_
 
-• **duration\_**: `number`
+• `Optional` **duration\_**: `number`
 
 #### Defined in
 
-[ts/nim_def/tool_def.ts:15](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/tool_def.ts#L15)
+ts/nim_def/tool_def.ts:15

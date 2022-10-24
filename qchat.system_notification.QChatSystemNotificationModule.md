@@ -53,6 +53,10 @@ keyof [`QChatSystemNotificationEvents`](../wiki/qchat.system_notification.QChatS
 
 EventEmitter.eventNames
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:15
+
 ___
 
 ### listeners
@@ -81,6 +85,10 @@ Return the listeners registered for a given event.
 
 EventEmitter.listeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:20
+
 ___
 
 ### listenerCount
@@ -102,6 +110,10 @@ Return the number of listeners listening to a given event.
 #### Inherited from
 
 EventEmitter.listenerCount
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:27
 
 ___
 
@@ -131,6 +143,10 @@ Calls each of the listeners registered for a given event.
 #### Inherited from
 
 EventEmitter.emit
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:32
 
 ___
 
@@ -162,6 +178,10 @@ Add a listener for a given event.
 
 EventEmitter.on
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:40
+
 ___
 
 ### addListener
@@ -189,6 +209,10 @@ ___
 #### Inherited from
 
 EventEmitter.addListener
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:45
 
 ___
 
@@ -219,6 +243,10 @@ Add a one-time listener for a given event.
 #### Inherited from
 
 EventEmitter.once
+
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:54
 
 ___
 
@@ -251,6 +279,10 @@ Remove the listeners of a given event.
 
 EventEmitter.removeListener
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:63
+
 ___
 
 ### off
@@ -280,6 +312,10 @@ ___
 
 EventEmitter.off
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:69
+
 ___
 
 ### removeAllListeners
@@ -302,6 +338,10 @@ Remove all listeners, or those of the specified event.
 
 EventEmitter.removeAllListeners
 
+#### Defined in
+
+node_modules/eventemitter3/index.d.ts:79
+
 ___
 
 ### initEventHandlers
@@ -314,6 +354,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/qchat/system_notification.ts:33
+
 ___
 
 ### send
@@ -324,6 +368,7 @@ ___
 
 send(param: QChatSendSystemNotificationParam)
 发送系统消息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -336,6 +381,10 @@ send(param: QChatSendSystemNotificationParam)
 `Promise`<[`QChatSendSystemNotificationResp`](../wiki/qchat_def.system_notification_def.QChatSendSystemNotificationResp)\>
 
 void
+
+#### Defined in
+
+ts/qchat/system_notification.ts:41
 
 ___
 
@@ -350,6 +399,7 @@ update(param: QChatUpdateSystemNotificationParam)
 **`Brief`**
 
 更新系统消息
+@param[in] param 接口参数
 
 #### Parameters
 
@@ -360,6 +410,10 @@ update(param: QChatUpdateSystemNotificationParam)
 #### Returns
 
 `Promise`<[`QChatUpdateSystemNotificationResp`](../wiki/qchat_def.system_notification_def.QChatUpdateSystemNotificationResp)\>
+
+#### Defined in
+
+ts/qchat/system_notification.ts:59
 
 ___
 
@@ -387,6 +441,10 @@ markSystemNotificationsRead(param: QChatMarkSystemNotificationsReadParam)
 
 void
 
+#### Defined in
+
+ts/qchat/system_notification.ts:78
+
 ___
 
 ### sendTypingEvent
@@ -413,6 +471,10 @@ sendTypingEvent(param: QChatSendTypingEventParam)
 
 void
 
+#### Defined in
+
+ts/qchat/system_notification.ts:97
+
 ## Properties
 
 ### instance
@@ -421,7 +483,7 @@ void
 
 #### Defined in
 
-[ts/qchat/system_notification.ts:27](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/qchat/system_notification.ts#L27)
+ts/qchat/system_notification.ts:27
 
 ## Constructors
 
@@ -432,3 +494,7 @@ void
 #### Overrides
 
 EventEmitter&lt;QChatSystemNotificationEvents\&gt;.constructor
+
+#### Defined in
+
+ts/qchat/system_notification.ts:28

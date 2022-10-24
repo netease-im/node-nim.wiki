@@ -20,7 +20,7 @@ NIMKickReason 被踢原因
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:137](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L137)
+ts/nim_def/client_def.ts:139
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:138](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L138)
+ts/nim_def/client_def.ts:140
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[ts/nim_def/client_def.ts:139](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/client_def.ts#L139)
+ts/nim_def/client_def.ts:141

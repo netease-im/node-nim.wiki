@@ -8,7 +8,6 @@
 
 - [InitEventHandlers](../wiki/nim_def.plugin_def.NIMPluginAPI#initeventhandlers)
 - [ChatRoomRequestEnterAsync](../wiki/nim_def.plugin_def.NIMPluginAPI#chatroomrequestenterasync)
-- [QChatRequestLinkAddress](../wiki/nim_def.plugin_def.NIMPluginAPI#qchatrequestlinkaddress)
 
 ## Methods
 
@@ -19,6 +18,10 @@
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/plugin_def.ts:6
 
 ___
 
@@ -38,20 +41,6 @@ ___
 
 `void`
 
-___
+#### Defined in
 
-### QChatRequestLinkAddress
-
-▸ **QChatRequestLinkAddress**(`ip_version`, `cb`, `ext`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `ip_version` | `number` |
-| `cb` | [`QChatRequestLinkAddressCallback`](../wiki/nim_def.plugin_def#qchatrequestlinkaddresscallback) |
-| `ext` | `string` |
-
-#### Returns
-
-`void`
+ts/nim_def/plugin_def.ts:8

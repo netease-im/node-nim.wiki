@@ -21,118 +21,118 @@
 
 ### id\_
 
-• **id\_**: `number`
+• `Optional` **id\_**: `number`
 
 聊天室ID
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:397](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L397)
+ts/chatroom_def/chatroom_def.ts:424
 
 ___
 
 ### name\_
 
-• **name\_**: `string`
+• `Optional` **name\_**: `string`
 
 聊天室名称
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:399](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L399)
+ts/chatroom_def/chatroom_def.ts:426
 
 ___
 
 ### announcement\_
 
-• **announcement\_**: `string`
+• `Optional` **announcement\_**: `string`
 
 聊天室公告
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:401](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L401)
+ts/chatroom_def/chatroom_def.ts:428
 
 ___
 
 ### broadcast\_url\_
 
-• **broadcast\_url\_**: `string`
+• `Optional` **broadcast\_url\_**: `string`
 
 视频直播拉流地址
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:403](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L403)
+ts/chatroom_def/chatroom_def.ts:430
 
 ___
 
 ### creator\_id\_
 
-• **creator\_id\_**: `string`
+• `Optional` **creator\_id\_**: `string`
 
 聊天室创建者账号
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:405](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L405)
+ts/chatroom_def/chatroom_def.ts:432
 
 ___
 
 ### valid\_flag\_
 
-• **valid\_flag\_**: `number`
+• `Optional` **valid\_flag\_**: `number`
 
 聊天室有效标记, 1:有效,0:无效
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:407](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L407)
+ts/chatroom_def/chatroom_def.ts:434
 
 ___
 
 ### ext\_
 
-• **ext\_**: `string`
+• `Optional` **ext\_**: `string`
 
 第三方扩展字段, 必须为可以解析为json的非格式化的字符串, 长度4k
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:409](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L409)
+ts/chatroom_def/chatroom_def.ts:436
 
 ___
 
 ### online\_count\_
 
-• **online\_count\_**: `number`
+• `Optional` **online\_count\_**: `number`
 
 在线人数
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:411](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L411)
+ts/chatroom_def/chatroom_def.ts:438
 
 ___
 
 ### mute\_all\_
 
-• **mute\_all\_**: `number`
+• `Optional` **mute\_all\_**: `number`
 
 聊天室禁言标志 1:禁言,0:非禁言
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:413](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L413)
+ts/chatroom_def/chatroom_def.ts:440
 
 ___
 
 ### queuelevel
 
-• **queuelevel**: `number`
+• `Optional` **queuelevel**: `number`
 
 number, 队列管理权限：0:所有人都有权限变更队列，1:只有主播管理员才能操作变更
 
 #### Defined in
 
-[ts/chatroom_def/chatroom_def.ts:415](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/chatroom_def/chatroom_def.ts#L415)
+ts/chatroom_def/chatroom_def.ts:442

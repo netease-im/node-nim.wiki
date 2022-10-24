@@ -16,48 +16,48 @@
 
 ### from\_time
 
-• **from\_time**: `number`
+• `Optional` **from\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:256](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L256)
+ts/nim_def/msglog_def.ts:256
 
 ___
 
 ### to\_time
 
-• **to\_time**: `number`
+• `Optional` **to\_time**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:257](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L257)
+ts/nim_def/msglog_def.ts:257
 
 ___
 
 ### exclude\_msg\_id
 
-• **exclude\_msg\_id**: `number`
+• `Optional` **exclude\_msg\_id**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:258](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L258)
+ts/nim_def/msglog_def.ts:258
 
 ___
 
 ### limit
 
-• **limit**: `number`
+• `Optional` **limit**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:259](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L259)
+ts/nim_def/msglog_def.ts:259
 
 ___
 
 ### reverse
 
-• **reverse**: `number`
+• `Optional` **reverse**: `number`
 
 #### Defined in
 
-[ts/nim_def/msglog_def.ts:260](https://github.com/netease-im/node-nim/blob/dc5f28a/ts/nim_def/msglog_def.ts#L260)
+ts/nim_def/msglog_def.ts:260

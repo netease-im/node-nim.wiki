@@ -41,6 +41,10 @@
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:303
+
 ___
 
 ### InitEventHandlers
@@ -50,6 +54,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/client_def.ts:305
 
 ___
 
@@ -71,6 +79,10 @@ ___
 
 `boolean`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:307
+
 ___
 
 ### Logout
@@ -89,6 +101,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:309
+
 ___
 
 ### Cleanup
@@ -105,6 +121,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:311
+
 ___
 
 ### GetSDKConfig
@@ -114,6 +134,10 @@ ___
 #### Returns
 
 [`SDKConfig`](../wiki/nim_def.client_def.SDKConfig)
+
+#### Defined in
+
+ts/nim_def/client_def.ts:313
 
 ___
 
@@ -131,6 +155,10 @@ ___
 
 `string`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:315
+
 ___
 
 ### GetLoginState
@@ -146,6 +174,10 @@ ___
 #### Returns
 
 [`NIMLoginState`](../wiki/nim_def.client_def.NIMLoginState)
+
+#### Defined in
+
+ts/nim_def/client_def.ts:317
 
 ___
 
@@ -163,6 +195,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:319
+
 ___
 
 ### KickOtherClient
@@ -178,6 +214,10 @@ ___
 #### Returns
 
 `void`
+
+#### Defined in
+
+ts/nim_def/client_def.ts:321
 
 ___
 
@@ -197,6 +237,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:323
+
 ___
 
 ### GetMultiportPushConfigAsync
@@ -214,6 +258,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:325
+
 ___
 
 ### GetSDKVersion
@@ -223,6 +271,10 @@ ___
 #### Returns
 
 `string`
+
+#### Defined in
+
+ts/nim_def/client_def.ts:327
 
 ___
 
@@ -241,6 +293,10 @@ ___
 
 `void`
 
+#### Defined in
+
+ts/nim_def/client_def.ts:329
+
 ___
 
 ### GetCurrentUserAccount
@@ -250,3 +306,7 @@ ___
 #### Returns
 
 `string`
+
+#### Defined in
+
+ts/nim_def/client_def.ts:331
