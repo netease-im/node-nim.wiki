@@ -165,7 +165,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `audioInfo` | [`AudioInfo`](../wiki/nim_def.tool_def.AudioInfo) |
-| `cb` | [`GetAudioTextCallback`](../wiki/nim_def.tool_def#getaudiotextcallback) |
+| `cb` | ``null`` \| [`GetAudioTextCallback`](../wiki/nim_def.tool_def#getaudiotextcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -189,7 +189,7 @@ ___
 | `text` | `string` |
 | `replaceString` | `string` |
 | `libName` | `string` |
-| `cb` | [`FilterClientAntispamCallback`](../wiki/nim_def.tool_def#filterclientantispamcallback) |
+| `cb` | ``null`` \| [`FilterClientAntispamCallback`](../wiki/nim_def.tool_def#filterclientantispamcallback) |
 
 #### Returns
 

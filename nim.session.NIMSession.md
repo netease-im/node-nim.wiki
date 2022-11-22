@@ -391,7 +391,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`QueryStickTopSessionListCallback`](../wiki/nim_def.session_def#querysticktopsessionlistcallback) | 置顶会话列表查询结果的回调函数 |
+| `cb` | ``null`` \| [`QueryStickTopSessionListCallback`](../wiki/nim_def.session_def#querysticktopsessionlistcallback) | 置顶会话列表查询结果的回调函数 |
 
 #### Returns
 
@@ -424,7 +424,7 @@ ___
 | `session_id` | `string` | 会话id |
 | `to_type` | `number` | 会话类型 |
 | `ext` | `string` | 扩展字段 |
-| `cb` | [`SetToStickTopSessionCallback`](../wiki/nim_def.session_def#settosticktopsessioncallback) | 置顶会话设置结果的回调函数 |
+| `cb` | ``null`` \| [`SetToStickTopSessionCallback`](../wiki/nim_def.session_def#settosticktopsessioncallback) | 置顶会话设置结果的回调函数 |
 
 #### Returns
 
@@ -457,7 +457,7 @@ ___
 | `session_id` | `string` | 会话id |
 | `to_type` | `number` | 会话类型 |
 | `ext` | `string` | 扩展字段 |
-| `cb` | [`UpdateStickTopSessionCallback`](../wiki/nim_def.session_def#updatesticktopsessioncallback) | 更新置顶会话设置结果的回调函数 |
+| `cb` | ``null`` \| [`UpdateStickTopSessionCallback`](../wiki/nim_def.session_def#updatesticktopsessioncallback) | 更新置顶会话设置结果的回调函数 |
 
 #### Returns
 
@@ -489,7 +489,7 @@ ___
 | :------ | :------ | :------ |
 | `session_id` | `string` | 会话id |
 | `to_type` | `number` | 会话类型 |
-| `cb` | [`CancelToStickTopSessionCallback`](../wiki/nim_def.session_def#canceltosticktopsessioncallback) | 取消置顶会话设置结果的回调函数 |
+| `cb` | ``null`` \| [`CancelToStickTopSessionCallback`](../wiki/nim_def.session_def#canceltosticktopsessioncallback) | 取消置顶会话设置结果的回调函数 |
 
 #### Returns
 
@@ -514,7 +514,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `limit` | `number` | 要返回的最大数量 |
-| `cb` | [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
+| `cb` | ``null`` \| [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -540,7 +540,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `msg_excluded_type_list` | [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[] | 最后一条会话消息要排除掉的类型(列表),如果不排除任何消息,传入空列表 |
-| `cb` | [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
+| `cb` | ``null`` \| [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) | 查询会话列表的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -573,7 +573,7 @@ ___
 | :------ | :------ | :------ |
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
 | `delete_roaming` | `boolean` | 是否同时删除漫游消息 |
 
 #### Returns
@@ -604,7 +604,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -615,7 +615,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/session.ts:216
+ts/nim/session.ts:221
 
 ___
 
@@ -637,7 +637,7 @@ ___
 | :------ | :------ | :------ |
 | `to_type` | `number` | 会话类型，双人0，群组1 (nim_msglog_def.h) |
 | `session_id` | `string` | - |
-| `cb` | [`DeleteSessionRoamingMessageCallback`](../wiki/nim_def.session_def#deletesessionroamingmessagecallback) | 删除结果 回调回调函数 |
+| `cb` | ``null`` \| [`DeleteSessionRoamingMessageCallback`](../wiki/nim_def.session_def#deletesessionroamingmessagecallback) | 删除结果 回调回调函数 |
 | `ext` | `string` | - |
 
 #### Returns
@@ -648,7 +648,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/session.ts:238
+ts/nim/session.ts:243
 
 ___
 
@@ -670,7 +670,7 @@ ___
 | :------ | :------ | :------ |
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -681,7 +681,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/session.ts:270
+ts/nim/session.ts:275
 
 ___
 
@@ -703,7 +703,7 @@ ___
 | :------ | :------ | :------ |
 | `is_super_team` | `boolean` | 会话列表中的会话是否是超大群会话 |
 | `zero_list` | [`MultiUnreadCountZeroInfo`](../wiki/nim_def.session_def.MultiUnreadCountZeroInfo)[] | 清零的会话信息列表。 |
-| `cb` | [`SetMultiUnreadCountZeroAsyncCallback`](../wiki/nim_def.session_def#setmultiunreadcountzeroasynccallback) | 最近会话列表项变更的回调函数 |
+| `cb` | ``null`` \| [`SetMultiUnreadCountZeroAsyncCallback`](../wiki/nim_def.session_def#setmultiunreadcountzeroasynccallback) | 最近会话列表项变更的回调函数 |
 
 #### Returns
 
@@ -713,7 +713,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/session.ts:305
+ts/nim/session.ts:310
 
 ___
 
@@ -736,7 +736,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
 | `top` | `boolean` | true - 置顶 false - 取消置顶 |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 回调函数 |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -747,7 +747,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/session.ts:336
+ts/nim/session.ts:341
 
 ___
 
@@ -770,7 +770,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
 | `data` | `string` | 扩展数据,建议使用灵活可扩展的数据结构,例如Json |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 回调函数 |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -781,7 +781,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/session.ts:375
+ts/nim/session.ts:380
 
 ___
 
@@ -801,7 +801,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) | 最近会话列表项变更的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -812,7 +812,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/session.ts:411
+ts/nim/session.ts:416
 
 ___
 
@@ -834,7 +834,7 @@ ___
 | :------ | :------ | :------ |
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | - |
 | `id` | `string` | 对方的account id或者群组tid。 |
-| `cb` | [`QuerySessionDataCallback`](../wiki/nim_def.session_def#querysessiondatacallback) | 会话信息查询结果的回调函数 |
+| `cb` | ``null`` \| [`QuerySessionDataCallback`](../wiki/nim_def.session_def#querysessiondatacallback) | 会话信息查询结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -845,7 +845,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/session.ts:437
+ts/nim/session.ts:442
 
 ___
 
@@ -867,7 +867,7 @@ ___
 | :------ | :------ | :------ |
 | `session_id` | `string` | 会话id |
 | `to_type` | `number` | 会话类型 |
-| `cb` | [`QueryHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryhasmoreroammsgcallback) | 查询会话是漫游消息未拉取信息回调函数 |
+| `cb` | ``null`` \| [`QueryHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryhasmoreroammsgcallback) | 查询会话是漫游消息未拉取信息回调函数 |
 
 #### Returns
 
@@ -877,7 +877,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/session.ts:463
+ts/nim/session.ts:468
 
 ___
 
@@ -891,7 +891,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`QueryAllHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryallhasmoreroammsgcallback) | 结果回调 |
+| `cb` | ``null`` \| [`QueryAllHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryallhasmoreroammsgcallback) | 结果回调 |
 
 #### Returns
 
@@ -901,7 +901,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/session.ts:478
+ts/nim/session.ts:483
 
 ___
 
@@ -916,7 +916,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 对应的消息内容 |
-| `cb` | [`UpdateHasmoreRoammsgCallback`](../wiki/nim_def.session_def#updatehasmoreroammsgcallback) | 结果回调 |
+| `cb` | ``null`` \| [`UpdateHasmoreRoammsgCallback`](../wiki/nim_def.session_def#updatehasmoreroammsgcallback) | 结果回调 |
 
 #### Returns
 
@@ -926,7 +926,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/session.ts:494
+ts/nim/session.ts:499
 
 ___
 
@@ -942,7 +942,7 @@ ___
 | :------ | :------ | :------ |
 | `session_id` | `string` | 会话id |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型 |
-| `cb` | [`DeleteHasmoreRoammsgCallback`](../wiki/nim_def.session_def#deletehasmoreroammsgcallback) | 结果回调 |
+| `cb` | ``null`` \| [`DeleteHasmoreRoammsgCallback`](../wiki/nim_def.session_def#deletehasmoreroammsgcallback) | 结果回调 |
 
 #### Returns
 
@@ -952,7 +952,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/session.ts:511
+ts/nim/session.ts:516
 
 ## Properties
 

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:646
+ts/qchat_def/public_def.ts:679
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:648
+ts/qchat_def/public_def.ts:681
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:650
+ts/qchat_def/public_def.ts:683
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:652
+ts/qchat_def/public_def.ts:685
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:654
+ts/qchat_def/public_def.ts:687
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:656
+ts/qchat_def/public_def.ts:689
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:658
+ts/qchat_def/public_def.ts:691
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:660
+ts/qchat_def/public_def.ts:693
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:662
+ts/qchat_def/public_def.ts:695
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:664
+ts/qchat_def/public_def.ts:697
 
 ___
 
@@ -148,4 +148,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:666
+ts/qchat_def/public_def.ts:699

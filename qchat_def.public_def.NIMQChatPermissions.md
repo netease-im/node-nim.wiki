@@ -43,7 +43,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:256
+ts/qchat_def/public_def.ts:289
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:258
+ts/qchat_def/public_def.ts:291
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:260
+ts/qchat_def/public_def.ts:293
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:262
+ts/qchat_def/public_def.ts:295
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:264
+ts/qchat_def/public_def.ts:297
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:266
+ts/qchat_def/public_def.ts:299
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:268
+ts/qchat_def/public_def.ts:301
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:270
+ts/qchat_def/public_def.ts:303
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:272
+ts/qchat_def/public_def.ts:305
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:274
+ts/qchat_def/public_def.ts:307
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:276
+ts/qchat_def/public_def.ts:309
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:278
+ts/qchat_def/public_def.ts:311
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:280
+ts/qchat_def/public_def.ts:313
 
 ___
 
@@ -199,7 +199,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:282
+ts/qchat_def/public_def.ts:315
 
 ___
 
@@ -211,7 +211,7 @@ RTC频道: 连接的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:284
+ts/qchat_def/public_def.ts:317
 
 ___
 
@@ -223,7 +223,7 @@ RTC频道: 断开他人连接的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:286
+ts/qchat_def/public_def.ts:319
 
 ___
 
@@ -235,7 +235,7 @@ RTC频道: 开启自己麦克风的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:288
+ts/qchat_def/public_def.ts:321
 
 ___
 
@@ -247,7 +247,7 @@ RTC频道: 开启自己摄像头的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:290
+ts/qchat_def/public_def.ts:323
 
 ___
 
@@ -259,7 +259,7 @@ RTC频道: 禁用/解禁他人麦克风的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:292
+ts/qchat_def/public_def.ts:325
 
 ___
 
@@ -271,7 +271,7 @@ RTC频道: 禁用/解禁他人摄像头的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:294
+ts/qchat_def/public_def.ts:327
 
 ___
 
@@ -283,7 +283,7 @@ RTC频道: 禁用/解禁全员麦克风的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:296
+ts/qchat_def/public_def.ts:329
 
 ___
 
@@ -295,7 +295,7 @@ RTC频道: 禁用/解禁全员摄像头的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:298
+ts/qchat_def/public_def.ts:331
 
 ___
 
@@ -307,7 +307,7 @@ RTC频道: 打开自己共享屏幕的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:300
+ts/qchat_def/public_def.ts:333
 
 ___
 
@@ -319,7 +319,7 @@ RTC频道: 关闭他人共享屏幕的权限，Server/Channel
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:302
+ts/qchat_def/public_def.ts:335
 
 ___
 
@@ -331,7 +331,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:304
+ts/qchat_def/public_def.ts:337
 
 ___
 
@@ -343,4 +343,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:306
+ts/qchat_def/public_def.ts:339

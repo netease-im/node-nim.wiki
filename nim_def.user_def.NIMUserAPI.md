@@ -43,7 +43,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `setBlack` | `boolean` |
-| `cb` | [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |
+| `cb` | ``null`` \| [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -66,7 +66,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `set_mute` | `boolean` |
-| `cb` | [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |
+| `cb` | ``null`` \| [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -87,7 +87,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |
+| `cb` | ``null`` \| [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -108,7 +108,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |
+| `cb` | ``null`` \| [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -130,7 +130,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `accids` | `string`[] |
-| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
+| `cb` | ``null`` \| [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -152,7 +152,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `accids` | `string`[] |
-| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
+| `cb` | ``null`` \| [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -174,7 +174,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `nameCard` | [`UserNameCard`](../wiki/nim_def.user_def.UserNameCard) |
-| `cb` | [`UpdateMyUserNameCardCallback`](../wiki/nim_def.user_def#updatemyusernamecardcallback) |
+| `cb` | ``null`` \| [`UpdateMyUserNameCardCallback`](../wiki/nim_def.user_def#updatemyusernamecardcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -196,7 +196,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `keyword` | `string` |
-| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
+| `cb` | ``null`` \| [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

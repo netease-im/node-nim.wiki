@@ -183,6 +183,7 @@
 - [SendHttpRequestCallback](../wiki/node-nim#sendhttprequestcallback)
 - [NIMPassThroughProxyAPI](../wiki/node-nim#nimpassthroughproxyapi)
 - [ChatRoomRequestEnterCallback](../wiki/node-nim#chatroomrequestentercallback)
+- [QChatRequestLinkAddressCallback](../wiki/node-nim#qchatrequestlinkaddresscallback)
 - [NIMPluginAPI](../wiki/node-nim#nimpluginapi)
 - [NIMSessionType](../wiki/node-nim#nimsessiontype)
 - [NIMSessionCommand](../wiki/node-nim#nimsessioncommand)
@@ -352,39 +353,6 @@
 - [GetUserNameCardCallback](../wiki/node-nim#getusernamecardcallback)
 - [UpdateMyUserNameCardCallback](../wiki/node-nim#updatemyusernamecardcallback)
 - [NIMUserAPI](../wiki/node-nim#nimuserapi)
-- [V2NIMLoginStatus](../wiki/node-nim#v2nimloginstatus)
-- [V2NIMConnectStatus](../wiki/node-nim#v2nimconnectstatus)
-- [V2NIMDataSync](../wiki/node-nim#v2nimdatasync)
-- [V2NIMDataSyncState](../wiki/node-nim#v2nimdatasyncstate)
-- [V2NIMIPProtocolVersion](../wiki/node-nim#v2nimipprotocolversion)
-- [V2NIMFCSAuthType](../wiki/node-nim#v2nimfcsauthtype)
-- [V2NIMKickedOfflineReason](../wiki/node-nim#v2nimkickedofflinereason)
-- [V2NIMLoginClientChangeEvent](../wiki/node-nim#v2nimloginclientchangeevent)
-- [V2NIMLoginAuthType](../wiki/node-nim#v2nimloginauthtype)
-- [V2NIMLoginClientType](../wiki/node-nim#v2nimloginclienttype)
-- [V2LoginClient](../wiki/node-nim#v2loginclient)
-- [V2ReconnectDelayProvider](../wiki/node-nim#v2reconnectdelayprovider)
-- [V2Result](../wiki/node-nim#v2result)
-- [V2KickedOfflineDetail](../wiki/node-nim#v2kickedofflinedetail)
-- [V2ClientLinkSetting](../wiki/node-nim#v2clientlinksetting)
-- [V2ClientAttachmentSetting](../wiki/node-nim#v2clientattachmentsetting)
-- [V2ClientSessionSetting](../wiki/node-nim#v2clientsessionsetting)
-- [V2ClientQChatSetting](../wiki/node-nim#v2clientqchatsetting)
-- [V2ClientFCSSetting](../wiki/node-nim#v2clientfcssetting)
-- [V2ClientPrivateSetting](../wiki/node-nim#v2clientprivatesetting)
-- [V2ClientLoginResp](../wiki/node-nim#v2clientloginresp)
-- [V2ClientLogoutResp](../wiki/node-nim#v2clientlogoutresp)
-- [V2ClientKickOfflineResp](../wiki/node-nim#v2clientkickofflineresp)
-- [V2DynamicTokenProvider](../wiki/node-nim#v2dynamictokenprovider)
-- [V2ClientLoginCallback](../wiki/node-nim#v2clientlogincallback)
-- [V2ClientLogoutCallback](../wiki/node-nim#v2clientlogoutcallback)
-- [V2ClientKickOfflineCallback](../wiki/node-nim#v2clientkickofflinecallback)
-- [V2ClientInitParam](../wiki/node-nim#v2clientinitparam)
-- [V2ClientCleanupParam](../wiki/node-nim#v2clientcleanupparam)
-- [V2ClientLoginOption](../wiki/node-nim#v2clientloginoption)
-- [V2ClientLoginParam](../wiki/node-nim#v2clientloginparam)
-- [V2ClientLogoutParam](../wiki/node-nim#v2clientlogoutparam)
-- [V2ClientKickOfflineParam](../wiki/node-nim#v2clientkickofflineparam)
 - [NIMClient](../wiki/node-nim#nimclient)
 - [NIMDataSync](../wiki/node-nim#nimdatasync)
 - [NIMFriend](../wiki/node-nim#nimfriend)
@@ -403,14 +371,27 @@
 - [NIMUser](../wiki/node-nim#nimuser)
 - [NIMPlugin](../wiki/node-nim#nimplugin)
 - [NIMTalkEx](../wiki/node-nim#nimtalkex)
-- [V2Client](../wiki/node-nim#v2client)
 - [ChatRoomModule](../wiki/node-nim#chatroommodule)
+- [QChatInstanceModule](../wiki/node-nim#qchatinstancemodule)
 - [QChatServerModule](../wiki/node-nim#qchatservermodule)
 - [QChatChannelModule](../wiki/node-nim#qchatchannelmodule)
 - [QChatChannelCategoryModule](../wiki/node-nim#qchatchannelcategorymodule)
 - [QChatMessageModule](../wiki/node-nim#qchatmessagemodule)
 - [QChatSystemNotificationModule](../wiki/node-nim#qchatsystemnotificationmodule)
+- [QChatAttachmentModule](../wiki/node-nim#qchatattachmentmodule)
 - [QChatRoleModule](../wiki/node-nim#qchatrolemodule)
+- [QChatAttachmentCustomTokenResp](../wiki/node-nim#qchatattachmentcustomtokenresp)
+- [QChatAttachmentUploadResp](../wiki/node-nim#qchatattachmentuploadresp)
+- [QChatAttachmentDownloadResp](../wiki/node-nim#qchatattachmentdownloadresp)
+- [QChatAttachmentProgressResp](../wiki/node-nim#qchatattachmentprogressresp)
+- [AttachmentCustomTokenCallback](../wiki/node-nim#attachmentcustomtokencallback)
+- [AttachmentUploadCallback](../wiki/node-nim#attachmentuploadcallback)
+- [AttachmentDownloadCallback](../wiki/node-nim#attachmentdownloadcallback)
+- [AttachmentProgressCallback](../wiki/node-nim#attachmentprogresscallback)
+- [QChatAttachmentUploadParam](../wiki/node-nim#qchatattachmentuploadparam)
+- [QChatAttachmentStopUploadParam](../wiki/node-nim#qchatattachmentstopuploadparam)
+- [QChatAttachmentDownloadParam](../wiki/node-nim#qchatattachmentdownloadparam)
+- [QChatAttachmentStopDownloadParam](../wiki/node-nim#qchatattachmentstopdownloadparam)
 - [QChatChannelInfo](../wiki/node-nim#qchatchannelinfo)
 - [QChatChannelRTCAudioInfo](../wiki/node-nim#qchatchannelrtcaudioinfo)
 - [QChatChannelRTCVideoInfo](../wiki/node-nim#qchatchannelrtcvideoinfo)
@@ -514,6 +495,34 @@
 - [QChatChannelUpdateRTCInfoParam](../wiki/node-nim#qchatchannelupdatertcinfoparam)
 - [QChatChannelGetRTCInfoParam](../wiki/node-nim#qchatchannelgetrtcinfoparam)
 - [QChatChannelGetRTCOnlineMembersParam](../wiki/node-nim#qchatchannelgetrtconlinemembersparam)
+- [QChatCustomTokenResp](../wiki/node-nim#qchatcustomtokenresp)
+- [QChatLoginClientInfo](../wiki/node-nim#qchatloginclientinfo)
+- [QChatKickedResp](../wiki/node-nim#qchatkickedresp)
+- [QChatLoginStatusResp](../wiki/node-nim#qchatloginstatusresp)
+- [QChatMultispotLoginResp](../wiki/node-nim#qchatmultispotloginresp)
+- [QChatLoginResp](../wiki/node-nim#qchatloginresp)
+- [QChatLogoutResp](../wiki/node-nim#qchatlogoutresp)
+- [QChatKickResp](../wiki/node-nim#qchatkickresp)
+- [QChatSDKLogResp](../wiki/node-nim#qchatsdklogresp)
+- [QChatGetRTCTokenResp](../wiki/node-nim#qchatgetrtctokenresp)
+- [CustomTokenCallback](../wiki/node-nim#customtokencallback)
+- [KickedCallback](../wiki/node-nim#kickedcallback)
+- [LoginStatusCallback](../wiki/node-nim#loginstatuscallback)
+- [MultispotLoginCallback](../wiki/node-nim#multispotlogincallback-1)
+- [SDKLogCallback](../wiki/node-nim#sdklogcallback)
+- [QChatLoginCallback](../wiki/node-nim#qchatlogincallback)
+- [QChatLogoutCallback](../wiki/node-nim#qchatlogoutcallback)
+- [KickCallback](../wiki/node-nim#kickcallback)
+- [GetRTCTokenCallback](../wiki/node-nim#getrtctokencallback)
+- [QChatEncryptionConfiguration](../wiki/node-nim#qchatencryptionconfiguration)
+- [QChatFCSConfiguration](../wiki/node-nim#qchatfcsconfiguration)
+- [QChatMessageCacheConfiguration](../wiki/node-nim#qchatmessagecacheconfiguration)
+- [QChatInitParam](../wiki/node-nim#qchatinitparam)
+- [QChatCleanupParam](../wiki/node-nim#qchatcleanupparam)
+- [QChatLoginParam](../wiki/node-nim#qchatloginparam)
+- [QChatLogoutParam](../wiki/node-nim#qchatlogoutparam)
+- [QChatKickParam](../wiki/node-nim#qchatkickparam)
+- [QChatGetRTCTokenParam](../wiki/node-nim#qchatgetrtctokenparam)
 - [QChatMessageUpdateInfo](../wiki/node-nim#qchatmessageupdateinfo)
 - [QChatMessageAntiSpamInfo](../wiki/node-nim#qchatmessageantispaminfo)
 - [QChatMessageThreadInfo](../wiki/node-nim#qchatmessagethreadinfo)
@@ -1857,6 +1866,12 @@ Re-exports [ChatRoomRequestEnterCallback](../wiki/nim_def.plugin_def#chatroomreq
 
 ___
 
+### QChatRequestLinkAddressCallback
+
+Re-exports [QChatRequestLinkAddressCallback](../wiki/nim_def.plugin_def#qchatrequestlinkaddresscallback)
+
+___
+
 ### NIMPluginAPI
 
 Re-exports [NIMPluginAPI](../wiki/nim_def.plugin_def.NIMPluginAPI)
@@ -2871,204 +2886,6 @@ Re-exports [NIMUserAPI](../wiki/nim_def.user_def.NIMUserAPI)
 
 ___
 
-### V2NIMLoginStatus
-
-Re-exports [V2NIMLoginStatus](../wiki/nim_def.v2client_def.V2NIMLoginStatus)
-
-___
-
-### V2NIMConnectStatus
-
-Re-exports [V2NIMConnectStatus](../wiki/nim_def.v2client_def.V2NIMConnectStatus)
-
-___
-
-### V2NIMDataSync
-
-Re-exports [V2NIMDataSync](../wiki/nim_def.v2client_def.V2NIMDataSync)
-
-___
-
-### V2NIMDataSyncState
-
-Re-exports [V2NIMDataSyncState](../wiki/nim_def.v2client_def.V2NIMDataSyncState)
-
-___
-
-### V2NIMIPProtocolVersion
-
-Re-exports [V2NIMIPProtocolVersion](../wiki/nim_def.v2client_def.V2NIMIPProtocolVersion)
-
-___
-
-### V2NIMFCSAuthType
-
-Re-exports [V2NIMFCSAuthType](../wiki/nim_def.v2client_def.V2NIMFCSAuthType)
-
-___
-
-### V2NIMKickedOfflineReason
-
-Re-exports [V2NIMKickedOfflineReason](../wiki/nim_def.v2client_def.V2NIMKickedOfflineReason)
-
-___
-
-### V2NIMLoginClientChangeEvent
-
-Re-exports [V2NIMLoginClientChangeEvent](../wiki/nim_def.v2client_def.V2NIMLoginClientChangeEvent)
-
-___
-
-### V2NIMLoginAuthType
-
-Re-exports [V2NIMLoginAuthType](../wiki/nim_def.v2client_def.V2NIMLoginAuthType)
-
-___
-
-### V2NIMLoginClientType
-
-Re-exports [V2NIMLoginClientType](../wiki/nim_def.v2client_def.V2NIMLoginClientType)
-
-___
-
-### V2LoginClient
-
-Re-exports [V2LoginClient](../wiki/nim_def.v2client_def.V2LoginClient)
-
-___
-
-### V2ReconnectDelayProvider
-
-Re-exports [V2ReconnectDelayProvider](../wiki/nim_def.v2client_def.V2ReconnectDelayProvider)
-
-___
-
-### V2Result
-
-Re-exports [V2Result](../wiki/nim_def.v2client_def.V2Result)
-
-___
-
-### V2KickedOfflineDetail
-
-Re-exports [V2KickedOfflineDetail](../wiki/nim_def.v2client_def.V2KickedOfflineDetail)
-
-___
-
-### V2ClientLinkSetting
-
-Re-exports [V2ClientLinkSetting](../wiki/nim_def.v2client_def.V2ClientLinkSetting)
-
-___
-
-### V2ClientAttachmentSetting
-
-Re-exports [V2ClientAttachmentSetting](../wiki/nim_def.v2client_def.V2ClientAttachmentSetting)
-
-___
-
-### V2ClientSessionSetting
-
-Re-exports [V2ClientSessionSetting](../wiki/nim_def.v2client_def.V2ClientSessionSetting)
-
-___
-
-### V2ClientQChatSetting
-
-Re-exports [V2ClientQChatSetting](../wiki/nim_def.v2client_def.V2ClientQChatSetting)
-
-___
-
-### V2ClientFCSSetting
-
-Re-exports [V2ClientFCSSetting](../wiki/nim_def.v2client_def.V2ClientFCSSetting)
-
-___
-
-### V2ClientPrivateSetting
-
-Re-exports [V2ClientPrivateSetting](../wiki/nim_def.v2client_def.V2ClientPrivateSetting)
-
-___
-
-### V2ClientLoginResp
-
-Re-exports [V2ClientLoginResp](../wiki/nim_def.v2client_def.V2ClientLoginResp)
-
-___
-
-### V2ClientLogoutResp
-
-Re-exports [V2ClientLogoutResp](../wiki/nim_def.v2client_def.V2ClientLogoutResp)
-
-___
-
-### V2ClientKickOfflineResp
-
-Re-exports [V2ClientKickOfflineResp](../wiki/nim_def.v2client_def.V2ClientKickOfflineResp)
-
-___
-
-### V2DynamicTokenProvider
-
-Re-exports [V2DynamicTokenProvider](../wiki/nim_def.v2client_def.V2DynamicTokenProvider)
-
-___
-
-### V2ClientLoginCallback
-
-Re-exports [V2ClientLoginCallback](../wiki/nim_def.v2client_def#v2clientlogincallback)
-
-___
-
-### V2ClientLogoutCallback
-
-Re-exports [V2ClientLogoutCallback](../wiki/nim_def.v2client_def#v2clientlogoutcallback)
-
-___
-
-### V2ClientKickOfflineCallback
-
-Re-exports [V2ClientKickOfflineCallback](../wiki/nim_def.v2client_def#v2clientkickofflinecallback)
-
-___
-
-### V2ClientInitParam
-
-Re-exports [V2ClientInitParam](../wiki/nim_def.v2client_def.V2ClientInitParam)
-
-___
-
-### V2ClientCleanupParam
-
-Re-exports [V2ClientCleanupParam](../wiki/nim_def.v2client_def.V2ClientCleanupParam)
-
-___
-
-### V2ClientLoginOption
-
-Re-exports [V2ClientLoginOption](../wiki/nim_def.v2client_def.V2ClientLoginOption)
-
-___
-
-### V2ClientLoginParam
-
-Re-exports [V2ClientLoginParam](../wiki/nim_def.v2client_def.V2ClientLoginParam)
-
-___
-
-### V2ClientLogoutParam
-
-Re-exports [V2ClientLogoutParam](../wiki/nim_def.v2client_def.V2ClientLogoutParam)
-
-___
-
-### V2ClientKickOfflineParam
-
-Re-exports [V2ClientKickOfflineParam](../wiki/nim_def.v2client_def.V2ClientKickOfflineParam)
-
-___
-
 ### NIMClient
 
 Re-exports [NIMClient](../wiki/nim.client.NIMClient)
@@ -3177,15 +2994,15 @@ Re-exports [NIMTalkEx](../wiki/nim.talkex.NIMTalkEx)
 
 ___
 
-### V2Client
-
-Re-exports [V2Client](../wiki/nim.v2client.V2Client)
-
-___
-
 ### ChatRoomModule
 
 Re-exports [ChatRoomModule](../wiki/chatroom.chatroom.ChatRoomModule)
+
+___
+
+### QChatInstanceModule
+
+Re-exports [QChatInstanceModule](../wiki/qchat.instance.QChatInstanceModule)
 
 ___
 
@@ -3219,9 +3036,87 @@ Re-exports [QChatSystemNotificationModule](../wiki/qchat.system_notification.QCh
 
 ___
 
+### QChatAttachmentModule
+
+Re-exports [QChatAttachmentModule](../wiki/qchat.attachment.QChatAttachmentModule)
+
+___
+
 ### QChatRoleModule
 
 Re-exports [QChatRoleModule](../wiki/qchat.role.QChatRoleModule)
+
+___
+
+### QChatAttachmentCustomTokenResp
+
+Re-exports [QChatAttachmentCustomTokenResp](../wiki/qchat_def.attachment_def.QChatAttachmentCustomTokenResp)
+
+___
+
+### QChatAttachmentUploadResp
+
+Re-exports [QChatAttachmentUploadResp](../wiki/qchat_def.attachment_def.QChatAttachmentUploadResp)
+
+___
+
+### QChatAttachmentDownloadResp
+
+Re-exports [QChatAttachmentDownloadResp](../wiki/qchat_def.attachment_def.QChatAttachmentDownloadResp)
+
+___
+
+### QChatAttachmentProgressResp
+
+Re-exports [QChatAttachmentProgressResp](../wiki/qchat_def.attachment_def.QChatAttachmentProgressResp)
+
+___
+
+### AttachmentCustomTokenCallback
+
+Re-exports [AttachmentCustomTokenCallback](../wiki/qchat_def.attachment_def#attachmentcustomtokencallback)
+
+___
+
+### AttachmentUploadCallback
+
+Re-exports [AttachmentUploadCallback](../wiki/qchat_def.attachment_def#attachmentuploadcallback)
+
+___
+
+### AttachmentDownloadCallback
+
+Re-exports [AttachmentDownloadCallback](../wiki/qchat_def.attachment_def#attachmentdownloadcallback)
+
+___
+
+### AttachmentProgressCallback
+
+Re-exports [AttachmentProgressCallback](../wiki/qchat_def.attachment_def#attachmentprogresscallback)
+
+___
+
+### QChatAttachmentUploadParam
+
+Re-exports [QChatAttachmentUploadParam](../wiki/qchat_def.attachment_def.QChatAttachmentUploadParam)
+
+___
+
+### QChatAttachmentStopUploadParam
+
+Re-exports [QChatAttachmentStopUploadParam](../wiki/qchat_def.attachment_def.QChatAttachmentStopUploadParam)
+
+___
+
+### QChatAttachmentDownloadParam
+
+Re-exports [QChatAttachmentDownloadParam](../wiki/qchat_def.attachment_def.QChatAttachmentDownloadParam)
+
+___
+
+### QChatAttachmentStopDownloadParam
+
+Re-exports [QChatAttachmentStopDownloadParam](../wiki/qchat_def.attachment_def.QChatAttachmentStopDownloadParam)
 
 ___
 
@@ -3840,6 +3735,174 @@ ___
 ### QChatChannelGetRTCOnlineMembersParam
 
 Re-exports [QChatChannelGetRTCOnlineMembersParam](../wiki/qchat_def.channel_def.QChatChannelGetRTCOnlineMembersParam)
+
+___
+
+### QChatCustomTokenResp
+
+Re-exports [QChatCustomTokenResp](../wiki/qchat_def.instance_def.QChatCustomTokenResp)
+
+___
+
+### QChatLoginClientInfo
+
+Re-exports [QChatLoginClientInfo](../wiki/qchat_def.instance_def.QChatLoginClientInfo)
+
+___
+
+### QChatKickedResp
+
+Re-exports [QChatKickedResp](../wiki/qchat_def.instance_def.QChatKickedResp)
+
+___
+
+### QChatLoginStatusResp
+
+Re-exports [QChatLoginStatusResp](../wiki/qchat_def.instance_def.QChatLoginStatusResp)
+
+___
+
+### QChatMultispotLoginResp
+
+Re-exports [QChatMultispotLoginResp](../wiki/qchat_def.instance_def.QChatMultispotLoginResp)
+
+___
+
+### QChatLoginResp
+
+Re-exports [QChatLoginResp](../wiki/qchat_def.instance_def.QChatLoginResp)
+
+___
+
+### QChatLogoutResp
+
+Re-exports [QChatLogoutResp](../wiki/qchat_def.instance_def.QChatLogoutResp)
+
+___
+
+### QChatKickResp
+
+Re-exports [QChatKickResp](../wiki/qchat_def.instance_def.QChatKickResp)
+
+___
+
+### QChatSDKLogResp
+
+Re-exports [QChatSDKLogResp](../wiki/qchat_def.instance_def.QChatSDKLogResp)
+
+___
+
+### QChatGetRTCTokenResp
+
+Re-exports [QChatGetRTCTokenResp](../wiki/qchat_def.instance_def.QChatGetRTCTokenResp)
+
+___
+
+### CustomTokenCallback
+
+Re-exports [CustomTokenCallback](../wiki/qchat_def.instance_def#customtokencallback)
+
+___
+
+### KickedCallback
+
+Re-exports [KickedCallback](../wiki/qchat_def.instance_def#kickedcallback)
+
+___
+
+### LoginStatusCallback
+
+Re-exports [LoginStatusCallback](../wiki/qchat_def.instance_def#loginstatuscallback)
+
+___
+
+### MultispotLoginCallback
+
+Re-exports [MultispotLoginCallback](../wiki/qchat_def.instance_def#multispotlogincallback)
+
+___
+
+### SDKLogCallback
+
+Re-exports [SDKLogCallback](../wiki/qchat_def.instance_def#sdklogcallback)
+
+___
+
+### QChatLoginCallback
+
+Re-exports [QChatLoginCallback](../wiki/qchat_def.instance_def#qchatlogincallback)
+
+___
+
+### QChatLogoutCallback
+
+Re-exports [QChatLogoutCallback](../wiki/qchat_def.instance_def#qchatlogoutcallback)
+
+___
+
+### KickCallback
+
+Re-exports [KickCallback](../wiki/qchat_def.instance_def#kickcallback)
+
+___
+
+### GetRTCTokenCallback
+
+Re-exports [GetRTCTokenCallback](../wiki/qchat_def.instance_def#getrtctokencallback)
+
+___
+
+### QChatEncryptionConfiguration
+
+Re-exports [QChatEncryptionConfiguration](../wiki/qchat_def.instance_def.QChatEncryptionConfiguration)
+
+___
+
+### QChatFCSConfiguration
+
+Re-exports [QChatFCSConfiguration](../wiki/qchat_def.instance_def.QChatFCSConfiguration)
+
+___
+
+### QChatMessageCacheConfiguration
+
+Re-exports [QChatMessageCacheConfiguration](../wiki/qchat_def.instance_def.QChatMessageCacheConfiguration)
+
+___
+
+### QChatInitParam
+
+Re-exports [QChatInitParam](../wiki/qchat_def.instance_def.QChatInitParam)
+
+___
+
+### QChatCleanupParam
+
+Re-exports [QChatCleanupParam](../wiki/qchat_def.instance_def.QChatCleanupParam)
+
+___
+
+### QChatLoginParam
+
+Re-exports [QChatLoginParam](../wiki/qchat_def.instance_def.QChatLoginParam)
+
+___
+
+### QChatLogoutParam
+
+Re-exports [QChatLogoutParam](../wiki/qchat_def.instance_def.QChatLogoutParam)
+
+___
+
+### QChatKickParam
+
+Re-exports [QChatKickParam](../wiki/qchat_def.instance_def.QChatKickParam)
+
+___
+
+### QChatGetRTCTokenParam
+
+Re-exports [QChatGetRTCTokenParam](../wiki/qchat_def.instance_def.QChatGetRTCTokenParam)
 
 ___
 

@@ -18,7 +18,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:318
+ts/nim_def/msglog_def.ts:319
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:319
+ts/nim_def/msglog_def.ts:320
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:320
+ts/nim_def/msglog_def.ts:321

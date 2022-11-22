@@ -39,7 +39,7 @@ ___
 | `headers` | `string` |
 | `body` | `string` |
 | `jsonExtension` | `string` |
-| `cb` | [`SendHttpRequestCallback`](../wiki/nim_def.pass_through_proxy_def#sendhttprequestcallback) |
+| `cb` | ``null`` \| [`SendHttpRequestCallback`](../wiki/nim_def.pass_through_proxy_def#sendhttprequestcallback) |
 
 #### Returns
 

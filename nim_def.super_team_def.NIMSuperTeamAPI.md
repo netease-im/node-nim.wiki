@@ -60,7 +60,7 @@ ___
 | `ids` | `string`[] |
 | `invitationPostscript` | `string` |
 | `invitationAttachment` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -83,7 +83,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `ids` | `string`[] |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -105,7 +105,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -128,7 +128,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `info` | [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo) |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -151,7 +151,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `reason` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -174,7 +174,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `applicantId` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -198,7 +198,7 @@ ___
 | `tid` | `string` |
 | `applicantId` | `string` |
 | `reason` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -221,7 +221,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `ids` | `string`[] |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -244,7 +244,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `ids` | `string`[] |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -268,7 +268,7 @@ ___
 | `tid` | `string` |
 | `newOwnerId` | `string` |
 | `isLeave` | `boolean` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -290,7 +290,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty) |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -312,7 +312,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty) |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -335,7 +335,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `inviterId` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -359,7 +359,7 @@ ___
 | `tid` | `string` |
 | `inviterId` | `string` |
 | `reason` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -380,7 +380,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryAllMySuperTeamsCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamscallback) |
+| `cb` | ``null`` \| [`QueryAllMySuperTeamsCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamscallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -401,7 +401,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) |
+| `cb` | ``null`` \| [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -422,7 +422,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QuerySuperTeamMyAllMemberInfosCallback`](../wiki/nim_def.super_team_def#querysuperteammyallmemberinfoscallback) |
+| `cb` | ``null`` \| [`QuerySuperTeamMyAllMemberInfosCallback`](../wiki/nim_def.super_team_def#querysuperteammyallmemberinfoscallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -444,7 +444,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`QuerySuperTeamMembersCallback`](../wiki/nim_def.super_team_def#querysuperteammemberscallback) |
+| `cb` | ``null`` \| [`QuerySuperTeamMembersCallback`](../wiki/nim_def.super_team_def#querysuperteammemberscallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -467,7 +467,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `id` | `string` |
-| `cb` | [`QuerySuperTeamMemberCallback`](../wiki/nim_def.super_team_def#querysuperteammembercallback) |
+| `cb` | ``null`` \| [`QuerySuperTeamMemberCallback`](../wiki/nim_def.super_team_def#querysuperteammembercallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -489,7 +489,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`QuerySuperTeamInfoCallback`](../wiki/nim_def.super_team_def#querysuperteaminfocallback) |
+| `cb` | ``null`` \| [`QuerySuperTeamInfoCallback`](../wiki/nim_def.super_team_def#querysuperteaminfocallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -511,7 +511,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -535,7 +535,7 @@ ___
 | `tid` | `string` |
 | `member_id` | `string` |
 | `set_mute` | `boolean` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -558,7 +558,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `set_mute` | `boolean` |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -580,7 +580,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `keyword` | `string` |
-| `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) |
+| `cb` | ``null`` \| [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

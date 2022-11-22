@@ -20,7 +20,7 @@ NIMMsgLogSubStatus 消息子状态
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:111
+ts/nim_def/msglog_def.ts:112
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:114
+ts/nim_def/msglog_def.ts:115
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:115
+ts/nim_def/msglog_def.ts:116

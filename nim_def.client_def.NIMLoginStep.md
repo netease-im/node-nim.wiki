@@ -21,7 +21,7 @@ NIMLoginStep 登录步骤
 
 #### Defined in
 
-ts/nim_def/client_def.ts:131
+ts/nim_def/client_def.ts:214
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:132
+ts/nim_def/client_def.ts:215
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:133
+ts/nim_def/client_def.ts:216
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:134
+ts/nim_def/client_def.ts:217

@@ -19,7 +19,7 @@ server id
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:593
+ts/qchat_def/public_def.ts:626
 
 ___
 
@@ -31,4 +31,4 @@ channel id
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:595
+ts/qchat_def/public_def.ts:628

@@ -406,7 +406,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `clientMsgId` | `string` | 客户端消息ID |
-| `cb` | [`QuerySingleMsgCallback`](../wiki/nim_def.msglog_def#querysinglemsgcallback) | 查询本地消息的回调函数 |
+| `cb` | ``null`` \| [`QuerySingleMsgCallback`](../wiki/nim_def.msglog_def#querysinglemsgcallback) | 查询本地消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -441,7 +441,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
 | `limit_count` | `number` | 一次查询数量，建议20 |
 | `anchor_msg_time` | `number` | 作为此次查询的定位点的消息历史的消息时间戳（上次查询最后一条消息的时间戳，按指定的时间的顺序起查，默认为逆序，2.4.0之前命名为last_name） |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 查询本地消息的回调函数 |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 查询本地消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -475,7 +475,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`QueryMsgOnlineAsyncParam`](../wiki/nim_def.msglog_def.QueryMsgOnlineAsyncParam) | 查询参数 |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
 
 #### Returns
 
@@ -508,7 +508,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`QueryMsgByKeywordOnlineParam`](../wiki/nim_def.msglog_def.QueryMsgByKeywordOnlineParam) | 查询参数 |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
 
 #### Returns
 
@@ -546,7 +546,7 @@ ___
 | `endClientMsgId` | `string` | 结束查询的最后一条消息的end_client_msg_id(不包含在查询结果中) |
 | `reverse` | `boolean` | true：反向查询(按时间正序起查，正序排列)，false：按时间逆序起查，逆序排列（建议默认为false） |
 | `msgType` | [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[] | 检索的消息类型 |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -578,7 +578,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`QueryMsgByOptionsAsyncParam`](../wiki/nim_def.msglog_def.QueryMsgByOptionsAsyncParam) | 查询参数 |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) | 在线查询消息的回调函数 |
 
 #### Returns
 
@@ -610,7 +610,7 @@ ___
 | :------ | :------ | :------ |
 | `accid` | `string` | 查询id，account_id/uid或者tid |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
-| `cb` | [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -621,7 +621,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:277
+ts/nim/msglog.ts:280
 
 ___
 
@@ -644,7 +644,7 @@ ___
 | `accid` | `string` | 要删除会话的id，account_id/uid或者tid |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
-| `cb` | [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -655,7 +655,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:314
+ts/nim/msglog.ts:317
 
 ___
 
@@ -677,7 +677,7 @@ ___
 | :------ | :------ | :------ |
 | `msg_id` | `string` | 消息id |
 | `status` | [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus) | 消息状态枚举值 |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -688,7 +688,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:352
+ts/nim/msglog.ts:355
 
 ___
 
@@ -710,7 +710,7 @@ ___
 | :------ | :------ | :------ |
 | `msg_id` | `string` | 消息id |
 | `status` | [`NIMMsgLogSubStatus`](../wiki/nim_def.msglog_def.NIMMsgLogSubStatus) | 消息子状态枚举值 |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -721,7 +721,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:383
+ts/nim/msglog.ts:391
 
 ___
 
@@ -746,7 +746,7 @@ ___
 | `needUpdateSession` | `boolean` | 是否更新会话列表（一般最新一条消息有这个需求） |
 | `composeLastMsg` | `boolean` | 如果消息历史中有该会话的消息，是否将该会话最后一条消息随会话变更上报，true 为携带，否则不携带 |
 | `excludeMsgType` | `number`[] | 如果 compose_last_msg = true，则可根据需要排除指定最后一条消息的类型 |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
 
 #### Returns
 
@@ -756,7 +756,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:416
+ts/nim/msglog.ts:429
 
 ___
 
@@ -779,7 +779,7 @@ ___
 | `delSessions` | `boolean` | 是否删除会话 |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型 |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
-| `cb` | [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -790,7 +790,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:450
+ts/nim/msglog.ts:463
 
 ___
 
@@ -813,7 +813,7 @@ ___
 | `session_id` | `string` | 会话id，对方的account id或者群组tid |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型 |
 | `msg_id` | `string` | 消息id |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -824,7 +824,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:489
+ts/nim/msglog.ts:502
 
 ___
 
@@ -846,7 +846,7 @@ ___
 | :------ | :------ | :------ |
 | `del_session` | `boolean` | 是否删除所有会话列表项（即全部最近联系人）。    ture则删除，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSessionCommandRemoveAll事件（不会触发每个会话项的kNIMSessionCommandRemove事件）；    false则不删除，并将所有会话项的最后一条消息的状态kNIMSessionMsgStatus设置为已删除状态，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSession      CommandAllMsgDeleted事件（不会触发每个会话项的kNIMSessionCommandUpdate事件，避免频繁通知上层）。 |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -857,7 +857,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:530
+ts/nim/msglog.ts:543
 
 ___
 
@@ -882,7 +882,7 @@ ___
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
 | `timestamp1` | `number` | 单位ms timestamp1 与 timestamp2 组成一个时间段，SDK 内部会判断大小调整入参顺序 |
 | `timestamp2` | `number` | 单位ms timestamp2 与 timestamp1 组成一个时间段，SDK 内部会判断大小调整入参顺序 |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -893,7 +893,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:564
+ts/nim/msglog.ts:577
 
 ___
 
@@ -914,7 +914,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `dst_path` | `string` | 导出时保存的目标全路径（UTF-8编码）。 |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -925,7 +925,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:605
+ts/nim/msglog.ts:618
 
 ___
 
@@ -949,7 +949,7 @@ ___
 | :------ | :------ | :------ |
 | `src_path` | `string` | 导入源文件的全路径（UTF-8编码）。 |
 | `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
-| `prg_cb` | [`ImportDbPrgCallback`](../wiki/nim_def.msglog_def#importdbprgcallback) | 导入进度的回调函数 |
+| `prg_cb` | ``null`` \| [`ImportDbPrgCallback`](../wiki/nim_def.msglog_def#importdbprgcallback) | 导入进度的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -960,7 +960,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:633
+ts/nim/msglog.ts:646
 
 ___
 
@@ -984,7 +984,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 已读消息 |
-| `cb` | [`MessageStatusChangedCallback`](../wiki/nim_def.msglog_def#messagestatuschangedcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`MessageStatusChangedCallback`](../wiki/nim_def.msglog_def#messagestatuschangedcallback) | 操作结果的回调函数 |
 
 #### Returns
 
@@ -994,7 +994,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:661
+ts/nim/msglog.ts:674
 
 ___
 
@@ -1018,7 +1018,7 @@ boolean 是否被已读
 
 #### Defined in
 
-ts/nim/msglog.ts:676
+ts/nim/msglog.ts:689
 
 ___
 
@@ -1042,7 +1042,7 @@ boolean 是否已发送过
 
 #### Defined in
 
-ts/nim/msglog.ts:684
+ts/nim/msglog.ts:697
 
 ___
 
@@ -1064,7 +1064,7 @@ ___
 | :------ | :------ | :------ |
 | `msg_id` | `string` | 消息id |
 | `local_ext` | `string` | 本地扩展字段内容 |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1075,7 +1075,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:699
+ts/nim/msglog.ts:712
 
 ___
 
@@ -1095,7 +1095,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1106,7 +1106,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:724
+ts/nim/msglog.ts:737
 
 ___
 
@@ -1130,7 +1130,7 @@ boolean false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-ts/nim/msglog.ts:739
+ts/nim/msglog.ts:752
 
 ___
 
@@ -1154,7 +1154,7 @@ boolean false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-ts/nim/msglog.ts:747
+ts/nim/msglog.ts:760
 
 ___
 
@@ -1172,7 +1172,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:754
+ts/nim/msglog.ts:767
 
 ___
 
@@ -1190,7 +1190,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:761
+ts/nim/msglog.ts:774
 
 ___
 
@@ -1213,7 +1213,7 @@ ___
 | `accid` | `string` | 对方的accid |
 | `del_remote` | `boolean` | 是否同时删除所有的漫游消息 true : 是 false : 否 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`DeleteHistoryOnLineAsyncCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasynccallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DeleteHistoryOnLineAsyncCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasynccallback) | 操作结果的回调函数 |
 
 #### Returns
 
@@ -1223,7 +1223,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:776
+ts/nim/msglog.ts:789
 
 ___
 
@@ -1245,7 +1245,7 @@ ___
 | `to_type` | `number` | 会话类型，双人0，群组1 (见nim_msglog_def.h) |
 | `needs_notify_self` | `boolean` | 是否通知其它终端 |
 | `jsonExtension` | `string` | 扩展字段 |
-| `cb` | [`DeleteHistoryOnLineAsyncExCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasyncexcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DeleteHistoryOnLineAsyncExCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasyncexcallback) | 操作结果的回调函数 |
 
 #### Returns
 
@@ -1255,7 +1255,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:796
+ts/nim/msglog.ts:814
 
 ___
 
@@ -1277,7 +1277,7 @@ ___
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 要删除的消息 |
 | `ext` | `string` | - |
-| `cb` | [`DeleteMessageSelfAsyncCallback`](../wiki/nim_def.msglog_def#deletemessageselfasynccallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`DeleteMessageSelfAsyncCallback`](../wiki/nim_def.msglog_def#deletemessageselfasynccallback) | 操作结果的回调函数 |
 
 #### Returns
 
@@ -1287,7 +1287,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:823
+ts/nim/msglog.ts:841
 
 ___
 
@@ -1308,7 +1308,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `client_id` | `string` | 要查询的消息的客户端ID |
-| `cb` | [`QueryMessageIsThreadRootCallback`](../wiki/nim_def.msglog_def#querymessageisthreadrootcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`QueryMessageIsThreadRootCallback`](../wiki/nim_def.msglog_def#querymessageisthreadrootcallback) | 操作结果的回调函数 |
 
 #### Returns
 
@@ -1318,7 +1318,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:843
+ts/nim/msglog.ts:861
 
 ___
 
@@ -1339,7 +1339,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`QueryMsgAsyncParam`](../wiki/nim_def.msglog_def.QueryMsgAsyncParam) | 要查询的消息的相关参数，可以在msglog.threadinfo中得到 |
-| `cb` | [`QueryMessageOnlineCallback`](../wiki/nim_def.msglog_def#querymessageonlinecallback) | 查询结果的回调函数 |
+| `cb` | ``null`` \| [`QueryMessageOnlineCallback`](../wiki/nim_def.msglog_def#querymessageonlinecallback) | 查询结果的回调函数 |
 
 #### Returns
 
@@ -1349,7 +1349,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:863
+ts/nim/msglog.ts:881
 
 ___
 
@@ -1371,7 +1371,7 @@ ___
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 要查询的消息 |
 | `param` | [`QueryThreadHistoryMsgAsyncParam`](../wiki/nim_def.msglog_def.QueryThreadHistoryMsgAsyncParam) | 要查询的消息的相关参数，可以在msglog.threadinfo中得到 |
-| `cb` | [`QueryThreadHistoryMsgCallback`](../wiki/nim_def.msglog_def#querythreadhistorymsgcallback) | 查询结果的回调函数 |
+| `cb` | ``null`` \| [`QueryThreadHistoryMsgCallback`](../wiki/nim_def.msglog_def#querythreadhistorymsgcallback) | 查询结果的回调函数 |
 
 #### Returns
 
@@ -1381,7 +1381,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:884
+ts/nim/msglog.ts:902
 
 ___
 
@@ -1402,7 +1402,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`FullTextSearchOnlineAsyncParam`](../wiki/nim_def.msglog_def.FullTextSearchOnlineAsyncParam) | 全文检索参数 |
-| `cb` | [`FullTextSearchOnlineAsyncCallback`](../wiki/nim_def.msglog_def#fulltextsearchonlineasynccallback) | 全文检索结果回调函数 |
+| `cb` | ``null`` \| [`FullTextSearchOnlineAsyncCallback`](../wiki/nim_def.msglog_def#fulltextsearchonlineasynccallback) | 全文检索结果回调函数 |
 
 #### Returns
 
@@ -1412,7 +1412,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:908
+ts/nim/msglog.ts:926
 
 ## Properties
 

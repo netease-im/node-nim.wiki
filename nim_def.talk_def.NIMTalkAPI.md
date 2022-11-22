@@ -84,7 +84,7 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `notify_msg` | `string` |
-| `cb` | [`RecallMsgsCallback`](../wiki/nim_def.talk_def#recallmsgscallback) |
+| `cb` | ``null`` \| [`RecallMsgsCallback`](../wiki/nim_def.talk_def#recallmsgscallback) |
 | `apnstext` | `string` |
 | `pushpayloadconst` | `string` |
 | `jsonExtension` | `string` |
@@ -148,7 +148,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`MessageFilterCallback`](../wiki/nim_def.talk_def#messagefiltercallback) |
+| `cb` | ``null`` \| [`MessageFilterCallback`](../wiki/nim_def.talk_def#messagefiltercallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -169,7 +169,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`TeamNotificationFilterCallback`](../wiki/nim_def.talk_def#teamnotificationfiltercallback) |
+| `cb` | ``null`` \| [`TeamNotificationFilterCallback`](../wiki/nim_def.talk_def#teamnotificationfiltercallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

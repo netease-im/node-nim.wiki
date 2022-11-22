@@ -37,10 +37,23 @@
 - [kNIMResTeamInviteSuccess](../wiki/qchat_def.public_def.NIMResCode#knimresteaminvitesuccess)
 - [kNIMResForcePushCountLimit](../wiki/qchat_def.public_def.NIMResCode#knimresforcepushcountlimit)
 - [kNIMResTeamMemberLimit](../wiki/qchat_def.public_def.NIMResCode#knimresteammemberlimit)
+- [kNIMResTeamGetInfoListPartSuccess](../wiki/qchat_def.public_def.NIMResCode#knimresteamgetinfolistpartsuccess)
 - [kNIMResInvalidProtocol](../wiki/qchat_def.public_def.NIMResCode#knimresinvalidprotocol)
 - [kNIMResEUnpacket](../wiki/qchat_def.public_def.NIMResCode#knimreseunpacket)
 - [kNIMResEPacket](../wiki/qchat_def.public_def.NIMResCode#knimresepacket)
 - [kNIMResInBlack](../wiki/qchat_def.public_def.NIMResCode#knimresinblack)
+- [kNIMResRoomNotExists](../wiki/qchat_def.public_def.NIMResCode#knimresroomnotexists)
+- [kNIMResRoomHasExists](../wiki/qchat_def.public_def.NIMResCode#knimresroomhasexists)
+- [kNIMResRoomMemberNotExists](../wiki/qchat_def.public_def.NIMResCode#knimresroommembernotexists)
+- [kNIMResRoomMemberHasExists](../wiki/qchat_def.public_def.NIMResCode#knimresroommemberhasexists)
+- [kNIMResRoomInviteNotExists](../wiki/qchat_def.public_def.NIMResCode#knimresroominvitenotexists)
+- [kNIMResRoomInviteHasReject](../wiki/qchat_def.public_def.NIMResCode#knimresroominvitehasreject)
+- [kNIMResRoomInviteHasAccept](../wiki/qchat_def.public_def.NIMResCode#knimresroominvitehasaccept)
+- [kNIMResPeerNimOffline](../wiki/qchat_def.public_def.NIMResCode#knimrespeernimoffline)
+- [kNIMResPeerPushOffline](../wiki/qchat_def.public_def.NIMResCode#knimrespeerpushoffline)
+- [kNIMResRoomUidConflict](../wiki/qchat_def.public_def.NIMResCode#knimresroomuidconflict)
+- [kNIMResRoomMemberExceed](../wiki/qchat_def.public_def.NIMResCode#knimresroommemberexceed)
+- [kNIMResRoomMemberHasExistsOtherClient](../wiki/qchat_def.public_def.NIMResCode#knimresroommemberhasexistsotherclient)
 - [kNIMLocalRes](../wiki/qchat_def.public_def.NIMResCode#knimlocalres)
 - [kNIMResRoomLocalNeedRequestAgain](../wiki/qchat_def.public_def.NIMResCode#knimresroomlocalneedrequestagain)
 - [kNIMLocalResNetworkError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresnetworkerror)
@@ -52,10 +65,12 @@
 - [kNIMLocalResParameterError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresparametererror)
 - [kNIMLocalResFrequently](../wiki/qchat_def.public_def.NIMResCode#knimlocalresfrequently)
 - [kNIMLocalResExist](../wiki/qchat_def.public_def.NIMResCode#knimlocalresexist)
+- [kNIMLocalResParaError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresparaerror)
 - [kNIMLocalResMsgSendNosError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresmsgsendnoserror)
 - [kNIMLocalResExceedLimit](../wiki/qchat_def.public_def.NIMResCode#knimlocalresexceedlimit)
 - [kNIMLocalResCheckMsgDBFailed](../wiki/qchat_def.public_def.NIMResCode#knimlocalrescheckmsgdbfailed)
 - [kNIMLocalResImportMsgDBFailed](../wiki/qchat_def.public_def.NIMResCode#knimlocalresimportmsgdbfailed)
+- [kNIMLocalResTMembersSyncUndone](../wiki/qchat_def.public_def.NIMResCode#knimlocalrestmemberssyncundone)
 - [kNIMLocalResRtsError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresrtserror)
 - [kNIMLocalResRtsIdNotExist](../wiki/qchat_def.public_def.NIMResCode#knimlocalresrtsidnotexist)
 - [kNIMLocalResRtsVChatExist](../wiki/qchat_def.public_def.NIMResCode#knimlocalresrtsvchatexist)
@@ -68,19 +83,17 @@
 - [kNIMResRoomAllMuted](../wiki/qchat_def.public_def.NIMResCode#knimresroomallmuted)
 - [kNIMLocalResAPIErrorInitUndone](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorinitundone)
 - [kNIMLocalResAPIErrorLoginUndone](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorloginundone)
-- [kNIMLocalResAPIErrorLogining](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorlogining)
 - [kNIMLocalResAPIErrorLogined](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorlogined)
 - [kNIMLocalResAPIErrorVersionError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorversionerror)
 - [kNIMLocalResAPIErrorChatroomMixError](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorchatroommixerror)
 - [kNIMLocalResAPIErrorLoginExceedRetryCount](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorloginexceedretrycount)
+- [kNIMLocalResAPIErrorRunOutOfLinkAddress](../wiki/qchat_def.public_def.NIMResCode#knimlocalresapierrorrunoutoflinkaddress)
 
 ## Enumeration Members
 
 ### kNIMResError
 
 • **kNIMResError** = ``0``
-
-错误
 
 #### Defined in
 
@@ -92,8 +105,6 @@ ___
 
 • **kNIMResSuccess** = ``200``
 
-没有错误，一切正常
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:115
@@ -103,8 +114,6 @@ ___
 ### kNIMResVersionError
 
 • **kNIMResVersionError** = ``201``
-
-客户端版本不正确
 
 #### Defined in
 
@@ -116,8 +125,6 @@ ___
 
 • **kNIMResUidPassError** = ``302``
 
-用户名或密码错误
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:119
@@ -127,8 +134,6 @@ ___
 ### kNIMResForbidden
 
 • **kNIMResForbidden** = ``403``
-
-禁止操作
 
 #### Defined in
 
@@ -140,8 +145,6 @@ ___
 
 • **kNIMResNotExist** = ``404``
 
-请求的目标（用户或对象）不存在
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:123
@@ -151,8 +154,6 @@ ___
 ### kNIMResNoModify
 
 • **kNIMResNoModify** = ``406``
-
-数据自上次查询以来未发生变化（用于增量更新）
 
 #### Defined in
 
@@ -164,8 +165,6 @@ ___
 
 • **kNIMResTimeoutError** = ``408``
 
-请求过程超时
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:127
@@ -175,8 +174,6 @@ ___
 ### kNIMResParameterError
 
 • **kNIMResParameterError** = ``414``
-
-参数错误
 
 #### Defined in
 
@@ -188,8 +185,6 @@ ___
 
 • **kNIMResConnectionError** = ``415``
 
-网络连接出现错误
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:131
@@ -199,8 +194,6 @@ ___
 ### kNIMResFrequently
 
 • **kNIMResFrequently** = ``416``
-
-操作太过频繁
 
 #### Defined in
 
@@ -212,8 +205,6 @@ ___
 
 • **kNIMResExist** = ``417``
 
-对象已经存在/重复操作
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:135
@@ -223,8 +214,6 @@ ___
 ### kNIMResOverrun
 
 • **kNIMResOverrun** = ``419``
-
-超限
 
 #### Defined in
 
@@ -236,8 +225,6 @@ ___
 
 • **kNIMResAccountBlock** = ``422``
 
-帐号被禁用
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:139
@@ -247,8 +234,6 @@ ___
 ### kNIMResUnknownError
 
 • **kNIMResUnknownError** = ``500``
-
-未知错误，或者不方便告诉你
 
 #### Defined in
 
@@ -260,8 +245,6 @@ ___
 
 • **kNIMResServerDataError** = ``501``
 
-服务器数据错误
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:143
@@ -271,8 +254,6 @@ ___
 ### kNIMResTooBuzy
 
 • **kNIMResTooBuzy** = ``503``
-
-服务器太忙
 
 #### Defined in
 
@@ -284,8 +265,6 @@ ___
 
 • **kNIMResExceedLimit** = ``508``
 
-超过配置有效期
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:147
@@ -295,8 +274,6 @@ ___
 ### kNIMResInvalid
 
 • **kNIMResInvalid** = ``509``
-
-协议无效, 不允许访问的协议
 
 #### Defined in
 
@@ -308,8 +285,6 @@ ___
 
 • **kNIMResTeamECountLimit** = ``801``
 
-已达到人数限制
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:152
@@ -319,8 +294,6 @@ ___
 ### kNIMResTeamENAccess
 
 • **kNIMResTeamENAccess** = ``802``
-
-没有权限
 
 #### Defined in
 
@@ -332,8 +305,6 @@ ___
 
 • **kNIMResTeamENotExist** = ``803``
 
-群不存在
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:156
@@ -343,8 +314,6 @@ ___
 ### kNIMResTeamEMemberNotExist
 
 • **kNIMResTeamEMemberNotExist** = ``804``
-
-用户不在兴趣组里面
 
 #### Defined in
 
@@ -356,8 +325,6 @@ ___
 
 • **kNIMResTeamErrType** = ``805``
 
-群类型不对
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:160
@@ -367,8 +334,6 @@ ___
 ### kNIMResTeamLimit
 
 • **kNIMResTeamLimit** = ``806``
-
-创建群数量限制
 
 #### Defined in
 
@@ -380,8 +345,6 @@ ___
 
 • **kNIMResTeamUserStatusErr** = ``807``
 
-群成员状态不对
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:164
@@ -391,8 +354,6 @@ ___
 ### kNIMResTeamApplySuccess
 
 • **kNIMResTeamApplySuccess** = ``808``
-
-申请成功
 
 #### Defined in
 
@@ -404,8 +365,6 @@ ___
 
 • **kNIMResTeamAlreadyIn** = ``809``
 
-已经在群里
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:168
@@ -415,8 +374,6 @@ ___
 ### kNIMResTeamInviteSuccess
 
 • **kNIMResTeamInviteSuccess** = ``810``
-
-邀请成功
 
 #### Defined in
 
@@ -428,8 +385,6 @@ ___
 
 • **kNIMResForcePushCountLimit** = ``811``
 
-强推列表账号数量超限
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:172
@@ -440,11 +395,19 @@ ___
 
 • **kNIMResTeamMemberLimit** = ``813``
 
-操作成功，但部分成员的群数量超限
-
 #### Defined in
 
 ts/qchat_def/public_def.ts:174
+
+___
+
+### kNIMResTeamGetInfoListPartSuccess
+
+• **kNIMResTeamGetInfoListPartSuccess** = ``816``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:176
 
 ___
 
@@ -452,11 +415,9 @@ ___
 
 • **kNIMResInvalidProtocol** = ``997``
 
-协议已失效
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:177
+ts/qchat_def/public_def.ts:179
 
 ___
 
@@ -464,11 +425,9 @@ ___
 
 • **kNIMResEUnpacket** = ``998``
 
-解包错误
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:179
+ts/qchat_def/public_def.ts:181
 
 ___
 
@@ -476,11 +435,9 @@ ___
 
 • **kNIMResEPacket** = ``999``
 
-打包错误
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:181
+ts/qchat_def/public_def.ts:183
 
 ___
 
@@ -488,31 +445,15 @@ ___
 
 • **kNIMResInBlack** = ``7101``
 
-被接收方加入黑名单 SDK版本大于2.5.0支持
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:183
+ts/qchat_def/public_def.ts:185
 
 ___
 
-### kNIMLocalRes
+### kNIMResRoomNotExists
 
-• **kNIMLocalRes** = ``10000``
-
-值大于该错误号的都是客户端自定义的错误号。不能随意更改其值！
-
-#### Defined in
-
-ts/qchat_def/public_def.ts:186
-
-___
-
-### kNIMResRoomLocalNeedRequestAgain
-
-• **kNIMResRoomLocalNeedRequestAgain** = ``10001``
-
-客户端本地错误号，需要重新向IM服务器获取进入聊天室权限
+• **kNIMResRoomNotExists** = ``10404``
 
 #### Defined in
 
@@ -520,11 +461,9 @@ ts/qchat_def/public_def.ts:188
 
 ___
 
-### kNIMLocalResNetworkError
+### kNIMResRoomHasExists
 
-• **kNIMLocalResNetworkError** = ``10010``
-
-客户端本地错误号，本地网络错误，需要检查本地网络
+• **kNIMResRoomHasExists** = ``10405``
 
 #### Defined in
 
@@ -532,155 +471,129 @@ ts/qchat_def/public_def.ts:190
 
 ___
 
-### kNIMLocalResMsgNosUploadCancel
+### kNIMResRoomMemberNotExists
 
-• **kNIMLocalResMsgNosUploadCancel** = ``10200``
-
-(发送文件消息或者stop_upload_ex)HTTP upload to NOS上传暂停
+• **kNIMResRoomMemberNotExists** = ``10406``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:193
+ts/qchat_def/public_def.ts:192
 
 ___
 
-### kNIMLocalResMsgNosDownloadCancel
+### kNIMResRoomMemberHasExists
 
-• **kNIMLocalResMsgNosDownloadCancel** = ``10206``
-
-(收到文件消息或者stop_download_ex)HTTP download from NOS下载暂停
+• **kNIMResRoomMemberHasExists** = ``10407``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:195
+ts/qchat_def/public_def.ts:194
 
 ___
 
-### kNIMLocalResMsgNosDownloadCheckError
+### kNIMResRoomInviteNotExists
 
-• **kNIMLocalResMsgNosDownloadCheckError** = ``10207``
-
-收到文件消息，NOS下载完成后本地文件检查错误，一般为下载的文件大小与文件信息不符
+• **kNIMResRoomInviteNotExists** = ``10408``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:197
+ts/qchat_def/public_def.ts:196
 
 ___
 
-### kNIMLocalResMsgAccessDenied
+### kNIMResRoomInviteHasReject
 
-• **kNIMLocalResMsgAccessDenied** = ``10403``
-
-禁止访问
+• **kNIMResRoomInviteHasReject** = ``10409``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:199
+ts/qchat_def/public_def.ts:198
 
 ___
 
-### kNIMLocalResMsgFileNotExist
+### kNIMResRoomInviteHasAccept
 
-• **kNIMLocalResMsgFileNotExist** = ``10404``
-
-本地资源不存在
+• **kNIMResRoomInviteHasAccept** = ``10410``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:201
+ts/qchat_def/public_def.ts:200
 
 ___
 
-### kNIMLocalResParameterError
+### kNIMResPeerNimOffline
 
-• **kNIMLocalResParameterError** = ``10414``
-
-本地错误码，参数错误，(收到消息，资源下载地址无效，无法下载)
+• **kNIMResPeerNimOffline** = ``10201``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:203
+ts/qchat_def/public_def.ts:202
 
 ___
 
-### kNIMLocalResFrequently
+### kNIMResPeerPushOffline
 
-• **kNIMLocalResFrequently** = ``10416``
-
-本地错误码，操作太过频繁
+• **kNIMResPeerPushOffline** = ``10202``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:205
+ts/qchat_def/public_def.ts:204
 
 ___
 
-### kNIMLocalResExist
+### kNIMResRoomUidConflict
 
-• **kNIMLocalResExist** = ``10417``
-
-本地错误码，对象已经存在/重复操作，(收到消息，本地资源已存在，不需要重复下载)
+• **kNIMResRoomUidConflict** = ``10417``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:207
+ts/qchat_def/public_def.ts:206
 
 ___
 
-### kNIMLocalResMsgSendNosError
+### kNIMResRoomMemberExceed
 
-• **kNIMLocalResMsgSendNosError** = ``10502``
-
-发送消息，上传NOS失败
+• **kNIMResRoomMemberExceed** = ``10419``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:209
+ts/qchat_def/public_def.ts:208
 
 ___
 
-### kNIMLocalResExceedLimit
+### kNIMResRoomMemberHasExistsOtherClient
 
-• **kNIMLocalResExceedLimit** = ``10508``
-
-本地错误码,超过配置有效期或者所需参数不存在
+• **kNIMResRoomMemberHasExistsOtherClient** = ``10420``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:211
+ts/qchat_def/public_def.ts:210
 
 ___
 
-### kNIMLocalResCheckMsgDBFailed
+### kNIMLocalRes
 
-• **kNIMLocalResCheckMsgDBFailed** = ``10600``
-
-导入消息历史时验证身份和加密密钥不通过
+• **kNIMLocalRes** = ``10000``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:213
+ts/qchat_def/public_def.ts:214
 
 ___
 
-### kNIMLocalResImportMsgDBFailed
+### kNIMResRoomLocalNeedRequestAgain
 
-• **kNIMLocalResImportMsgDBFailed** = ``10601``
-
-导入消息历史时写记录失败
+• **kNIMResRoomLocalNeedRequestAgain** = ``10001``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:215
+ts/qchat_def/public_def.ts:216
 
 ___
 
-### kNIMLocalResRtsError
+### kNIMLocalResNetworkError
 
-• **kNIMLocalResRtsError** = ``11100``
-
-rts会话 未知错误
+• **kNIMLocalResNetworkError** = ``10010``
 
 #### Defined in
 
@@ -688,23 +601,9 @@ ts/qchat_def/public_def.ts:218
 
 ___
 
-### kNIMLocalResRtsIdNotExist
+### kNIMLocalResMsgNosUploadCancel
 
-• **kNIMLocalResRtsIdNotExist** = ``11101``
-
-rts会话 id不存在
-
-#### Defined in
-
-ts/qchat_def/public_def.ts:220
-
-___
-
-### kNIMLocalResRtsVChatExist
-
-• **kNIMLocalResRtsVChatExist** = ``11417``
-
-rts会话 音视频已存在
+• **kNIMLocalResMsgNosUploadCancel** = ``10200``
 
 #### Defined in
 
@@ -712,11 +611,9 @@ ts/qchat_def/public_def.ts:222
 
 ___
 
-### kNIMLocalResRtsStatusError
+### kNIMLocalResMsgNosDownloadCancel
 
-• **kNIMLocalResRtsStatusError** = ``11501``
-
-rts会话 通道状态不正确
+• **kNIMLocalResMsgNosDownloadCancel** = ``10206``
 
 #### Defined in
 
@@ -724,11 +621,9 @@ ts/qchat_def/public_def.ts:224
 
 ___
 
-### kNIMLocalResRtsChannelNotExist
+### kNIMLocalResMsgNosDownloadCheckError
 
-• **kNIMLocalResRtsChannelNotExist** = ``11510``
-
-rts会话 通道不存在
+• **kNIMLocalResMsgNosDownloadCheckError** = ``10207``
 
 #### Defined in
 
@@ -736,11 +631,9 @@ ts/qchat_def/public_def.ts:226
 
 ___
 
-### kNIMResRoomLinkError
+### kNIMLocalResMsgAccessDenied
 
-• **kNIMResRoomLinkError** = ``13001``
-
-主链接错误
+• **kNIMLocalResMsgAccessDenied** = ``10403``
 
 #### Defined in
 
@@ -748,11 +641,9 @@ ts/qchat_def/public_def.ts:228
 
 ___
 
-### kNIMResRoomError
+### kNIMLocalResMsgFileNotExist
 
-• **kNIMResRoomError** = ``13002``
-
-聊天室状态异常
+• **kNIMLocalResMsgFileNotExist** = ``10404``
 
 #### Defined in
 
@@ -760,11 +651,9 @@ ts/qchat_def/public_def.ts:230
 
 ___
 
-### kNIMResRoomBlackBeOut
+### kNIMLocalResParameterError
 
-• **kNIMResRoomBlackBeOut** = ``13003``
-
-黑名单用户禁止进入
+• **kNIMLocalResParameterError** = ``10414``
 
 #### Defined in
 
@@ -772,11 +661,9 @@ ts/qchat_def/public_def.ts:232
 
 ___
 
-### kNIMResRoomBeMuted
+### kNIMLocalResFrequently
 
-• **kNIMResRoomBeMuted** = ``13004``
-
-被禁言
+• **kNIMLocalResFrequently** = ``10416``
 
 #### Defined in
 
@@ -784,11 +671,9 @@ ts/qchat_def/public_def.ts:234
 
 ___
 
-### kNIMResRoomAllMuted
+### kNIMLocalResExist
 
-• **kNIMResRoomAllMuted** = ``13006``
-
-聊天室处于整体禁言状态,只有管理员能发言
+• **kNIMLocalResExist** = ``10417``
 
 #### Defined in
 
@@ -796,15 +681,173 @@ ts/qchat_def/public_def.ts:236
 
 ___
 
+### kNIMLocalResParaError
+
+• **kNIMLocalResParaError** = ``10450``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:238
+
+___
+
+### kNIMLocalResMsgSendNosError
+
+• **kNIMLocalResMsgSendNosError** = ``10502``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:240
+
+___
+
+### kNIMLocalResExceedLimit
+
+• **kNIMLocalResExceedLimit** = ``10508``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:242
+
+___
+
+### kNIMLocalResCheckMsgDBFailed
+
+• **kNIMLocalResCheckMsgDBFailed** = ``10600``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:244
+
+___
+
+### kNIMLocalResImportMsgDBFailed
+
+• **kNIMLocalResImportMsgDBFailed** = ``10601``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:246
+
+___
+
+### kNIMLocalResTMembersSyncUndone
+
+• **kNIMLocalResTMembersSyncUndone** = ``10602``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:248
+
+___
+
+### kNIMLocalResRtsError
+
+• **kNIMLocalResRtsError** = ``11100``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:251
+
+___
+
+### kNIMLocalResRtsIdNotExist
+
+• **kNIMLocalResRtsIdNotExist** = ``11101``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:253
+
+___
+
+### kNIMLocalResRtsVChatExist
+
+• **kNIMLocalResRtsVChatExist** = ``11417``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:255
+
+___
+
+### kNIMLocalResRtsStatusError
+
+• **kNIMLocalResRtsStatusError** = ``11501``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:257
+
+___
+
+### kNIMLocalResRtsChannelNotExist
+
+• **kNIMLocalResRtsChannelNotExist** = ``11510``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:259
+
+___
+
+### kNIMResRoomLinkError
+
+• **kNIMResRoomLinkError** = ``13001``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:261
+
+___
+
+### kNIMResRoomError
+
+• **kNIMResRoomError** = ``13002``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:263
+
+___
+
+### kNIMResRoomBlackBeOut
+
+• **kNIMResRoomBlackBeOut** = ``13003``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:265
+
+___
+
+### kNIMResRoomBeMuted
+
+• **kNIMResRoomBeMuted** = ``13004``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:267
+
+___
+
+### kNIMResRoomAllMuted
+
+• **kNIMResRoomAllMuted** = ``13006``
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:269
+
+___
+
 ### kNIMLocalResAPIErrorInitUndone
 
 • **kNIMLocalResAPIErrorInitUndone** = ``20000``
 
-还未初始化或初始化未正常完成
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:239
+ts/qchat_def/public_def.ts:272
 
 ___
 
@@ -812,47 +855,29 @@ ___
 
 • **kNIMLocalResAPIErrorLoginUndone** = ``20001``
 
-还未登陆或登录未完成
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:241
-
-___
-
-### kNIMLocalResAPIErrorLogining
-
-• **kNIMLocalResAPIErrorLogining** = ``20002``
-
-已经在登陆中
-
-#### Defined in
-
-ts/qchat_def/public_def.ts:243
+ts/qchat_def/public_def.ts:274
 
 ___
 
 ### kNIMLocalResAPIErrorLogined
 
-• **kNIMLocalResAPIErrorLogined** = ``20003``
-
-已经登录
+• **kNIMLocalResAPIErrorLogined** = ``20002``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:245
+ts/qchat_def/public_def.ts:276
 
 ___
 
 ### kNIMLocalResAPIErrorVersionError
 
-• **kNIMLocalResAPIErrorVersionError** = ``20004``
-
-SDK版本不对，可能会引发其他问题
+• **kNIMLocalResAPIErrorVersionError** = ``20003``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:247
+ts/qchat_def/public_def.ts:278
 
 ___
 
@@ -860,11 +885,9 @@ ___
 
 • **kNIMLocalResAPIErrorChatroomMixError** = ``20005``
 
-聊天室模式混用错误，不支持同时以登陆状态和匿名状态登陆聊天室
-
 #### Defined in
 
-ts/qchat_def/public_def.ts:249
+ts/qchat_def/public_def.ts:280
 
 ___
 
@@ -872,8 +895,16 @@ ___
 
 • **kNIMLocalResAPIErrorLoginExceedRetryCount** = ``20006``
 
-登录失败，超过重试次数
+#### Defined in
+
+ts/qchat_def/public_def.ts:282
+
+___
+
+### kNIMLocalResAPIErrorRunOutOfLinkAddress
+
+• **kNIMLocalResAPIErrorRunOutOfLinkAddress** = ``20007``
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:251
+ts/qchat_def/public_def.ts:284

@@ -68,7 +68,7 @@ ___
 | `info` | [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo) |
 | `ids` | `string`[] |
 | `invitationPostscript` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -93,7 +93,7 @@ ___
 | `ids` | `string`[] |
 | `invitationPostscript` | `string` |
 | `invitationAttachment` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -116,7 +116,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `ids` | `string`[] |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -138,7 +138,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -160,7 +160,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -183,7 +183,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `info` | [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo) |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -206,7 +206,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `reason` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -229,7 +229,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `applicantId` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -253,7 +253,7 @@ ___
 | `tid` | `string` |
 | `applicantId` | `string` |
 | `reason` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -276,7 +276,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `ids` | `string`[] |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -299,7 +299,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `ids` | `string`[] |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -323,7 +323,7 @@ ___
 | `tid` | `string` |
 | `newOwnerId` | `string` |
 | `isLeave` | `boolean` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -345,7 +345,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `prop` | [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty) |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -367,7 +367,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `prop` | [`TeamMemberProperty`](../wiki/nim_def.team_def.TeamMemberProperty) |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -390,7 +390,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `inviterId` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -414,7 +414,7 @@ ___
 | `tid` | `string` |
 | `inviterId` | `string` |
 | `reason` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -435,7 +435,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryAllMyTeamsCallback`](../wiki/nim_def.team_def#queryallmyteamscallback) |
+| `cb` | ``null`` \| [`QueryAllMyTeamsCallback`](../wiki/nim_def.team_def#queryallmyteamscallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -456,7 +456,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryAllMyTeamsInfoCallback`](../wiki/nim_def.team_def#queryallmyteamsinfocallback) |
+| `cb` | ``null`` \| [`QueryAllMyTeamsInfoCallback`](../wiki/nim_def.team_def#queryallmyteamsinfocallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -477,7 +477,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryTeamMyAllMemberInfosCallback`](../wiki/nim_def.team_def#queryteammyallmemberinfoscallback) |
+| `cb` | ``null`` \| [`QueryTeamMyAllMemberInfosCallback`](../wiki/nim_def.team_def#queryteammyallmemberinfoscallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -499,7 +499,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`QueryTeamMembersCallback`](../wiki/nim_def.team_def#queryteammemberscallback) |
+| `cb` | ``null`` \| [`QueryTeamMembersCallback`](../wiki/nim_def.team_def#queryteammemberscallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -522,7 +522,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `id` | `string` |
-| `cb` | [`QueryTeamMemberCallback`](../wiki/nim_def.team_def#queryteammembercallback) |
+| `cb` | ``null`` \| [`QueryTeamMemberCallback`](../wiki/nim_def.team_def#queryteammembercallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -544,7 +544,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`QueryTeamInfoCallback`](../wiki/nim_def.team_def#queryteaminfocallback) |
+| `cb` | ``null`` \| [`QueryTeamInfoCallback`](../wiki/nim_def.team_def#queryteaminfocallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -566,7 +566,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -590,7 +590,7 @@ ___
 | `tid` | `string` |
 | `member_id` | `string` |
 | `set_mute` | `boolean` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -612,7 +612,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tid` | `string` |
-| `cb` | [`QueryTeamMembersOnlineCallback`](../wiki/nim_def.team_def#queryteammembersonlinecallback) |
+| `cb` | ``null`` \| [`QueryTeamMembersOnlineCallback`](../wiki/nim_def.team_def#queryteammembersonlinecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -635,7 +635,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `set_mute` | `boolean` |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -658,7 +658,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `msgs` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage)[] |
-| `cb` | [`TeamMsgAckReadCallback`](../wiki/nim_def.team_def#teammsgackreadcallback) |
+| `cb` | ``null`` \| [`TeamMsgAckReadCallback`](../wiki/nim_def.team_def#teammsgackreadcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -682,7 +682,7 @@ ___
 | `tid` | `string` |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `accids` | `string`[] |
-| `cb` | [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -705,7 +705,7 @@ ___
 | :------ | :------ |
 | `tid` | `string` |
 | `members` | `string`[] |
-| `cb` | [`QueryTeamMembersInvitorCallback`](../wiki/nim_def.team_def#queryteammembersinvitorcallback) |
+| `cb` | ``null`` \| [`QueryTeamMembersInvitorCallback`](../wiki/nim_def.team_def#queryteammembersinvitorcallback) |
 
 #### Returns
 
@@ -726,7 +726,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `keyword` | `string` |
-| `cb` | [`QueryTeamsInfoCallback`](../wiki/nim_def.team_def#queryteamsinfocallback) |
+| `cb` | ``null`` \| [`QueryTeamsInfoCallback`](../wiki/nim_def.team_def#queryteamsinfocallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -748,7 +748,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `infos` | [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo)[] |
-| `cb` | [`UpdateTInfoLocalCallback`](../wiki/nim_def.team_def#updatetinfolocalcallback) |
+| `cb` | ``null`` \| [`UpdateTInfoLocalCallback`](../wiki/nim_def.team_def#updatetinfolocalcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -769,7 +769,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`GetTeamInfoBatchSFTransCallback`](../wiki/nim_def.team_def#getteaminfobatchsftranscallback) |
+| `cb` | ``null`` \| [`GetTeamInfoBatchSFTransCallback`](../wiki/nim_def.team_def#getteaminfobatchsftranscallback) |
 | `time_tag` | `number` |
 | `jsonExtension` | `string` |
 
@@ -792,7 +792,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `tids` | `string`[] |
-| `cb` | [`GetTeamInfoListCallback`](../wiki/nim_def.team_def#getteaminfolistcallback) |
+| `cb` | ``null`` \| [`GetTeamInfoListCallback`](../wiki/nim_def.team_def#getteaminfolistcallback) |
 
 #### Returns
 

@@ -17,6 +17,7 @@ NIMMessageType Message Type
 - [kNIMMessageTypeFile](../wiki/nim_def.msglog_def.NIMMessageType#knimmessagetypefile)
 - [kNIMMessageTypeTips](../wiki/nim_def.msglog_def.NIMMessageType#knimmessagetypetips)
 - [kNIMMessageTypeRobot](../wiki/nim_def.msglog_def.NIMMessageType#knimmessagetyperobot)
+- [kNIMMessageTypeG2NetCall](../wiki/nim_def.msglog_def.NIMMessageType#knimmessagetypeg2netcall)
 - [kNIMMessageTypeCustom](../wiki/nim_def.msglog_def.NIMMessageType#knimmessagetypecustom)
 - [kNIMMessageTypeUnknown](../wiki/nim_def.msglog_def.NIMMessageType#knimmessagetypeunknown)
 
@@ -112,13 +113,23 @@ ts/nim_def/msglog_def.ts:79
 
 ___
 
+### kNIMMessageTypeG2NetCall
+
+• **kNIMMessageTypeG2NetCall** = ``12``
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:80
+
+___
+
 ### kNIMMessageTypeCustom
 
 • **kNIMMessageTypeCustom** = ``100``
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:80
+ts/nim_def/msglog_def.ts:81
 
 ___
 
@@ -128,4 +139,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:82
+ts/nim_def/msglog_def.ts:83

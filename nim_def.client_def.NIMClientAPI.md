@@ -43,7 +43,7 @@
 
 #### Defined in
 
-ts/nim_def/client_def.ts:303
+ts/nim_def/client_def.ts:386
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:305
+ts/nim_def/client_def.ts:388
 
 ___
 
@@ -72,7 +72,7 @@ ___
 | `appKey` | `string` |
 | `account` | `string` |
 | `password` | `string` |
-| `cb` | [`LoginCallback`](../wiki/nim_def.client_def#logincallback) |
+| `cb` | ``null`` \| [`LoginCallback`](../wiki/nim_def.client_def#logincallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:307
+ts/nim_def/client_def.ts:390
 
 ___
 
@@ -94,7 +94,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `logoutType` | [`NIMLogoutType`](../wiki/nim_def.client_def.NIMLogoutType) |
-| `cb` | [`LogoutCallback`](../wiki/nim_def.client_def#logoutcallback) |
+| `cb` | ``null`` \| [`LogoutCallback`](../wiki/nim_def.client_def#logoutcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:309
+ts/nim_def/client_def.ts:392
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:311
+ts/nim_def/client_def.ts:394
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:313
+ts/nim_def/client_def.ts:396
 
 ___
 
@@ -157,7 +157,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:315
+ts/nim_def/client_def.ts:398
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:317
+ts/nim_def/client_def.ts:400
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:319
+ts/nim_def/client_def.ts:402
 
 ___
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:321
+ts/nim_def/client_def.ts:404
 
 ___
 
@@ -230,7 +230,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `switch_on` | `boolean` |
-| `cb` | [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) |
+| `cb` | ``null`` \| [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:323
+ts/nim_def/client_def.ts:406
 
 ___
 
@@ -251,7 +251,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) |
+| `cb` | ``null`` \| [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -260,7 +260,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:325
+ts/nim_def/client_def.ts:408
 
 ___
 
@@ -274,7 +274,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:327
+ts/nim_def/client_def.ts:410
 
 ___
 
@@ -286,7 +286,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`GetCurrentServerTimeCallback`](../wiki/nim_def.client_def#getcurrentservertimecallback) |
+| `cb` | ``null`` \| [`GetCurrentServerTimeCallback`](../wiki/nim_def.client_def#getcurrentservertimecallback) |
 | `calcLocal` | `boolean` |
 
 #### Returns
@@ -295,7 +295,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:329
+ts/nim_def/client_def.ts:412
 
 ___
 
@@ -309,4 +309,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:331
+ts/nim_def/client_def.ts:414

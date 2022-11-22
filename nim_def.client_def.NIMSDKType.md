@@ -24,7 +24,7 @@ NIMSDKType 封装层客户端类型
 
 #### Defined in
 
-ts/nim_def/client_def.ts:152
+ts/nim_def/client_def.ts:235
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:153
+ts/nim_def/client_def.ts:236
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:154
+ts/nim_def/client_def.ts:237
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:155
+ts/nim_def/client_def.ts:238
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:156
+ts/nim_def/client_def.ts:239
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:157
+ts/nim_def/client_def.ts:240
 
 ___
 
@@ -84,4 +84,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:158
+ts/nim_def/client_def.ts:241

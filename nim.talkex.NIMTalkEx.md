@@ -378,7 +378,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `collect_info` | [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo) | 收藏内容 |
-| `cb` | [`AddCollectCallback`](../wiki/nim_def.talkex_def#addcollectcallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`AddCollectCallback`](../wiki/nim_def.talkex_def#addcollectcallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -403,7 +403,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `collect_list` | [`RemoveCollectsParm`](../wiki/nim_def.talkex_def.RemoveCollectsParm) | 要删除的收藏列表 |
-| `cb` | [`RemoveCollectsCallback`](../wiki/nim_def.talkex_def#removecollectscallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`RemoveCollectsCallback`](../wiki/nim_def.talkex_def#removecollectscallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -429,7 +429,7 @@ ___
 | :------ | :------ | :------ |
 | `collect_match_param` | [`MatchCollectParm`](../wiki/nim_def.talkex_def.MatchCollectParm) | 根据收藏的id 与 create time去匹配收藏内容 |
 | `ext` | `string` | 收藏的扩展字段内容 |
-| `cb` | [`UpdateCollectCallback`](../wiki/nim_def.talkex_def#updatecollectcallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`UpdateCollectCallback`](../wiki/nim_def.talkex_def#updatecollectcallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -454,7 +454,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `query_collect_list_param` | [`QueryCollectsParm`](../wiki/nim_def.talkex_def.QueryCollectsParm) | 查询参数 |
-| `cb` | [`QueryCollectsCallback`](../wiki/nim_def.talkex_def#querycollectscallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`QueryCollectsCallback`](../wiki/nim_def.talkex_def#querycollectscallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -480,7 +480,7 @@ ___
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 被回复的消息 |
 | `info` | [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo) | 回复的内容及设置 |
-| `cb` | [`AddQuickCommentCallback`](../wiki/nim_def.talkex_def#addquickcommentcallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`AddQuickCommentCallback`](../wiki/nim_def.talkex_def#addquickcommentcallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -506,7 +506,7 @@ ___
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 被删除的消息 |
 | `param` | [`RemoveQuickCommentParam`](../wiki/nim_def.talkex_def.RemoveQuickCommentParam) | 删除设置 |
-| `cb` | [`RemoveQuickCommentCallback`](../wiki/nim_def.talkex_def#removequickcommentcallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`RemoveQuickCommentCallback`](../wiki/nim_def.talkex_def#removequickcommentcallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -531,7 +531,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `query_param` | [`QueryQuickCommentsParam`](../wiki/nim_def.talkex_def.QueryQuickCommentsParam) | 查询参数，一次最多只能查询20条消息的快捷回复 |
-| `cb` | [`QueryQuickCommentCallback`](../wiki/nim_def.talkex_def#queryquickcommentcallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`QueryQuickCommentCallback`](../wiki/nim_def.talkex_def#queryquickcommentcallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -557,7 +557,7 @@ Pin某条消息
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 要Pin的消息 |
 | `info` | [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo) | - |
-| `cb` | [`PinMessageCallback`](../wiki/nim_def.talkex_def#pinmessagecallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`PinMessageCallback`](../wiki/nim_def.talkex_def#pinmessagecallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -582,7 +582,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `modify_param` | [`ModifyPinMessageParam`](../wiki/nim_def.talkex_def.ModifyPinMessageParam) | UnPin Message 参数 |
-| `cb` | [`UnPinMessageCallback`](../wiki/nim_def.talkex_def#unpinmessagecallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`UnPinMessageCallback`](../wiki/nim_def.talkex_def#unpinmessagecallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -607,7 +607,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `modify_param` | [`ModifyPinMessageParam`](../wiki/nim_def.talkex_def.ModifyPinMessageParam) | 更新 Pin Message 参数 |
-| `cb` | [`UpdatePinMessageCallback`](../wiki/nim_def.talkex_def#updatepinmessagecallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`UpdatePinMessageCallback`](../wiki/nim_def.talkex_def#updatepinmessagecallback) | 执行结果回调函数 |
 
 #### Returns
 
@@ -633,7 +633,7 @@ ___
 | :------ | :------ | :------ |
 | `session` | `string` | 会话ID |
 | `to_type` | `number` | 会话类型 |
-| `cb` | [`QueryPinMessageCallback`](../wiki/nim_def.talkex_def#querypinmessagecallback) | 执行结果回调函数 |
+| `cb` | ``null`` \| [`QueryPinMessageCallback`](../wiki/nim_def.talkex_def#querypinmessagecallback) | 执行结果回调函数 |
 
 #### Returns
 

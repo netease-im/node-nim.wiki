@@ -19,7 +19,7 @@ NIMMsglogSearchDirection 消息历史查询方向
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:133
+ts/nim_def/msglog_def.ts:134
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:134
+ts/nim_def/msglog_def.ts:135

@@ -25,7 +25,7 @@ NIMMsgLogQueryRange 消息历史的检索范围
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:120
+ts/nim_def/msglog_def.ts:121
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:121
+ts/nim_def/msglog_def.ts:122
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:122
+ts/nim_def/msglog_def.ts:123
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:124
+ts/nim_def/msglog_def.ts:125
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:125
+ts/nim_def/msglog_def.ts:126
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:126
+ts/nim_def/msglog_def.ts:127
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:127
+ts/nim_def/msglog_def.ts:128
 
 ___
 
@@ -95,4 +95,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:128
+ts/nim_def/msglog_def.ts:129

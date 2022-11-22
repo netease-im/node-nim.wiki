@@ -42,7 +42,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`InitNosConfigParam`](../wiki/nim_def.nos_def.InitNosConfigParam) |
-| `cb` | [`InitNosResultCallback`](../wiki/nim_def.nos_def#initnosresultcallback) |
+| `cb` | ``null`` \| [`InitNosResultCallback`](../wiki/nim_def.nos_def#initnosresultcallback) |
 
 #### Returns
 
@@ -64,10 +64,10 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `jsonExtension` | `string` |
-| `res_cb` | [`DownloadMediaCallback`](../wiki/nim_def.nos_def#downloadmediacallback) |
-| `prg_cb` | [`ProgressCallback`](../wiki/nim_def.nos_def#progresscallback) |
-| `speed_cb` | [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) |
+| `res_cb` | ``null`` \| [`DownloadMediaCallback`](../wiki/nim_def.nos_def#downloadmediacallback) |
+| `prg_cb` | ``null`` \| [`ProgressCallback`](../wiki/nim_def.nos_def#progresscallback) |
+| `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) |
+| `transfer_cb` | ``null`` \| [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) |
 
 #### Returns
 
@@ -110,10 +110,10 @@ ___
 | `local_file` | `string` |
 | `tag` | `string` |
 | `param` | [`NOSParams`](../wiki/nim_def.nos_def.NOSParams) |
-| `res_cb` | [`UploadMediaExCallback`](../wiki/nim_def.nos_def#uploadmediaexcallback) |
-| `prg_cb` | [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) |
-| `speed_cb` | [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) |
+| `res_cb` | ``null`` \| [`UploadMediaExCallback`](../wiki/nim_def.nos_def#uploadmediaexcallback) |
+| `prg_cb` | ``null`` \| [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) |
+| `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) |
+| `transfer_cb` | ``null`` \| [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) |
 
 #### Returns
 
@@ -156,10 +156,10 @@ ___
 | :------ | :------ |
 | `nosUrl` | `string` |
 | `param` | [`NOSParams`](../wiki/nim_def.nos_def.NOSParams) |
-| `res_cb` | [`DownloadMediaExCallback`](../wiki/nim_def.nos_def#downloadmediaexcallback) |
-| `prg_cb` | [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) |
-| `speed_cb` | [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) |
+| `res_cb` | ``null`` \| [`DownloadMediaExCallback`](../wiki/nim_def.nos_def#downloadmediaexcallback) |
+| `prg_cb` | ``null`` \| [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) |
+| `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) |
+| `transfer_cb` | ``null`` \| [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) |
 
 #### Returns
 
@@ -201,7 +201,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `safe_url` | `string` |
-| `cb` | [`SafeURLToOriginURLCallback`](../wiki/nim_def.nos_def#safeurltooriginurlcallback) |
+| `cb` | ``null`` \| [`SafeURLToOriginURLCallback`](../wiki/nim_def.nos_def#safeurltooriginurlcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

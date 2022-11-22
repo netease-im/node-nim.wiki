@@ -22,7 +22,7 @@ NIMMessageFeature 消息种类
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:87
+ts/nim_def/msglog_def.ts:88
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:88
+ts/nim_def/msglog_def.ts:89
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:89
+ts/nim_def/msglog_def.ts:90
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:90
+ts/nim_def/msglog_def.ts:91
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:91
+ts/nim_def/msglog_def.ts:92

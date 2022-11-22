@@ -374,7 +374,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`ExceptionCallback`](../wiki/nim_def.global_def#exceptioncallback) |  |
+| `cb` | ``null`` \| [`ExceptionCallback`](../wiki/nim_def.global_def#exceptioncallback) |  |
 
 #### Returns
 
@@ -431,7 +431,7 @@ ___
 | `port` | `number` | 代理端口 |
 | `user` | `string` | 代理用户名 |
 | `password` | `string` | 代理密码 |
-| `cb` | [`DetectProxyCallback`](../wiki/nim_def.global_def#detectproxycallback) | 回调函数 |
+| `cb` | ``null`` \| [`DetectProxyCallback`](../wiki/nim_def.global_def#detectproxycallback) | 回调函数 |
 
 #### Returns
 
@@ -459,7 +459,7 @@ ___
 | `fileType` | [`NIMCachedFileType`](../wiki/nim_def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
 | `endTimestamp` | `number` | 查询时间截止点（查询全部填0） |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`GetCachedFileInfoCallback`](../wiki/nim_def.global_def#getcachedfileinfocallback) |  |
+| `cb` | ``null`` \| [`GetCachedFileInfoCallback`](../wiki/nim_def.global_def#getcachedfileinfocallback) |  |
 
 #### Returns
 
@@ -487,7 +487,7 @@ ___
 | `fileType` | [`NIMCachedFileType`](../wiki/nim_def.global_def.NIMCachedFileType) | 文件类型，常量定义见NIMCachedFileType |
 | `endTimestamp` | `number` | 删除时间截止点（查询全部填0） |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`DeleteCachedFileCallback`](../wiki/nim_def.global_def#deletecachedfilecallback) |  |
+| `cb` | ``null`` \| [`DeleteCachedFileCallback`](../wiki/nim_def.global_def#deletecachedfilecallback) |  |
 
 #### Returns
 
@@ -513,7 +513,7 @@ SDK 反馈
 | :------ | :------ | :------ |
 | `url` | `string` | 开发者需将所需要反馈的文件（dump，应用日志等）上传至nos。 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
-| `cb` | [`SDKFeedbackCallback`](../wiki/nim_def.global_def#sdkfeedbackcallback) |  |
+| `cb` | ``null`` \| [`SDKFeedbackCallback`](../wiki/nim_def.global_def#sdkfeedbackcallback) |  |
 
 #### Returns
 
@@ -538,7 +538,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `feedbackStr` | `string` | 反馈信息 |
-| `cb` | [`UploadSDKLogCallback`](../wiki/nim_def.global_def#uploadsdklogcallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`UploadSDKLogCallback`](../wiki/nim_def.global_def#uploadsdklogcallback) | 操作结果的回调函数 |
 
 #### Returns
 

@@ -24,6 +24,7 @@
 - [removeAllListeners](../wiki/nim.plugin.NIMPlugin#removealllisteners)
 - [initEventHandlers](../wiki/nim.plugin.NIMPlugin#initeventhandlers)
 - [chatRoomRequestEnterAsync](../wiki/nim.plugin.NIMPlugin#chatroomrequestenterasync)
+- [qchatRequestLinkAddress](../wiki/nim.plugin.NIMPlugin#qchatrequestlinkaddress)
 
 ### Properties
 
@@ -379,7 +380,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `roomId` | `number` | 聊天室ID |
-| `cb` | [`ChatRoomRequestEnterCallback`](../wiki/nim_def.plugin_def#chatroomrequestentercallback) | 回调函数 |
+| `cb` | ``null`` \| [`ChatRoomRequestEnterCallback`](../wiki/nim_def.plugin_def#chatroomrequestentercallback) | 回调函数 |
 | `ext` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -391,6 +392,42 @@ void 无返回值
 #### Defined in
 
 ts/nim/plugin.ts:35
+
+___
+
+### qchatRequestLinkAddress
+
+▸ **qchatRequestLinkAddress**(`ip_version`, `cb`, `ext`): `Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
+
+异步获取圈组link地址
+@param[in] ip_version              ip协议, 0:ipv4, 1:ipv6, 2:all
+@param[in] callback                回调函数
+@param[in] jsonExtension        json扩展参数（备用，目前不需要）
+
+**`Note`**
+
+<pre>
+200:成功
+414:参数错误
+</pre>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ip_version` | `number` |
+| `cb` | ``null`` \| [`QChatRequestLinkAddressCallback`](../wiki/nim_def.plugin_def#qchatrequestlinkaddresscallback) |
+| `ext` | `string` |
+
+#### Returns
+
+`Promise`<[[`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `string`[]]\>
+
+void 无返回值
+
+#### Defined in
+
+ts/nim/plugin.ts:61
 
 ## Properties
 

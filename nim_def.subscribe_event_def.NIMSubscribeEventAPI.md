@@ -38,7 +38,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `data` | [`EventData`](../wiki/nim_def.subscribe_event_def.EventData) |
-| `cb` | [`PublishEventCallback`](../wiki/nim_def.subscribe_event_def#publisheventcallback) |
+| `cb` | ``null`` \| [`PublishEventCallback`](../wiki/nim_def.subscribe_event_def#publisheventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -63,7 +63,7 @@ ___
 | `ttl` | `number` |
 | `syncType` | [`NIMEventSubscribeSyncEventType`](../wiki/nim_def.subscribe_event_def.NIMEventSubscribeSyncEventType) |
 | `accids` | `string`[] |
-| `cb` | [`SubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#subscribeeventcallback) |
+| `cb` | ``null`` \| [`SubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#subscribeeventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -86,7 +86,7 @@ ___
 | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/nim_def.subscribe_event_def.NIMEventType) |
 | `accids` | `string`[] |
-| `cb` | [`UnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#unsubscribeeventcallback) |
+| `cb` | ``null`` \| [`UnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#unsubscribeeventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -108,7 +108,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/nim_def.subscribe_event_def.NIMEventType) |
-| `cb` | [`BatchUnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#batchunsubscribeeventcallback) |
+| `cb` | ``null`` \| [`BatchUnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#batchunsubscribeeventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -131,7 +131,7 @@ ___
 | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/nim_def.subscribe_event_def.NIMEventType) |
 | `accids` | `string`[] |
-| `cb` | [`QuerySubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#querysubscribeeventcallback) |
+| `cb` | ``null`` \| [`QuerySubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#querysubscribeeventcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

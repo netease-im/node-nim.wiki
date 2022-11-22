@@ -20,7 +20,7 @@ NIMKickReason 被踢原因
 
 #### Defined in
 
-ts/nim_def/client_def.ts:139
+ts/nim_def/client_def.ts:222
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:140
+ts/nim_def/client_def.ts:223
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:141
+ts/nim_def/client_def.ts:224

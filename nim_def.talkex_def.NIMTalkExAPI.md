@@ -44,7 +44,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `collect_info` | [`CollectInfo`](../wiki/nim_def.talkex_def.CollectInfo) |
-| `cb` | [`AddCollectCallback`](../wiki/nim_def.talkex_def#addcollectcallback) |
+| `cb` | ``null`` \| [`AddCollectCallback`](../wiki/nim_def.talkex_def#addcollectcallback) |
 
 #### Returns
 
@@ -65,7 +65,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `collect_list` | [`RemoveCollectsParm`](../wiki/nim_def.talkex_def.RemoveCollectsParm) |
-| `cb` | [`RemoveCollectsCallback`](../wiki/nim_def.talkex_def#removecollectscallback) |
+| `cb` | ``null`` \| [`RemoveCollectsCallback`](../wiki/nim_def.talkex_def#removecollectscallback) |
 
 #### Returns
 
@@ -87,7 +87,7 @@ ___
 | :------ | :------ |
 | `collect_match_param` | [`MatchCollectParm`](../wiki/nim_def.talkex_def.MatchCollectParm) |
 | `ext` | `string` |
-| `cb` | [`UpdateCollectCallback`](../wiki/nim_def.talkex_def#updatecollectcallback) |
+| `cb` | ``null`` \| [`UpdateCollectCallback`](../wiki/nim_def.talkex_def#updatecollectcallback) |
 
 #### Returns
 
@@ -108,7 +108,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `query_collect_list_param` | [`QueryCollectsParm`](../wiki/nim_def.talkex_def.QueryCollectsParm) |
-| `cb` | [`QueryCollectsCallback`](../wiki/nim_def.talkex_def#querycollectscallback) |
+| `cb` | ``null`` \| [`QueryCollectsCallback`](../wiki/nim_def.talkex_def#querycollectscallback) |
 
 #### Returns
 
@@ -130,7 +130,7 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `info` | [`QuickCommentInfo`](../wiki/nim_def.talkex_def.QuickCommentInfo) |
-| `cb` | [`AddQuickCommentCallback`](../wiki/nim_def.talkex_def#addquickcommentcallback) |
+| `cb` | ``null`` \| [`AddQuickCommentCallback`](../wiki/nim_def.talkex_def#addquickcommentcallback) |
 
 #### Returns
 
@@ -152,7 +152,7 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `param` | [`RemoveQuickCommentParam`](../wiki/nim_def.talkex_def.RemoveQuickCommentParam) |
-| `cb` | [`RemoveQuickCommentCallback`](../wiki/nim_def.talkex_def#removequickcommentcallback) |
+| `cb` | ``null`` \| [`RemoveQuickCommentCallback`](../wiki/nim_def.talkex_def#removequickcommentcallback) |
 
 #### Returns
 
@@ -173,7 +173,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `query_param` | [`QueryQuickCommentsParam`](../wiki/nim_def.talkex_def.QueryQuickCommentsParam) |
-| `cb` | [`QueryQuickCommentCallback`](../wiki/nim_def.talkex_def#queryquickcommentcallback) |
+| `cb` | ``null`` \| [`QueryQuickCommentCallback`](../wiki/nim_def.talkex_def#queryquickcommentcallback) |
 
 #### Returns
 
@@ -195,7 +195,7 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `info` | [`PinMessageInfo`](../wiki/nim_def.talkex_def.PinMessageInfo) |
-| `cb` | [`PinMessageCallback`](../wiki/nim_def.talkex_def#pinmessagecallback) |
+| `cb` | ``null`` \| [`PinMessageCallback`](../wiki/nim_def.talkex_def#pinmessagecallback) |
 
 #### Returns
 
@@ -216,7 +216,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `modify_param` | [`ModifyPinMessageParam`](../wiki/nim_def.talkex_def.ModifyPinMessageParam) |
-| `cb` | [`UnPinMessageCallback`](../wiki/nim_def.talkex_def#unpinmessagecallback) |
+| `cb` | ``null`` \| [`UnPinMessageCallback`](../wiki/nim_def.talkex_def#unpinmessagecallback) |
 
 #### Returns
 
@@ -237,7 +237,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `modify_param` | [`ModifyPinMessageParam`](../wiki/nim_def.talkex_def.ModifyPinMessageParam) |
-| `cb` | [`UpdatePinMessageCallback`](../wiki/nim_def.talkex_def#updatepinmessagecallback) |
+| `cb` | ``null`` \| [`UpdatePinMessageCallback`](../wiki/nim_def.talkex_def#updatepinmessagecallback) |
 
 #### Returns
 
@@ -259,7 +259,7 @@ ___
 | :------ | :------ |
 | `session` | `string` |
 | `to_type` | `number` |
-| `cb` | [`QueryPinMessageCallback`](../wiki/nim_def.talkex_def#querypinmessagecallback) |
+| `cb` | ``null`` \| [`QueryPinMessageCallback`](../wiki/nim_def.talkex_def#querypinmessagecallback) |
 
 #### Returns
 

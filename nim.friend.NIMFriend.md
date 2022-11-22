@@ -383,7 +383,7 @@ ___
 | `accid` | `string` | 对方帐号 |
 | `verify_type` | [`NIMVerifyType`](../wiki/nim_def.friend_def.NIMVerifyType) | 好友验证类型 |
 | `msg` | `string` | 接口扩展字段 |
-| `cb` | [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) | 好友请求回调函数 |
+| `cb` | ``null`` \| [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) | 好友请求回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -418,7 +418,7 @@ ___
 | :------ | :------ | :------ |
 | `accid` | `string` | 对方帐号 |
 | `option` | [`DeleteFriendOption`](../wiki/nim_def.friend_def.DeleteFriendOption) | 删除好友选项，目前仅有是否删除备注信息选项 |
-| `cb` | [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) | 删除好友回调函数 |
+| `cb` | ``null`` \| [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) | 删除好友回调函数 |
 
 #### Returns
 
@@ -451,7 +451,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `profile` | [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile) | 好友资料 |
-| `cb` | [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) | 更新好友资料回调函数 |
+| `cb` | ``null`` \| [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) | 更新好友资料回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -482,7 +482,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
+| `cb` | ``null`` \| [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -508,7 +508,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `accid` | `string` | 对方帐号 |
-| `cb` | [`GetFriendProfileCallback`](../wiki/nim_def.friend_def#getfriendprofilecallback) | 获取好友信息回调函数 |
+| `cb` | ``null`` \| [`GetFriendProfileCallback`](../wiki/nim_def.friend_def#getfriendprofilecallback) | 获取好友信息回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -540,7 +540,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
-| `cb` | [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
+| `cb` | ``null`` \| [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) | 获取好友列表回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns

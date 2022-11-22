@@ -51,7 +51,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryStickTopSessionListCallback`](../wiki/nim_def.session_def#querysticktopsessionlistcallback) |
+| `cb` | ``null`` \| [`QueryStickTopSessionListCallback`](../wiki/nim_def.session_def#querysticktopsessionlistcallback) |
 
 #### Returns
 
@@ -74,7 +74,7 @@ ___
 | `session_id` | `string` |
 | `to_type` | `number` |
 | `ext` | `string` |
-| `cb` | [`SetToStickTopSessionCallback`](../wiki/nim_def.session_def#settosticktopsessioncallback) |
+| `cb` | ``null`` \| [`SetToStickTopSessionCallback`](../wiki/nim_def.session_def#settosticktopsessioncallback) |
 
 #### Returns
 
@@ -97,7 +97,7 @@ ___
 | `session_id` | `string` |
 | `to_type` | `number` |
 | `ext` | `string` |
-| `cb` | [`UpdateStickTopSessionCallback`](../wiki/nim_def.session_def#updatesticktopsessioncallback) |
+| `cb` | ``null`` \| [`UpdateStickTopSessionCallback`](../wiki/nim_def.session_def#updatesticktopsessioncallback) |
 
 #### Returns
 
@@ -119,7 +119,7 @@ ___
 | :------ | :------ |
 | `session_id` | `string` |
 | `to_type` | `number` |
-| `cb` | [`CancelToStickTopSessionCallback`](../wiki/nim_def.session_def#canceltosticktopsessioncallback) |
+| `cb` | ``null`` \| [`CancelToStickTopSessionCallback`](../wiki/nim_def.session_def#canceltosticktopsessioncallback) |
 
 #### Returns
 
@@ -140,7 +140,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `limit` | `number` |
-| `cb` | [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) |
+| `cb` | ``null`` \| [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -162,7 +162,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `msg_excluded_type_list` | [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[] |
-| `cb` | [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) |
+| `cb` | ``null`` \| [`QuerySessionListCallback`](../wiki/nim_def.session_def#querysessionlistcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -185,7 +185,7 @@ ___
 | :------ | :------ |
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `id` | `string` |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
 | `delete_roaming` | `boolean` |
 
 #### Returns
@@ -206,7 +206,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -229,7 +229,7 @@ ___
 | :------ | :------ |
 | `to_type` | `number` |
 | `session_id` | `string` |
-| `cb` | [`DeleteSessionRoamingMessageCallback`](../wiki/nim_def.session_def#deletesessionroamingmessagecallback) |
+| `cb` | ``null`` \| [`DeleteSessionRoamingMessageCallback`](../wiki/nim_def.session_def#deletesessionroamingmessagecallback) |
 | `ext` | `string` |
 
 #### Returns
@@ -252,7 +252,7 @@ ___
 | :------ | :------ |
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `id` | `string` |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -275,7 +275,7 @@ ___
 | :------ | :------ |
 | `is_super_team` | `boolean` |
 | `zero_list` | [`MultiUnreadCountZeroInfo`](../wiki/nim_def.session_def.MultiUnreadCountZeroInfo)[] |
-| `cb` | [`SetMultiUnreadCountZeroAsyncCallback`](../wiki/nim_def.session_def#setmultiunreadcountzeroasynccallback) |
+| `cb` | ``null`` \| [`SetMultiUnreadCountZeroAsyncCallback`](../wiki/nim_def.session_def#setmultiunreadcountzeroasynccallback) |
 
 #### Returns
 
@@ -298,7 +298,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `id` | `string` |
 | `top` | `boolean` |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -322,7 +322,7 @@ ___
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `id` | `string` |
 | `data` | `string` |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -343,7 +343,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
+| `cb` | ``null`` \| [`SessionChangeCallback`](../wiki/nim_def.session_def#sessionchangecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -366,7 +366,7 @@ ___
 | :------ | :------ |
 | `type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `id` | `string` |
-| `cb` | [`QuerySessionDataCallback`](../wiki/nim_def.session_def#querysessiondatacallback) |
+| `cb` | ``null`` \| [`QuerySessionDataCallback`](../wiki/nim_def.session_def#querysessiondatacallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -389,7 +389,7 @@ ___
 | :------ | :------ |
 | `session_id` | `string` |
 | `to_type` | `number` |
-| `cb` | [`QueryHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryhasmoreroammsgcallback) |
+| `cb` | ``null`` \| [`QueryHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryhasmoreroammsgcallback) |
 
 #### Returns
 
@@ -409,7 +409,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`QueryAllHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryallhasmoreroammsgcallback) |
+| `cb` | ``null`` \| [`QueryAllHasmoreRoammsgCallback`](../wiki/nim_def.session_def#queryallhasmoreroammsgcallback) |
 
 #### Returns
 
@@ -430,7 +430,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
-| `cb` | [`UpdateHasmoreRoammsgCallback`](../wiki/nim_def.session_def#updatehasmoreroammsgcallback) |
+| `cb` | ``null`` \| [`UpdateHasmoreRoammsgCallback`](../wiki/nim_def.session_def#updatehasmoreroammsgcallback) |
 
 #### Returns
 
@@ -452,7 +452,7 @@ ___
 | :------ | :------ |
 | `session_id` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
-| `cb` | [`DeleteHasmoreRoammsgCallback`](../wiki/nim_def.session_def#deletehasmoreroammsgcallback) |
+| `cb` | ``null`` \| [`DeleteHasmoreRoammsgCallback`](../wiki/nim_def.session_def#deletehasmoreroammsgcallback) |
 
 #### Returns
 

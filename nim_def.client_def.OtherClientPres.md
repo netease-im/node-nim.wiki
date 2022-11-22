@@ -27,7 +27,7 @@
 
 #### Defined in
 
-ts/nim_def/client_def.ts:263
+ts/nim_def/client_def.ts:346
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:264
+ts/nim_def/client_def.ts:347
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:265
+ts/nim_def/client_def.ts:348
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:266
+ts/nim_def/client_def.ts:349
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:267
+ts/nim_def/client_def.ts:350
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:268
+ts/nim_def/client_def.ts:351
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:269
+ts/nim_def/client_def.ts:352
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:270
+ts/nim_def/client_def.ts:353

@@ -376,7 +376,7 @@ Nos模块初始化接口，对上传资源时使用的各场景资源生命周�
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`InitNosConfigParam`](../wiki/nim_def.nos_def.InitNosConfigParam) | 初始化参数 |
-| `cb` | [`InitNosResultCallback`](../wiki/nim_def.nos_def#initnosresultcallback) | 结果回调函数 |
+| `cb` | ``null`` \| [`InitNosResultCallback`](../wiki/nim_def.nos_def#initnosresultcallback) | 结果回调函数 |
 
 #### Returns
 
@@ -411,10 +411,10 @@ ___
 | :------ | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) | 消息内容 |
 | `jsonExtension` | `string` | json扩展参数 |
-| `res_cb` | [`DownloadMediaCallback`](../wiki/nim_def.nos_def#downloadmediacallback) | 下载的回调函数 |
-| `prg_cb` | [`ProgressCallback`](../wiki/nim_def.nos_def#progresscallback) | 下载进度的回调函数 |
-| `speed_cb` | [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 下载速度的回调函数 |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
+| `res_cb` | ``null`` \| [`DownloadMediaCallback`](../wiki/nim_def.nos_def#downloadmediacallback) | 下载的回调函数 |
+| `prg_cb` | ``null`` \| [`ProgressCallback`](../wiki/nim_def.nos_def#progresscallback) | 下载进度的回调函数 |
+| `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 下载速度的回调函数 |
+| `transfer_cb` | ``null`` \| [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
 
 #### Returns
 
@@ -478,10 +478,10 @@ ___
 | `local_file` | `string` | 本地文件的完整路径，路径名必须是utf-8 |
 | `tag` | `string` | 场景标签，主要用于确定文件的保存时间 |
 | `param` | [`NOSParams`](../wiki/nim_def.nos_def.NOSParams) | NOS扩展上传\下载接口参数  nim_nos_download_ex" |
-| `res_cb` | [`UploadMediaExCallback`](../wiki/nim_def.nos_def#uploadmediaexcallback) | 扩展上传的回调函数 |
-| `prg_cb` | [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) | 扩展上传进度的回调函数 |
-| `speed_cb` | [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 上传速度的回调函数 |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) | 最终上传信息的回调函数 |
+| `res_cb` | ``null`` \| [`UploadMediaExCallback`](../wiki/nim_def.nos_def#uploadmediaexcallback) | 扩展上传的回调函数 |
+| `prg_cb` | ``null`` \| [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) | 扩展上传进度的回调函数 |
+| `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 上传速度的回调函数 |
+| `transfer_cb` | ``null`` \| [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) | 最终上传信息的回调函数 |
 
 #### Returns
 
@@ -547,10 +547,10 @@ ___
 | :------ | :------ | :------ |
 | `nosUrl` | `string` | 下载资源的URL |
 | `param` | [`NOSParams`](../wiki/nim_def.nos_def.NOSParams) | NOS扩展上传\下载接口参数 |
-| `res_cb` | [`DownloadMediaExCallback`](../wiki/nim_def.nos_def#downloadmediaexcallback) | 扩展下载的回调函数 |
-| `prg_cb` | [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) | 扩展下载进度的回调函数 |
-| `speed_cb` | [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 下载速度的回调函数 |
-| `transfer_cb` | [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
+| `res_cb` | ``null`` \| [`DownloadMediaExCallback`](../wiki/nim_def.nos_def#downloadmediaexcallback) | 扩展下载的回调函数 |
+| `prg_cb` | ``null`` \| [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) | 扩展下载进度的回调函数 |
+| `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 下载速度的回调函数 |
+| `transfer_cb` | ``null`` \| [`TransferInfoCallback`](../wiki/nim_def.nos_def#transferinfocallback) | 最终下载信息的回调函数 |
 
 #### Returns
 
@@ -613,7 +613,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `safe_url` | `string` | 安全链接(短链) |
-| `cb` | [`SafeURLToOriginURLCallback`](../wiki/nim_def.nos_def#safeurltooriginurlcallback) | 结果回调 |
+| `cb` | ``null`` \| [`SafeURLToOriginURLCallback`](../wiki/nim_def.nos_def#safeurltooriginurlcallback) | 结果回调 |
 | `jsonExtension` | `string` | json扩展参数 |
 
 #### Returns

@@ -1,0 +1,172 @@
+# Interface: QChatFCSConfiguration
+
+[qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatFCSConfiguration
+
+**`Struct`**
+
+NIMQChatFCSConfiguration
+
+**`Brief`**
+
+圈组云端数据存储配置信息
+
+## Table of contents
+
+### Properties
+
+- [thumbnail\_width](../wiki/qchat_def.instance_def.QChatFCSConfiguration#thumbnail_width)
+- [thumbnail\_height](../wiki/qchat_def.instance_def.QChatFCSConfiguration#thumbnail_height)
+- [auto\_download\_history\_msg\_attach\_](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_history_msg_attach_)
+- [auto\_download\_image\_thumb](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_image_thumb)
+- [auto\_download\_video\_thumb](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_video_thumb)
+- [auto\_download\_image](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_image)
+- [auto\_download\_audio](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_audio)
+- [auto\_download\_video](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_video)
+- [auto\_download\_file](../wiki/qchat_def.instance_def.QChatFCSConfiguration#auto_download_file)
+- [fcs\_auth\_type](../wiki/qchat_def.instance_def.QChatFCSConfiguration#fcs_auth_type)
+- [mock\_ua](../wiki/qchat_def.instance_def.QChatFCSConfiguration#mock_ua)
+- [mock\_refer](../wiki/qchat_def.instance_def.QChatFCSConfiguration#mock_refer)
+
+## Properties
+
+### thumbnail\_width
+
+• `Optional` **thumbnail\_width**: `number`
+
+缩略图宽度
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:154
+
+___
+
+### thumbnail\_height
+
+• `Optional` **thumbnail\_height**: `number`
+
+缩略图高度
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:156
+
+___
+
+### auto\_download\_history\_msg\_attach\_
+
+• `Optional` **auto\_download\_history\_msg\_attach\_**: `boolean`
+
+是否自动下载历史消息附件
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:158
+
+___
+
+### auto\_download\_image\_thumb
+
+• `Optional` **auto\_download\_image\_thumb**: `boolean`
+
+是否自动下载图片缩略图
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:160
+
+___
+
+### auto\_download\_video\_thumb
+
+• `Optional` **auto\_download\_video\_thumb**: `boolean`
+
+是否自动下载视频缩略图
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:162
+
+___
+
+### auto\_download\_image
+
+• `Optional` **auto\_download\_image**: `boolean`
+
+是否自动下载图片
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:164
+
+___
+
+### auto\_download\_audio
+
+• `Optional` **auto\_download\_audio**: `boolean`
+
+是否自动下载音频
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:166
+
+___
+
+### auto\_download\_video
+
+• `Optional` **auto\_download\_video**: `boolean`
+
+是否自动下载视频
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:168
+
+___
+
+### auto\_download\_file
+
+• `Optional` **auto\_download\_file**: `boolean`
+
+是否自动下载文件
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:170
+
+___
+
+### fcs\_auth\_type
+
+• `Optional` **fcs\_auth\_type**: [`NIMQChatFCSAuthenticationType`](../wiki/qchat_def.public_def.NIMQChatFCSAuthenticationType)
+
+下载附件类数据的鉴权方式
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:172
+
+___
+
+### mock\_ua
+
+• `Optional` **mock\_ua**: `string`
+
+mock user-agent
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:174
+
+___
+
+### mock\_refer
+
+• `Optional` **mock\_refer**: `string`
+
+mock refer
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:176

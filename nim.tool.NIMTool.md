@@ -540,7 +540,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `audioInfo` | [`AudioInfo`](../wiki/nim_def.tool_def.AudioInfo) | - |
-| `cb` | [`GetAudioTextCallback`](../wiki/nim_def.tool_def#getaudiotextcallback) | 语音转文字回调 |
+| `cb` | ``null`` \| [`GetAudioTextCallback`](../wiki/nim_def.tool_def#getaudiotextcallback) | 语音转文字回调 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -577,7 +577,7 @@ ___
 | `text` | `string` | 文本内容，UTF-8 |
 | `replaceString` | `string` | - |
 | `libName` | `string` | - |
-| `cb` | [`FilterClientAntispamCallback`](../wiki/nim_def.tool_def#filterclientantispamcallback) | - |
+| `cb` | ``null`` \| [`FilterClientAntispamCallback`](../wiki/nim_def.tool_def#filterclientantispamcallback) | - |
 
 #### Returns
 

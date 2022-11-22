@@ -22,7 +22,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:337
+ts/qchat_def/public_def.ts:370
 
 ___
 
@@ -34,7 +34,7 @@ Android
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:339
+ts/qchat_def/public_def.ts:372
 
 ___
 
@@ -46,7 +46,7 @@ iOS
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:341
+ts/qchat_def/public_def.ts:374
 
 ___
 
@@ -58,7 +58,7 @@ Desktop PC (Windows/macOS/Linux)
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:343
+ts/qchat_def/public_def.ts:376
 
 ___
 
@@ -70,7 +70,7 @@ WP
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:345
+ts/qchat_def/public_def.ts:378
 
 ___
 
@@ -82,7 +82,7 @@ Web
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:347
+ts/qchat_def/public_def.ts:380
 
 ___
 
@@ -94,4 +94,4 @@ macOS
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:349
+ts/qchat_def/public_def.ts:382

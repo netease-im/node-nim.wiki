@@ -401,7 +401,7 @@ ___
 | :------ | :------ | :------ |
 | `limit_count` | `number` | 一次查询数量，建议20 |
 | `last_time` | `number` | 上次查询最后一条消息的时间戳 |
-| `cb` | [`QuerySysmsgCallback`](../wiki/nim_def.sysmsg_def#querysysmsgcallback) | 查询本地系统消息的回调函数 |
+| `cb` | ``null`` \| [`QuerySysmsgCallback`](../wiki/nim_def.sysmsg_def#querysysmsgcallback) | 查询本地系统消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -432,7 +432,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 查询未读消息数的回调函数 |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 查询未读消息数的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -443,7 +443,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/sysmsg.ts:78
+ts/nim/sysmsg.ts:83
 
 ___
 
@@ -465,7 +465,7 @@ ___
 | :------ | :------ | :------ |
 | `msg_id` | `number` | 消息id |
 | `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) | 消息状态 |
-| `cb` | [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) | 设置消息状态的回调函数 |
+| `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) | 设置消息状态的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -476,7 +476,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/sysmsg.ts:100
+ts/nim/sysmsg.ts:105
 
 ___
 
@@ -496,7 +496,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 设置全部消息为已读的回调函数 |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 设置全部消息为已读的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -507,7 +507,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/sysmsg.ts:134
+ts/nim/sysmsg.ts:139
 
 ___
 
@@ -528,7 +528,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `msg_id` | `number` | 消息id |
-| `cb` | [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) | 删除消息的回调函数 |
+| `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) | 删除消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -539,7 +539,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/sysmsg.ts:155
+ts/nim/sysmsg.ts:160
 
 ___
 
@@ -559,7 +559,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 删除消息的回调函数 |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 删除消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -570,7 +570,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/sysmsg.ts:183
+ts/nim/sysmsg.ts:188
 
 ___
 
@@ -592,7 +592,7 @@ ___
 | :------ | :------ | :------ |
 | `type` | [`NIMSysMsgType`](../wiki/nim_def.sysmsg_def.NIMSysMsgType) | 类型 |
 | `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) | 状态 |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 回调函数 |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -603,7 +603,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/sysmsg.ts:209
+ts/nim/sysmsg.ts:214
 
 ___
 
@@ -624,7 +624,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `type` | [`NIMSysMsgType`](../wiki/nim_def.sysmsg_def.NIMSysMsgType) | 类型 |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 回调函数 |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) | 回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -635,7 +635,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/sysmsg.ts:244
+ts/nim/sysmsg.ts:249
 
 ## Properties
 

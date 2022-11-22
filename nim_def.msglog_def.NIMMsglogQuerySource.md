@@ -19,7 +19,7 @@ NIMMsglogQuerySource 消息历史查询来源
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:139
+ts/nim_def/msglog_def.ts:140
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:140
+ts/nim_def/msglog_def.ts:141

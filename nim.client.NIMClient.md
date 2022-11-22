@@ -422,7 +422,7 @@ NIM客户端登录
 | `appKey` | `string` |  |
 | `account` | `string` | 帐号 |
 | `password` | `string` | 密码 |
-| `cb` | [`LoginCallback`](../wiki/nim_def.client_def#logincallback) | 登录流程的回调函数 |
+| `cb` | ``null`` \| [`LoginCallback`](../wiki/nim_def.client_def#logincallback) | 登录流程的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（v5.7.0 项目增加自定义参数字段） |
 
 #### Returns
@@ -455,7 +455,7 @@ NIM客户端注销/退出
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `logoutType` | [`NIMLogoutType`](../wiki/nim_def.client_def.NIMLogoutType) | Logout操作类型，其定义见nim_client_def.h |
-| `cb` | [`LogoutCallback`](../wiki/nim_def.client_def#logoutcallback) | 注销/退出的回调函数 |
+| `cb` | ``null`` \| [`LogoutCallback`](../wiki/nim_def.client_def#logoutcallback) | 注销/退出的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -601,7 +601,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `switch_on` | `boolean` | 开关 |
-| `cb` | [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) | 回调函数 |
+| `cb` | ``null`` \| [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) | 回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -626,7 +626,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) | 回调函数 |
+| `cb` | ``null`` \| [`MultiportPushConfigCallback`](../wiki/nim_def.client_def#multiportpushconfigcallback) | 回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -677,7 +677,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`GetCurrentServerTimeCallback`](../wiki/nim_def.client_def#getcurrentservertimecallback) | 操作结果的回调函数 |
+| `cb` | ``null`` \| [`GetCurrentServerTimeCallback`](../wiki/nim_def.client_def#getcurrentservertimecallback) | 操作结果的回调函数 |
 | `calcLocal` | `boolean` | - |
 
 #### Returns

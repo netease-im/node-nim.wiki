@@ -40,7 +40,7 @@ ___
 | `maxTime` | `number` |
 | `needLastMsg` | `boolean` |
 | `limit` | `number` |
-| `cb` | [`QueryOnlineSessionListCallback`](../wiki/nim_def.online_session_def#queryonlinesessionlistcallback) |
+| `cb` | ``null`` \| [`QueryOnlineSessionListCallback`](../wiki/nim_def.online_session_def#queryonlinesessionlistcallback) |
 
 #### Returns
 
@@ -62,7 +62,7 @@ ___
 | :------ | :------ |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `session_id` | `string` |
-| `cb` | [`QueryOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#queryonlinesessioninfocallback) |
+| `cb` | ``null`` \| [`QueryOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#queryonlinesessioninfocallback) |
 
 #### Returns
 
@@ -85,7 +85,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `session_id` | `string` |
 | `ext` | `string` |
-| `cb` | [`UpdateOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#updateonlinesessioninfocallback) |
+| `cb` | ``null`` \| [`UpdateOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#updateonlinesessioninfocallback) |
 
 #### Returns
 
@@ -106,7 +106,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`DeleteSessionParam`](../wiki/nim_def.online_session_def.DeleteSessionParam) |
-| `cb` | [`DeleteOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#deleteonlinesessioninfocallback) |
+| `cb` | ``null`` \| [`DeleteOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#deleteonlinesessioninfocallback) |
 
 #### Returns
 

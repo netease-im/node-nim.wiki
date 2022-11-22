@@ -53,7 +53,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:360
+ts/nim_def/msglog_def.ts:361
 
 ___
 
@@ -66,7 +66,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `clientMsgId` | `string` |
-| `cb` | [`QuerySingleMsgCallback`](../wiki/nim_def.msglog_def#querysinglemsgcallback) |
+| `cb` | ``null`` \| [`QuerySingleMsgCallback`](../wiki/nim_def.msglog_def#querysinglemsgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:362
+ts/nim_def/msglog_def.ts:363
 
 ___
 
@@ -91,7 +91,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `limit_count` | `number` |
 | `anchor_msg_time` | `number` |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:364
+ts/nim_def/msglog_def.ts:365
 
 ___
 
@@ -113,7 +113,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`QueryMsgOnlineAsyncParam`](../wiki/nim_def.msglog_def.QueryMsgOnlineAsyncParam) |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
 
 #### Returns
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:366
+ts/nim_def/msglog_def.ts:374
 
 ___
 
@@ -134,7 +134,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`QueryMsgByKeywordOnlineParam`](../wiki/nim_def.msglog_def.QueryMsgByKeywordOnlineParam) |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
 
 #### Returns
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:368
+ts/nim_def/msglog_def.ts:376
 
 ___
 
@@ -162,7 +162,7 @@ ___
 | `endClientMsgId` | `string` |
 | `reverse` | `boolean` |
 | `msgType` | [`NIMMessageType`](../wiki/nim_def.msglog_def.NIMMessageType)[] |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:370
+ts/nim_def/msglog_def.ts:378
 
 ___
 
@@ -184,7 +184,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`QueryMsgByOptionsAsyncParam`](../wiki/nim_def.msglog_def.QueryMsgByOptionsAsyncParam) |
-| `cb` | [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
+| `cb` | ``null`` \| [`QueryMsgCallback`](../wiki/nim_def.msglog_def#querymsgcallback) |
 
 #### Returns
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:383
+ts/nim_def/msglog_def.ts:391
 
 ___
 
@@ -206,7 +206,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
-| `cb` | [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) |
+| `cb` | ``null`` \| [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -215,7 +215,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:385
+ts/nim_def/msglog_def.ts:393
 
 ___
 
@@ -230,7 +230,7 @@ ___
 | `accid` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `revert_by_query_online` | `boolean` |
-| `cb` | [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) |
+| `cb` | ``null`` \| [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:387
+ts/nim_def/msglog_def.ts:395
 
 ___
 
@@ -253,7 +253,7 @@ ___
 | :------ | :------ |
 | `msg_id` | `string` |
 | `status` | [`NIMMsgLogStatus`](../wiki/nim_def.msglog_def.NIMMsgLogStatus) |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:395
+ts/nim_def/msglog_def.ts:403
 
 ___
 
@@ -276,7 +276,7 @@ ___
 | :------ | :------ |
 | `msg_id` | `string` |
 | `status` | [`NIMMsgLogSubStatus`](../wiki/nim_def.msglog_def.NIMMsgLogSubStatus) |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -285,7 +285,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:397
+ts/nim_def/msglog_def.ts:405
 
 ___
 
@@ -302,7 +302,7 @@ ___
 | `needUpdateSession` | `boolean` |
 | `composeLastMsg` | `boolean` |
 | `excludeMsgType` | `number`[] |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
 
 #### Returns
 
@@ -310,7 +310,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:399
+ts/nim_def/msglog_def.ts:407
 
 ___
 
@@ -325,7 +325,7 @@ ___
 | `delSessions` | `boolean` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `revert_by_query_online` | `boolean` |
-| `cb` | [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) |
+| `cb` | ``null`` \| [`ModifyMultipleMsglogCallback`](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -334,7 +334,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:408
+ts/nim_def/msglog_def.ts:416
 
 ___
 
@@ -349,7 +349,7 @@ ___
 | `session_id` | `string` |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
 | `msg_id` | `string` |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -358,7 +358,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:416
+ts/nim_def/msglog_def.ts:424
 
 ___
 
@@ -372,7 +372,7 @@ ___
 | :------ | :------ |
 | `del_session` | `boolean` |
 | `revert_by_query_online` | `boolean` |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -381,7 +381,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:418
+ts/nim_def/msglog_def.ts:426
 
 ___
 
@@ -398,7 +398,7 @@ ___
 | `revert_by_query_online` | `boolean` |
 | `timestamp1` | `number` |
 | `timestamp2` | `number` |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -407,7 +407,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:420
+ts/nim_def/msglog_def.ts:428
 
 ___
 
@@ -420,7 +420,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `dst_path` | `string` |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -429,7 +429,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:430
+ts/nim_def/msglog_def.ts:438
 
 ___
 
@@ -443,7 +443,7 @@ ___
 | :------ | :------ |
 | `src_path` | `string` |
 | `db_cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
-| `prg_cb` | [`ImportDbPrgCallback`](../wiki/nim_def.msglog_def#importdbprgcallback) |
+| `prg_cb` | ``null`` \| [`ImportDbPrgCallback`](../wiki/nim_def.msglog_def#importdbprgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -452,7 +452,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:432
+ts/nim_def/msglog_def.ts:440
 
 ___
 
@@ -465,7 +465,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
-| `cb` | [`MessageStatusChangedCallback`](../wiki/nim_def.msglog_def#messagestatuschangedcallback) |
+| `cb` | ``null`` \| [`MessageStatusChangedCallback`](../wiki/nim_def.msglog_def#messagestatuschangedcallback) |
 
 #### Returns
 
@@ -473,7 +473,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:434
+ts/nim_def/msglog_def.ts:442
 
 ___
 
@@ -493,7 +493,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:436
+ts/nim_def/msglog_def.ts:444
 
 ___
 
@@ -513,7 +513,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:438
+ts/nim_def/msglog_def.ts:446
 
 ___
 
@@ -527,7 +527,7 @@ ___
 | :------ | :------ |
 | `msg_id` | `string` |
 | `local_ext` | `string` |
-| `cb` | [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
+| `cb` | ``null`` \| [`ModifySingleMsglogCallback`](../wiki/nim_def.msglog_def#modifysinglemsglogcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -536,7 +536,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:440
+ts/nim_def/msglog_def.ts:448
 
 ___
 
@@ -548,7 +548,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
+| `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -557,7 +557,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:442
+ts/nim_def/msglog_def.ts:450
 
 ___
 
@@ -577,7 +577,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:444
+ts/nim_def/msglog_def.ts:452
 
 ___
 
@@ -597,7 +597,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:446
+ts/nim_def/msglog_def.ts:454
 
 ___
 
@@ -611,7 +611,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:448
+ts/nim_def/msglog_def.ts:456
 
 ___
 
@@ -625,7 +625,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:450
+ts/nim_def/msglog_def.ts:458
 
 ___
 
@@ -640,7 +640,7 @@ ___
 | `accid` | `string` |
 | `delete_roaming` | `boolean` |
 | `jsonExtension` | `string` |
-| `cb` | [`DeleteHistoryOnLineAsyncExCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasyncexcallback) |
+| `cb` | ``null`` \| [`DeleteHistoryOnLineAsyncExCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasyncexcallback) |
 
 #### Returns
 
@@ -648,7 +648,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:452
+ts/nim_def/msglog_def.ts:460
 
 ___
 
@@ -664,7 +664,7 @@ ___
 | `to_type` | `number` |
 | `needs_notify_self` | `boolean` |
 | `jsonExtension` | `string` |
-| `cb` | [`DeleteHistoryOnLineAsyncExCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasyncexcallback) |
+| `cb` | ``null`` \| [`DeleteHistoryOnLineAsyncExCallback`](../wiki/nim_def.msglog_def#deletehistoryonlineasyncexcallback) |
 
 #### Returns
 
@@ -672,7 +672,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:454
+ts/nim_def/msglog_def.ts:462
 
 ___
 
@@ -686,7 +686,7 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `ext` | `string` |
-| `cb` | [`DeleteMessageSelfAsyncCallback`](../wiki/nim_def.msglog_def#deletemessageselfasynccallback) |
+| `cb` | ``null`` \| [`DeleteMessageSelfAsyncCallback`](../wiki/nim_def.msglog_def#deletemessageselfasynccallback) |
 
 #### Returns
 
@@ -694,7 +694,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:456
+ts/nim_def/msglog_def.ts:470
 
 ___
 
@@ -707,7 +707,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `client_id` | `string` |
-| `cb` | [`QueryMessageIsThreadRootCallback`](../wiki/nim_def.msglog_def#querymessageisthreadrootcallback) |
+| `cb` | ``null`` \| [`QueryMessageIsThreadRootCallback`](../wiki/nim_def.msglog_def#querymessageisthreadrootcallback) |
 
 #### Returns
 
@@ -715,7 +715,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:458
+ts/nim_def/msglog_def.ts:472
 
 ___
 
@@ -728,7 +728,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`QueryMsgAsyncParam`](../wiki/nim_def.msglog_def.QueryMsgAsyncParam) |
-| `cb` | [`QueryMessageOnlineCallback`](../wiki/nim_def.msglog_def#querymessageonlinecallback) |
+| `cb` | ``null`` \| [`QueryMessageOnlineCallback`](../wiki/nim_def.msglog_def#querymessageonlinecallback) |
 
 #### Returns
 
@@ -736,7 +736,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:460
+ts/nim_def/msglog_def.ts:474
 
 ___
 
@@ -750,7 +750,7 @@ ___
 | :------ | :------ |
 | `msg` | [`IMMessage`](../wiki/nim_def.msglog_def.IMMessage) |
 | `param` | [`QueryThreadHistoryMsgAsyncParam`](../wiki/nim_def.msglog_def.QueryThreadHistoryMsgAsyncParam) |
-| `cb` | [`QueryThreadHistoryMsgCallback`](../wiki/nim_def.msglog_def#querythreadhistorymsgcallback) |
+| `cb` | ``null`` \| [`QueryThreadHistoryMsgCallback`](../wiki/nim_def.msglog_def#querythreadhistorymsgcallback) |
 
 #### Returns
 
@@ -758,7 +758,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:462
+ts/nim_def/msglog_def.ts:476
 
 ___
 
@@ -771,7 +771,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `param` | [`FullTextSearchOnlineAsyncParam`](../wiki/nim_def.msglog_def.FullTextSearchOnlineAsyncParam) |
-| `cb` | [`FullTextSearchOnlineAsyncCallback`](../wiki/nim_def.msglog_def#fulltextsearchonlineasynccallback) |
+| `cb` | ``null`` \| [`FullTextSearchOnlineAsyncCallback`](../wiki/nim_def.msglog_def#fulltextsearchonlineasynccallback) |
 
 #### Returns
 
@@ -779,4 +779,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:464
+ts/nim_def/msglog_def.ts:478

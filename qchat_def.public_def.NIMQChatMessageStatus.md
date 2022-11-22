@@ -21,7 +21,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:396
+ts/qchat_def/public_def.ts:429
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:398
+ts/qchat_def/public_def.ts:431
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:400
+ts/qchat_def/public_def.ts:433
 
 ___
 
@@ -55,4 +55,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:401
+ts/qchat_def/public_def.ts:434

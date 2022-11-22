@@ -62,9 +62,10 @@ NIMResCode 返回的错误号（只定义需要客户端处理的）
 - [kNIMLocalResMsgNosUploadCancel](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgnosuploadcancel)
 - [kNIMLocalResMsgNosDownloadCancel](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgnosdownloadcancel)
 - [kNIMLocalResMsgNosDownloadCheckError](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgnosdownloadcheckerror)
-- [kNIMLocalResMsgFileNotAccess](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgfilenotaccess)
+- [kNIMLocalResMsgAccessDenied](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgaccessdenied)
 - [kNIMLocalResMsgFileNotExist](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgfilenotexist)
 - [kNIMLocalResParameterError](../wiki/nim_def.client_def.NIMResCode#knimlocalresparametererror)
+- [kNIMLocalResFrequently](../wiki/nim_def.client_def.NIMResCode#knimlocalresfrequently)
 - [kNIMLocalResExist](../wiki/nim_def.client_def.NIMResCode#knimlocalresexist)
 - [kNIMLocalResParaError](../wiki/nim_def.client_def.NIMResCode#knimlocalresparaerror)
 - [kNIMLocalResMsgSendNosError](../wiki/nim_def.client_def.NIMResCode#knimlocalresmsgsendnoserror)
@@ -84,11 +85,11 @@ NIMResCode 返回的错误号（只定义需要客户端处理的）
 - [kNIMResRoomAllMuted](../wiki/nim_def.client_def.NIMResCode#knimresroomallmuted)
 - [kNIMLocalResAPIErrorInitUndone](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorinitundone)
 - [kNIMLocalResAPIErrorLoginUndone](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorloginundone)
-- [kNIMLocalResAPIErrorLogining](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorlogining)
 - [kNIMLocalResAPIErrorLogined](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorlogined)
 - [kNIMLocalResAPIErrorVersionError](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorversionerror)
 - [kNIMLocalResAPIErrorChatroomMixError](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorchatroommixerror)
 - [kNIMLocalResAPIErrorLoginExceedRetryCount](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorloginexceedretrycount)
+- [kNIMLocalResAPIErrorRunOutOfLinkAddress](../wiki/nim_def.client_def.NIMResCode#knimlocalresapierrorrunoutoflinkaddress)
 
 ## Enumeration Members
 
@@ -98,7 +99,7 @@ NIMResCode 返回的错误号（只定义需要客户端处理的）
 
 #### Defined in
 
-ts/nim_def/client_def.ts:37
+ts/nim_def/client_def.ts:38
 
 ___
 
@@ -108,7 +109,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:38
+ts/nim_def/client_def.ts:40
 
 ___
 
@@ -118,7 +119,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:39
+ts/nim_def/client_def.ts:42
 
 ___
 
@@ -128,7 +129,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:40
+ts/nim_def/client_def.ts:44
 
 ___
 
@@ -138,7 +139,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:41
+ts/nim_def/client_def.ts:46
 
 ___
 
@@ -148,7 +149,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:42
+ts/nim_def/client_def.ts:48
 
 ___
 
@@ -158,7 +159,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:43
+ts/nim_def/client_def.ts:50
 
 ___
 
@@ -168,7 +169,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:44
+ts/nim_def/client_def.ts:52
 
 ___
 
@@ -178,7 +179,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:45
+ts/nim_def/client_def.ts:54
 
 ___
 
@@ -188,7 +189,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:46
+ts/nim_def/client_def.ts:56
 
 ___
 
@@ -198,7 +199,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:47
+ts/nim_def/client_def.ts:58
 
 ___
 
@@ -208,7 +209,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:48
+ts/nim_def/client_def.ts:60
 
 ___
 
@@ -218,7 +219,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:49
+ts/nim_def/client_def.ts:62
 
 ___
 
@@ -228,7 +229,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:50
+ts/nim_def/client_def.ts:64
 
 ___
 
@@ -238,7 +239,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:51
+ts/nim_def/client_def.ts:66
 
 ___
 
@@ -248,7 +249,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:52
+ts/nim_def/client_def.ts:68
 
 ___
 
@@ -258,7 +259,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:53
+ts/nim_def/client_def.ts:70
 
 ___
 
@@ -268,7 +269,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:54
+ts/nim_def/client_def.ts:72
 
 ___
 
@@ -278,7 +279,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:55
+ts/nim_def/client_def.ts:74
 
 ___
 
@@ -288,7 +289,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:57
+ts/nim_def/client_def.ts:77
 
 ___
 
@@ -298,7 +299,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:58
+ts/nim_def/client_def.ts:79
 
 ___
 
@@ -308,7 +309,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:59
+ts/nim_def/client_def.ts:81
 
 ___
 
@@ -318,7 +319,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:60
+ts/nim_def/client_def.ts:83
 
 ___
 
@@ -328,7 +329,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:61
+ts/nim_def/client_def.ts:85
 
 ___
 
@@ -338,7 +339,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:62
+ts/nim_def/client_def.ts:87
 
 ___
 
@@ -348,7 +349,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:63
+ts/nim_def/client_def.ts:89
 
 ___
 
@@ -358,7 +359,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:64
+ts/nim_def/client_def.ts:91
 
 ___
 
@@ -368,7 +369,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:65
+ts/nim_def/client_def.ts:93
 
 ___
 
@@ -378,7 +379,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:66
+ts/nim_def/client_def.ts:95
 
 ___
 
@@ -388,7 +389,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:67
+ts/nim_def/client_def.ts:97
 
 ___
 
@@ -398,7 +399,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:68
+ts/nim_def/client_def.ts:99
 
 ___
 
@@ -408,7 +409,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:69
+ts/nim_def/client_def.ts:101
 
 ___
 
@@ -418,7 +419,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:71
+ts/nim_def/client_def.ts:104
 
 ___
 
@@ -428,7 +429,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:72
+ts/nim_def/client_def.ts:106
 
 ___
 
@@ -438,7 +439,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:73
+ts/nim_def/client_def.ts:108
 
 ___
 
@@ -448,7 +449,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:74
+ts/nim_def/client_def.ts:110
 
 ___
 
@@ -458,7 +459,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:76
+ts/nim_def/client_def.ts:113
 
 ___
 
@@ -468,7 +469,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:77
+ts/nim_def/client_def.ts:115
 
 ___
 
@@ -478,7 +479,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:78
+ts/nim_def/client_def.ts:117
 
 ___
 
@@ -488,7 +489,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:79
+ts/nim_def/client_def.ts:119
 
 ___
 
@@ -498,7 +499,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:80
+ts/nim_def/client_def.ts:121
 
 ___
 
@@ -508,7 +509,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:81
+ts/nim_def/client_def.ts:123
 
 ___
 
@@ -518,7 +519,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:82
+ts/nim_def/client_def.ts:125
 
 ___
 
@@ -528,7 +529,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:83
+ts/nim_def/client_def.ts:127
 
 ___
 
@@ -538,7 +539,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:84
+ts/nim_def/client_def.ts:129
 
 ___
 
@@ -548,7 +549,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:85
+ts/nim_def/client_def.ts:131
 
 ___
 
@@ -558,7 +559,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:86
+ts/nim_def/client_def.ts:133
 
 ___
 
@@ -568,7 +569,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:87
+ts/nim_def/client_def.ts:135
 
 ___
 
@@ -578,7 +579,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:90
+ts/nim_def/client_def.ts:139
 
 ___
 
@@ -588,7 +589,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:91
+ts/nim_def/client_def.ts:141
 
 ___
 
@@ -598,7 +599,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:92
+ts/nim_def/client_def.ts:143
 
 ___
 
@@ -608,7 +609,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:95
+ts/nim_def/client_def.ts:147
 
 ___
 
@@ -618,7 +619,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:96
+ts/nim_def/client_def.ts:149
 
 ___
 
@@ -628,17 +629,17 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:97
+ts/nim_def/client_def.ts:151
 
 ___
 
-### kNIMLocalResMsgFileNotAccess
+### kNIMLocalResMsgAccessDenied
 
-• **kNIMLocalResMsgFileNotAccess** = ``10403``
+• **kNIMLocalResMsgAccessDenied** = ``10403``
 
 #### Defined in
 
-ts/nim_def/client_def.ts:98
+ts/nim_def/client_def.ts:153
 
 ___
 
@@ -648,7 +649,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:99
+ts/nim_def/client_def.ts:155
 
 ___
 
@@ -658,7 +659,17 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:100
+ts/nim_def/client_def.ts:157
+
+___
+
+### kNIMLocalResFrequently
+
+• **kNIMLocalResFrequently** = ``10416``
+
+#### Defined in
+
+ts/nim_def/client_def.ts:159
 
 ___
 
@@ -668,7 +679,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:101
+ts/nim_def/client_def.ts:161
 
 ___
 
@@ -678,7 +689,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:102
+ts/nim_def/client_def.ts:163
 
 ___
 
@@ -688,7 +699,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:103
+ts/nim_def/client_def.ts:165
 
 ___
 
@@ -698,7 +709,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:104
+ts/nim_def/client_def.ts:167
 
 ___
 
@@ -708,7 +719,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:105
+ts/nim_def/client_def.ts:169
 
 ___
 
@@ -718,7 +729,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:106
+ts/nim_def/client_def.ts:171
 
 ___
 
@@ -728,7 +739,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:107
+ts/nim_def/client_def.ts:173
 
 ___
 
@@ -738,7 +749,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:109
+ts/nim_def/client_def.ts:176
 
 ___
 
@@ -748,7 +759,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:110
+ts/nim_def/client_def.ts:178
 
 ___
 
@@ -758,7 +769,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:111
+ts/nim_def/client_def.ts:180
 
 ___
 
@@ -768,7 +779,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:112
+ts/nim_def/client_def.ts:182
 
 ___
 
@@ -778,7 +789,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:113
+ts/nim_def/client_def.ts:184
 
 ___
 
@@ -788,7 +799,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:114
+ts/nim_def/client_def.ts:186
 
 ___
 
@@ -798,7 +809,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:115
+ts/nim_def/client_def.ts:188
 
 ___
 
@@ -808,7 +819,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:116
+ts/nim_def/client_def.ts:190
 
 ___
 
@@ -818,7 +829,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:117
+ts/nim_def/client_def.ts:192
 
 ___
 
@@ -828,7 +839,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:118
+ts/nim_def/client_def.ts:194
 
 ___
 
@@ -838,7 +849,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:120
+ts/nim_def/client_def.ts:197
 
 ___
 
@@ -848,37 +859,27 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:121
-
-___
-
-### kNIMLocalResAPIErrorLogining
-
-• **kNIMLocalResAPIErrorLogining** = ``20002``
-
-#### Defined in
-
-ts/nim_def/client_def.ts:122
+ts/nim_def/client_def.ts:199
 
 ___
 
 ### kNIMLocalResAPIErrorLogined
 
-• **kNIMLocalResAPIErrorLogined** = ``20003``
+• **kNIMLocalResAPIErrorLogined** = ``20002``
 
 #### Defined in
 
-ts/nim_def/client_def.ts:123
+ts/nim_def/client_def.ts:201
 
 ___
 
 ### kNIMLocalResAPIErrorVersionError
 
-• **kNIMLocalResAPIErrorVersionError** = ``20004``
+• **kNIMLocalResAPIErrorVersionError** = ``20003``
 
 #### Defined in
 
-ts/nim_def/client_def.ts:124
+ts/nim_def/client_def.ts:203
 
 ___
 
@@ -888,7 +889,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:125
+ts/nim_def/client_def.ts:205
 
 ___
 
@@ -898,4 +899,14 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:126
+ts/nim_def/client_def.ts:207
+
+___
+
+### kNIMLocalResAPIErrorRunOutOfLinkAddress
+
+• **kNIMLocalResAPIErrorRunOutOfLinkAddress** = ``20007``
+
+#### Defined in
+
+ts/nim_def/client_def.ts:209

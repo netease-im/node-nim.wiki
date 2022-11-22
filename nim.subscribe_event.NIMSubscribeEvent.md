@@ -382,7 +382,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `data` | [`EventData`](../wiki/nim_def.subscribe_event_def.EventData) | - |
-| `cb` | [`PublishEventCallback`](../wiki/nim_def.subscribe_event_def#publisheventcallback) | 发布事件回调函数 |
+| `cb` | ``null`` \| [`PublishEventCallback`](../wiki/nim_def.subscribe_event_def#publisheventcallback) | 发布事件回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -419,7 +419,7 @@ ___
 | `ttl` | `number` | 订阅有效期，单位：秒，范围：60s到30天 |
 | `syncType` | [`NIMEventSubscribeSyncEventType`](../wiki/nim_def.subscribe_event_def.NIMEventSubscribeSyncEventType) | - |
 | `accids` | `string`[] | - |
-| `cb` | [`SubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#subscribeeventcallback) | 订阅事件回调函数 |
+| `cb` | ``null`` \| [`SubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#subscribeeventcallback) | 订阅事件回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -454,7 +454,7 @@ ___
 | :------ | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/nim_def.subscribe_event_def.NIMEventType) | - |
 | `accids` | `string`[] | - |
-| `cb` | [`UnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#unsubscribeeventcallback) | 取消订阅事件回调函数 |
+| `cb` | ``null`` \| [`UnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#unsubscribeeventcallback) | 取消订阅事件回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -488,7 +488,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/nim_def.subscribe_event_def.NIMEventType) | - |
-| `cb` | [`BatchUnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#batchunsubscribeeventcallback) | 取消订阅事件回调函数 |
+| `cb` | ``null`` \| [`BatchUnSubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#batchunsubscribeeventcallback) | 取消订阅事件回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -523,7 +523,7 @@ ___
 | :------ | :------ | :------ |
 | `eventType` | [`NIMEventType`](../wiki/nim_def.subscribe_event_def.NIMEventType) | - |
 | `accids` | `string`[] | - |
-| `cb` | [`QuerySubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#querysubscribeeventcallback) | 查询订阅关系回调函数 |
+| `cb` | ``null`` \| [`QuerySubscribeEventCallback`](../wiki/nim_def.subscribe_event_def#querysubscribeeventcallback) | 查询订阅关系回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns

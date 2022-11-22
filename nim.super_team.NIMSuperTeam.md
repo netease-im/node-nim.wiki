@@ -405,7 +405,7 @@ ___
 | `ids` | `string`[] | 邀请对象id |
 | `invitationPostscript` | `string` | - |
 | `invitationAttachment` | `string` | - |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 邀请的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 邀请的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -443,7 +443,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 被踢对象id |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 踢人的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 踢人的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -479,7 +479,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 离开群的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 离开群的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -514,7 +514,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `info` | [`SuperTeamInfo`](../wiki/nim_def.super_team_def.SuperTeamInfo) | - |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 更新群信息的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 更新群信息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -553,7 +553,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `reason` | `string` | 附言 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 申请入群的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 申请入群的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -592,7 +592,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `applicantId` | `string` | - |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 同意入群申请的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 同意入群申请的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -630,7 +630,7 @@ ___
 | `tid` | `string` | 群组id |
 | `applicantId` | `string` | - |
 | `reason` | `string` | 附言 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 拒绝入群申请的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 拒绝入群申请的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -666,7 +666,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 管理员id |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 添加管理员的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 添加管理员的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -702,7 +702,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `ids` | `string`[] | 管理员id |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 删除管理员的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 删除管理员的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -740,7 +740,7 @@ ___
 | `tid` | `string` | 群组id |
 | `newOwnerId` | `string` | - |
 | `isLeave` | `boolean` | - |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 移交群主的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 移交群主的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -774,7 +774,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty) | 群成员属性 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 更新自己的群属性的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 更新自己的群属性的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -785,7 +785,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:417
+ts/nim/super_team.ts:423
 
 ___
 
@@ -810,7 +810,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `prop` | [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty) | 群成员属性 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 修改别人的群昵称的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 修改别人的群昵称的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -821,7 +821,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:450
+ts/nim/super_team.ts:456
 
 ___
 
@@ -846,7 +846,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `inviterId` | `string` | - |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 接受邀请的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 接受邀请的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -857,7 +857,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:483
+ts/nim/super_team.ts:489
 
 ___
 
@@ -883,7 +883,7 @@ ___
 | `tid` | `string` | 群组id |
 | `inviterId` | `string` | - |
 | `reason` | `string` | 附言 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 拒绝邀请的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 拒绝邀请的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -894,7 +894,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:518
+ts/nim/super_team.ts:524
 
 ___
 
@@ -908,7 +908,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`QueryAllMySuperTeamsCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamscallback) | 查询所有群的回调函数 |
+| `cb` | ``null`` \| [`QueryAllMySuperTeamsCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamscallback) | 查询所有群的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -919,7 +919,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/super_team.ts:544
+ts/nim/super_team.ts:556
 
 ___
 
@@ -933,7 +933,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) | 查询所有群信息的回调函数 |
+| `cb` | ``null`` \| [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) | 查询所有群信息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -944,7 +944,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/super_team.ts:560
+ts/nim/super_team.ts:572
 
 ___
 
@@ -958,7 +958,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`QuerySuperTeamMyAllMemberInfosCallback`](../wiki/nim_def.super_team_def#querysuperteammyallmemberinfoscallback) | 查询所有群里我的成员信息的回调函数 |
+| `cb` | ``null`` \| [`QuerySuperTeamMyAllMemberInfosCallback`](../wiki/nim_def.super_team_def#querysuperteammyallmemberinfoscallback) | 查询所有群里我的成员信息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -969,7 +969,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/super_team.ts:576
+ts/nim/super_team.ts:588
 
 ___
 
@@ -992,7 +992,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
-| `cb` | [`QuerySuperTeamMembersCallback`](../wiki/nim_def.super_team_def#querysuperteammemberscallback) | 查询群成员的回调函数 |
+| `cb` | ``null`` \| [`QuerySuperTeamMembersCallback`](../wiki/nim_def.super_team_def#querysuperteammemberscallback) | 查询群成员的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1003,7 +1003,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:599
+ts/nim/super_team.ts:611
 
 ___
 
@@ -1019,7 +1019,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `id` | `string` | 群成员id |
-| `cb` | [`QuerySuperTeamMemberCallback`](../wiki/nim_def.super_team_def#querysuperteammembercallback) | 查询群成员的回调函数 |
+| `cb` | ``null`` \| [`QuerySuperTeamMemberCallback`](../wiki/nim_def.super_team_def#querysuperteammembercallback) | 查询群成员的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1030,7 +1030,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:629
+ts/nim/super_team.ts:641
 
 ___
 
@@ -1045,7 +1045,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
-| `cb` | [`QuerySuperTeamInfoCallback`](../wiki/nim_def.super_team_def#querysuperteaminfocallback) | 查询群信息的回调函数 |
+| `cb` | ``null`` \| [`QuerySuperTeamInfoCallback`](../wiki/nim_def.super_team_def#querysuperteaminfocallback) | 查询群信息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1056,7 +1056,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:651
+ts/nim/super_team.ts:663
 
 ___
 
@@ -1078,7 +1078,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 获取群信息的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 获取群信息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1089,7 +1089,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:681
+ts/nim/super_team.ts:693
 
 ___
 
@@ -1116,7 +1116,7 @@ ___
 | `tid` | `string` | 群组id |
 | `member_id` | `string` | 操作对象id |
 | `set_mute` | `boolean` | 禁言/解除禁言 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 踢人的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 踢人的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1127,7 +1127,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:716
+ts/nim/super_team.ts:728
 
 ___
 
@@ -1150,7 +1150,7 @@ ___
 | :------ | :------ | :------ |
 | `tid` | `string` | 群组id |
 | `set_mute` | `boolean` | 禁言/解除禁言 |
-| `cb` | [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 踢人的回调函数 |
+| `cb` | ``null`` \| [`SuperTeamEventCallback`](../wiki/nim_def.super_team_def#superteameventcallback) | 踢人的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1161,7 +1161,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:749
+ts/nim/super_team.ts:767
 
 ___
 
@@ -1176,7 +1176,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
-| `cb` | [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) | 查询所有群信息的回调函数 |
+| `cb` | ``null`` \| [`QueryAllMySuperTeamsInfoCallback`](../wiki/nim_def.super_team_def#queryallmysuperteamsinfocallback) | 查询所有群信息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -1187,7 +1187,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/super_team.ts:775
+ts/nim/super_team.ts:793
 
 ## Properties
 

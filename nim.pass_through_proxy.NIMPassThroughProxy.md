@@ -373,7 +373,7 @@ ___
 | `headers` | `string` | - |
 | `body` | `string` | 要发送的 HTTP 请求 Body 内容 |
 | `jsonExtension` | `string` | 拓展字段，暂时无用 |
-| `cb` | [`SendHttpRequestCallback`](../wiki/nim_def.pass_through_proxy_def#sendhttprequestcallback) | 发送请求后的数据回调函数 |
+| `cb` | ``null`` \| [`SendHttpRequestCallback`](../wiki/nim_def.pass_through_proxy_def#sendhttprequestcallback) | 发送请求后的数据回调函数 |
 
 #### Returns
 

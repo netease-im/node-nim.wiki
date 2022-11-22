@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:329
+ts/qchat_def/public_def.ts:362
 
 ___
 
@@ -32,7 +32,7 @@ app secret鉴权方式
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:331
+ts/qchat_def/public_def.ts:364
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:333
+ts/qchat_def/public_def.ts:366

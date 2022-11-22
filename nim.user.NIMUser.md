@@ -384,7 +384,7 @@ ___
 | :------ | :------ | :------ |
 | `accid` | `string` | 好友id |
 | `setBlack` | `boolean` | - |
-| `cb` | [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |  |
+| `cb` | ``null`` \| [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |  |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -418,7 +418,7 @@ ___
 | :------ | :------ | :------ |
 | `accid` | `string` | 好友id |
 | `set_mute` | `boolean` | 取消或设置 |
-| `cb` | [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |  |
+| `cb` | ``null`` \| [`SetRelationCallback`](../wiki/nim_def.user_def#setrelationcallback) |  |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -449,7 +449,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |  |
+| `cb` | ``null`` \| [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |  |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -474,7 +474,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `cb` | [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |  |
+| `cb` | ``null`` \| [`GetSpecialListCallback`](../wiki/nim_def.user_def#getspeciallistcallback) |  |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -509,7 +509,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `accids` | `string`[] |  |
-| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) | 操作结果回调 |
+| `cb` | ``null`` \| [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) | 操作结果回调 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -544,7 +544,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `accids` | `string`[] |  |
-| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) | 操作结果回调 |
+| `cb` | ``null`` \| [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) | 操作结果回调 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -577,7 +577,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `nameCard` | [`UserNameCard`](../wiki/nim_def.user_def.UserNameCard) | - |
-| `cb` | [`UpdateMyUserNameCardCallback`](../wiki/nim_def.user_def#updatemyusernamecardcallback) | 操作结果回调 |
+| `cb` | ``null`` \| [`UpdateMyUserNameCardCallback`](../wiki/nim_def.user_def#updatemyusernamecardcallback) | 操作结果回调 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns
@@ -603,7 +603,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `keyword` | `string` | 要查询的关键字 |
-| `cb` | [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) | 操作结果回调 |
+| `cb` | ``null`` \| [`GetUserNameCardCallback`](../wiki/nim_def.user_def#getusernamecardcallback) | 操作结果回调 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 
 #### Returns

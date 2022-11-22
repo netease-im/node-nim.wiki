@@ -63,7 +63,7 @@ ___
 | :------ | :------ |
 | `limit_count` | `number` |
 | `last_time` | `number` |
-| `cb` | [`QuerySysmsgCallback`](../wiki/nim_def.sysmsg_def#querysysmsgcallback) |
+| `cb` | ``null`` \| [`QuerySysmsgCallback`](../wiki/nim_def.sysmsg_def#querysysmsgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -84,7 +84,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -107,7 +107,7 @@ ___
 | :------ | :------ |
 | `msg_id` | `number` |
 | `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) |
-| `cb` | [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
+| `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -128,7 +128,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -150,7 +150,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `msg_id` | `number` |
-| `cb` | [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
+| `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -171,7 +171,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -194,7 +194,7 @@ ___
 | :------ | :------ |
 | `type` | [`NIMSysMsgType`](../wiki/nim_def.sysmsg_def.NIMSysMsgType) |
 | `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -216,7 +216,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `type` | [`NIMSysMsgType`](../wiki/nim_def.sysmsg_def.NIMSysMsgType) |
-| `cb` | [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
+| `cb` | ``null`` \| [`NotifySysmsgResCallback`](../wiki/nim_def.sysmsg_def#notifysysmsgrescallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

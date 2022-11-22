@@ -589,7 +589,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMembersParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMembersParameters) |
-| `cb` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
+| `cb` | ``null`` \| [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -612,7 +612,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMembersParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMembersParameters) |
-| `cb` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
+| `cb` | ``null`` \| [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -635,7 +635,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMembersParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMembersParameters) |
-| `cb` | [`GetMembersCountByTagCallback`](../wiki/chatroom_def.chatroom_def#getmemberscountbytagcallback) |
+| `cb` | ``null`` \| [`GetMembersCountByTagCallback`](../wiki/chatroom_def.chatroom_def#getmemberscountbytagcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -658,7 +658,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMsgHistoryParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMsgHistoryParameters) |
-| `cb` | [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
+| `cb` | ``null`` \| [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -681,7 +681,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomGetMsgHistoryByTagsParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomGetMsgHistoryByTagsParameters) |
-| `cb` | [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
+| `cb` | ``null`` \| [`GetMsgHistoryCallback`](../wiki/chatroom_def.chatroom_def#getmsghistorycallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -704,7 +704,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `parameters` | [`ChatRoomSetMemberAttributeParameters`](../wiki/chatroom_def.chatroom_def.ChatRoomSetMemberAttributeParameters) |
-| `cb` | [`SetMemberAttributeCallback`](../wiki/chatroom_def.chatroom_def#setmemberattributecallback) |
+| `cb` | ``null`` \| [`SetMemberAttributeCallback`](../wiki/chatroom_def.chatroom_def#setmemberattributecallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -726,7 +726,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `cb` | [`GetChatRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#getchatroominfocallback) |
+| `cb` | ``null`` \| [`GetChatRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#getchatroominfocallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -749,7 +749,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `ids` | `string`[] |
-| `cb` | [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
+| `cb` | ``null`` \| [`GetMembersCallback`](../wiki/chatroom_def.chatroom_def#getmemberscallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -773,7 +773,7 @@ ___
 | `room_id` | `number` |
 | `id` | `string` |
 | `notify_ext` | `string` |
-| `cb` | [`KickMemberCallback`](../wiki/chatroom_def.chatroom_def#kickmembercallback) |
+| `cb` | ``null`` \| [`KickMemberCallback`](../wiki/chatroom_def.chatroom_def#kickmembercallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -823,7 +823,7 @@ ___
 | `duration` | `number` |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `cb` | [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
+| `cb` | ``null`` \| [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -849,7 +849,7 @@ ___
 | `duration` | `number` |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `cb` | [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
+| `cb` | ``null`` \| [`TempMuteMemberCallback`](../wiki/chatroom_def.chatroom_def#tempmutemembercallback) |
 | `notify_tags` | `string` |
 | `json_extension` | `string` |
 
@@ -875,7 +875,7 @@ ___
 | `room_info` | [`ChatRoomInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomInfo) |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `cb` | [`UpdateRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#updateroominfocallback) |
+| `cb` | ``null`` \| [`UpdateRoomInfoCallback`](../wiki/chatroom_def.chatroom_def#updateroominfocallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -900,7 +900,7 @@ ___
 | `info` | [`ChatRoomMemberInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo) |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `cb` | [`UpdateMyRoomRoleCallback`](../wiki/chatroom_def.chatroom_def#updatemyroomrolecallback) |
+| `cb` | ``null`` \| [`UpdateMyRoomRoleCallback`](../wiki/chatroom_def.chatroom_def#updatemyroomrolecallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -924,7 +924,7 @@ ___
 | `room_id` | `number` |
 | `element` | [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement) |
 | `option` | [`ChatRoomQueueOfferOption`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueOfferOption) |
-| `cb` | [`QueueOfferCallback`](../wiki/chatroom_def.chatroom_def#queueoffercallback) |
+| `cb` | ``null`` \| [`QueueOfferCallback`](../wiki/chatroom_def.chatroom_def#queueoffercallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -947,7 +947,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `element_key` | `string` |
-| `cb` | [`QueuePollCallback`](../wiki/chatroom_def.chatroom_def#queuepollcallback) |
+| `cb` | ``null`` \| [`QueuePollCallback`](../wiki/chatroom_def.chatroom_def#queuepollcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -969,7 +969,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `cb` | [`QueueListCallback`](../wiki/chatroom_def.chatroom_def#queuelistcallback) |
+| `cb` | ``null`` \| [`QueueListCallback`](../wiki/chatroom_def.chatroom_def#queuelistcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -978,7 +978,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:437
+ts/chatroom/chatroom.ts:442
 
 ___
 
@@ -991,7 +991,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `cb` | [`QueueHeaderCallback`](../wiki/chatroom_def.chatroom_def#queueheadercallback) |
+| `cb` | ``null`` \| [`QueueHeaderCallback`](../wiki/chatroom_def.chatroom_def#queueheadercallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -1000,7 +1000,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:452
+ts/chatroom/chatroom.ts:457
 
 ___
 
@@ -1013,7 +1013,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `cb` | [`QueueDropCallback`](../wiki/chatroom_def.chatroom_def#queuedropcallback) |
+| `cb` | ``null`` \| [`QueueDropCallback`](../wiki/chatroom_def.chatroom_def#queuedropcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -1022,7 +1022,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:467
+ts/chatroom/chatroom.ts:472
 
 ___
 
@@ -1038,7 +1038,7 @@ ___
 | `batch_elements` | [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)[] |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
-| `cb` | [`QueueBatchUpdateCallback`](../wiki/chatroom_def.chatroom_def#queuebatchupdatecallback) |
+| `cb` | ``null`` \| [`QueueBatchUpdateCallback`](../wiki/chatroom_def.chatroom_def#queuebatchupdatecallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -1047,7 +1047,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:482
+ts/chatroom/chatroom.ts:487
 
 ___
 
@@ -1061,7 +1061,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `location` | [`NIMChatRoomLocation`](../wiki/chatroom_def.chatroom_def.NIMChatRoomLocation) |
-| `cb` | [`UpdateLocationCallback`](../wiki/chatroom_def.chatroom_def#updatelocationcallback) |
+| `cb` | ``null`` \| [`UpdateLocationCallback`](../wiki/chatroom_def.chatroom_def#updatelocationcallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -1070,7 +1070,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:507
+ts/chatroom/chatroom.ts:512
 
 ___
 
@@ -1084,7 +1084,7 @@ ___
 | :------ | :------ |
 | `room_id` | `number` |
 | `tags_info` | [`ChatRoomUpdateTagsInfo`](../wiki/chatroom_def.chatroom_def.ChatRoomUpdateTagsInfo) |
-| `cb` | [`UpdateTagsCallback`](../wiki/chatroom_def.chatroom_def#updatetagscallback) |
+| `cb` | ``null`` \| [`UpdateTagsCallback`](../wiki/chatroom_def.chatroom_def#updatetagscallback) |
 | `json_extension` | `string` |
 
 #### Returns
@@ -1093,7 +1093,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:527
+ts/chatroom/chatroom.ts:537
 
 ## Properties
 

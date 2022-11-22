@@ -33,7 +33,7 @@ server id
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:777
+ts/qchat_def/public_def.ts:810
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:779
+ts/qchat_def/public_def.ts:812
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:781
+ts/qchat_def/public_def.ts:814
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:783
+ts/qchat_def/public_def.ts:816
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:785
+ts/qchat_def/public_def.ts:818
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:787
+ts/qchat_def/public_def.ts:820
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:789
+ts/qchat_def/public_def.ts:822
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:791
+ts/qchat_def/public_def.ts:824
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:793
+ts/qchat_def/public_def.ts:826
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:795
+ts/qchat_def/public_def.ts:828
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:797
+ts/qchat_def/public_def.ts:830
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:799
+ts/qchat_def/public_def.ts:832
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:801
+ts/qchat_def/public_def.ts:834
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:803
+ts/qchat_def/public_def.ts:836
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:805
+ts/qchat_def/public_def.ts:838
 
 ___
 
@@ -213,4 +213,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:807
+ts/qchat_def/public_def.ts:840

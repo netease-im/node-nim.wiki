@@ -41,7 +41,7 @@ ___
 | `accid` | `string` |
 | `verify_type` | [`NIMVerifyType`](../wiki/nim_def.friend_def.NIMVerifyType) |
 | `msg` | `string` |
-| `cb` | [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) |
+| `cb` | ``null`` \| [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -64,7 +64,7 @@ ___
 | :------ | :------ |
 | `accid` | `string` |
 | `option` | [`DeleteFriendOption`](../wiki/nim_def.friend_def.DeleteFriendOption) |
-| `cb` | [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) |
+| `cb` | ``null`` \| [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) |
 
 #### Returns
 
@@ -85,7 +85,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `profile` | [`FriendProfile`](../wiki/nim_def.friend_def.FriendProfile) |
-| `cb` | [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) |
+| `cb` | ``null`` \| [`FriendOptCallback`](../wiki/nim_def.friend_def#friendoptcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -106,7 +106,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `cb` | [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) |
+| `cb` | ``null`` \| [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -128,7 +128,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `accid` | `string` |
-| `cb` | [`GetFriendProfileCallback`](../wiki/nim_def.friend_def#getfriendprofilecallback) |
+| `cb` | ``null`` \| [`GetFriendProfileCallback`](../wiki/nim_def.friend_def#getfriendprofilecallback) |
 | `jsonExtension` | `string` |
 
 #### Returns
@@ -150,7 +150,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `keyword` | `string` |
-| `cb` | [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) |
+| `cb` | ``null`` \| [`GetFriendsListCallback`](../wiki/nim_def.friend_def#getfriendslistcallback) |
 | `jsonExtension` | `string` |
 
 #### Returns

@@ -21,7 +21,7 @@ accid
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:812
+ts/qchat_def/public_def.ts:845
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:814
+ts/qchat_def/public_def.ts:847
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:816
+ts/qchat_def/public_def.ts:849
 
 ___
 
@@ -57,4 +57,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:818
+ts/qchat_def/public_def.ts:851

@@ -40,7 +40,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `jsonExtension` | `string` |
-| `cb` | [`ExceptionCallback`](../wiki/nim_def.global_def#exceptioncallback) |
+| `cb` | ``null`` \| [`ExceptionCallback`](../wiki/nim_def.global_def#exceptioncallback) |
 
 #### Returns
 
@@ -89,7 +89,7 @@ ___
 | `port` | `number` |
 | `user` | `string` |
 | `password` | `string` |
-| `cb` | [`DetectProxyCallback`](../wiki/nim_def.global_def#detectproxycallback) |
+| `cb` | ``null`` \| [`DetectProxyCallback`](../wiki/nim_def.global_def#detectproxycallback) |
 
 #### Returns
 
@@ -113,7 +113,7 @@ ___
 | `fileType` | [`NIMCachedFileType`](../wiki/nim_def.global_def.NIMCachedFileType) |
 | `endTimestamp` | `number` |
 | `jsonExtension` | `string` |
-| `cb` | [`GetCachedFileInfoCallback`](../wiki/nim_def.global_def#getcachedfileinfocallback) |
+| `cb` | ``null`` \| [`GetCachedFileInfoCallback`](../wiki/nim_def.global_def#getcachedfileinfocallback) |
 
 #### Returns
 
@@ -137,7 +137,7 @@ ___
 | `fileType` | [`NIMCachedFileType`](../wiki/nim_def.global_def.NIMCachedFileType) |
 | `endTimestamp` | `number` |
 | `jsonExtension` | `string` |
-| `cb` | [`DeleteCachedFileCallback`](../wiki/nim_def.global_def#deletecachedfilecallback) |
+| `cb` | ``null`` \| [`DeleteCachedFileCallback`](../wiki/nim_def.global_def#deletecachedfilecallback) |
 
 #### Returns
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/global_def.ts:73
+ts/nim_def/global_def.ts:79
 
 ___
 
@@ -159,7 +159,7 @@ ___
 | :------ | :------ |
 | `url` | `string` |
 | `jsonExtension` | `string` |
-| `cb` | [`SDKFeedbackCallback`](../wiki/nim_def.global_def#sdkfeedbackcallback) |
+| `cb` | ``null`` \| [`SDKFeedbackCallback`](../wiki/nim_def.global_def#sdkfeedbackcallback) |
 
 #### Returns
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/global_def.ts:75
+ts/nim_def/global_def.ts:87
 
 ___
 
@@ -180,7 +180,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `feedbackStr` | `string` |
-| `cb` | [`UploadSDKLogCallback`](../wiki/nim_def.global_def#uploadsdklogcallback) |
+| `cb` | ``null`` \| [`UploadSDKLogCallback`](../wiki/nim_def.global_def#uploadsdklogcallback) |
 
 #### Returns
 
@@ -188,4 +188,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/global_def.ts:77
+ts/nim_def/global_def.ts:89
