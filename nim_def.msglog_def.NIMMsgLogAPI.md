@@ -9,6 +9,7 @@
 - [InitEventHandlers](../wiki/nim_def.msglog_def.NIMMsgLogAPI#initeventhandlers)
 - [QueryMsgByIDAysnc](../wiki/nim_def.msglog_def.NIMMsgLogAPI#querymsgbyidaysnc)
 - [QueryMsgAsync](../wiki/nim_def.msglog_def.NIMMsgLogAPI#querymsgasync)
+- [GetMessagesDynamically](../wiki/nim_def.msglog_def.NIMMsgLogAPI#getmessagesdynamically)
 - [QueryMsgOnlineAsync](../wiki/nim_def.msglog_def.NIMMsgLogAPI#querymsgonlineasync)
 - [QueryMsgByKeywordOnlineAsync](../wiki/nim_def.msglog_def.NIMMsgLogAPI#querymsgbykeywordonlineasync)
 - [QueryMsgOfSpecifiedTypeInASessionAsync](../wiki/nim_def.msglog_def.NIMMsgLogAPI#querymsgofspecifiedtypeinasessionasync)
@@ -53,7 +54,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:361
+ts/nim_def/msglog_def.ts:369
 
 ___
 
@@ -75,7 +76,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:363
+ts/nim_def/msglog_def.ts:371
 
 ___
 
@@ -100,7 +101,36 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:365
+ts/nim_def/msglog_def.ts:373
+
+___
+
+### GetMessagesDynamically
+
+▸ **GetMessagesDynamically**(`session_id`, `to_type`, `from_time`, `to_time`, `limit_count`, `anchor_client_msg_id`, `anchor_server_msg_id`, `direction`, `cb`, `jsonExtension`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `from_time` | `number` |
+| `to_time` | `number` |
+| `limit_count` | `number` |
+| `anchor_client_msg_id` | `string` |
+| `anchor_server_msg_id` | `number` |
+| `direction` | [`NIMMsglogSearchDirection`](../wiki/nim_def.msglog_def.NIMMsglogSearchDirection) |
+| `cb` | ``null`` \| [`GetMessagesDynamicallyCallback`](../wiki/nim_def.msglog_def#getmessagesdynamicallycallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:382
 
 ___
 
@@ -121,7 +151,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:374
+ts/nim_def/msglog_def.ts:395
 
 ___
 
@@ -142,7 +172,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:376
+ts/nim_def/msglog_def.ts:397
 
 ___
 
@@ -171,7 +201,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:378
+ts/nim_def/msglog_def.ts:399
 
 ___
 
@@ -192,7 +222,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:391
+ts/nim_def/msglog_def.ts:412
 
 ___
 
@@ -215,7 +245,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:393
+ts/nim_def/msglog_def.ts:414
 
 ___
 
@@ -239,7 +269,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:395
+ts/nim_def/msglog_def.ts:416
 
 ___
 
@@ -262,7 +292,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:403
+ts/nim_def/msglog_def.ts:424
 
 ___
 
@@ -285,7 +315,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:405
+ts/nim_def/msglog_def.ts:426
 
 ___
 
@@ -310,7 +340,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:407
+ts/nim_def/msglog_def.ts:428
 
 ___
 
@@ -334,7 +364,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:416
+ts/nim_def/msglog_def.ts:437
 
 ___
 
@@ -358,7 +388,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:424
+ts/nim_def/msglog_def.ts:445
 
 ___
 
@@ -381,7 +411,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:426
+ts/nim_def/msglog_def.ts:447
 
 ___
 
@@ -407,7 +437,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:428
+ts/nim_def/msglog_def.ts:449
 
 ___
 
@@ -429,7 +459,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:438
+ts/nim_def/msglog_def.ts:459
 
 ___
 
@@ -452,7 +482,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:440
+ts/nim_def/msglog_def.ts:461
 
 ___
 
@@ -473,7 +503,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:442
+ts/nim_def/msglog_def.ts:463
 
 ___
 
@@ -493,7 +523,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:444
+ts/nim_def/msglog_def.ts:465
 
 ___
 
@@ -513,7 +543,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:446
+ts/nim_def/msglog_def.ts:467
 
 ___
 
@@ -536,7 +566,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:448
+ts/nim_def/msglog_def.ts:469
 
 ___
 
@@ -557,7 +587,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:450
+ts/nim_def/msglog_def.ts:471
 
 ___
 
@@ -577,7 +607,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:452
+ts/nim_def/msglog_def.ts:473
 
 ___
 
@@ -597,7 +627,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:454
+ts/nim_def/msglog_def.ts:475
 
 ___
 
@@ -611,7 +641,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:456
+ts/nim_def/msglog_def.ts:477
 
 ___
 
@@ -625,7 +655,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:458
+ts/nim_def/msglog_def.ts:479
 
 ___
 
@@ -648,7 +678,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:460
+ts/nim_def/msglog_def.ts:481
 
 ___
 
@@ -672,7 +702,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:462
+ts/nim_def/msglog_def.ts:483
 
 ___
 
@@ -694,7 +724,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:470
+ts/nim_def/msglog_def.ts:491
 
 ___
 
@@ -715,7 +745,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:472
+ts/nim_def/msglog_def.ts:493
 
 ___
 
@@ -736,7 +766,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:474
+ts/nim_def/msglog_def.ts:495
 
 ___
 
@@ -758,7 +788,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:476
+ts/nim_def/msglog_def.ts:497
 
 ___
 
@@ -779,4 +809,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:478
+ts/nim_def/msglog_def.ts:499

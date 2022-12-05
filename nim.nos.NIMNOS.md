@@ -477,7 +477,7 @@ ___
 | :------ | :------ | :------ |
 | `local_file` | `string` | 本地文件的完整路径，路径名必须是utf-8 |
 | `tag` | `string` | 场景标签，主要用于确定文件的保存时间 |
-| `param` | [`NOSParams`](../wiki/nim_def.nos_def.NOSParams) | NOS扩展上传\下载接口参数  nim_nos_download_ex" |
+| `param` | [`NOSParams`](../wiki/nim_def.nos_def.NOSParams) | NOS扩展上传\下载接口参数 nim_nos_download_ex" |
 | `res_cb` | ``null`` \| [`UploadMediaExCallback`](../wiki/nim_def.nos_def#uploadmediaexcallback) | 扩展上传的回调函数 |
 | `prg_cb` | ``null`` \| [`ProgressExCallback`](../wiki/nim_def.nos_def#progressexcallback) | 扩展上传进度的回调函数 |
 | `speed_cb` | ``null`` \| [`SpeedCallback`](../wiki/nim_def.nos_def#speedcallback) | 上传速度的回调函数 |

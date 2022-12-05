@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/nim/msglog.ts:42
+ts/nim/msglog.ts:45
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/nim/msglog.ts:44
+ts/nim/msglog.ts:47
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-ts/nim/msglog.ts:46
+ts/nim/msglog.ts:49

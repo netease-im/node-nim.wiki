@@ -133,7 +133,9 @@
 - [LogsBackupImportInfo](../wiki/node-nim#logsbackupimportinfo)
 - [DeleteMsglogSelfNotifyItemInfo](../wiki/node-nim#deletemsglogselfnotifyiteminfo)
 - [QueryMsgByOptionsAsyncParam](../wiki/node-nim#querymsgbyoptionsasyncparam)
+- [GetMessagesResult](../wiki/node-nim#getmessagesresult)
 - [QueryMsgCallback](../wiki/node-nim#querymsgcallback)
+- [GetMessagesDynamicallyCallback](../wiki/node-nim#getmessagesdynamicallycallback)
 - [QuerySingleMsgCallback](../wiki/node-nim#querysinglemsgcallback)
 - [ModifyMultipleMsglogCallback](../wiki/node-nim#modifymultiplemsglogcallback)
 - [ModifySingleMsglogCallback](../wiki/node-nim#modifysinglemsglogcallback)
@@ -1566,9 +1568,21 @@ Re-exports [QueryMsgByOptionsAsyncParam](../wiki/nim_def.msglog_def.QueryMsgByOp
 
 ___
 
+### GetMessagesResult
+
+Re-exports [GetMessagesResult](../wiki/nim_def.msglog_def.GetMessagesResult)
+
+___
+
 ### QueryMsgCallback
 
 Re-exports [QueryMsgCallback](../wiki/nim_def.msglog_def#querymsgcallback)
+
+___
+
+### GetMessagesDynamicallyCallback
+
+Re-exports [GetMessagesDynamicallyCallback](../wiki/nim_def.msglog_def#getmessagesdynamicallycallback)
 
 ___
 

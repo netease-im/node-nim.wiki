@@ -32,11 +32,13 @@
 - [LogsBackupImportInfo](../wiki/nim_def.msglog_def.LogsBackupImportInfo)
 - [DeleteMsglogSelfNotifyItemInfo](../wiki/nim_def.msglog_def.DeleteMsglogSelfNotifyItemInfo)
 - [QueryMsgByOptionsAsyncParam](../wiki/nim_def.msglog_def.QueryMsgByOptionsAsyncParam)
+- [GetMessagesResult](../wiki/nim_def.msglog_def.GetMessagesResult)
 - [NIMMsgLogAPI](../wiki/nim_def.msglog_def.NIMMsgLogAPI)
 
 ### Type Aliases
 
 - [QueryMsgCallback](../wiki/nim_def.msglog_def#querymsgcallback)
+- [GetMessagesDynamicallyCallback](../wiki/nim_def.msglog_def#getmessagesdynamicallycallback)
 - [QuerySingleMsgCallback](../wiki/nim_def.msglog_def#querysinglemsgcallback)
 - [ModifyMultipleMsglogCallback](../wiki/nim_def.msglog_def#modifymultiplemsglogcallback)
 - [ModifySingleMsglogCallback](../wiki/nim_def.msglog_def#modifysinglemsglogcallback)
@@ -78,7 +80,31 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:337
+ts/nim_def/msglog_def.ts:344
+
+___
+
+### GetMessagesDynamicallyCallback
+
+Ƭ **GetMessagesDynamicallyCallback**: (`result`: [`GetMessagesResult`](../wiki/nim_def.msglog_def.GetMessagesResult)) => `void`
+
+#### Type declaration
+
+▸ (`result`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | [`GetMessagesResult`](../wiki/nim_def.msglog_def.GetMessagesResult) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:345
 
 ___
 
@@ -104,7 +130,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:338
+ts/nim_def/msglog_def.ts:346
 
 ___
 
@@ -130,7 +156,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:339
+ts/nim_def/msglog_def.ts:347
 
 ___
 
@@ -155,7 +181,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:340
+ts/nim_def/msglog_def.ts:348
 
 ___
 
@@ -179,7 +205,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:341
+ts/nim_def/msglog_def.ts:349
 
 ___
 
@@ -203,7 +229,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:342
+ts/nim_def/msglog_def.ts:350
 
 ___
 
@@ -227,7 +253,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:343
+ts/nim_def/msglog_def.ts:351
 
 ___
 
@@ -251,7 +277,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:344
+ts/nim_def/msglog_def.ts:352
 
 ___
 
@@ -275,7 +301,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:345
+ts/nim_def/msglog_def.ts:353
 
 ___
 
@@ -300,7 +326,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:346
+ts/nim_def/msglog_def.ts:354
 
 ___
 
@@ -325,7 +351,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:347
+ts/nim_def/msglog_def.ts:355
 
 ___
 
@@ -353,7 +379,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:348
+ts/nim_def/msglog_def.ts:356
 
 ___
 
@@ -379,7 +405,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:349
+ts/nim_def/msglog_def.ts:357
 
 ___
 
@@ -405,7 +431,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:350
+ts/nim_def/msglog_def.ts:358
 
 ___
 
@@ -433,7 +459,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:351
+ts/nim_def/msglog_def.ts:359
 
 ___
 
@@ -458,4 +484,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:358
+ts/nim_def/msglog_def.ts:366

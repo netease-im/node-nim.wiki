@@ -25,6 +25,7 @@
 - [initEventHandlers](../wiki/nim.msglog.NIMMsgLog#initeventhandlers)
 - [queryMsgByIDAysnc](../wiki/nim.msglog.NIMMsgLog#querymsgbyidaysnc)
 - [queryMsgAsync](../wiki/nim.msglog.NIMMsgLog#querymsgasync)
+- [getMessagesDynamically](../wiki/nim.msglog.NIMMsgLog#getmessagesdynamically)
 - [queryMsgOnlineAsync](../wiki/nim.msglog.NIMMsgLog#querymsgonlineasync)
 - [queryMsgByKeywordOnlineAsync](../wiki/nim.msglog.NIMMsgLog#querymsgbykeywordonlineasync)
 - [queryMsgOfSpecifiedTypeInASessionAsync](../wiki/nim.msglog.NIMMsgLog#querymsgofspecifiedtypeinasessionasync)
@@ -385,7 +386,7 @@ ___
 
 #### Defined in
 
-ts/nim/msglog.ts:57
+ts/nim/msglog.ts:60
 
 ___
 
@@ -417,7 +418,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:71
+ts/nim/msglog.ts:74
 
 ___
 
@@ -452,7 +453,54 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:104
+ts/nim/msglog.ts:107
+
+___
+
+### getMessagesDynamically
+
+▸ **getMessagesDynamically**(`session_id`, `to_type`, `from_time`, `to_time`, `limit_count`, `anchor_client_msg_id`, `anchor_server_msg_id`, `direction`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`GetMessagesResult`](../wiki/nim_def.msglog_def.GetMessagesResult)]\>
+
+查询历史消息，基于本地可信时间段信息来动态判断获取消息的途径
+@param[in] session_id                会话id
+@param[in] to_type                   会话类型, 双人0，群组1, 超大群5
+@param[in] from_time                 开始时间, 包含
+@param[in] to_time                   结束时间, 大于from_time, 0表示当前时间; 只有在direction为kForward且anchor_client_msg_id不为空时才包含
+@param[in] limit_count               查询数量
+@param[in] anchor_client_msg_id      查询起始的客户端消息id, 查询结果不包括这条消息
+@param[in] anchor_server_msg_id      查询起始的服务器消息id, 查询结果不包括这条消息
+@param[in] direction                 查询方向
+@param[in] cb                        查询消息的回调函数
+@param[in] json_extension            json扩展参数（备用，目前不需要）
+
+**`Note`**
+
+错误码  200:成功
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `session_id` | `string` |
+| `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) |
+| `from_time` | `number` |
+| `to_time` | `number` |
+| `limit_count` | `number` |
+| `anchor_client_msg_id` | `string` |
+| `anchor_server_msg_id` | `number` |
+| `direction` | [`NIMMsglogSearchDirection`](../wiki/nim_def.msglog_def.NIMMsglogSearchDirection) |
+| `cb` | ``null`` \| [`GetMessagesDynamicallyCallback`](../wiki/nim_def.msglog_def#getmessagesdynamicallycallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`Promise`<``null`` \| [[`GetMessagesResult`](../wiki/nim_def.msglog_def.GetMessagesResult)]\>
+
+void
+
+#### Defined in
+
+ts/nim/msglog.ts:150
 
 ___
 
@@ -485,7 +533,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:144
+ts/nim/msglog.ts:194
 
 ___
 
@@ -518,7 +566,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:170
+ts/nim/msglog.ts:220
 
 ___
 
@@ -557,7 +605,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:205
+ts/nim/msglog.ts:255
 
 ___
 
@@ -588,7 +636,7 @@ boolean  检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:251
+ts/nim/msglog.ts:301
 
 ___
 
@@ -621,7 +669,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:280
+ts/nim/msglog.ts:330
 
 ___
 
@@ -655,7 +703,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:317
+ts/nim/msglog.ts:367
 
 ___
 
@@ -688,7 +736,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:355
+ts/nim/msglog.ts:405
 
 ___
 
@@ -721,7 +769,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:391
+ts/nim/msglog.ts:441
 
 ___
 
@@ -756,7 +804,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:429
+ts/nim/msglog.ts:479
 
 ___
 
@@ -790,7 +838,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:463
+ts/nim/msglog.ts:513
 
 ___
 
@@ -824,7 +872,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:502
+ts/nim/msglog.ts:552
 
 ___
 
@@ -844,7 +892,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `del_session` | `boolean` | 是否删除所有会话列表项（即全部最近联系人）。    ture则删除，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSessionCommandRemoveAll事件（不会触发每个会话项的kNIMSessionCommandRemove事件）；    false则不删除，并将所有会话项的最后一条消息的状态kNIMSessionMsgStatus设置为已删除状态，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSession      CommandAllMsgDeleted事件（不会触发每个会话项的kNIMSessionCommandUpdate事件，避免频繁通知上层）。 |
+| `del_session` | `boolean` | 是否删除所有会话列表项（即全部最近联系人）。   ture则删除，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSessionCommandRemoveAll事件（不会触发每个会话项的kNIMSessionCommandRemove事件）；   false则不删除，并将所有会话项的最后一条消息的状态kNIMSessionMsgStatus设置为已删除状态，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSession     CommandAllMsgDeleted事件（不会触发每个会话项的kNIMSessionCommandUpdate事件，避免频繁通知上层）。 |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
 | `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
@@ -857,7 +905,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:543
+ts/nim/msglog.ts:593
 
 ___
 
@@ -893,7 +941,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:577
+ts/nim/msglog.ts:627
 
 ___
 
@@ -925,7 +973,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:618
+ts/nim/msglog.ts:668
 
 ___
 
@@ -960,7 +1008,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:646
+ts/nim/msglog.ts:696
 
 ___
 
@@ -994,7 +1042,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:674
+ts/nim/msglog.ts:724
 
 ___
 
@@ -1018,7 +1066,7 @@ boolean 是否被已读
 
 #### Defined in
 
-ts/nim/msglog.ts:689
+ts/nim/msglog.ts:739
 
 ___
 
@@ -1042,7 +1090,7 @@ boolean 是否已发送过
 
 #### Defined in
 
-ts/nim/msglog.ts:697
+ts/nim/msglog.ts:747
 
 ___
 
@@ -1075,7 +1123,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:712
+ts/nim/msglog.ts:762
 
 ___
 
@@ -1106,7 +1154,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/msglog.ts:737
+ts/nim/msglog.ts:787
 
 ___
 
@@ -1130,7 +1178,7 @@ boolean false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-ts/nim/msglog.ts:752
+ts/nim/msglog.ts:802
 
 ___
 
@@ -1154,7 +1202,7 @@ boolean false : 当前有导入/导出操作正在进行中
 
 #### Defined in
 
-ts/nim/msglog.ts:760
+ts/nim/msglog.ts:810
 
 ___
 
@@ -1172,7 +1220,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:767
+ts/nim/msglog.ts:817
 
 ___
 
@@ -1190,7 +1238,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:774
+ts/nim/msglog.ts:824
 
 ___
 
@@ -1223,7 +1271,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:789
+ts/nim/msglog.ts:839
 
 ___
 
@@ -1255,7 +1303,7 @@ void
 
 #### Defined in
 
-ts/nim/msglog.ts:814
+ts/nim/msglog.ts:864
 
 ___
 
@@ -1287,7 +1335,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:841
+ts/nim/msglog.ts:891
 
 ___
 
@@ -1318,7 +1366,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:861
+ts/nim/msglog.ts:911
 
 ___
 
@@ -1349,7 +1397,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:881
+ts/nim/msglog.ts:931
 
 ___
 
@@ -1381,7 +1429,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:902
+ts/nim/msglog.ts:952
 
 ___
 
@@ -1412,7 +1460,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/msglog.ts:926
+ts/nim/msglog.ts:976
 
 ## Properties
 
@@ -1422,7 +1470,7 @@ ts/nim/msglog.ts:926
 
 #### Defined in
 
-ts/nim/msglog.ts:50
+ts/nim/msglog.ts:53
 
 ## Constructors
 
@@ -1436,4 +1484,4 @@ EventEmitter&lt;NIMMsgLogEvents\&gt;.constructor
 
 #### Defined in
 
-ts/nim/msglog.ts:51
+ts/nim/msglog.ts:54

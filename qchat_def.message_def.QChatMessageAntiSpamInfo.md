@@ -24,7 +24,7 @@ QChatMessageAntiSpamInfo
 
 • `Optional` **use\_custom\_content**: `boolean`
 
-是否需要使用自定义反垃圾字段(即antiSpamContent), false:不需要, true:需要, 一般使用的情况是通用反垃圾转易盾
+是否需要使用自定义反垃圾字段(即antiSpamContent), false:不需要, true:需要
 
 #### Defined in
 
