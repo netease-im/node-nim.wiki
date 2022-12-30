@@ -25,7 +25,7 @@ NIMQChatServerUnreadInfo
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:178
+ts/qchat_def/server_def.ts:202
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:180
+ts/qchat_def/server_def.ts:204
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:182
+ts/qchat_def/server_def.ts:206
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:184
+ts/qchat_def/server_def.ts:208

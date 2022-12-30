@@ -15,6 +15,7 @@
 - [valid\_flag](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo#valid_flag)
 - [create\_time](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo#create_time)
 - [update\_time](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo#update_time)
+- [channel\_number](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo#channel_number)
 
 ## Properties
 
@@ -26,7 +27,7 @@ server id
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:80
+ts/qchat_def/channel_def.ts:83
 
 ___
 
@@ -38,7 +39,7 @@ category id
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:82
+ts/qchat_def/channel_def.ts:85
 
 ___
 
@@ -50,7 +51,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:84
+ts/qchat_def/channel_def.ts:87
 
 ___
 
@@ -62,7 +63,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:86
+ts/qchat_def/channel_def.ts:89
 
 ___
 
@@ -74,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:88
+ts/qchat_def/channel_def.ts:91
 
 ___
 
@@ -86,7 +87,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:90
+ts/qchat_def/channel_def.ts:93
 
 ___
 
@@ -98,7 +99,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:92
+ts/qchat_def/channel_def.ts:95
 
 ___
 
@@ -110,7 +111,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:94
+ts/qchat_def/channel_def.ts:97
 
 ___
 
@@ -122,4 +123,16 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:96
+ts/qchat_def/channel_def.ts:99
+
+___
+
+### channel\_number
+
+• `Optional` **channel\_number**: `number`
+
+频道数量
+
+#### Defined in
+
+ts/qchat_def/channel_def.ts:101

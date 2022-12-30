@@ -25,7 +25,7 @@ QChatChannelCategoryUpdateParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:590
+ts/qchat_def/channel_def.ts:616
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:592
+ts/qchat_def/channel_def.ts:618
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:594
+ts/qchat_def/channel_def.ts:620
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:596
+ts/qchat_def/channel_def.ts:622

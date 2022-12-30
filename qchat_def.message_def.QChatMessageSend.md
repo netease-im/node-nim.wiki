@@ -2,7 +2,7 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageSend
 
-**`Struct`**
+**`Interface`**
 
 QChatMessageSend 发送消息时指定的参数
 
@@ -13,6 +13,7 @@ QChatMessageSend 发送消息时指定的参数
 - [server\_id](../wiki/qchat_def.message_def.QChatMessageSend#server_id)
 - [channel\_id](../wiki/qchat_def.message_def.QChatMessageSend#channel_id)
 - [msg\_type](../wiki/qchat_def.message_def.QChatMessageSend#msg_type)
+- [msg\_sub\_type](../wiki/qchat_def.message_def.QChatMessageSend#msg_sub_type)
 - [msg\_body](../wiki/qchat_def.message_def.QChatMessageSend#msg_body)
 - [msg\_attach](../wiki/qchat_def.message_def.QChatMessageSend#msg_attach)
 - [msg\_ext](../wiki/qchat_def.message_def.QChatMessageSend#msg_ext)
@@ -70,6 +71,18 @@ ts/qchat_def/message_def.ts:80
 
 ___
 
+### msg\_sub\_type
+
+• `Optional` **msg\_sub\_type**: `number`
+
+可选，消息子类型
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:82
+
+___
+
 ### msg\_body
 
 • `Optional` **msg\_body**: `string`
@@ -78,7 +91,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:82
+ts/qchat_def/message_def.ts:84
 
 ___
 
@@ -90,7 +103,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:84
+ts/qchat_def/message_def.ts:86
 
 ___
 
@@ -102,7 +115,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:86
+ts/qchat_def/message_def.ts:88
 
 ___
 
@@ -114,7 +127,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:88
+ts/qchat_def/message_def.ts:90
 
 ___
 
@@ -126,7 +139,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:90
+ts/qchat_def/message_def.ts:92
 
 ___
 
@@ -138,7 +151,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:92
+ts/qchat_def/message_def.ts:94
 
 ___
 
@@ -150,7 +163,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:94
+ts/qchat_def/message_def.ts:96
 
 ___
 
@@ -162,7 +175,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:96
+ts/qchat_def/message_def.ts:98
 
 ___
 
@@ -174,7 +187,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:98
+ts/qchat_def/message_def.ts:100
 
 ___
 
@@ -186,7 +199,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:100
+ts/qchat_def/message_def.ts:102
 
 ___
 
@@ -198,7 +211,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:102
+ts/qchat_def/message_def.ts:104
 
 ___
 
@@ -210,7 +223,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:104
+ts/qchat_def/message_def.ts:106
 
 ___
 
@@ -222,7 +235,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:106
+ts/qchat_def/message_def.ts:108
 
 ___
 
@@ -234,7 +247,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:108
+ts/qchat_def/message_def.ts:110
 
 ___
 
@@ -246,7 +259,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:110
+ts/qchat_def/message_def.ts:112
 
 ___
 
@@ -258,7 +271,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:112
+ts/qchat_def/message_def.ts:114
 
 ___
 
@@ -270,7 +283,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:114
+ts/qchat_def/message_def.ts:116
 
 ___
 
@@ -282,4 +295,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:116
+ts/qchat_def/message_def.ts:118

@@ -10,22 +10,11 @@ QChatRemoveChannelCategoryMemberRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryMemberRoleParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryMemberRoleParam#server_id)
 - [category\_id](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryMemberRoleParam#category_id)
 - [accid](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryMemberRoleParam#accid)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:503
-
-___
 
 ### server\_id
 
@@ -33,7 +22,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:504
+ts/qchat_def/role_def.ts:534
 
 ___
 
@@ -43,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:505
+ts/qchat_def/role_def.ts:535
 
 ___
 
@@ -53,4 +42,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:506
+ts/qchat_def/role_def.ts:536

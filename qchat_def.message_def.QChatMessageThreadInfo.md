@@ -2,7 +2,7 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageThreadInfo
 
-**`Struct`**
+**`Interface`**
 
 QChatMessageThreadInfo thread 消息结构信息
 

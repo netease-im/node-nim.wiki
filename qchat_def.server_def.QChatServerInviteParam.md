@@ -25,7 +25,7 @@ QChatServerInviteParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:331
+ts/qchat_def/server_def.ts:377
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:333
+ts/qchat_def/server_def.ts:379
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:335
+ts/qchat_def/server_def.ts:381
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:337
+ts/qchat_def/server_def.ts:383

@@ -10,23 +10,12 @@ QChatGetRolesByAccidParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatGetRolesByAccidParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatGetRolesByAccidParam#server_id)
 - [accid](../wiki/qchat_def.role_def.QChatGetRolesByAccidParam#accid)
 - [timestamp](../wiki/qchat_def.role_def.QChatGetRolesByAccidParam#timestamp)
 - [limit](../wiki/qchat_def.role_def.QChatGetRolesByAccidParam#limit)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatGetRolesByMemberIdCallback`](../wiki/qchat_def.role_def#qchatgetrolesbymemberidcallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:381
-
-___
 
 ### server\_id
 
@@ -36,7 +25,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:383
+ts/qchat_def/role_def.ts:400
 
 ___
 
@@ -48,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:385
+ts/qchat_def/role_def.ts:402
 
 ___
 
@@ -60,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:387
+ts/qchat_def/role_def.ts:404
 
 ___
 
@@ -72,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:389
+ts/qchat_def/role_def.ts:406

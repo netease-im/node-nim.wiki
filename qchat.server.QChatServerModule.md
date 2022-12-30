@@ -26,7 +26,10 @@
 - [createServer](../wiki/qchat.server.QChatServerModule#createserver)
 - [deleteServer](../wiki/qchat.server.QChatServerModule#deleteserver)
 - [updateServer](../wiki/qchat.server.QChatServerModule#updateserver)
+- [enterAsVisitor](../wiki/qchat.server.QChatServerModule#enterasvisitor)
+- [leaveAsVisitor](../wiki/qchat.server.QChatServerModule#leaveasvisitor)
 - [subscribe](../wiki/qchat.server.QChatServerModule#subscribe)
+- [subscribeAsVisitor](../wiki/qchat.server.QChatServerModule#subscribeasvisitor)
 - [subscribeAllChannel](../wiki/qchat.server.QChatServerModule#subscribeallchannel)
 - [markRead](../wiki/qchat.server.QChatServerModule#markread)
 - [getServers](../wiki/qchat.server.QChatServerModule#getservers)
@@ -380,7 +383,7 @@ ___
 
 #### Defined in
 
-ts/qchat/server.ts:75
+ts/qchat/server.ts:81
 
 ___
 
@@ -408,7 +411,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:83
+ts/qchat/server.ts:89
 
 ___
 
@@ -436,7 +439,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:102
+ts/qchat/server.ts:104
 
 ___
 
@@ -464,7 +467,63 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:121
+ts/qchat/server.ts:119
+
+___
+
+### enterAsVisitor
+
+▸ **enterAsVisitor**(`param`): `Promise`<[`QChatServerEnterAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp)\>
+
+**`Fn`**
+
+enterAsVisitor(param: QChatServerEnterAsVisitorParam)
+以游客身份进入服务器
+@param[in] param 接口参数
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`QChatServerEnterAsVisitorParam`](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorParam) |
+
+#### Returns
+
+`Promise`<[`QChatServerEnterAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp)\>
+
+void
+
+#### Defined in
+
+ts/qchat/server.ts:134
+
+___
+
+### leaveAsVisitor
+
+▸ **leaveAsVisitor**(`param`): `Promise`<[`QChatServerLeaveAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp)\>
+
+**`Fn`**
+
+leaveAsVisitor(param: QChatServerLeaveAsVisitorParam)
+以游客身份离开服务器
+@param[in] param 接口参数
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`QChatServerLeaveAsVisitorParam`](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorParam) |
+
+#### Returns
+
+`Promise`<[`QChatServerLeaveAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp)\>
+
+void
+
+#### Defined in
+
+ts/qchat/server.ts:149
 
 ___
 
@@ -492,7 +551,35 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:140
+ts/qchat/server.ts:164
+
+___
+
+### subscribeAsVisitor
+
+▸ **subscribeAsVisitor**(`param`): `Promise`<[`QChatServerSubscribeAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorResp)\>
+
+**`Fn`**
+
+subscribeAsVisitor(param: QChatServerSubscribeAsVisitorParam)
+以游客模式订阅服务器下的系统通知消息
+@param[in] param 接口参数
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`QChatServerSubscribeAsVisitorParam`](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorParam) |
+
+#### Returns
+
+`Promise`<[`QChatServerSubscribeAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorResp)\>
+
+void
+
+#### Defined in
+
+ts/qchat/server.ts:179
 
 ___
 
@@ -520,7 +607,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:159
+ts/qchat/server.ts:194
 
 ___
 
@@ -548,7 +635,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:178
+ts/qchat/server.ts:209
 
 ___
 
@@ -576,7 +663,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:197
+ts/qchat/server.ts:224
 
 ___
 
@@ -604,7 +691,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:216
+ts/qchat/server.ts:239
 
 ___
 
@@ -632,7 +719,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:235
+ts/qchat/server.ts:254
 
 ___
 
@@ -660,7 +747,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:254
+ts/qchat/server.ts:269
 
 ___
 
@@ -688,7 +775,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:273
+ts/qchat/server.ts:284
 
 ___
 
@@ -716,7 +803,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:292
+ts/qchat/server.ts:299
 
 ___
 
@@ -744,7 +831,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:311
+ts/qchat/server.ts:314
 
 ___
 
@@ -772,7 +859,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:330
+ts/qchat/server.ts:329
 
 ___
 
@@ -800,7 +887,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:349
+ts/qchat/server.ts:344
 
 ___
 
@@ -828,7 +915,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:368
+ts/qchat/server.ts:359
 
 ___
 
@@ -856,7 +943,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:387
+ts/qchat/server.ts:374
 
 ___
 
@@ -884,7 +971,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:406
+ts/qchat/server.ts:389
 
 ___
 
@@ -912,7 +999,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:425
+ts/qchat/server.ts:404
 
 ___
 
@@ -940,7 +1027,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:444
+ts/qchat/server.ts:419
 
 ___
 
@@ -968,7 +1055,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:463
+ts/qchat/server.ts:434
 
 ___
 
@@ -996,7 +1083,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:482
+ts/qchat/server.ts:449
 
 ___
 
@@ -1024,7 +1111,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:501
+ts/qchat/server.ts:464
 
 ___
 
@@ -1052,7 +1139,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:520
+ts/qchat/server.ts:479
 
 ___
 
@@ -1080,7 +1167,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:539
+ts/qchat/server.ts:494
 
 ___
 
@@ -1108,7 +1195,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:558
+ts/qchat/server.ts:509
 
 ___
 
@@ -1136,7 +1223,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:577
+ts/qchat/server.ts:524
 
 ___
 
@@ -1164,7 +1251,7 @@ void
 
 #### Defined in
 
-ts/qchat/server.ts:596
+ts/qchat/server.ts:539
 
 ## Properties
 
@@ -1174,7 +1261,7 @@ ts/qchat/server.ts:596
 
 #### Defined in
 
-ts/qchat/server.ts:69
+ts/qchat/server.ts:75
 
 ## Constructors
 
@@ -1188,4 +1275,4 @@ EventEmitter&lt;QChatServerEvents\&gt;.constructor
 
 #### Defined in
 
-ts/qchat/server.ts:70
+ts/qchat/server.ts:76

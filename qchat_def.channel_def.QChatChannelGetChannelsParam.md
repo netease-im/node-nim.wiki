@@ -22,4 +22,4 @@ QChatChannelGetChannelsParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:406
+ts/qchat_def/channel_def.ts:432

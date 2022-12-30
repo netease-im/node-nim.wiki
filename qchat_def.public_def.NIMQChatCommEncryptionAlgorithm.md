@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:406
+ts/qchat_def/public_def.ts:419
 
 ___
 
@@ -31,7 +31,7 @@ RC4 加密
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:408
+ts/qchat_def/public_def.ts:421
 
 ___
 
@@ -43,7 +43,7 @@ AES128 加密
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:410
+ts/qchat_def/public_def.ts:423
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:411
+ts/qchat_def/public_def.ts:424

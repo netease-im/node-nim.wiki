@@ -10,6 +10,7 @@
 - [QChatChannelRTCInfo](../wiki/qchat_def.channel_def.QChatChannelRTCInfo)
 - [QChatChannelCategoryInfo](../wiki/qchat_def.channel_def.QChatChannelCategoryInfo)
 - [QChatChannelSubscribeResp](../wiki/qchat_def.channel_def.QChatChannelSubscribeResp)
+- [QChatChannelSubscribeAsVisitorResp](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorResp)
 - [QChatChannelQueryUnreadInfoResp](../wiki/qchat_def.channel_def.QChatChannelQueryUnreadInfoResp)
 - [QChatChannelCreateResp](../wiki/qchat_def.channel_def.QChatChannelCreateResp)
 - [QChatChannelGetChannelsResp](../wiki/qchat_def.channel_def.QChatChannelGetChannelsResp)
@@ -29,6 +30,7 @@
 - [QChatChannelGetRTCInfoResp](../wiki/qchat_def.channel_def.QChatChannelGetRTCInfoResp)
 - [QChatChannelGetRTCOnlineMembersResp](../wiki/qchat_def.channel_def.QChatChannelGetRTCOnlineMembersResp)
 - [QChatChannelSubscribeParam](../wiki/qchat_def.channel_def.QChatChannelSubscribeParam)
+- [QChatChannelSubscribeAsVisitorParam](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorParam)
 - [QChatChannelQueryUnreadInfoParam](../wiki/qchat_def.channel_def.QChatChannelQueryUnreadInfoParam)
 - [QChatChannelCreateParam](../wiki/qchat_def.channel_def.QChatChannelCreateParam)
 - [QChatChannelDeleteParam](../wiki/qchat_def.channel_def.QChatChannelDeleteParam)
@@ -87,6 +89,7 @@
 - [ChannelGetMembersPageCallback](../wiki/qchat_def.channel_def#channelgetmemberspagecallback)
 - [ChannelQueryUnreadInfoCallback](../wiki/qchat_def.channel_def#channelqueryunreadinfocallback)
 - [ChannelSubscribeCallback](../wiki/qchat_def.channel_def#channelsubscribecallback)
+- [ChannelSubscribeAsVisitorCallback](../wiki/qchat_def.channel_def#channelsubscribeasvisitorcallback)
 - [UpdateWhiteBlackRoleCallback](../wiki/qchat_def.channel_def#updatewhiteblackrolecallback)
 - [UpdateWhiteBlackMembersCallback](../wiki/qchat_def.channel_def#updatewhiteblackmemberscallback)
 - [GetWhiteBlackRolesPageCallback](../wiki/qchat_def.channel_def#getwhiteblackrolespagecallback)
@@ -119,7 +122,7 @@
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:120
+ts/qchat_def/channel_def.ts:132
 
 ___
 
@@ -129,7 +132,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:122
+ts/qchat_def/channel_def.ts:134
 
 ___
 
@@ -139,7 +142,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:124
+ts/qchat_def/channel_def.ts:136
 
 ___
 
@@ -149,7 +152,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:147
+ts/qchat_def/channel_def.ts:159
 
 ___
 
@@ -159,7 +162,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:148
+ts/qchat_def/channel_def.ts:160
 
 ___
 
@@ -169,7 +172,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:181
+ts/qchat_def/channel_def.ts:193
 
 ___
 
@@ -179,7 +182,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:182
+ts/qchat_def/channel_def.ts:194
 
 ___
 
@@ -189,7 +192,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:183
+ts/qchat_def/channel_def.ts:195
 
 ___
 
@@ -199,7 +202,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:192
+ts/qchat_def/channel_def.ts:204
 
 ___
 
@@ -209,7 +212,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:194
+ts/qchat_def/channel_def.ts:206
 
 ___
 
@@ -219,7 +222,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:212
+ts/qchat_def/channel_def.ts:224
 
 ___
 
@@ -229,7 +232,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:214
+ts/qchat_def/channel_def.ts:226
 
 ___
 
@@ -239,7 +242,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:232
+ts/qchat_def/channel_def.ts:244
 
 ___
 
@@ -249,7 +252,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:250
+ts/qchat_def/channel_def.ts:262
 
 ___
 
@@ -275,7 +278,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:267
+ts/qchat_def/channel_def.ts:279
 
 ___
 
@@ -301,7 +304,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:269
+ts/qchat_def/channel_def.ts:281
 
 ___
 
@@ -327,7 +330,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:271
+ts/qchat_def/channel_def.ts:283
 
 ___
 
@@ -353,7 +356,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:273
+ts/qchat_def/channel_def.ts:285
 
 ___
 
@@ -379,7 +382,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:275
+ts/qchat_def/channel_def.ts:287
 
 ___
 
@@ -405,7 +408,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:277
+ts/qchat_def/channel_def.ts:289
 
 ___
 
@@ -431,7 +434,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:279
+ts/qchat_def/channel_def.ts:291
 
 ___
 
@@ -457,7 +460,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:281
+ts/qchat_def/channel_def.ts:293
 
 ___
 
@@ -483,7 +486,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:283
+ts/qchat_def/channel_def.ts:295
 
 ___
 
@@ -509,7 +512,33 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:285
+ts/qchat_def/channel_def.ts:297
+
+___
+
+### ChannelSubscribeAsVisitorCallback
+
+Ƭ **ChannelSubscribeAsVisitorCallback**: (`resp`: [`QChatChannelSubscribeAsVisitorResp`](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+订阅回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatChannelSubscribeAsVisitorResp`](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/channel_def.ts:299
 
 ___
 
@@ -535,7 +564,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:287
+ts/qchat_def/channel_def.ts:301
 
 ___
 
@@ -561,7 +590,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:289
+ts/qchat_def/channel_def.ts:303
 
 ___
 
@@ -587,7 +616,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:291
+ts/qchat_def/channel_def.ts:305
 
 ___
 
@@ -613,7 +642,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:293
+ts/qchat_def/channel_def.ts:307
 
 ___
 
@@ -639,7 +668,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:295
+ts/qchat_def/channel_def.ts:309
 
 ___
 
@@ -665,7 +694,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:297
+ts/qchat_def/channel_def.ts:311
 
 ___
 
@@ -677,7 +706,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:299
+ts/qchat_def/channel_def.ts:313
 
 ___
 
@@ -689,7 +718,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:301
+ts/qchat_def/channel_def.ts:315
 
 ___
 
@@ -715,7 +744,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:303
+ts/qchat_def/channel_def.ts:317
 
 ___
 
@@ -741,7 +770,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:305
+ts/qchat_def/channel_def.ts:319
 
 ___
 
@@ -767,7 +796,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:307
+ts/qchat_def/channel_def.ts:321
 
 ___
 
@@ -793,7 +822,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:309
+ts/qchat_def/channel_def.ts:323
 
 ___
 
@@ -819,7 +848,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:311
+ts/qchat_def/channel_def.ts:325
 
 ___
 
@@ -845,7 +874,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:313
+ts/qchat_def/channel_def.ts:327
 
 ___
 
@@ -871,7 +900,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:315
+ts/qchat_def/channel_def.ts:329
 
 ___
 
@@ -897,7 +926,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:317
+ts/qchat_def/channel_def.ts:331
 
 ___
 
@@ -923,7 +952,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:319
+ts/qchat_def/channel_def.ts:333
 
 ___
 
@@ -949,7 +978,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:321
+ts/qchat_def/channel_def.ts:335
 
 ___
 
@@ -975,7 +1004,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:323
+ts/qchat_def/channel_def.ts:337
 
 ___
 
@@ -1001,7 +1030,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:325
+ts/qchat_def/channel_def.ts:339
 
 ___
 
@@ -1027,7 +1056,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:327
+ts/qchat_def/channel_def.ts:341
 
 ___
 
@@ -1053,7 +1082,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:329
+ts/qchat_def/channel_def.ts:343
 
 ___
 
@@ -1079,4 +1108,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:331
+ts/qchat_def/channel_def.ts:345

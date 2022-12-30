@@ -26,7 +26,7 @@ QChatChannelUpdateWhiteBlackRoleParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:440
+ts/qchat_def/channel_def.ts:466
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:442
+ts/qchat_def/channel_def.ts:468
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:444
+ts/qchat_def/channel_def.ts:470
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:446
+ts/qchat_def/channel_def.ts:472
 
 ___
 
@@ -74,4 +74,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:448
+ts/qchat_def/channel_def.ts:474

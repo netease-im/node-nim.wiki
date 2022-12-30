@@ -24,7 +24,7 @@ QChatMessageSearchPageResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:365
+ts/qchat_def/message_def.ts:369
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:367
+ts/qchat_def/message_def.ts:371
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:369
+ts/qchat_def/message_def.ts:373

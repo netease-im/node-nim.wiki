@@ -28,7 +28,7 @@ QChatGetMessagesParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:453
+ts/qchat_def/message_def.ts:472
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:455
+ts/qchat_def/message_def.ts:474
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:457
+ts/qchat_def/message_def.ts:476
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:459
+ts/qchat_def/message_def.ts:478
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:461
+ts/qchat_def/message_def.ts:480
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:463
+ts/qchat_def/message_def.ts:482
 
 ___
 
@@ -100,4 +100,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:465
+ts/qchat_def/message_def.ts:484

@@ -357,7 +357,7 @@ ___
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:34
+ts/nim/subscribe_event.ts:32
 
 ___
 
@@ -393,7 +393,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:52
+ts/nim/subscribe_event.ts:50
 
 ___
 
@@ -430,7 +430,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:82
+ts/nim/subscribe_event.ts:80
 
 ___
 
@@ -465,7 +465,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:124
+ts/nim/subscribe_event.ts:122
 
 ___
 
@@ -499,7 +499,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:161
+ts/nim/subscribe_event.ts:159
 
 ___
 
@@ -534,7 +534,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:193
+ts/nim/subscribe_event.ts:191
 
 ## Properties
 
@@ -544,7 +544,7 @@ ts/nim/subscribe_event.ts:193
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:27
+ts/nim/subscribe_event.ts:25
 
 ## Constructors
 
@@ -558,4 +558,4 @@ EventEmitter&lt;NIMSubscribeEventEvents\&gt;.constructor
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:28
+ts/nim/subscribe_event.ts:26

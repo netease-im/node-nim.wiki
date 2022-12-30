@@ -469,7 +469,7 @@ void
 
 #### Defined in
 
-ts/qchat/instance.ts:77
+ts/qchat/instance.ts:73
 
 ___
 
@@ -497,7 +497,7 @@ void
 
 #### Defined in
 
-ts/qchat/instance.ts:96
+ts/qchat/instance.ts:88
 
 ## Properties
 

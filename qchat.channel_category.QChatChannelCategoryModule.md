@@ -420,7 +420,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:66
+ts/qchat/channel_category.ts:62
 
 ___
 
@@ -448,7 +448,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:85
+ts/qchat/channel_category.ts:77
 
 ___
 
@@ -476,7 +476,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:104
+ts/qchat/channel_category.ts:92
 
 ___
 
@@ -504,7 +504,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:123
+ts/qchat/channel_category.ts:107
 
 ___
 
@@ -532,7 +532,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:142
+ts/qchat/channel_category.ts:122
 
 ___
 
@@ -560,7 +560,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:161
+ts/qchat/channel_category.ts:137
 
 ___
 
@@ -588,7 +588,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:180
+ts/qchat/channel_category.ts:152
 
 ___
 
@@ -616,7 +616,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:201
+ts/qchat/channel_category.ts:169
 
 ___
 
@@ -644,7 +644,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:220
+ts/qchat/channel_category.ts:184
 
 ___
 
@@ -672,7 +672,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:239
+ts/qchat/channel_category.ts:199
 
 ___
 
@@ -700,7 +700,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel_category.ts:260
+ts/qchat/channel_category.ts:216
 
 ## Properties
 

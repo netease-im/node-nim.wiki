@@ -400,6 +400,7 @@
 - [QChatChannelRTCInfo](../wiki/node-nim#qchatchannelrtcinfo)
 - [QChatChannelCategoryInfo](../wiki/node-nim#qchatchannelcategoryinfo)
 - [QChatChannelSubscribeResp](../wiki/node-nim#qchatchannelsubscriberesp)
+- [QChatChannelSubscribeAsVisitorResp](../wiki/node-nim#qchatchannelsubscribeasvisitorresp)
 - [QChatChannelQueryUnreadInfoResp](../wiki/node-nim#qchatchannelqueryunreadinforesp)
 - [QChatChannelCreateResp](../wiki/node-nim#qchatchannelcreateresp)
 - [QChatChannelDeleteResp](../wiki/node-nim#qchatchanneldeleteresp)
@@ -442,6 +443,7 @@
 - [ChannelGetMembersPageCallback](../wiki/node-nim#channelgetmemberspagecallback)
 - [ChannelQueryUnreadInfoCallback](../wiki/node-nim#channelqueryunreadinfocallback)
 - [ChannelSubscribeCallback](../wiki/node-nim#channelsubscribecallback)
+- [ChannelSubscribeAsVisitorCallback](../wiki/node-nim#channelsubscribeasvisitorcallback)
 - [UpdateWhiteBlackRoleCallback](../wiki/node-nim#updatewhiteblackrolecallback)
 - [UpdateWhiteBlackMembersCallback](../wiki/node-nim#updatewhiteblackmemberscallback)
 - [GetWhiteBlackRolesPageCallback](../wiki/node-nim#getwhiteblackrolespagecallback)
@@ -466,6 +468,7 @@
 - [ChannelGetRTCInfoCallback](../wiki/node-nim#channelgetrtcinfocallback)
 - [ChannelGetRTCOnlineMembersCallback](../wiki/node-nim#channelgetrtconlinememberscallback)
 - [QChatChannelSubscribeParam](../wiki/node-nim#qchatchannelsubscribeparam)
+- [QChatChannelSubscribeAsVisitorParam](../wiki/node-nim#qchatchannelsubscribeasvisitorparam)
 - [QChatChannelQueryUnreadInfoParam](../wiki/node-nim#qchatchannelqueryunreadinfoparam)
 - [QChatChannelCreateParam](../wiki/node-nim#qchatchannelcreateparam)
 - [QChatChannelDeleteParam](../wiki/node-nim#qchatchanneldeleteparam)
@@ -552,6 +555,8 @@
 - [QChatQuickCommentInfo](../wiki/node-nim#qchatquickcommentinfo)
 - [QChatGetQuickCommentsResp](../wiki/node-nim#qchatgetquickcommentsresp)
 - [QChatMessageSearchPageResp](../wiki/node-nim#qchatmessagesearchpageresp)
+- [QChatGetMentionedMeMessagesResp](../wiki/node-nim#qchatgetmentionedmemessagesresp)
+- [QChatAreMentionedMeMessagesResp](../wiki/node-nim#qchatarementionedmemessagesresp)
 - [RecvMsgCallback](../wiki/node-nim#recvmsgcallback)
 - [SendMsgCallback](../wiki/node-nim#sendmsgcallback)
 - [UpdateMsgCallback](../wiki/node-nim#updatemsgcallback)
@@ -568,6 +573,8 @@
 - [QuickCommentCallback](../wiki/node-nim#quickcommentcallback)
 - [GetQuickCommentsCallback](../wiki/node-nim#getquickcommentscallback)
 - [MessageSearchPageCallback](../wiki/node-nim#messagesearchpagecallback)
+- [GetMentionedMeMessagesCallback](../wiki/node-nim#getmentionedmemessagescallback)
+- [AreMentionedMeMessagesCallback](../wiki/node-nim#arementionedmemessagescallback)
 - [QChatSendMessageParam](../wiki/node-nim#qchatsendmessageparam)
 - [QChatUpdateMessageParam](../wiki/node-nim#qchatupdatemessageparam)
 - [QChatRevokeMessageParam](../wiki/node-nim#qchatrevokemessageparam)
@@ -581,6 +588,8 @@
 - [QChatGetMessageHistoryByIdsParam](../wiki/node-nim#qchatgetmessagehistorybyidsparam)
 - [QChatGetReferMessagesParam](../wiki/node-nim#qchatgetrefermessagesparam)
 - [QChatGetThreadMessagesParam](../wiki/node-nim#qchatgetthreadmessagesparam)
+- [QChatGetMentionedMeMessagesParam](../wiki/node-nim#qchatgetmentionedmemessagesparam)
+- [QChatAreMentionedMeMessagesParam](../wiki/node-nim#qchatarementionedmemessagesparam)
 - [QChatAddQuickCommentParam](../wiki/node-nim#qchataddquickcommentparam)
 - [QChatRemoveQuickCommentParam](../wiki/node-nim#qchatremovequickcommentparam)
 - [QChatGetThreadRootMessagesMetaParam](../wiki/node-nim#qchatgetthreadrootmessagesmetaparam)
@@ -684,6 +693,8 @@
 - [QChatServerUpdateResp](../wiki/node-nim#qchatserverupdateresp)
 - [QChatServerGetServersResp](../wiki/node-nim#qchatservergetserversresp)
 - [QChatServerGetServersPageResp](../wiki/node-nim#qchatservergetserverspageresp)
+- [QChatServerEnterAsVisitorResp](../wiki/node-nim#qchatserverenterasvisitorresp)
+- [QChatServerLeaveAsVisitorResp](../wiki/node-nim#qchatserverleaveasvisitorresp)
 - [QChatServerInviteResp](../wiki/node-nim#qchatserverinviteresp)
 - [QChatServerAcceptInviteResp](../wiki/node-nim#qchatserveracceptinviteresp)
 - [QChatServerRejectInviteResp](../wiki/node-nim#qchatserverrejectinviteresp)
@@ -696,6 +707,7 @@
 - [QChatServerGetMembersResp](../wiki/node-nim#qchatservergetmembersresp)
 - [QChatServerGetMembersPageResp](../wiki/node-nim#qchatservergetmemberspageresp)
 - [QChatServerSubscribeResp](../wiki/node-nim#qchatserversubscriberesp)
+- [QChatServerSubscribeAsVisitorResp](../wiki/node-nim#qchatserversubscribeasvisitorresp)
 - [QChatServerSubscribeAllChannelResp](../wiki/node-nim#qchatserversubscribeallchannelresp)
 - [QChatServerMarkReadResp](../wiki/node-nim#qchatservermarkreadresp)
 - [QChatServerBanMemberResp](../wiki/node-nim#qchatserverbanmemberresp)
@@ -714,6 +726,8 @@
 - [ServerCreateCallback](../wiki/node-nim#servercreatecallback)
 - [ServerRemoveCallback](../wiki/node-nim#serverremovecallback)
 - [ServerUpdateCallback](../wiki/node-nim#serverupdatecallback)
+- [EnterAsVisitorCallback](../wiki/node-nim#enterasvisitorcallback)
+- [LeaveAsVisitorCallback](../wiki/node-nim#leaveasvisitorcallback)
 - [GetServersCallback](../wiki/node-nim#getserverscallback)
 - [GetServersPageCallback](../wiki/node-nim#getserverspagecallback)
 - [ServerInviteCallback](../wiki/node-nim#serverinvitecallback)
@@ -728,6 +742,7 @@
 - [ServerGetMembersCallback](../wiki/node-nim#servergetmemberscallback)
 - [ServerGetMembersPageCallback](../wiki/node-nim#servergetmemberspagecallback)
 - [ServerSubscribeCallback](../wiki/node-nim#serversubscribecallback)
+- [ServerSubscribeAsVisitorCallback](../wiki/node-nim#serversubscribeasvisitorcallback)
 - [ServerBanMemberCallback](../wiki/node-nim#serverbanmembercallback)
 - [ServerUnbanMemberCallback](../wiki/node-nim#serverunbanmembercallback)
 - [ServerGetBannedMembersPageCallback](../wiki/node-nim#servergetbannedmemberspagecallback)
@@ -741,6 +756,8 @@
 - [ServerSubscribeAllChannelCallback](../wiki/node-nim#serversubscribeallchannelcallback)
 - [QChatServerCreateParam](../wiki/node-nim#qchatservercreateparam)
 - [QChatServerDeleteParam](../wiki/node-nim#qchatserverdeleteparam)
+- [QChatServerEnterAsVisitorParam](../wiki/node-nim#qchatserverenterasvisitorparam)
+- [QChatServerLeaveAsVisitorParam](../wiki/node-nim#qchatserverleaveasvisitorparam)
 - [QChatServerUpdateParam](../wiki/node-nim#qchatserverupdateparam)
 - [QChatServerGetServersParam](../wiki/node-nim#qchatservergetserversparam)
 - [QChatServerGetServersPageParam](../wiki/node-nim#qchatservergetserverspageparam)
@@ -757,6 +774,7 @@
 - [QChatServerGetMembersParam](../wiki/node-nim#qchatservergetmembersparam)
 - [QChatServerGetMembersPageParam](../wiki/node-nim#qchatservergetmemberspageparam)
 - [QChatServerSubscribeParam](../wiki/node-nim#qchatserversubscribeparam)
+- [QChatServerSubscribeAsVisitorParam](../wiki/node-nim#qchatserversubscribeasvisitorparam)
 - [QChatServerBanMemberParam](../wiki/node-nim#qchatserverbanmemberparam)
 - [QChatServerUnbanMemberParam](../wiki/node-nim#qchatserverunbanmemberparam)
 - [QChatServerGetBannedMembersPageParam](../wiki/node-nim#qchatservergetbannedmemberspageparam)
@@ -791,6 +809,12 @@
 - [QChatMarkSystemNotificationsReadParam](../wiki/node-nim#qchatmarksystemnotificationsreadparam)
 - [QChatRegRecvTypingEventCbParam](../wiki/node-nim#qchatregrecvtypingeventcbparam)
 - [QChatSendTypingEventParam](../wiki/node-nim#qchatsendtypingeventparam)
+
+### Classes
+
+- [NIM](../wiki/node-nim.NIM)
+- [ChatRoom](../wiki/node-nim.ChatRoom)
+- [QChat](../wiki/node-nim.QChat)
 
 ## References
 
@@ -3170,6 +3194,12 @@ Re-exports [QChatChannelSubscribeResp](../wiki/qchat_def.channel_def.QChatChanne
 
 ___
 
+### QChatChannelSubscribeAsVisitorResp
+
+Re-exports [QChatChannelSubscribeAsVisitorResp](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorResp)
+
+___
+
 ### QChatChannelQueryUnreadInfoResp
 
 Re-exports [QChatChannelQueryUnreadInfoResp](../wiki/qchat_def.channel_def.QChatChannelQueryUnreadInfoResp)
@@ -3422,6 +3452,12 @@ Re-exports [ChannelSubscribeCallback](../wiki/qchat_def.channel_def#channelsubsc
 
 ___
 
+### ChannelSubscribeAsVisitorCallback
+
+Re-exports [ChannelSubscribeAsVisitorCallback](../wiki/qchat_def.channel_def#channelsubscribeasvisitorcallback)
+
+___
+
 ### UpdateWhiteBlackRoleCallback
 
 Re-exports [UpdateWhiteBlackRoleCallback](../wiki/qchat_def.channel_def#updatewhiteblackrolecallback)
@@ -3563,6 +3599,12 @@ ___
 ### QChatChannelSubscribeParam
 
 Re-exports [QChatChannelSubscribeParam](../wiki/qchat_def.channel_def.QChatChannelSubscribeParam)
+
+___
+
+### QChatChannelSubscribeAsVisitorParam
+
+Re-exports [QChatChannelSubscribeAsVisitorParam](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorParam)
 
 ___
 
@@ -4082,6 +4124,18 @@ Re-exports [QChatMessageSearchPageResp](../wiki/qchat_def.message_def.QChatMessa
 
 ___
 
+### QChatGetMentionedMeMessagesResp
+
+Re-exports [QChatGetMentionedMeMessagesResp](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp)
+
+___
+
+### QChatAreMentionedMeMessagesResp
+
+Re-exports [QChatAreMentionedMeMessagesResp](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp)
+
+___
+
 ### RecvMsgCallback
 
 Re-exports [RecvMsgCallback](../wiki/qchat_def.message_def#recvmsgcallback)
@@ -4178,6 +4232,18 @@ Re-exports [MessageSearchPageCallback](../wiki/qchat_def.message_def#messagesear
 
 ___
 
+### GetMentionedMeMessagesCallback
+
+Re-exports [GetMentionedMeMessagesCallback](../wiki/qchat_def.message_def#getmentionedmemessagescallback)
+
+___
+
+### AreMentionedMeMessagesCallback
+
+Re-exports [AreMentionedMeMessagesCallback](../wiki/qchat_def.message_def#arementionedmemessagescallback)
+
+___
+
 ### QChatSendMessageParam
 
 Re-exports [QChatSendMessageParam](../wiki/qchat_def.message_def.QChatSendMessageParam)
@@ -4253,6 +4319,18 @@ ___
 ### QChatGetThreadMessagesParam
 
 Re-exports [QChatGetThreadMessagesParam](../wiki/qchat_def.message_def.QChatGetThreadMessagesParam)
+
+___
+
+### QChatGetMentionedMeMessagesParam
+
+Re-exports [QChatGetMentionedMeMessagesParam](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam)
+
+___
+
+### QChatAreMentionedMeMessagesParam
+
+Re-exports [QChatAreMentionedMeMessagesParam](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesParam)
 
 ___
 
@@ -4874,6 +4952,18 @@ Re-exports [QChatServerGetServersPageResp](../wiki/qchat_def.server_def.QChatSer
 
 ___
 
+### QChatServerEnterAsVisitorResp
+
+Re-exports [QChatServerEnterAsVisitorResp](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp)
+
+___
+
+### QChatServerLeaveAsVisitorResp
+
+Re-exports [QChatServerLeaveAsVisitorResp](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp)
+
+___
+
 ### QChatServerInviteResp
 
 Re-exports [QChatServerInviteResp](../wiki/qchat_def.server_def.QChatServerInviteResp)
@@ -4943,6 +5033,12 @@ ___
 ### QChatServerSubscribeResp
 
 Re-exports [QChatServerSubscribeResp](../wiki/qchat_def.server_def.QChatServerSubscribeResp)
+
+___
+
+### QChatServerSubscribeAsVisitorResp
+
+Re-exports [QChatServerSubscribeAsVisitorResp](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorResp)
 
 ___
 
@@ -5054,6 +5150,18 @@ Re-exports [ServerUpdateCallback](../wiki/qchat_def.server_def#serverupdatecallb
 
 ___
 
+### EnterAsVisitorCallback
+
+Re-exports [EnterAsVisitorCallback](../wiki/qchat_def.server_def#enterasvisitorcallback)
+
+___
+
+### LeaveAsVisitorCallback
+
+Re-exports [LeaveAsVisitorCallback](../wiki/qchat_def.server_def#leaveasvisitorcallback)
+
+___
+
 ### GetServersCallback
 
 Re-exports [GetServersCallback](../wiki/qchat_def.server_def#getserverscallback)
@@ -5138,6 +5246,12 @@ Re-exports [ServerSubscribeCallback](../wiki/qchat_def.server_def#serversubscrib
 
 ___
 
+### ServerSubscribeAsVisitorCallback
+
+Re-exports [ServerSubscribeAsVisitorCallback](../wiki/qchat_def.server_def#serversubscribeasvisitorcallback)
+
+___
+
 ### ServerBanMemberCallback
 
 Re-exports [ServerBanMemberCallback](../wiki/qchat_def.server_def#serverbanmembercallback)
@@ -5213,6 +5327,18 @@ ___
 ### QChatServerDeleteParam
 
 Re-exports [QChatServerDeleteParam](../wiki/qchat_def.server_def.QChatServerDeleteParam)
+
+___
+
+### QChatServerEnterAsVisitorParam
+
+Re-exports [QChatServerEnterAsVisitorParam](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorParam)
+
+___
+
+### QChatServerLeaveAsVisitorParam
+
+Re-exports [QChatServerLeaveAsVisitorParam](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorParam)
 
 ___
 
@@ -5309,6 +5435,12 @@ ___
 ### QChatServerSubscribeParam
 
 Re-exports [QChatServerSubscribeParam](../wiki/qchat_def.server_def.QChatServerSubscribeParam)
+
+___
+
+### QChatServerSubscribeAsVisitorParam
+
+Re-exports [QChatServerSubscribeAsVisitorParam](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorParam)
 
 ___
 

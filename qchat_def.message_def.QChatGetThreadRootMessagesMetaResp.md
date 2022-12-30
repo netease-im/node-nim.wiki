@@ -23,7 +23,7 @@ QChatGetThreadRootMessagesMetaResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:315
+ts/qchat_def/message_def.ts:319
 
 ___
 
@@ -35,4 +35,4 @@ thread 消息元信息
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:317
+ts/qchat_def/message_def.ts:321

@@ -23,7 +23,7 @@ QChatMarkMessageReadParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:493
+ts/qchat_def/message_def.ts:512
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:495
+ts/qchat_def/message_def.ts:514

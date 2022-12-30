@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/qchat/attachment.ts:19
+ts/qchat/attachment.ts:15
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat/attachment.ts:21
+ts/qchat/attachment.ts:17
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-ts/qchat/attachment.ts:23
+ts/qchat/attachment.ts:19

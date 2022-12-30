@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:21
+ts/nim/subscribe_event.ts:19
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-ts/nim/subscribe_event.ts:23
+ts/nim/subscribe_event.ts:21

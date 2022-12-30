@@ -22,4 +22,4 @@ QChatChannelGetCategoriesByIDParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:604
+ts/qchat_def/channel_def.ts:630

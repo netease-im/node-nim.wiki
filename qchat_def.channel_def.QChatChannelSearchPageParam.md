@@ -29,7 +29,7 @@ QChatChannelSearchPageParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:532
+ts/qchat_def/channel_def.ts:558
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:534
+ts/qchat_def/channel_def.ts:560
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:536
+ts/qchat_def/channel_def.ts:562
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:538
+ts/qchat_def/channel_def.ts:564
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:540
+ts/qchat_def/channel_def.ts:566
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:542
+ts/qchat_def/channel_def.ts:568
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:544
+ts/qchat_def/channel_def.ts:570
 
 ___
 
@@ -113,4 +113,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:546
+ts/qchat_def/channel_def.ts:572

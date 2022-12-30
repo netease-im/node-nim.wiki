@@ -27,7 +27,7 @@ QChatQuickCommentInfo
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:341
+ts/qchat_def/message_def.ts:345
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:343
+ts/qchat_def/message_def.ts:347
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:345
+ts/qchat_def/message_def.ts:349
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:347
+ts/qchat_def/message_def.ts:351
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:349
+ts/qchat_def/message_def.ts:353
 
 ___
 
@@ -87,4 +87,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:351
+ts/qchat_def/message_def.ts:355

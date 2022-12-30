@@ -18,4 +18,4 @@
 
 #### Defined in
 
-ts/qchat/server.ts:65
+ts/qchat/server.ts:71

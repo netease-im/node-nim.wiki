@@ -8,6 +8,8 @@
 
   ↳ **`ChatRoomModule`**
 
+  ↳↳ [`ChatRoom`](../wiki/node-nim.ChatRoom)
+
 ## Table of contents
 
 ### Methods

@@ -10,23 +10,12 @@ QChatUpdateChannelCategoryMemberRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleParam#server_id)
 - [category\_id](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleParam#category_id)
 - [accid](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleParam#accid)
 - [permissions](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleParam#permissions)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatUpdateChannelCategoryMemberRoleCallback`](../wiki/qchat_def.role_def#qchatupdatechannelcategorymemberrolecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:490
-
-___
 
 ### server\_id
 
@@ -36,7 +25,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:492
+ts/qchat_def/role_def.ts:521
 
 ___
 
@@ -48,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:494
+ts/qchat_def/role_def.ts:523
 
 ___
 
@@ -60,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:496
+ts/qchat_def/role_def.ts:525
 
 ___
 
@@ -72,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:498
+ts/qchat_def/role_def.ts:527

@@ -7,11 +7,14 @@
 - [QChatServerCreateResp](../wiki/qchat_def.server_def.QChatServerCreateResp)
 - [QChatServerGetServersResp](../wiki/qchat_def.server_def.QChatServerGetServersResp)
 - [QChatServerGetServersPageResp](../wiki/qchat_def.server_def.QChatServerGetServersPageResp)
+- [QChatServerEnterAsVisitorResp](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp)
+- [QChatServerLeaveAsVisitorResp](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp)
 - [QChatServerInviteResp](../wiki/qchat_def.server_def.QChatServerInviteResp)
 - [QChatServerApplyResp](../wiki/qchat_def.server_def.QChatServerApplyResp)
 - [QChatServerGetMembersResp](../wiki/qchat_def.server_def.QChatServerGetMembersResp)
 - [QChatServerGetMembersPageResp](../wiki/qchat_def.server_def.QChatServerGetMembersPageResp)
 - [QChatServerSubscribeResp](../wiki/qchat_def.server_def.QChatServerSubscribeResp)
+- [QChatServerSubscribeAsVisitorResp](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorResp)
 - [QChatServerSubscribeAllChannelResp](../wiki/qchat_def.server_def.QChatServerSubscribeAllChannelResp)
 - [QChatServerMarkReadResp](../wiki/qchat_def.server_def.QChatServerMarkReadResp)
 - [QChatMemberBanInfo](../wiki/qchat_def.server_def.QChatMemberBanInfo)
@@ -22,6 +25,8 @@
 - [QChatServerGetInviteApplyRecordOfServerResp](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfServerResp)
 - [QChatServerCreateParam](../wiki/qchat_def.server_def.QChatServerCreateParam)
 - [QChatServerDeleteParam](../wiki/qchat_def.server_def.QChatServerDeleteParam)
+- [QChatServerEnterAsVisitorParam](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorParam)
+- [QChatServerLeaveAsVisitorParam](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorParam)
 - [QChatServerUpdateParam](../wiki/qchat_def.server_def.QChatServerUpdateParam)
 - [QChatServerGetServersParam](../wiki/qchat_def.server_def.QChatServerGetServersParam)
 - [QChatServerGetServersPageParam](../wiki/qchat_def.server_def.QChatServerGetServersPageParam)
@@ -38,6 +43,7 @@
 - [QChatServerGetMembersParam](../wiki/qchat_def.server_def.QChatServerGetMembersParam)
 - [QChatServerGetMembersPageParam](../wiki/qchat_def.server_def.QChatServerGetMembersPageParam)
 - [QChatServerSubscribeParam](../wiki/qchat_def.server_def.QChatServerSubscribeParam)
+- [QChatServerSubscribeAsVisitorParam](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorParam)
 - [QChatServerBanMemberParam](../wiki/qchat_def.server_def.QChatServerBanMemberParam)
 - [QChatServerUnbanMemberParam](../wiki/qchat_def.server_def.QChatServerUnbanMemberParam)
 - [QChatServerGetBannedMembersPageParam](../wiki/qchat_def.server_def.QChatServerGetBannedMembersPageParam)
@@ -71,6 +77,8 @@
 - [ServerCreateCallback](../wiki/qchat_def.server_def#servercreatecallback)
 - [ServerRemoveCallback](../wiki/qchat_def.server_def#serverremovecallback)
 - [ServerUpdateCallback](../wiki/qchat_def.server_def#serverupdatecallback)
+- [EnterAsVisitorCallback](../wiki/qchat_def.server_def#enterasvisitorcallback)
+- [LeaveAsVisitorCallback](../wiki/qchat_def.server_def#leaveasvisitorcallback)
 - [GetServersCallback](../wiki/qchat_def.server_def#getserverscallback)
 - [GetServersPageCallback](../wiki/qchat_def.server_def#getserverspagecallback)
 - [ServerInviteCallback](../wiki/qchat_def.server_def#serverinvitecallback)
@@ -85,6 +93,7 @@
 - [ServerGetMembersCallback](../wiki/qchat_def.server_def#servergetmemberscallback)
 - [ServerGetMembersPageCallback](../wiki/qchat_def.server_def#servergetmemberspagecallback)
 - [ServerSubscribeCallback](../wiki/qchat_def.server_def#serversubscribecallback)
+- [ServerSubscribeAsVisitorCallback](../wiki/qchat_def.server_def#serversubscribeasvisitorcallback)
 - [ServerBanMemberCallback](../wiki/qchat_def.server_def#serverbanmembercallback)
 - [ServerUnbanMemberCallback](../wiki/qchat_def.server_def#serverunbanmembercallback)
 - [ServerGetBannedMembersPageCallback](../wiki/qchat_def.server_def#servergetbannedmemberspagecallback)
@@ -137,7 +146,7 @@ QChatServerAcceptInviteResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:60
+ts/qchat_def/server_def.ts:76
 
 ___
 
@@ -151,7 +160,7 @@ QChatServerRejectInviteResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:63
+ts/qchat_def/server_def.ts:79
 
 ___
 
@@ -165,7 +174,7 @@ QChatServerAcceptApplyResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:76
+ts/qchat_def/server_def.ts:92
 
 ___
 
@@ -179,7 +188,7 @@ QChatServerRejectApplyResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:79
+ts/qchat_def/server_def.ts:95
 
 ___
 
@@ -193,7 +202,7 @@ QChatServerKickResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:82
+ts/qchat_def/server_def.ts:98
 
 ___
 
@@ -207,7 +216,7 @@ QChatServerLeaveResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:85
+ts/qchat_def/server_def.ts:101
 
 ___
 
@@ -221,7 +230,7 @@ QChatServerUpdateMemberInfoResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:88
+ts/qchat_def/server_def.ts:104
 
 ___
 
@@ -235,7 +244,7 @@ QChatServerBanMemberResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:136
+ts/qchat_def/server_def.ts:160
 
 ___
 
@@ -249,7 +258,7 @@ QChatServerUnbanMemberResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:139
+ts/qchat_def/server_def.ts:163
 
 ___
 
@@ -263,7 +272,7 @@ QChatServerSearchPageResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:170
+ts/qchat_def/server_def.ts:194
 
 ___
 
@@ -277,7 +286,7 @@ QChatServerMemberSearchResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:173
+ts/qchat_def/server_def.ts:197
 
 ___
 
@@ -291,7 +300,7 @@ QChatServerJoinByInviteCodeResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:208
+ts/qchat_def/server_def.ts:232
 
 ___
 
@@ -305,7 +314,7 @@ QChatServerGetInviteApplyRecordOfSelfResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:219
+ts/qchat_def/server_def.ts:243
 
 ___
 
@@ -331,7 +340,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:222
+ts/qchat_def/server_def.ts:246
 
 ___
 
@@ -357,7 +366,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:224
+ts/qchat_def/server_def.ts:248
 
 ___
 
@@ -383,7 +392,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:226
+ts/qchat_def/server_def.ts:250
 
 ___
 
@@ -409,7 +418,59 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:228
+ts/qchat_def/server_def.ts:252
+
+___
+
+### EnterAsVisitorCallback
+
+Ƭ **EnterAsVisitorCallback**: (`resp`: [`QChatServerEnterAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+以游客身份加入服务器回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatServerEnterAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/server_def.ts:254
+
+___
+
+### LeaveAsVisitorCallback
+
+Ƭ **LeaveAsVisitorCallback**: (`resp`: [`QChatServerLeaveAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+以游客身份离开服务器回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatServerLeaveAsVisitorResp`](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/server_def.ts:256
 
 ___
 
@@ -435,7 +496,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:230
+ts/qchat_def/server_def.ts:258
 
 ___
 
@@ -461,7 +522,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:232
+ts/qchat_def/server_def.ts:260
 
 ___
 
@@ -487,7 +548,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:234
+ts/qchat_def/server_def.ts:262
 
 ___
 
@@ -513,7 +574,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:236
+ts/qchat_def/server_def.ts:264
 
 ___
 
@@ -539,7 +600,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:238
+ts/qchat_def/server_def.ts:266
 
 ___
 
@@ -565,7 +626,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:240
+ts/qchat_def/server_def.ts:268
 
 ___
 
@@ -591,7 +652,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:242
+ts/qchat_def/server_def.ts:270
 
 ___
 
@@ -617,7 +678,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:244
+ts/qchat_def/server_def.ts:272
 
 ___
 
@@ -643,7 +704,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:246
+ts/qchat_def/server_def.ts:274
 
 ___
 
@@ -669,7 +730,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:248
+ts/qchat_def/server_def.ts:276
 
 ___
 
@@ -695,7 +756,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:250
+ts/qchat_def/server_def.ts:278
 
 ___
 
@@ -721,7 +782,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:252
+ts/qchat_def/server_def.ts:280
 
 ___
 
@@ -747,7 +808,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:254
+ts/qchat_def/server_def.ts:282
 
 ___
 
@@ -773,7 +834,33 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:256
+ts/qchat_def/server_def.ts:284
+
+___
+
+### ServerSubscribeAsVisitorCallback
+
+Ƭ **ServerSubscribeAsVisitorCallback**: (`resp`: [`QChatServerSubscribeResp`](../wiki/qchat_def.server_def.QChatServerSubscribeResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+以游客身份订阅回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatServerSubscribeResp`](../wiki/qchat_def.server_def.QChatServerSubscribeResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/server_def.ts:286
 
 ___
 
@@ -799,7 +886,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:258
+ts/qchat_def/server_def.ts:288
 
 ___
 
@@ -825,7 +912,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:260
+ts/qchat_def/server_def.ts:290
 
 ___
 
@@ -851,7 +938,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:262
+ts/qchat_def/server_def.ts:292
 
 ___
 
@@ -863,7 +950,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:264
+ts/qchat_def/server_def.ts:294
 
 ___
 
@@ -875,7 +962,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:266
+ts/qchat_def/server_def.ts:296
 
 ___
 
@@ -901,7 +988,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:268
+ts/qchat_def/server_def.ts:298
 
 ___
 
@@ -927,7 +1014,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:270
+ts/qchat_def/server_def.ts:300
 
 ___
 
@@ -953,7 +1040,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:272
+ts/qchat_def/server_def.ts:302
 
 ___
 
@@ -979,7 +1066,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:274
+ts/qchat_def/server_def.ts:304
 
 ___
 
@@ -1005,7 +1092,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:276
+ts/qchat_def/server_def.ts:306
 
 ___
 
@@ -1031,4 +1118,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:278
+ts/qchat_def/server_def.ts:308

@@ -10,21 +10,10 @@ QChatGetExistingServerRolesByAccidsParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatGetExistingServerRolesByAccidsParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatGetExistingServerRolesByAccidsParam#server_id)
 - [accids](../wiki/qchat_def.role_def.QChatGetExistingServerRolesByAccidsParam#accids)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatGetRolesByMemberIdsCallback`](../wiki/qchat_def.role_def#qchatgetrolesbymemberidscallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:394
-
-___
 
 ### server\_id
 
@@ -32,7 +21,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:395
+ts/qchat_def/role_def.ts:413
 
 ___
 
@@ -42,4 +31,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:396
+ts/qchat_def/role_def.ts:414

@@ -15,6 +15,7 @@ QChatChannelUpdateParam
 - [topic](../wiki/qchat_def.channel_def.QChatChannelUpdateParam#topic)
 - [custom](../wiki/qchat_def.channel_def.QChatChannelUpdateParam#custom)
 - [view\_mode](../wiki/qchat_def.channel_def.QChatChannelUpdateParam#view_mode)
+- [visitor\_mode](../wiki/qchat_def.channel_def.QChatChannelUpdateParam#visitor_mode)
 - [anti\_spam\_info](../wiki/qchat_def.channel_def.QChatChannelUpdateParam#anti_spam_info)
 
 ## Properties
@@ -27,7 +28,7 @@ QChatChannelUpdateParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:376
+ts/qchat_def/channel_def.ts:400
 
 ___
 
@@ -39,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:378
+ts/qchat_def/channel_def.ts:402
 
 ___
 
@@ -51,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:380
+ts/qchat_def/channel_def.ts:404
 
 ___
 
@@ -63,7 +64,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:382
+ts/qchat_def/channel_def.ts:406
 
 ___
 
@@ -75,7 +76,19 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:384
+ts/qchat_def/channel_def.ts:408
+
+___
+
+### visitor\_mode
+
+• `Optional` **visitor\_mode**: [`NIMQChatChannelVisitorMode`](../wiki/qchat_def.public_def.NIMQChatChannelVisitorMode)
+
+圈组频道游客访问模式
+
+#### Defined in
+
+ts/qchat_def/channel_def.ts:410
 
 ___
 
@@ -87,4 +100,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:386
+ts/qchat_def/channel_def.ts:412

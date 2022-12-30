@@ -24,7 +24,7 @@ QChatChannelGetRTCInfoParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:740
+ts/qchat_def/channel_def.ts:766
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:742
+ts/qchat_def/channel_def.ts:768
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:744
+ts/qchat_def/channel_def.ts:770

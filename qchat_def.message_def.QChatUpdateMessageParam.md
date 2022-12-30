@@ -27,7 +27,7 @@ QChatUpdateMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:417
+ts/qchat_def/message_def.ts:436
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:418
+ts/qchat_def/message_def.ts:437
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:419
+ts/qchat_def/message_def.ts:438
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:420
+ts/qchat_def/message_def.ts:439
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:421
+ts/qchat_def/message_def.ts:440
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:423
+ts/qchat_def/message_def.ts:442
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:424
+ts/qchat_def/message_def.ts:443
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:425
+ts/qchat_def/message_def.ts:444

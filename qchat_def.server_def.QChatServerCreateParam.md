@@ -23,7 +23,7 @@ QChatServerCreateParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:285
+ts/qchat_def/server_def.ts:315
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:287
+ts/qchat_def/server_def.ts:317

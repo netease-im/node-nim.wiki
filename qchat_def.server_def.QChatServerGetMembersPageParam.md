@@ -24,7 +24,7 @@ QChatServerGetMembersPageParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:452
+ts/qchat_def/server_def.ts:498
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:454
+ts/qchat_def/server_def.ts:500
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:456
+ts/qchat_def/server_def.ts:502

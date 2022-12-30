@@ -24,7 +24,7 @@ QChatServerMemberSearchParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:536
+ts/qchat_def/server_def.ts:592
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:538
+ts/qchat_def/server_def.ts:594
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:540
+ts/qchat_def/server_def.ts:596

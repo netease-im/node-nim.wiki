@@ -24,7 +24,7 @@ QChatChannelGetChannelsPageParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:414
+ts/qchat_def/channel_def.ts:440
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:416
+ts/qchat_def/channel_def.ts:442
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:418
+ts/qchat_def/channel_def.ts:444

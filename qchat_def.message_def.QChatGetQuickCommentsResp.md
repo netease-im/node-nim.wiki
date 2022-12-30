@@ -23,7 +23,7 @@ QChatGetQuickCommentsResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:357
+ts/qchat_def/message_def.ts:361
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:359
+ts/qchat_def/message_def.ts:363

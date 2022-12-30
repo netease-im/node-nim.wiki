@@ -22,4 +22,4 @@ QChatChannelQueryUnreadInfoParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:350
+ts/qchat_def/channel_def.ts:374

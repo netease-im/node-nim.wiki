@@ -14,6 +14,7 @@
 - [type](../wiki/qchat_def.channel_def.QChatChannelInfo#type)
 - [owner](../wiki/qchat_def.channel_def.QChatChannelInfo#owner)
 - [view\_mode](../wiki/qchat_def.channel_def.QChatChannelInfo#view_mode)
+- [visitor\_mode](../wiki/qchat_def.channel_def.QChatChannelInfo#visitor_mode)
 - [valid\_flag](../wiki/qchat_def.channel_def.QChatChannelInfo#valid_flag)
 - [create\_time](../wiki/qchat_def.channel_def.QChatChannelInfo#create_time)
 - [update\_time](../wiki/qchat_def.channel_def.QChatChannelInfo#update_time)
@@ -31,7 +32,7 @@ server id
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:24
+ts/qchat_def/channel_def.ts:25
 
 ___
 
@@ -43,7 +44,7 @@ channel id
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:26
+ts/qchat_def/channel_def.ts:27
 
 ___
 
@@ -55,7 +56,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:28
+ts/qchat_def/channel_def.ts:29
 
 ___
 
@@ -67,7 +68,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:30
+ts/qchat_def/channel_def.ts:31
 
 ___
 
@@ -79,7 +80,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:32
+ts/qchat_def/channel_def.ts:33
 
 ___
 
@@ -91,7 +92,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:34
+ts/qchat_def/channel_def.ts:35
 
 ___
 
@@ -103,7 +104,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:36
+ts/qchat_def/channel_def.ts:37
 
 ___
 
@@ -115,7 +116,19 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:38
+ts/qchat_def/channel_def.ts:39
+
+___
+
+### visitor\_mode
+
+• `Optional` **visitor\_mode**: [`NIMQChatChannelVisitorMode`](../wiki/qchat_def.public_def.NIMQChatChannelVisitorMode)
+
+圈组频道游客访问模式
+
+#### Defined in
+
+ts/qchat_def/channel_def.ts:41
 
 ___
 
@@ -127,7 +140,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:40
+ts/qchat_def/channel_def.ts:43
 
 ___
 
@@ -139,7 +152,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:42
+ts/qchat_def/channel_def.ts:45
 
 ___
 
@@ -151,7 +164,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:44
+ts/qchat_def/channel_def.ts:47
 
 ___
 
@@ -163,7 +176,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:46
+ts/qchat_def/channel_def.ts:49
 
 ___
 
@@ -175,7 +188,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:48
+ts/qchat_def/channel_def.ts:51
 
 ___
 
@@ -187,4 +200,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:50
+ts/qchat_def/channel_def.ts:53

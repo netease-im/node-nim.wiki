@@ -25,7 +25,7 @@ QChatChannelMemberSearchParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:554
+ts/qchat_def/channel_def.ts:580
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:556
+ts/qchat_def/channel_def.ts:582
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:558
+ts/qchat_def/channel_def.ts:584
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:560
+ts/qchat_def/channel_def.ts:586

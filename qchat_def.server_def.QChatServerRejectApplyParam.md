@@ -25,7 +25,7 @@ QChatServerRejectApplyParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:395
+ts/qchat_def/server_def.ts:441
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:397
+ts/qchat_def/server_def.ts:443
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:399
+ts/qchat_def/server_def.ts:445
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:401
+ts/qchat_def/server_def.ts:447

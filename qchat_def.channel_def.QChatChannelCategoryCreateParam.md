@@ -25,7 +25,7 @@ QChatChannelCategoryCreateParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:568
+ts/qchat_def/channel_def.ts:594
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:570
+ts/qchat_def/channel_def.ts:596
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:572
+ts/qchat_def/channel_def.ts:598
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:574
+ts/qchat_def/channel_def.ts:600

@@ -23,7 +23,7 @@ QChatDeleteMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:442
+ts/qchat_def/message_def.ts:461
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:443
+ts/qchat_def/message_def.ts:462
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:444
+ts/qchat_def/message_def.ts:463
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:445
+ts/qchat_def/message_def.ts:464

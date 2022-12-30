@@ -24,7 +24,7 @@ QChatServerJoinByInviteCodeParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:558
+ts/qchat_def/server_def.ts:614
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:560
+ts/qchat_def/server_def.ts:616
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:562
+ts/qchat_def/server_def.ts:618

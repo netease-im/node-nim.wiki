@@ -25,6 +25,7 @@
 - [QChatQuickCommentInfo](../wiki/qchat_def.message_def.QChatQuickCommentInfo)
 - [QChatGetQuickCommentsResp](../wiki/qchat_def.message_def.QChatGetQuickCommentsResp)
 - [QChatMessageSearchPageResp](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)
+- [QChatAreMentionedMeMessagesResp](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp)
 - [QChatSendMessageParam](../wiki/qchat_def.message_def.QChatSendMessageParam)
 - [QChatUpdateMessageParam](../wiki/qchat_def.message_def.QChatUpdateMessageParam)
 - [QChatRevokeMessageParam](../wiki/qchat_def.message_def.QChatRevokeMessageParam)
@@ -38,6 +39,8 @@
 - [QChatGetMessageHistoryByIdsParam](../wiki/qchat_def.message_def.QChatGetMessageHistoryByIdsParam)
 - [QChatGetReferMessagesParam](../wiki/qchat_def.message_def.QChatGetReferMessagesParam)
 - [QChatGetThreadMessagesParam](../wiki/qchat_def.message_def.QChatGetThreadMessagesParam)
+- [QChatGetMentionedMeMessagesParam](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam)
+- [QChatAreMentionedMeMessagesParam](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesParam)
 - [QChatAddQuickCommentParam](../wiki/qchat_def.message_def.QChatAddQuickCommentParam)
 - [QChatRemoveQuickCommentParam](../wiki/qchat_def.message_def.QChatRemoveQuickCommentParam)
 - [QChatGetThreadRootMessagesMetaParam](../wiki/qchat_def.message_def.QChatGetThreadRootMessagesMetaParam)
@@ -52,6 +55,7 @@
 - [QChatGetReferMessagesResp](../wiki/qchat_def.message_def#qchatgetrefermessagesresp)
 - [QChatAddQuickCommentResp](../wiki/qchat_def.message_def#qchataddquickcommentresp)
 - [QChatRemoveQuickCommentResp](../wiki/qchat_def.message_def#qchatremovequickcommentresp)
+- [QChatGetMentionedMeMessagesResp](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp)
 - [RecvMsgCallback](../wiki/qchat_def.message_def#recvmsgcallback)
 - [SendMsgCallback](../wiki/qchat_def.message_def#sendmsgcallback)
 - [UpdateMsgCallback](../wiki/qchat_def.message_def#updatemsgcallback)
@@ -68,6 +72,8 @@
 - [QuickCommentCallback](../wiki/qchat_def.message_def#quickcommentcallback)
 - [GetQuickCommentsCallback](../wiki/qchat_def.message_def#getquickcommentscallback)
 - [MessageSearchPageCallback](../wiki/qchat_def.message_def#messagesearchpagecallback)
+- [GetMentionedMeMessagesCallback](../wiki/qchat_def.message_def#getmentionedmemessagescallback)
+- [AreMentionedMeMessagesCallback](../wiki/qchat_def.message_def#arementionedmemessagescallback)
 
 ## Type Aliases
 
@@ -81,7 +87,7 @@ QChatReplyMessageResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:245
+ts/qchat_def/message_def.ts:249
 
 ___
 
@@ -95,7 +101,7 @@ QChatGetMessagesCacheResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:272
+ts/qchat_def/message_def.ts:276
 
 ___
 
@@ -109,7 +115,7 @@ QChatGetMessageHistoryByIdsResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:275
+ts/qchat_def/message_def.ts:279
 
 ___
 
@@ -123,7 +129,7 @@ QChatGetReferMessagesResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:278
+ts/qchat_def/message_def.ts:282
 
 ___
 
@@ -137,7 +143,7 @@ QChatAddQuickCommentResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:321
+ts/qchat_def/message_def.ts:325
 
 ___
 
@@ -151,7 +157,21 @@ QChatRemoveQuickCommentResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:324
+ts/qchat_def/message_def.ts:328
+
+___
+
+### QChatGetMentionedMeMessagesResp
+
+Ƭ **QChatGetMentionedMeMessagesResp**: [`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)
+
+**`Interface`**
+
+QChatGetMentionedMeMessagesResp
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:377
 
 ___
 
@@ -177,7 +197,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:373
+ts/qchat_def/message_def.ts:388
 
 ___
 
@@ -203,7 +223,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:375
+ts/qchat_def/message_def.ts:390
 
 ___
 
@@ -229,7 +249,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:377
+ts/qchat_def/message_def.ts:392
 
 ___
 
@@ -255,7 +275,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:379
+ts/qchat_def/message_def.ts:394
 
 ___
 
@@ -281,7 +301,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:381
+ts/qchat_def/message_def.ts:396
 
 ___
 
@@ -307,7 +327,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:383
+ts/qchat_def/message_def.ts:398
 
 ___
 
@@ -319,7 +339,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:385
+ts/qchat_def/message_def.ts:400
 
 ___
 
@@ -345,7 +365,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:387
+ts/qchat_def/message_def.ts:402
 
 ___
 
@@ -371,7 +391,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:389
+ts/qchat_def/message_def.ts:404
 
 ___
 
@@ -383,7 +403,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:391
+ts/qchat_def/message_def.ts:406
 
 ___
 
@@ -395,7 +415,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:393
+ts/qchat_def/message_def.ts:408
 
 ___
 
@@ -421,7 +441,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:395
+ts/qchat_def/message_def.ts:410
 
 ___
 
@@ -447,7 +467,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:397
+ts/qchat_def/message_def.ts:412
 
 ___
 
@@ -459,7 +479,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:399
+ts/qchat_def/message_def.ts:414
 
 ___
 
@@ -485,7 +505,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:401
+ts/qchat_def/message_def.ts:416
 
 ___
 
@@ -511,4 +531,56 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:403
+ts/qchat_def/message_def.ts:418
+
+___
+
+### GetMentionedMeMessagesCallback
+
+Ƭ **GetMentionedMeMessagesCallback**: (`resp`: [`QChatGetMentionedMeMessagesResp`](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+根据消息 ID 查询消息回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatGetMentionedMeMessagesResp`](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:420
+
+___
+
+### AreMentionedMeMessagesCallback
+
+Ƭ **AreMentionedMeMessagesCallback**: (`resp`: [`QChatAreMentionedMeMessagesResp`](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp)) => `void`
+
+#### Type declaration
+
+▸ (`resp`): `void`
+
+查询消息是否 @ 当前用户回调
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `resp` | [`QChatAreMentionedMeMessagesResp`](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp) |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:422

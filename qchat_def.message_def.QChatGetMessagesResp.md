@@ -23,7 +23,7 @@ QChatGetMessagesResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:258
+ts/qchat_def/message_def.ts:262
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:260
+ts/qchat_def/message_def.ts:264

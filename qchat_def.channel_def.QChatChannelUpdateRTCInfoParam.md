@@ -25,7 +25,7 @@ QChatChannelUpdateRTCInfoParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:728
+ts/qchat_def/channel_def.ts:754
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:730
+ts/qchat_def/channel_def.ts:756
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:732
+ts/qchat_def/channel_def.ts:758
 
 ___
 
@@ -61,4 +61,4 @@ RTC频道参数
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:734
+ts/qchat_def/channel_def.ts:760

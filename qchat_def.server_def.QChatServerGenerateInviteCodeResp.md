@@ -24,7 +24,7 @@ QChatServerGenerateInviteCodeResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:196
+ts/qchat_def/server_def.ts:220
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:198
+ts/qchat_def/server_def.ts:222
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:200
+ts/qchat_def/server_def.ts:224
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:202
+ts/qchat_def/server_def.ts:226
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:204
+ts/qchat_def/server_def.ts:228

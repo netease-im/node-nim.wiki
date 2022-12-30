@@ -23,7 +23,7 @@ QChatServerGenerateInviteCodeParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:548
+ts/qchat_def/server_def.ts:604
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:550
+ts/qchat_def/server_def.ts:606

@@ -22,7 +22,7 @@ QChatGetThreadRootMessagesMetaParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:571
+ts/qchat_def/message_def.ts:614
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:572
+ts/qchat_def/message_def.ts:615
 
 ___
 
@@ -42,4 +42,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:573
+ts/qchat_def/message_def.ts:616

@@ -413,7 +413,7 @@ update(param: QChatUpdateSystemNotificationParam)
 
 #### Defined in
 
-ts/qchat/system_notification.ts:59
+ts/qchat/system_notification.ts:55
 
 ___
 
@@ -443,7 +443,7 @@ void
 
 #### Defined in
 
-ts/qchat/system_notification.ts:78
+ts/qchat/system_notification.ts:70
 
 ___
 
@@ -473,7 +473,7 @@ void
 
 #### Defined in
 
-ts/qchat/system_notification.ts:97
+ts/qchat/system_notification.ts:85
 
 ## Properties
 

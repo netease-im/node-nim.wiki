@@ -19,7 +19,7 @@ member_info
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:803
+ts/qchat_def/public_def.ts:818
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:805
+ts/qchat_def/public_def.ts:820

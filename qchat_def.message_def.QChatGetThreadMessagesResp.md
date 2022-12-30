@@ -25,7 +25,7 @@ QChatGetThreadMessagesResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:303
+ts/qchat_def/message_def.ts:307
 
 ___
 
@@ -37,7 +37,7 @@ thread 消息元信息
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:305
+ts/qchat_def/message_def.ts:309
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:307
+ts/qchat_def/message_def.ts:311
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:309
+ts/qchat_def/message_def.ts:313

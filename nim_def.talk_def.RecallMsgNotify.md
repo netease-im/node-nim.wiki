@@ -28,7 +28,7 @@
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:22
+ts/nim_def/talk_def.ts:23
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:23
+ts/nim_def/talk_def.ts:24
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:24
+ts/nim_def/talk_def.ts:25
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:25
+ts/nim_def/talk_def.ts:26
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:26
+ts/nim_def/talk_def.ts:27
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:27
+ts/nim_def/talk_def.ts:28
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:28
+ts/nim_def/talk_def.ts:29
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:29
+ts/nim_def/talk_def.ts:30
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:30
+ts/nim_def/talk_def.ts:31
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:31
+ts/nim_def/talk_def.ts:32
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:32
+ts/nim_def/talk_def.ts:33
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:33
+ts/nim_def/talk_def.ts:34
 
 ___
 
@@ -148,4 +148,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:34
+ts/nim_def/talk_def.ts:35

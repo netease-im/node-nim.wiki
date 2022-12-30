@@ -22,4 +22,4 @@ QChatRecvMsgResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:223
+ts/qchat_def/message_def.ts:227

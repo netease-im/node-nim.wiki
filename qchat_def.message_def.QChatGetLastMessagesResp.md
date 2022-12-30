@@ -23,7 +23,7 @@ QChatGetLastMessagesResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:266
+ts/qchat_def/message_def.ts:270
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:268
+ts/qchat_def/message_def.ts:272

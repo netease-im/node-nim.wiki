@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:254
+ts/qchat_def/channel_def.ts:266
 
 ___
 
@@ -31,4 +31,4 @@ RTC信息
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:256
+ts/qchat_def/channel_def.ts:268

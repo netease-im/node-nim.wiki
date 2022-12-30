@@ -10,6 +10,7 @@
 - [NIMQChatChannelWhiteBlackType](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackType)
 - [NIMQChatChannelWhiteBlackOpeType](../wiki/qchat_def.public_def.NIMQChatChannelWhiteBlackOpeType)
 - [NIMQChatChannelViewMode](../wiki/qchat_def.public_def.NIMQChatChannelViewMode)
+- [NIMQChatChannelVisitorMode](../wiki/qchat_def.public_def.NIMQChatChannelVisitorMode)
 - [NIMQChatChannelSyncMode](../wiki/qchat_def.public_def.NIMQChatChannelSyncMode)
 - [NIMQChatSubscribeOpeType](../wiki/qchat_def.public_def.NIMQChatSubscribeOpeType)
 - [NIMQChatSubscribeType](../wiki/qchat_def.public_def.NIMQChatSubscribeType)
@@ -76,7 +77,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:621
+ts/qchat_def/public_def.ts:636
 
 ___
 
@@ -100,4 +101,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:622
+ts/qchat_def/public_def.ts:637

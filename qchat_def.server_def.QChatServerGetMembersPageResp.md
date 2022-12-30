@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:100
+ts/qchat_def/server_def.ts:116
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:102
+ts/qchat_def/server_def.ts:118
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:104
+ts/qchat_def/server_def.ts:120

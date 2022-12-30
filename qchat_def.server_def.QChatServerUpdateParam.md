@@ -23,7 +23,7 @@ QChatServerUpdateParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:303
+ts/qchat_def/server_def.ts:349
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:305
+ts/qchat_def/server_def.ts:351

@@ -25,7 +25,7 @@ QChatChannelGetExistingWhiteBlackRolesParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:504
+ts/qchat_def/channel_def.ts:530
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:506
+ts/qchat_def/channel_def.ts:532
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:508
+ts/qchat_def/channel_def.ts:534
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:510
+ts/qchat_def/channel_def.ts:536

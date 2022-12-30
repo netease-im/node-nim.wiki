@@ -30,7 +30,7 @@ QChatServerSearchPageParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:512
+ts/qchat_def/server_def.ts:568
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:514
+ts/qchat_def/server_def.ts:570
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:516
+ts/qchat_def/server_def.ts:572
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:518
+ts/qchat_def/server_def.ts:574
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:520
+ts/qchat_def/server_def.ts:576
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:522
+ts/qchat_def/server_def.ts:578
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:524
+ts/qchat_def/server_def.ts:580
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:526
+ts/qchat_def/server_def.ts:582
 
 ___
 
@@ -126,4 +126,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:528
+ts/qchat_def/server_def.ts:584

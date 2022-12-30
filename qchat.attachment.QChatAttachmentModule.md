@@ -356,7 +356,7 @@ ___
 
 #### Defined in
 
-ts/qchat/attachment.ts:33
+ts/qchat/attachment.ts:29
 
 ___
 
@@ -384,7 +384,7 @@ void
 
 #### Defined in
 
-ts/qchat/attachment.ts:42
+ts/qchat/attachment.ts:38
 
 ___
 
@@ -412,7 +412,7 @@ void
 
 #### Defined in
 
-ts/qchat/attachment.ts:61
+ts/qchat/attachment.ts:53
 
 ___
 
@@ -440,7 +440,7 @@ void
 
 #### Defined in
 
-ts/qchat/attachment.ts:70
+ts/qchat/attachment.ts:62
 
 ___
 
@@ -468,7 +468,7 @@ void
 
 #### Defined in
 
-ts/qchat/attachment.ts:89
+ts/qchat/attachment.ts:77
 
 ## Properties
 
@@ -478,7 +478,7 @@ ts/qchat/attachment.ts:89
 
 #### Defined in
 
-ts/qchat/attachment.ts:27
+ts/qchat/attachment.ts:23
 
 ## Constructors
 
@@ -492,4 +492,4 @@ EventEmitter&lt;QChatAttachmentEvents\&gt;.constructor
 
 #### Defined in
 
-ts/qchat/attachment.ts:28
+ts/qchat/attachment.ts:24

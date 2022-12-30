@@ -26,7 +26,7 @@ QChatChannelCategoryGetExistingWhiteBlackMembersParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:714
+ts/qchat_def/channel_def.ts:740
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:716
+ts/qchat_def/channel_def.ts:742
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:718
+ts/qchat_def/channel_def.ts:744
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:720
+ts/qchat_def/channel_def.ts:746
 
 ___
 
@@ -74,4 +74,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:722
+ts/qchat_def/channel_def.ts:748

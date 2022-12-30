@@ -28,6 +28,7 @@
 - [updateChannel](../wiki/qchat.channel.QChatChannelModule#updatechannel)
 - [updateCategoryInfo](../wiki/qchat.channel.QChatChannelModule#updatecategoryinfo)
 - [subscribe](../wiki/qchat.channel.QChatChannelModule#subscribe)
+- [subscribeAsVisitor](../wiki/qchat.channel.QChatChannelModule#subscribeasvisitor)
 - [queryUnreadInfo](../wiki/qchat.channel.QChatChannelModule#queryunreadinfo)
 - [getChannels](../wiki/qchat.channel.QChatChannelModule#getchannels)
 - [getChannelsByPage](../wiki/qchat.channel.QChatChannelModule#getchannelsbypage)
@@ -372,7 +373,7 @@ ___
 
 #### Defined in
 
-ts/qchat/channel.ts:59
+ts/qchat/channel.ts:61
 
 ___
 
@@ -400,7 +401,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:67
+ts/qchat/channel.ts:69
 
 ___
 
@@ -428,7 +429,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:86
+ts/qchat/channel.ts:84
 
 ___
 
@@ -456,7 +457,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:105
+ts/qchat/channel.ts:99
 
 ___
 
@@ -484,7 +485,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:124
+ts/qchat/channel.ts:114
 
 ___
 
@@ -512,7 +513,35 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:143
+ts/qchat/channel.ts:129
+
+___
+
+### subscribeAsVisitor
+
+▸ **subscribeAsVisitor**(`param`): `Promise`<[`QChatChannelSubscribeAsVisitorResp`](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorResp)\>
+
+**`Fn`**
+
+subscribeAsVisitor(param: QChatChannelSubscribeAsVisitorParam)
+以游客模式订阅频道未读状态、未读数或未读消息、事件
+@param[in] param 接口参数
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `param` | [`QChatChannelSubscribeAsVisitorParam`](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorParam) |
+
+#### Returns
+
+`Promise`<[`QChatChannelSubscribeAsVisitorResp`](../wiki/qchat_def.channel_def.QChatChannelSubscribeAsVisitorResp)\>
+
+void
+
+#### Defined in
+
+ts/qchat/channel.ts:144
 
 ___
 
@@ -540,7 +569,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:162
+ts/qchat/channel.ts:159
 
 ___
 
@@ -568,7 +597,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:181
+ts/qchat/channel.ts:174
 
 ___
 
@@ -596,7 +625,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:200
+ts/qchat/channel.ts:189
 
 ___
 
@@ -625,7 +654,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:220
+ts/qchat/channel.ts:205
 
 ___
 
@@ -653,7 +682,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:239
+ts/qchat/channel.ts:220
 
 ___
 
@@ -681,7 +710,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:258
+ts/qchat/channel.ts:235
 
 ___
 
@@ -709,7 +738,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:277
+ts/qchat/channel.ts:250
 
 ___
 
@@ -737,7 +766,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:296
+ts/qchat/channel.ts:265
 
 ___
 
@@ -765,7 +794,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:315
+ts/qchat/channel.ts:280
 
 ___
 
@@ -793,7 +822,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:334
+ts/qchat/channel.ts:295
 
 ___
 
@@ -821,7 +850,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:353
+ts/qchat/channel.ts:310
 
 ___
 
@@ -849,7 +878,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:372
+ts/qchat/channel.ts:325
 
 ___
 
@@ -877,7 +906,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:391
+ts/qchat/channel.ts:340
 
 ___
 
@@ -905,7 +934,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:410
+ts/qchat/channel.ts:355
 
 ___
 
@@ -933,7 +962,7 @@ void
 
 #### Defined in
 
-ts/qchat/channel.ts:429
+ts/qchat/channel.ts:370
 
 ## Properties
 
@@ -943,7 +972,7 @@ ts/qchat/channel.ts:429
 
 #### Defined in
 
-ts/qchat/channel.ts:53
+ts/qchat/channel.ts:55
 
 ## Constructors
 
@@ -957,4 +986,4 @@ EventEmitter&lt;QChatChannelEvents\&gt;.constructor
 
 #### Defined in
 
-ts/qchat/channel.ts:54
+ts/qchat/channel.ts:56

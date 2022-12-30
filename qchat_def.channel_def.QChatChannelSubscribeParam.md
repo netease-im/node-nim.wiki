@@ -24,7 +24,7 @@ QChatChannelSubscribeParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:338
+ts/qchat_def/channel_def.ts:352
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:340
+ts/qchat_def/channel_def.ts:354
 
 ___
 
@@ -48,4 +48,4 @@ ID 列表
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:342
+ts/qchat_def/channel_def.ts:356

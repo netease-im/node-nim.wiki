@@ -23,7 +23,7 @@ QChatGetMessagesCacheParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:483
+ts/qchat_def/message_def.ts:502
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:485
+ts/qchat_def/message_def.ts:504

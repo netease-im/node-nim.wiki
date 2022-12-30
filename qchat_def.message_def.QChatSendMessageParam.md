@@ -22,4 +22,4 @@ QChatSendMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:410
+ts/qchat_def/message_def.ts:429

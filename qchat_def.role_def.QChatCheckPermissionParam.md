@@ -10,22 +10,11 @@ QChatCheckPermissionParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatCheckPermissionParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatCheckPermissionParam#server_id)
 - [channel\_id](../wiki/qchat_def.role_def.QChatCheckPermissionParam#channel_id)
 - [permission](../wiki/qchat_def.role_def.QChatCheckPermissionParam#permission)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatCheckPermissionCallback`](../wiki/qchat_def.role_def#qchatcheckpermissioncallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:425
-
-___
 
 ### server\_id
 
@@ -33,7 +22,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:426
+ts/qchat_def/role_def.ts:448
 
 ___
 
@@ -43,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:427
+ts/qchat_def/role_def.ts:449
 
 ___
 
@@ -53,4 +42,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:428
+ts/qchat_def/role_def.ts:450

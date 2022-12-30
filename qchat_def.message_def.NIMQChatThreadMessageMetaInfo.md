@@ -25,7 +25,7 @@ NIMQChatThreadMessageMetaInfo
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:291
+ts/qchat_def/message_def.ts:295
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:293
+ts/qchat_def/message_def.ts:297
 
 ___
 
@@ -49,7 +49,7 @@ thread 消息服务器 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:295
+ts/qchat_def/message_def.ts:299
 
 ___
 
@@ -61,4 +61,4 @@ thread 消息时间戳
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:297
+ts/qchat_def/message_def.ts:301

@@ -10,21 +10,10 @@ QChatCreateServerRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatCreateServerRoleParam#cb)
 - [info](../wiki/qchat_def.role_def.QChatCreateServerRoleParam#info)
 - [anti\_spam\_info](../wiki/qchat_def.role_def.QChatCreateServerRoleParam#anti_spam_info)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatCreateServerRoleCallback`](../wiki/qchat_def.role_def#qchatcreateserverrolecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:216
-
-___
 
 ### info
 
@@ -32,7 +21,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:217
+ts/qchat_def/role_def.ts:218
 
 ___
 
@@ -44,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:219
+ts/qchat_def/role_def.ts:220

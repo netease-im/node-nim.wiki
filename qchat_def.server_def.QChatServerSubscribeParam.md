@@ -24,7 +24,7 @@ QChatServerSubscribeParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:464
+ts/qchat_def/server_def.ts:510
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:466
+ts/qchat_def/server_def.ts:512
 
 ___
 
@@ -48,4 +48,4 @@ ID 列表
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:468
+ts/qchat_def/server_def.ts:514

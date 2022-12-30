@@ -24,7 +24,7 @@ QChatServerGetBannedMembersPageParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:500
+ts/qchat_def/server_def.ts:556
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:502
+ts/qchat_def/server_def.ts:558
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:504
+ts/qchat_def/server_def.ts:560

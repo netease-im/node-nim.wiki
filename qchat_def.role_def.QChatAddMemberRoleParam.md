@@ -10,22 +10,11 @@ QChatAddMemberRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatAddMemberRoleParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatAddMemberRoleParam#server_id)
 - [channel\_id](../wiki/qchat_def.role_def.QChatAddMemberRoleParam#channel_id)
 - [accid](../wiki/qchat_def.role_def.QChatAddMemberRoleParam#accid)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatAddMemberRoleCallback`](../wiki/qchat_def.role_def#qchataddmemberrolecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:340
-
-___
 
 ### server\_id
 
@@ -33,7 +22,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:341
+ts/qchat_def/role_def.ts:354
 
 ___
 
@@ -43,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:342
+ts/qchat_def/role_def.ts:355
 
 ___
 
@@ -53,4 +42,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:343
+ts/qchat_def/role_def.ts:356

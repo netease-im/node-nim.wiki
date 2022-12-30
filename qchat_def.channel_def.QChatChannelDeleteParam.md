@@ -22,4 +22,4 @@ QChatChannelDeleteParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:368
+ts/qchat_def/channel_def.ts:392

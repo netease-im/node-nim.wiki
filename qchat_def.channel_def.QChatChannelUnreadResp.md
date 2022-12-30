@@ -18,4 +18,4 @@
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:144
+ts/qchat_def/channel_def.ts:156

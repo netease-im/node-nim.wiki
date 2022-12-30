@@ -23,7 +23,7 @@ QChatChannelCreateParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:358
+ts/qchat_def/channel_def.ts:382
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:360
+ts/qchat_def/channel_def.ts:384

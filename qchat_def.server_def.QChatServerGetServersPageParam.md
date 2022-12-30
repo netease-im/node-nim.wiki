@@ -23,7 +23,7 @@ QChatServerGetServersPageParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:321
+ts/qchat_def/server_def.ts:367
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:323
+ts/qchat_def/server_def.ts:369

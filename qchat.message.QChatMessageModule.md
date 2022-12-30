@@ -36,6 +36,8 @@
 - [getReferMessages](../wiki/qchat.message.QChatMessageModule#getrefermessages)
 - [getThreadMessages](../wiki/qchat.message.QChatMessageModule#getthreadmessages)
 - [getThreadRootMessagesMeta](../wiki/qchat.message.QChatMessageModule#getthreadrootmessagesmeta)
+- [getMentionedMeMessages](../wiki/qchat.message.QChatMessageModule#getmentionedmemessages)
+- [areMentionedMeMessages](../wiki/qchat.message.QChatMessageModule#arementionedmemessages)
 - [addQuickComment](../wiki/qchat.message.QChatMessageModule#addquickcomment)
 - [removeQuickComment](../wiki/qchat.message.QChatMessageModule#removequickcomment)
 - [getQuickComments](../wiki/qchat.message.QChatMessageModule#getquickcomments)
@@ -369,7 +371,7 @@ ___
 
 #### Defined in
 
-ts/qchat/message.ts:54
+ts/qchat/message.ts:58
 
 ___
 
@@ -401,7 +403,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:62
+ts/qchat/message.ts:66
 
 ___
 
@@ -463,7 +465,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:99
+ts/qchat/message.ts:95
 
 ___
 
@@ -495,7 +497,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:118
+ts/qchat/message.ts:110
 
 ___
 
@@ -527,7 +529,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:137
+ts/qchat/message.ts:125
 
 ___
 
@@ -561,7 +563,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:157
+ts/qchat/message.ts:141
 
 ___
 
@@ -593,7 +595,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:176
+ts/qchat/message.ts:156
 
 ___
 
@@ -625,7 +627,7 @@ void
 
 #### Defined in
 
-ts/qchat/message.ts:195
+ts/qchat/message.ts:171
 
 ___
 
@@ -662,7 +664,7 @@ QChatReplyMessageParam
 
 #### Defined in
 
-ts/qchat/message.ts:214
+ts/qchat/message.ts:186
 
 ___
 
@@ -698,7 +700,7 @@ QChatGetMessageHistoryByIdsParam
 
 #### Defined in
 
-ts/qchat/message.ts:233
+ts/qchat/message.ts:201
 
 ___
 
@@ -734,7 +736,7 @@ QChatGetReferMessagesParam
 
 #### Defined in
 
-ts/qchat/message.ts:252
+ts/qchat/message.ts:216
 
 ___
 
@@ -770,7 +772,7 @@ QChatGetThreadMessagesParam
 
 #### Defined in
 
-ts/qchat/message.ts:271
+ts/qchat/message.ts:231
 
 ___
 
@@ -806,7 +808,79 @@ QChatGetThreadRootMessagesMetaParam
 
 #### Defined in
 
-ts/qchat/message.ts:290
+ts/qchat/message.ts:246
+
+___
+
+### getMentionedMeMessages
+
+▸ **getMentionedMeMessages**(`param`): `Promise`<[`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)\>
+
+**`Fn`**
+
+getMentionedMeMessages(param: QChatGetMentionedMeMessagesParam)
+
+**`Brief`**
+
+查询未读消息中 @ 当前用户的消息
+
+**`Since`**
+
+v9.9.0
+
+**`See`**
+
+QChatGetMentionedMeMessagesParam
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `param` | [`QChatGetMentionedMeMessagesParam`](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam) | 接口参数 |
+
+#### Returns
+
+`Promise`<[`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:261
+
+___
+
+### areMentionedMeMessages
+
+▸ **areMentionedMeMessages**(`param`): `Promise`<[`QChatAreMentionedMeMessagesResp`](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp)\>
+
+**`Fn`**
+
+areMentionedMeMessages(param: QChatAreMentionedMeMessagesParam)
+
+**`Brief`**
+
+查询指定消息中是否有 @ 当前用户的消息
+
+**`Since`**
+
+v9.9.0
+
+**`See`**
+
+QChatAreMentionedMeMessagesParam
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `param` | [`QChatAreMentionedMeMessagesParam`](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesParam) | 接口参数 |
+
+#### Returns
+
+`Promise`<[`QChatAreMentionedMeMessagesResp`](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp)\>
+
+#### Defined in
+
+ts/qchat/message.ts:276
 
 ___
 
@@ -842,7 +916,7 @@ QChatAddQuickCommentParam
 
 #### Defined in
 
-ts/qchat/message.ts:309
+ts/qchat/message.ts:291
 
 ___
 
@@ -878,7 +952,7 @@ QChatRemoveQuickComm entParam
 
 #### Defined in
 
-ts/qchat/message.ts:328
+ts/qchat/message.ts:306
 
 ___
 
@@ -914,7 +988,7 @@ QChatGetQuickCommentsParam
 
 #### Defined in
 
-ts/qchat/message.ts:347
+ts/qchat/message.ts:321
 
 ___
 
@@ -950,7 +1024,7 @@ QChatSearchMsgByPageParam
 
 #### Defined in
 
-ts/qchat/message.ts:366
+ts/qchat/message.ts:336
 
 ## Properties
 
@@ -960,7 +1034,7 @@ ts/qchat/message.ts:366
 
 #### Defined in
 
-ts/qchat/message.ts:48
+ts/qchat/message.ts:52
 
 ## Constructors
 
@@ -974,4 +1048,4 @@ EventEmitter&lt;QChatMessageEvents\&gt;.constructor
 
 #### Defined in
 
-ts/qchat/message.ts:49
+ts/qchat/message.ts:53

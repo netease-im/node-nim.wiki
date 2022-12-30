@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:62
+ts/qchat_def/channel_def.ts:65
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:64
+ts/qchat_def/channel_def.ts:67
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:66
+ts/qchat_def/channel_def.ts:69

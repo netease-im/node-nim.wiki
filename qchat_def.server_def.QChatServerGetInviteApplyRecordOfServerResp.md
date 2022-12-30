@@ -23,7 +23,7 @@ QChatServerGetInviteApplyRecordOfServerResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:213
+ts/qchat_def/server_def.ts:237
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:215
+ts/qchat_def/server_def.ts:239

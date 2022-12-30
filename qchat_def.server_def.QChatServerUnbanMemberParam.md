@@ -24,7 +24,7 @@ QChatServerUnbanMemberParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:488
+ts/qchat_def/server_def.ts:544
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:490
+ts/qchat_def/server_def.ts:546
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:492
+ts/qchat_def/server_def.ts:548

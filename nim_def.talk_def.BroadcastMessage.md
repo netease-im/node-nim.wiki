@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:15
+ts/nim_def/talk_def.ts:16
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:16
+ts/nim_def/talk_def.ts:17
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:17
+ts/nim_def/talk_def.ts:18
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:18
+ts/nim_def/talk_def.ts:19

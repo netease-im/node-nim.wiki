@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:101
+ts/qchat_def/channel_def.ts:106
 
 ___
 
@@ -27,8 +27,8 @@ ___
 
 • `Optional` **failed\_channels**: [`NIMQChatChannelIDInfo`](../wiki/qchat_def.public_def.NIMQChatChannelIDInfo)[]
 
-订阅失败列表
+失败列表
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:103
+ts/qchat_def/channel_def.ts:108

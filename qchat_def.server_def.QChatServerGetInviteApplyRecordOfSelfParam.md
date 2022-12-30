@@ -26,7 +26,7 @@ QChatServerGetInviteApplyRecordOfSelfParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:588
+ts/qchat_def/server_def.ts:644
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:590
+ts/qchat_def/server_def.ts:646
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:592
+ts/qchat_def/server_def.ts:648
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:594
+ts/qchat_def/server_def.ts:650
 
 ___
 
@@ -74,4 +74,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:596
+ts/qchat_def/server_def.ts:652

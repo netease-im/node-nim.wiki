@@ -8,6 +8,7 @@
 
 - [talk\_id\_](../wiki/nim_def.talk_def.SendMessageArc#talk_id_)
 - [msg\_id\_](../wiki/nim_def.talk_def.SendMessageArc#msg_id_)
+- [msg\_id\_server\_](../wiki/nim_def.talk_def.SendMessageArc#msg_id_server_)
 - [rescode\_](../wiki/nim_def.talk_def.SendMessageArc#rescode_)
 - [msg\_timetag\_](../wiki/nim_def.talk_def.SendMessageArc#msg_timetag_)
 - [third\_party\_callback\_ext\_](../wiki/nim_def.talk_def.SendMessageArc#third_party_callback_ext_)
@@ -35,13 +36,23 @@ ts/nim_def/talk_def.ts:7
 
 ___
 
+### msg\_id\_server\_
+
+• `Optional` **msg\_id\_server\_**: `number`
+
+#### Defined in
+
+ts/nim_def/talk_def.ts:8
+
+___
+
 ### rescode\_
 
 • `Optional` **rescode\_**: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode)
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:8
+ts/nim_def/talk_def.ts:9
 
 ___
 
@@ -51,7 +62,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:9
+ts/nim_def/talk_def.ts:10
 
 ___
 
@@ -61,7 +72,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:10
+ts/nim_def/talk_def.ts:11
 
 ___
 
@@ -71,4 +82,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/talk_def.ts:11
+ts/nim_def/talk_def.ts:12

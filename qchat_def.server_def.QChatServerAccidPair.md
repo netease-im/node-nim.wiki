@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:434
+ts/qchat_def/server_def.ts:480
 
 ___
 
@@ -31,4 +31,4 @@ accid
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:436
+ts/qchat_def/server_def.ts:482

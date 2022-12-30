@@ -24,7 +24,7 @@ QChatServerApplyResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:68
+ts/qchat_def/server_def.ts:84
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:70
+ts/qchat_def/server_def.ts:86
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:72
+ts/qchat_def/server_def.ts:88

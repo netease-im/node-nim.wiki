@@ -12,6 +12,8 @@
 - [kNIMQChatSubscribeTypeUnreadStatus](../wiki/qchat_def.public_def.NIMQChatSubscribeType#knimqchatsubscribetypeunreadstatus)
 - [kNIMQChatSubscribeTypeServerNotification](../wiki/qchat_def.public_def.NIMQChatSubscribeType#knimqchatsubscribetypeservernotification)
 - [kNIMQChatSubscribeTypeTypingEvent](../wiki/qchat_def.public_def.NIMQChatSubscribeType#knimqchatsubscribetypetypingevent)
+- [kNIMQChatSubscribeTypeVisitorMsg](../wiki/qchat_def.public_def.NIMQChatSubscribeType#knimqchatsubscribetypevisitormsg)
+- [kNIMQChatSubscribeTypeVisitorServerNotification](../wiki/qchat_def.public_def.NIMQChatSubscribeType#knimqchatsubscribetypevisitorservernotification)
 
 ## Enumeration Members
 
@@ -23,7 +25,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:53
+ts/qchat_def/public_def.ts:62
 
 ___
 
@@ -35,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:55
+ts/qchat_def/public_def.ts:64
 
 ___
 
@@ -47,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:57
+ts/qchat_def/public_def.ts:66
 
 ___
 
@@ -59,7 +61,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:59
+ts/qchat_def/public_def.ts:68
 
 ___
 
@@ -71,7 +73,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:61
+ts/qchat_def/public_def.ts:70
 
 ___
 
@@ -83,4 +85,28 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:63
+ts/qchat_def/public_def.ts:72
+
+___
+
+### kNIMQChatSubscribeTypeVisitorMsg
+
+• **kNIMQChatSubscribeTypeVisitorMsg** = ``6``
+
+以游客身份订阅某个channel的【消息】/【通知】
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:74
+
+___
+
+### kNIMQChatSubscribeTypeVisitorServerNotification
+
+• **kNIMQChatSubscribeTypeVisitorServerNotification** = ``7``
+
+以游客身份订阅某个server的【消息】/【通知】
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:76

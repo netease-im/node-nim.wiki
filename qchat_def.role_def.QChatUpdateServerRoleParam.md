@@ -10,21 +10,10 @@ QChatUpdateServerRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatUpdateServerRoleParam#cb)
 - [info](../wiki/qchat_def.role_def.QChatUpdateServerRoleParam#info)
 - [anti\_spam\_info](../wiki/qchat_def.role_def.QChatUpdateServerRoleParam#anti_spam_info)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatUpdateServerRoleCallback`](../wiki/qchat_def.role_def#qchatupdateserverrolecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:224
-
-___
 
 ### info
 
@@ -32,7 +21,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:225
+ts/qchat_def/role_def.ts:227
 
 ___
 
@@ -44,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:227
+ts/qchat_def/role_def.ts:229

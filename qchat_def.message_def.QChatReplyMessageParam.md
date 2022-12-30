@@ -23,7 +23,7 @@ QChatReplyMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:503
+ts/qchat_def/message_def.ts:522
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:505
+ts/qchat_def/message_def.ts:524

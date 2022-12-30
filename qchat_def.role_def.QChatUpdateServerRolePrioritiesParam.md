@@ -10,21 +10,10 @@ QChatUpdateServerRolePrioritiesParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesParam#server_id)
 - [priority\_map](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesParam#priority_map)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatBatchUpdateServerRolePrioritiesCallback`](../wiki/qchat_def.role_def#qchatbatchupdateserverroleprioritiescallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:232
-
-___
 
 ### server\_id
 
@@ -32,7 +21,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:233
+ts/qchat_def/role_def.ts:236
 
 ___
 
@@ -44,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:235
+ts/qchat_def/role_def.ts:238

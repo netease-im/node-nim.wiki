@@ -25,7 +25,7 @@ QChatServerMarkReadResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:126
+ts/qchat_def/server_def.ts:150
 
 ___
 
@@ -33,11 +33,11 @@ ___
 
 • `Optional` **failed\_servers**: `number`[]
 
-订阅失败列表
+失败列表
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:128
+ts/qchat_def/server_def.ts:152
 
 ___
 
@@ -45,11 +45,11 @@ ___
 
 • `Optional` **succeeded\_servers**: `number`[]
 
-订阅成功列表
+成功列表
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:130
+ts/qchat_def/server_def.ts:154
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:132
+ts/qchat_def/server_def.ts:156

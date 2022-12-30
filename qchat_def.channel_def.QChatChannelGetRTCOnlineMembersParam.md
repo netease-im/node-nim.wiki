@@ -24,7 +24,7 @@ QChatChannelGetRTCOnlineMembersParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:750
+ts/qchat_def/channel_def.ts:776
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:752
+ts/qchat_def/channel_def.ts:778
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:754
+ts/qchat_def/channel_def.ts:780

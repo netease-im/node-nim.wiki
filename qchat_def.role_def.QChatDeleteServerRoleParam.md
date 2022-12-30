@@ -10,21 +10,10 @@ QChatDeleteServerRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatDeleteServerRoleParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatDeleteServerRoleParam#server_id)
 - [role\_id](../wiki/qchat_def.role_def.QChatDeleteServerRoleParam#role_id)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:240
-
-___
 
 ### server\_id
 
@@ -34,7 +23,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:242
+ts/qchat_def/role_def.ts:246
 
 ___
 
@@ -46,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:244
+ts/qchat_def/role_def.ts:248

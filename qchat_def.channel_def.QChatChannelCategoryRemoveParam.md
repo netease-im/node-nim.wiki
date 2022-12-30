@@ -22,4 +22,4 @@ QChatChannelCategoryRemoveParam
 
 #### Defined in
 
-ts/qchat_def/channel_def.ts:582
+ts/qchat_def/channel_def.ts:608

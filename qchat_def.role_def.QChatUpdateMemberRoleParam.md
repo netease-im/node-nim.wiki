@@ -10,7 +10,6 @@ QChatUpdateMemberRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatUpdateMemberRoleParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatUpdateMemberRoleParam#server_id)
 - [channel\_id](../wiki/qchat_def.role_def.QChatUpdateMemberRoleParam#channel_id)
 - [accid](../wiki/qchat_def.role_def.QChatUpdateMemberRoleParam#accid)
@@ -18,23 +17,13 @@ QChatUpdateMemberRoleParam
 
 ## Properties
 
-### cb
-
-• `Optional` **cb**: [`QChatUpdateMemberRoleCallback`](../wiki/qchat_def.role_def#qchatupdatememberrolecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:348
-
-___
-
 ### server\_id
 
 • `Optional` **server\_id**: `number`
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:349
+ts/qchat_def/role_def.ts:363
 
 ___
 
@@ -44,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:350
+ts/qchat_def/role_def.ts:364
 
 ___
 
@@ -54,7 +43,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:351
+ts/qchat_def/role_def.ts:365
 
 ___
 
@@ -64,4 +53,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:352
+ts/qchat_def/role_def.ts:366

@@ -10,22 +10,11 @@ QChatRemoveMemberRoleParam
 
 ### Properties
 
-- [cb](../wiki/qchat_def.role_def.QChatRemoveMemberRoleParam#cb)
 - [server\_id](../wiki/qchat_def.role_def.QChatRemoveMemberRoleParam#server_id)
 - [channel\_id](../wiki/qchat_def.role_def.QChatRemoveMemberRoleParam#channel_id)
 - [accid](../wiki/qchat_def.role_def.QChatRemoveMemberRoleParam#accid)
 
 ## Properties
-
-### cb
-
-• `Optional` **cb**: [`QChatBaseCallback`](../wiki/qchat_def.public_def#qchatbasecallback)
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:357
-
-___
 
 ### server\_id
 
@@ -35,7 +24,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:359
+ts/qchat_def/role_def.ts:374
 
 ___
 
@@ -47,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:361
+ts/qchat_def/role_def.ts:376
 
 ___
 
@@ -59,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/role_def.ts:363
+ts/qchat_def/role_def.ts:378

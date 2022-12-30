@@ -24,7 +24,7 @@ QChatMsgUpdatedResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:229
+ts/qchat_def/message_def.ts:233
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:231
+ts/qchat_def/message_def.ts:235
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:233
+ts/qchat_def/message_def.ts:237

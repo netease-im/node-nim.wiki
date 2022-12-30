@@ -23,7 +23,7 @@ QChatRevokeMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:432
+ts/qchat_def/message_def.ts:451
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:433
+ts/qchat_def/message_def.ts:452
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:434
+ts/qchat_def/message_def.ts:453
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:435
+ts/qchat_def/message_def.ts:454

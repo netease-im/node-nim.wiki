@@ -22,4 +22,4 @@ QChatServerLeaveParam
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:419
+ts/qchat_def/server_def.ts:465

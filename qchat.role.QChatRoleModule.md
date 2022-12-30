@@ -447,7 +447,7 @@ QChatUpdateServerRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:102
+ts/qchat/role.ts:98
 
 ___
 
@@ -480,7 +480,7 @@ QChatUpdateServerRolePrioritiesParam
 
 #### Defined in
 
-ts/qchat/role.ts:121
+ts/qchat/role.ts:113
 
 ___
 
@@ -512,7 +512,7 @@ QChatDeleteServerRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:139
+ts/qchat/role.ts:127
 
 ___
 
@@ -544,7 +544,7 @@ QChatGetServerRolesParam
 
 #### Defined in
 
-ts/qchat/role.ts:157
+ts/qchat/role.ts:141
 
 ___
 
@@ -576,7 +576,7 @@ QChatAddMembersToServerRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:175
+ts/qchat/role.ts:155
 
 ___
 
@@ -608,7 +608,7 @@ QChatRemoveMembersFromServerRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:193
+ts/qchat/role.ts:169
 
 ___
 
@@ -640,7 +640,7 @@ QChatGetMembersFromServerRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:211
+ts/qchat/role.ts:183
 
 ___
 
@@ -672,7 +672,7 @@ QChatAddChannelRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:229
+ts/qchat/role.ts:197
 
 ___
 
@@ -704,7 +704,7 @@ QChatUpdateChannelRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:247
+ts/qchat/role.ts:211
 
 ___
 
@@ -736,7 +736,7 @@ QChatRemoveChannelRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:265
+ts/qchat/role.ts:225
 
 ___
 
@@ -768,7 +768,7 @@ QChatGetChannelRolesParam
 
 #### Defined in
 
-ts/qchat/role.ts:283
+ts/qchat/role.ts:239
 
 ___
 
@@ -800,7 +800,7 @@ QChatAddMemberRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:301
+ts/qchat/role.ts:253
 
 ___
 
@@ -832,7 +832,7 @@ QChatUpdateMemberRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:319
+ts/qchat/role.ts:267
 
 ___
 
@@ -864,7 +864,7 @@ QChatRemoveMemberRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:337
+ts/qchat/role.ts:281
 
 ___
 
@@ -896,7 +896,7 @@ QChatGetMemberRolesParam
 
 #### Defined in
 
-ts/qchat/role.ts:355
+ts/qchat/role.ts:295
 
 ___
 
@@ -928,7 +928,7 @@ QChatGetRolesByAccidParam
 
 #### Defined in
 
-ts/qchat/role.ts:373
+ts/qchat/role.ts:309
 
 ___
 
@@ -960,7 +960,7 @@ QChatGetExistingServerRolesByAccidsParam
 
 #### Defined in
 
-ts/qchat/role.ts:391
+ts/qchat/role.ts:323
 
 ___
 
@@ -992,7 +992,7 @@ QChatGetExistingChannelRolesByServerRoleIdsParam
 
 #### Defined in
 
-ts/qchat/role.ts:409
+ts/qchat/role.ts:337
 
 ___
 
@@ -1024,7 +1024,7 @@ QChatGetExistingAccidsOfMemberRolesParam
 
 #### Defined in
 
-ts/qchat/role.ts:427
+ts/qchat/role.ts:351
 
 ___
 
@@ -1054,7 +1054,7 @@ QChatGetExistingAccidsInServerRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:445
+ts/qchat/role.ts:365
 
 ___
 
@@ -1086,7 +1086,7 @@ QChatGetRolesByAccidParam
 
 #### Defined in
 
-ts/qchat/role.ts:463
+ts/qchat/role.ts:379
 
 ___
 
@@ -1118,7 +1118,7 @@ QChatGetRolesByAccidParam
 
 #### Defined in
 
-ts/qchat/role.ts:481
+ts/qchat/role.ts:393
 
 ___
 
@@ -1150,7 +1150,7 @@ QChatAddChannelCategoryRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:499
+ts/qchat/role.ts:407
 
 ___
 
@@ -1182,7 +1182,7 @@ QChatRemoveChannelCategoryRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:517
+ts/qchat/role.ts:421
 
 ___
 
@@ -1214,7 +1214,7 @@ QChatUpdateChannelCategoryRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:535
+ts/qchat/role.ts:435
 
 ___
 
@@ -1246,7 +1246,7 @@ QChatGetChannelCategoryRolesPageParam
 
 #### Defined in
 
-ts/qchat/role.ts:553
+ts/qchat/role.ts:449
 
 ___
 
@@ -1278,7 +1278,7 @@ QChatAddChannelCategoryMemberRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:571
+ts/qchat/role.ts:463
 
 ___
 
@@ -1310,7 +1310,7 @@ QChatRemoveChannelCategoryMemberRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:589
+ts/qchat/role.ts:477
 
 ___
 
@@ -1342,7 +1342,7 @@ QChatUpdateChannelCategoryMemberRoleParam
 
 #### Defined in
 
-ts/qchat/role.ts:607
+ts/qchat/role.ts:491
 
 ___
 
@@ -1374,7 +1374,7 @@ QChatGetChannelCategoryMemberRolesPageParam
 
 #### Defined in
 
-ts/qchat/role.ts:625
+ts/qchat/role.ts:505
 
 ## Properties
 

@@ -28,7 +28,7 @@ server id
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:144
+ts/qchat_def/server_def.ts:168
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:146
+ts/qchat_def/server_def.ts:170
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:148
+ts/qchat_def/server_def.ts:172
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:150
+ts/qchat_def/server_def.ts:174
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:152
+ts/qchat_def/server_def.ts:176
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:154
+ts/qchat_def/server_def.ts:178
 
 ___
 
@@ -100,4 +100,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:156
+ts/qchat_def/server_def.ts:180

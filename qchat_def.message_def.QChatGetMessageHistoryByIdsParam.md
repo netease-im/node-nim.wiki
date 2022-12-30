@@ -23,7 +23,7 @@ QChatGetMessageHistoryByIdsParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:518
+ts/qchat_def/message_def.ts:537
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:519
+ts/qchat_def/message_def.ts:538
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:520
+ts/qchat_def/message_def.ts:539
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:521
+ts/qchat_def/message_def.ts:540

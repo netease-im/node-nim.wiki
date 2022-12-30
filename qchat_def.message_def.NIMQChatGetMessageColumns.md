@@ -23,7 +23,7 @@ NIMQChatGetMessageColumns
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:511
+ts/qchat_def/message_def.ts:530
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:513
+ts/qchat_def/message_def.ts:532

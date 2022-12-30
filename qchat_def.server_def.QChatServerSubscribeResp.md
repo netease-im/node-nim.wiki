@@ -23,7 +23,7 @@ QChatServerSubscribeResp
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:110
+ts/qchat_def/server_def.ts:126
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 • `Optional` **failed\_servers**: `number`[]
 
-订阅失败列表
+失败列表
 
 #### Defined in
 
-ts/qchat_def/server_def.ts:112
+ts/qchat_def/server_def.ts:128
