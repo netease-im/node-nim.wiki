@@ -119,7 +119,7 @@ ___
 
 ### emit
 
-▸ **emit**<`T`\>(`event`, ...`args`): `boolean`
+▸ **emit**<`T`\>(`event`, `...args`): `boolean`
 
 Calls each of the listeners registered for a given event.
 
@@ -374,7 +374,7 @@ ___
 | `maxTime` | `number` | 最大时间戳,未知可以填0,表示从当前时间 |
 | `needLastMsg` | `boolean` | 是否需要返回lastMsg，默认true |
 | `limit` | `number` | 结果集limit，最大100，缺省值100 |
-| `cb` | ``null`` \| [`QueryOnlineSessionListCallback`](../wiki/nim_def.online_session_def#queryonlinesessionlistcallback) | 结果回调  可查看NIMQueryOnlineSessionListCallback定义 |
+| `cb` | ``null`` \| [`QueryOnlineSessionListCallback`](../wiki/nim_def.online_session_def#queryonlinesessionlistcallback) | 结果回调 可查看NIMQueryOnlineSessionListCallback定义 |
 
 #### Returns
 
@@ -400,7 +400,7 @@ ___
 | :------ | :------ | :------ |
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型 |
 | `session_id` | `string` | 会话ID |
-| `cb` | ``null`` \| [`QueryOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#queryonlinesessioninfocallback) | 结果回调  可查看NIMQuerySessionInfoCallback定义 |
+| `cb` | ``null`` \| [`QueryOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#queryonlinesessioninfocallback) | 结果回调 可查看NIMQuerySessionInfoCallback定义 |
 
 #### Returns
 
@@ -427,7 +427,7 @@ ___
 | `to_type` | [`NIMSessionType`](../wiki/nim_def.session_def.NIMSessionType) | 会话类型 |
 | `session_id` | `string` | 会话ID |
 | `ext` | `string` | 会话的扩展字段 |
-| `cb` | ``null`` \| [`UpdateOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#updateonlinesessioninfocallback) | 结果回调  可查看NIMUpdateSessionInfoCallback定义 |
+| `cb` | ``null`` \| [`UpdateOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#updateonlinesessioninfocallback) | 结果回调 可查看NIMUpdateSessionInfoCallback定义 |
 
 #### Returns
 
@@ -452,7 +452,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `param` | [`DeleteSessionParam`](../wiki/nim_def.online_session_def.DeleteSessionParam) | 要删除的会话列 |
-| `cb` | ``null`` \| [`DeleteOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#deleteonlinesessioninfocallback) | 结果回调  可查看DeleteSessionInfoCallback定义 |
+| `cb` | ``null`` \| [`DeleteOnlineSessionInfoCallback`](../wiki/nim_def.online_session_def#deleteonlinesessioninfocallback) | 结果回调 可查看DeleteSessionInfoCallback定义 |
 
 #### Returns
 

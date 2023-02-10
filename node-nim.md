@@ -816,6 +816,12 @@
 - [ChatRoom](../wiki/node-nim.ChatRoom)
 - [QChat](../wiki/node-nim.QChat)
 
+### Variables
+
+- [nim](../wiki/node-nim#nim)
+- [chatroom](../wiki/node-nim#chatroom)
+- [qchat](../wiki/node-nim#qchat)
+
 ## References
 
 ### NIMChatRoomLoginState
@@ -5645,3 +5651,33 @@ ___
 ### QChatSendTypingEventParam
 
 Re-exports [QChatSendTypingEventParam](../wiki/qchat_def.system_notification_def.QChatSendTypingEventParam)
+
+## Variables
+
+### nim
+
+• `Const` **nim**: [`NIM`](../wiki/node-nim.NIM)
+
+#### Defined in
+
+ts/node-nim.ts:143
+
+___
+
+### chatroom
+
+• `Const` **chatroom**: [`ChatRoom`](../wiki/node-nim.ChatRoom)
+
+#### Defined in
+
+ts/node-nim.ts:144
+
+___
+
+### qchat
+
+• `Const` **qchat**: [`QChat`](../wiki/node-nim.QChat)
+
+#### Defined in
+
+ts/node-nim.ts:145

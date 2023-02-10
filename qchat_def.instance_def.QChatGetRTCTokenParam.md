@@ -22,4 +22,4 @@ device_id
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:243
+ts/qchat_def/instance_def.ts:247

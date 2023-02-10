@@ -19,7 +19,7 @@
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:596
+ts/qchat_def/message_def.ts:594
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:598
+ts/qchat_def/message_def.ts:596

@@ -124,7 +124,7 @@ ___
 
 ### emit
 
-▸ **emit**<`T`\>(`event`, ...`args`): `boolean`
+▸ **emit**<`T`\>(`event`, `...args`): `boolean`
 
 Calls each of the listeners registered for a given event.
 

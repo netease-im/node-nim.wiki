@@ -23,7 +23,7 @@ QChatAreMentionedMeMessagesParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:587
+ts/qchat_def/message_def.ts:585
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:589
+ts/qchat_def/message_def.ts:587

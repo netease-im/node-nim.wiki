@@ -19,7 +19,7 @@ RSA 加密
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:413
+ts/qchat_def/public_def.ts:415
 
 ___
 
@@ -31,4 +31,4 @@ SM2 加密
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:415
+ts/qchat_def/public_def.ts:417

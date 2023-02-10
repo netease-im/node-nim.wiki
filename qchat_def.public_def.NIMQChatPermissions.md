@@ -32,6 +32,7 @@
 - [kPermissionRTCCloseOthersScreenShare](../wiki/qchat_def.public_def.NIMQChatPermissions#kpermissionrtccloseothersscreenshare)
 - [kPermissionServerHandleApply](../wiki/qchat_def.public_def.NIMQChatPermissions#kpermissionserverhandleapply)
 - [kPermissionGetServerInviteApplyRecords](../wiki/qchat_def.public_def.NIMQChatPermissions#kpermissiongetserverinviteapplyrecords)
+- [kPermissionMentionRole](../wiki/qchat_def.public_def.NIMQChatPermissions#kpermissionmentionrole)
 
 ## Enumeration Members
 
@@ -344,3 +345,15 @@ ___
 #### Defined in
 
 ts/qchat_def/public_def.ts:352
+
+___
+
+### kPermissionMentionRole
+
+• **kPermissionMentionRole** = ``27``
+
+@ 身份组的权限，Server/Channel
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:354

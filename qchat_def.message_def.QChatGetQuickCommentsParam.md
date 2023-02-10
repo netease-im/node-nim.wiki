@@ -24,7 +24,7 @@ QChatGetQuickCommentsParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:624
+ts/qchat_def/message_def.ts:622
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:626
+ts/qchat_def/message_def.ts:624
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:628
+ts/qchat_def/message_def.ts:626

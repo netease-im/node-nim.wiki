@@ -10,6 +10,7 @@ QChatInitParam
 
 ### Properties
 
+- [appkey](../wiki/qchat_def.instance_def.QChatInitParam#appkey)
 - [app\_data\_path](../wiki/qchat_def.instance_def.QChatInitParam#app_data_path)
 - [custom\_timeout](../wiki/qchat_def.instance_def.QChatInitParam#custom_timeout)
 - [auth\_timeout](../wiki/qchat_def.instance_def.QChatInitParam#auth_timeout)
@@ -20,6 +21,18 @@ QChatInitParam
 
 ## Properties
 
+### appkey
+
+• `Optional` **appkey**: `string`
+
+云信appkey
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:188
+
+___
+
 ### app\_data\_path
 
 • `Optional` **app\_data\_path**: `string`
@@ -28,7 +41,7 @@ APP数据存储路径，如果为空，则使用系统默认路径
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:188
+ts/qchat_def/instance_def.ts:190
 
 ___
 
@@ -40,7 +53,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:190
+ts/qchat_def/instance_def.ts:192
 
 ___
 
@@ -52,7 +65,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:192
+ts/qchat_def/instance_def.ts:194
 
 ___
 
@@ -64,7 +77,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:194
+ts/qchat_def/instance_def.ts:196
 
 ___
 
@@ -76,7 +89,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:196
+ts/qchat_def/instance_def.ts:198
 
 ___
 
@@ -88,7 +101,7 @@ FCS配置
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:198
+ts/qchat_def/instance_def.ts:200
 
 ___
 
@@ -100,4 +113,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:200
+ts/qchat_def/instance_def.ts:202

@@ -13,6 +13,7 @@ QChatLoginParam
 - [appkey](../wiki/qchat_def.instance_def.QChatLoginParam#appkey)
 - [accid](../wiki/qchat_def.instance_def.QChatLoginParam#accid)
 - [auth\_type](../wiki/qchat_def.instance_def.QChatLoginParam#auth_type)
+- [custom\_client\_type](../wiki/qchat_def.instance_def.QChatLoginParam#custom_client_type)
 - [login\_token](../wiki/qchat_def.instance_def.QChatLoginParam#login_token)
 - [login\_ext](../wiki/qchat_def.instance_def.QChatLoginParam#login_ext)
 - [link\_address](../wiki/qchat_def.instance_def.QChatLoginParam#link_address)
@@ -27,7 +28,7 @@ app唯一标识符
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:211
+ts/qchat_def/instance_def.ts:213
 
 ___
 
@@ -39,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:213
+ts/qchat_def/instance_def.ts:215
 
 ___
 
@@ -51,7 +52,19 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:215
+ts/qchat_def/instance_def.ts:217
+
+___
+
+### custom\_client\_type
+
+• `Optional` **custom\_client\_type**: `number`
+
+自定义终端类型
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:219
 
 ___
 
@@ -63,7 +76,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:217
+ts/qchat_def/instance_def.ts:221
 
 ___
 
@@ -75,7 +88,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:219
+ts/qchat_def/instance_def.ts:223
 
 ___
 
@@ -87,4 +100,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:221
+ts/qchat_def/instance_def.ts:225

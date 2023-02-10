@@ -22,4 +22,4 @@ QChatKickParam
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:235
+ts/qchat_def/instance_def.ts:239

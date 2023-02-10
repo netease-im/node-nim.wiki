@@ -24,7 +24,7 @@
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:47
+ts/chatroom/chatroom.ts:48
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:49
+ts/chatroom/chatroom.ts:50
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:51
+ts/chatroom/chatroom.ts:52
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:53
+ts/chatroom/chatroom.ts:54
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:55
+ts/chatroom/chatroom.ts:56
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:57
+ts/chatroom/chatroom.ts:58
 
 ___
 
@@ -96,4 +96,4 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:59
+ts/chatroom/chatroom.ts:60

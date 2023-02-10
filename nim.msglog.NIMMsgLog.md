@@ -149,7 +149,7 @@ ___
 
 ### emit
 
-▸ **emit**<`T`\>(`event`, ...`args`): `boolean`
+▸ **emit**<`T`\>(`event`, `...args`): `boolean`
 
 Calls each of the listeners registered for a given event.
 
@@ -882,7 +882,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `del_session` | `boolean` | 是否删除所有会话列表项（即全部最近联系人）。   ture则删除，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSessionCommandRemoveAll事件（不会触发每个会话项的kNIMSessionCommandRemove事件）；   false则不删除，并将所有会话项的最后一条消息的状态kNIMSessionMsgStatus设置为已删除状态，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSession     CommandAllMsgDeleted事件（不会触发每个会话项的kNIMSessionCommandUpdate事件，避免频繁通知上层）。 |
+| `del_session` | `boolean` | 是否删除所有会话列表项（即全部最近联系人）。 ture则删除，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSessionCommandRemoveAll事件（不会触发每个会话项的kNIMSessionCommandRemove事件）； false则不删除，并将所有会话项的最后一条消息的状态kNIMSessionMsgStatus设置为已删除状态，并通过nim_session_reg_change_cb注册的回调通知上层kNIMSession CommandAllMsgDeleted事件（不会触发每个会话项的kNIMSessionCommandUpdate事件，避免频繁通知上层）。 |
 | `revert_by_query_online` | `boolean` | 是否可以通过服务端查询消息记录(含入库选项)进行恢复,true:是,false:否 |
 | `cb` | ``null`` \| [`DBFunctionCallback`](../wiki/nim_def.msglog_def#dbfunctioncallback) | 操作结果的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |

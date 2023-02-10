@@ -30,6 +30,7 @@ SDK设置项
 - [client\_antispam\_](../wiki/nim_def.client_def.SDKConfig#client_antispam_)
 - [team\_msg\_ack\_](../wiki/nim_def.client_def.SDKConfig#team_msg_ack_)
 - [need\_update\_lbs\_befor\_relogin\_](../wiki/nim_def.client_def.SDKConfig#need_update_lbs_befor_relogin_)
+- [custom\_client\_type\_](../wiki/nim_def.client_def.SDKConfig#custom_client_type_)
 - [caching\_markread\_](../wiki/nim_def.client_def.SDKConfig#caching_markread_)
 - [caching\_markread\_time\_](../wiki/nim_def.client_def.SDKConfig#caching_markread_time_)
 - [caching\_markread\_count\_](../wiki/nim_def.client_def.SDKConfig#caching_markread_count_)
@@ -276,6 +277,16 @@ ts/nim_def/client_def.ts:269
 
 ___
 
+### custom\_client\_type\_
+
+• `Optional` **custom\_client\_type\_**: `number`
+
+#### Defined in
+
+ts/nim_def/client_def.ts:270
+
+___
+
 ### caching\_markread\_
 
 • `Optional` **caching\_markread\_**: `boolean`
@@ -284,7 +295,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:272
+ts/nim_def/client_def.ts:273
 
 ___
 
@@ -294,7 +305,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:273
+ts/nim_def/client_def.ts:274
 
 ___
 
@@ -304,7 +315,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:274
+ts/nim_def/client_def.ts:275
 
 ___
 
@@ -316,7 +327,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:278
+ts/nim_def/client_def.ts:279
 
 ___
 
@@ -326,7 +337,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:279
+ts/nim_def/client_def.ts:280
 
 ___
 
@@ -336,7 +347,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:280
+ts/nim_def/client_def.ts:281
 
 ___
 
@@ -346,7 +357,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:281
+ts/nim_def/client_def.ts:282
 
 ___
 
@@ -358,7 +369,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:285
+ts/nim_def/client_def.ts:286
 
 ___
 
@@ -370,7 +381,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:288
+ts/nim_def/client_def.ts:289
 
 ___
 
@@ -380,7 +391,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:289
+ts/nim_def/client_def.ts:290
 
 ___
 
@@ -390,7 +401,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:290
+ts/nim_def/client_def.ts:291
 
 ___
 
@@ -400,7 +411,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:291
+ts/nim_def/client_def.ts:292
 
 ___
 
@@ -410,7 +421,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:292
+ts/nim_def/client_def.ts:293
 
 ___
 
@@ -420,7 +431,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:294
+ts/nim_def/client_def.ts:295
 
 ___
 
@@ -430,7 +441,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:295
+ts/nim_def/client_def.ts:296
 
 ___
 
@@ -440,7 +451,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:296
+ts/nim_def/client_def.ts:297
 
 ___
 
@@ -450,7 +461,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:297
+ts/nim_def/client_def.ts:298
 
 ___
 
@@ -460,7 +471,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:298
+ts/nim_def/client_def.ts:299
 
 ___
 
@@ -470,7 +481,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:299
+ts/nim_def/client_def.ts:300
 
 ___
 
@@ -480,7 +491,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:300
+ts/nim_def/client_def.ts:301
 
 ___
 
@@ -490,7 +501,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:301
+ts/nim_def/client_def.ts:302
 
 ___
 
@@ -500,7 +511,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:303
+ts/nim_def/client_def.ts:304
 
 ___
 
@@ -510,7 +521,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:304
+ts/nim_def/client_def.ts:305
 
 ___
 
@@ -520,7 +531,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:306
+ts/nim_def/client_def.ts:307
 
 ___
 
@@ -530,7 +541,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:307
+ts/nim_def/client_def.ts:308
 
 ___
 
@@ -540,7 +551,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:308
+ts/nim_def/client_def.ts:309
 
 ___
 
@@ -550,7 +561,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:310
+ts/nim_def/client_def.ts:311
 
 ___
 
@@ -560,7 +571,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:311
+ts/nim_def/client_def.ts:312
 
 ___
 
@@ -570,7 +581,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:312
+ts/nim_def/client_def.ts:313
 
 ___
 
@@ -580,7 +591,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:313
+ts/nim_def/client_def.ts:314
 
 ___
 
@@ -592,7 +603,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:316
+ts/nim_def/client_def.ts:317
 
 ___
 
@@ -602,7 +613,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:317
+ts/nim_def/client_def.ts:318
 
 ___
 
@@ -614,7 +625,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:320
+ts/nim_def/client_def.ts:321
 
 ___
 
@@ -624,7 +635,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:321
+ts/nim_def/client_def.ts:322
 
 ___
 
@@ -634,7 +645,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:322
+ts/nim_def/client_def.ts:323
 
 ___
 
@@ -644,7 +655,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:323
+ts/nim_def/client_def.ts:324
 
 ___
 
@@ -654,7 +665,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:324
+ts/nim_def/client_def.ts:325
 
 ___
 
@@ -664,7 +675,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:325
+ts/nim_def/client_def.ts:326
 
 ___
 
@@ -674,7 +685,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:326
+ts/nim_def/client_def.ts:327
 
 ___
 
@@ -686,7 +697,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:329
+ts/nim_def/client_def.ts:330
 
 ___
 
@@ -696,7 +707,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:330
+ts/nim_def/client_def.ts:331
 
 ___
 
@@ -706,7 +717,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:331
+ts/nim_def/client_def.ts:332
 
 ___
 
@@ -716,4 +727,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:332
+ts/nim_def/client_def.ts:333

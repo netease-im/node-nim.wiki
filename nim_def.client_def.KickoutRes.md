@@ -23,7 +23,7 @@
 
 #### Defined in
 
-ts/nim_def/client_def.ts:358
+ts/nim_def/client_def.ts:359
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:359
+ts/nim_def/client_def.ts:360
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:360
+ts/nim_def/client_def.ts:361
 
 ___
 
@@ -53,4 +53,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/client_def.ts:361
+ts/nim_def/client_def.ts:362

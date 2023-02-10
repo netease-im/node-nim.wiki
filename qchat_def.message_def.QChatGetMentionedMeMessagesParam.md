@@ -15,7 +15,6 @@ QChatGetMentionedMeMessagesParam
 - [channel\_id](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam#channel_id)
 - [timestamp](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam#timestamp)
 - [limit](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam#limit)
-- [reverse](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesParam#reverse)
 
 ## Properties
 
@@ -76,15 +75,3 @@ ___
 #### Defined in
 
 ts/qchat_def/message_def.ts:579
-
-___
-
-### reverse
-
-• `Optional` **reverse**: `boolean`
-
-是否倒序, false: 否, true: 是
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:581
