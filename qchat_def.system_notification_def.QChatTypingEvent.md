@@ -27,7 +27,7 @@ QChatTypingEvent
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:64
+ts/qchat_def/system_notification_def.ts:66
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:66
+ts/qchat_def/system_notification_def.ts:68
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:68
+ts/qchat_def/system_notification_def.ts:70
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:71
+ts/qchat_def/system_notification_def.ts:73
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:73
+ts/qchat_def/system_notification_def.ts:75
 
 ___
 
@@ -87,4 +87,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:75
+ts/qchat_def/system_notification_def.ts:77

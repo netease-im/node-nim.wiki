@@ -35,6 +35,7 @@
 - [ChatRoomSetMemberAttributeParameters](../wiki/chatroom_def.chatroom_def.ChatRoomSetMemberAttributeParameters)
 - [ChatRoomMemberInfo](../wiki/chatroom_def.chatroom_def.ChatRoomMemberInfo)
 - [ChatRoomQueueElement](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)
+- [ChatRoomBatchMembers](../wiki/chatroom_def.chatroom_def.ChatRoomBatchMembers)
 - [ChatRoomQueueOfferOption](../wiki/chatroom_def.chatroom_def.ChatRoomQueueOfferOption)
 - [ChatRoomUpdateTagsInfo](../wiki/chatroom_def.chatroom_def.ChatRoomUpdateTagsInfo)
 - [ChatRoomInfo](../wiki/chatroom_def.chatroom_def.ChatRoomInfo)
@@ -83,7 +84,7 @@
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:445
+ts/chatroom_def/chatroom_def.ts:449
 
 ___
 
@@ -109,7 +110,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:446
+ts/chatroom_def/chatroom_def.ts:450
 
 ___
 
@@ -135,7 +136,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:447
+ts/chatroom_def/chatroom_def.ts:451
 
 ___
 
@@ -161,7 +162,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:448
+ts/chatroom_def/chatroom_def.ts:452
 
 ___
 
@@ -187,7 +188,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:449
+ts/chatroom_def/chatroom_def.ts:453
 
 ___
 
@@ -212,7 +213,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:450
+ts/chatroom_def/chatroom_def.ts:454
 
 ___
 
@@ -238,7 +239,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:451
+ts/chatroom_def/chatroom_def.ts:455
 
 ___
 
@@ -263,7 +264,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:452
+ts/chatroom_def/chatroom_def.ts:456
 
 ___
 
@@ -288,7 +289,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:453
+ts/chatroom_def/chatroom_def.ts:457
 
 ___
 
@@ -313,7 +314,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:454
+ts/chatroom_def/chatroom_def.ts:458
 
 ___
 
@@ -338,7 +339,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:455
+ts/chatroom_def/chatroom_def.ts:459
 
 ___
 
@@ -364,7 +365,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:456
+ts/chatroom_def/chatroom_def.ts:460
 
 ___
 
@@ -390,7 +391,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:457
+ts/chatroom_def/chatroom_def.ts:461
 
 ___
 
@@ -416,7 +417,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:458
+ts/chatroom_def/chatroom_def.ts:462
 
 ___
 
@@ -441,7 +442,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:459
+ts/chatroom_def/chatroom_def.ts:463
 
 ___
 
@@ -467,7 +468,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:460
+ts/chatroom_def/chatroom_def.ts:464
 
 ___
 
@@ -493,4 +494,4 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:461
+ts/chatroom_def/chatroom_def.ts:465

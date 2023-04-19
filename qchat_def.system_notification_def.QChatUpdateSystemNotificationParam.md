@@ -27,7 +27,7 @@ QChatUpdateSystemNotificationParam
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:158
+ts/qchat_def/system_notification_def.ts:160
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:160
+ts/qchat_def/system_notification_def.ts:162
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:162
+ts/qchat_def/system_notification_def.ts:164
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:164
+ts/qchat_def/system_notification_def.ts:166
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:166
+ts/qchat_def/system_notification_def.ts:168
 
 ___
 
@@ -87,4 +87,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:168
+ts/qchat_def/system_notification_def.ts:170

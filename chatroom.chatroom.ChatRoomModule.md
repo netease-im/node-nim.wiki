@@ -383,7 +383,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:70
+ts/chatroom/chatroom.ts:71
 
 ___
 
@@ -404,7 +404,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:74
+ts/chatroom/chatroom.ts:75
 
 ___
 
@@ -424,7 +424,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:78
+ts/chatroom/chatroom.ts:79
 
 ___
 
@@ -446,7 +446,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:82
+ts/chatroom/chatroom.ts:83
 
 ___
 
@@ -469,7 +469,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:86
+ts/chatroom/chatroom.ts:87
 
 ___
 
@@ -492,7 +492,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:90
+ts/chatroom/chatroom.ts:91
 
 ___
 
@@ -513,7 +513,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:94
+ts/chatroom/chatroom.ts:95
 
 ___
 
@@ -534,7 +534,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:98
+ts/chatroom/chatroom.ts:99
 
 ___
 
@@ -555,7 +555,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:102
+ts/chatroom/chatroom.ts:103
 
 ___
 
@@ -577,7 +577,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:106
+ts/chatroom/chatroom.ts:107
 
 ___
 
@@ -600,7 +600,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:110
+ts/chatroom/chatroom.ts:111
 
 ___
 
@@ -623,7 +623,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:131
+ts/chatroom/chatroom.ts:132
 
 ___
 
@@ -646,7 +646,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:152
+ts/chatroom/chatroom.ts:153
 
 ___
 
@@ -669,7 +669,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:173
+ts/chatroom/chatroom.ts:174
 
 ___
 
@@ -692,7 +692,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:194
+ts/chatroom/chatroom.ts:195
 
 ___
 
@@ -715,7 +715,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:215
+ts/chatroom/chatroom.ts:216
 
 ___
 
@@ -737,7 +737,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:236
+ts/chatroom/chatroom.ts:237
 
 ___
 
@@ -760,7 +760,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:251
+ts/chatroom/chatroom.ts:252
 
 ___
 
@@ -784,7 +784,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:272
+ts/chatroom/chatroom.ts:273
 
 ___
 
@@ -808,7 +808,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:289
+ts/chatroom/chatroom.ts:290
 
 ___
 
@@ -834,7 +834,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:293
+ts/chatroom/chatroom.ts:294
 
 ___
 
@@ -861,7 +861,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:320
+ts/chatroom/chatroom.ts:321
 
 ___
 
@@ -886,7 +886,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:349
+ts/chatroom/chatroom.ts:350
 
 ___
 
@@ -911,7 +911,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:374
+ts/chatroom/chatroom.ts:375
 
 ___
 
@@ -935,7 +935,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:399
+ts/chatroom/chatroom.ts:400
 
 ___
 
@@ -958,7 +958,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:422
+ts/chatroom/chatroom.ts:423
 
 ___
 
@@ -980,7 +980,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:443
+ts/chatroom/chatroom.ts:444
 
 ___
 
@@ -1002,7 +1002,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:458
+ts/chatroom/chatroom.ts:459
 
 ___
 
@@ -1024,7 +1024,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:473
+ts/chatroom/chatroom.ts:474
 
 ___
 
@@ -1037,7 +1037,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `room_id` | `number` |
-| `batch_elements` | [`ChatRoomQueueElement`](../wiki/chatroom_def.chatroom_def.ChatRoomQueueElement)[] |
+| `batch_elements` | [`ChatRoomBatchMembers`](../wiki/chatroom_def.chatroom_def.ChatRoomBatchMembers) |
 | `need_notify` | `boolean` |
 | `notify_ext` | `string` |
 | `cb` | ``null`` \| [`QueueBatchUpdateCallback`](../wiki/chatroom_def.chatroom_def#queuebatchupdatecallback) |
@@ -1049,7 +1049,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:488
+ts/chatroom/chatroom.ts:489
 
 ___
 
@@ -1072,7 +1072,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:513
+ts/chatroom/chatroom.ts:514
 
 ___
 
@@ -1095,7 +1095,7 @@ ___
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:538
+ts/chatroom/chatroom.ts:539
 
 ## Properties
 
@@ -1105,7 +1105,7 @@ ts/chatroom/chatroom.ts:538
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:64
+ts/chatroom/chatroom.ts:65
 
 ## Constructors
 
@@ -1119,4 +1119,4 @@ EventEmitter&lt;ChatRoomEvents\&gt;.constructor
 
 #### Defined in
 
-ts/chatroom/chatroom.ts:65
+ts/chatroom/chatroom.ts:66

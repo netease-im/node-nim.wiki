@@ -12,7 +12,7 @@
 
 ### tag\_list\_
 
-• `Optional` **tag\_list\_**: `Record`<`string`, `number`\>[]
+• `Optional` **tag\_list\_**: `Map`<`string`, `number`\>
 
 #### Defined in
 

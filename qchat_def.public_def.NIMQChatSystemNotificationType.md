@@ -41,6 +41,7 @@
 - [kNIMQChatSystemNotificationTypeServerEnterLeave](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType#knimqchatsystemnotificationtypeserverenterleave)
 - [kNIMQChatSystemNotificationTypeServerJoinByInviteCode](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType#knimqchatsystemnotificationtypeserverjoinbyinvitecode)
 - [kNIMQChatSystemNotificationTypeChannelVisitorVisibilityChange](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType#knimqchatsystemnotificationtypechannelvisitorvisibilitychange)
+- [kNIMQChatSystemNotificationTypeMyMemberInfoUpdated](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType#knimqchatsystemnotificationtypemymemberinfoupdated)
 - [kNIMQChatSystemNotificationTypeCustom](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType#knimqchatsystemnotificationtypecustom)
 
 ## Enumeration Members
@@ -53,7 +54,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:559
+ts/qchat_def/public_def.ts:568
 
 ___
 
@@ -65,7 +66,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:561
+ts/qchat_def/public_def.ts:570
 
 ___
 
@@ -77,7 +78,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:563
+ts/qchat_def/public_def.ts:572
 
 ___
 
@@ -89,7 +90,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:565
+ts/qchat_def/public_def.ts:574
 
 ___
 
@@ -101,7 +102,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:567
+ts/qchat_def/public_def.ts:576
 
 ___
 
@@ -113,7 +114,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:569
+ts/qchat_def/public_def.ts:578
 
 ___
 
@@ -125,7 +126,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:571
+ts/qchat_def/public_def.ts:580
 
 ___
 
@@ -137,7 +138,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:573
+ts/qchat_def/public_def.ts:582
 
 ___
 
@@ -149,7 +150,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:575
+ts/qchat_def/public_def.ts:584
 
 ___
 
@@ -161,7 +162,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:577
+ts/qchat_def/public_def.ts:586
 
 ___
 
@@ -173,7 +174,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:579
+ts/qchat_def/public_def.ts:588
 
 ___
 
@@ -185,7 +186,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:581
+ts/qchat_def/public_def.ts:590
 
 ___
 
@@ -197,7 +198,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:583
+ts/qchat_def/public_def.ts:592
 
 ___
 
@@ -209,7 +210,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:585
+ts/qchat_def/public_def.ts:594
 
 ___
 
@@ -221,7 +222,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:587
+ts/qchat_def/public_def.ts:596
 
 ___
 
@@ -233,7 +234,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:589
+ts/qchat_def/public_def.ts:598
 
 ___
 
@@ -245,7 +246,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:591
+ts/qchat_def/public_def.ts:600
 
 ___
 
@@ -257,7 +258,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:593
+ts/qchat_def/public_def.ts:602
 
 ___
 
@@ -269,7 +270,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:595
+ts/qchat_def/public_def.ts:604
 
 ___
 
@@ -281,7 +282,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:597
+ts/qchat_def/public_def.ts:606
 
 ___
 
@@ -293,7 +294,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:599
+ts/qchat_def/public_def.ts:608
 
 ___
 
@@ -305,7 +306,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:601
+ts/qchat_def/public_def.ts:610
 
 ___
 
@@ -317,7 +318,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:603
+ts/qchat_def/public_def.ts:612
 
 ___
 
@@ -329,7 +330,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:605
+ts/qchat_def/public_def.ts:614
 
 ___
 
@@ -341,7 +342,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:607
+ts/qchat_def/public_def.ts:616
 
 ___
 
@@ -353,7 +354,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:609
+ts/qchat_def/public_def.ts:618
 
 ___
 
@@ -365,7 +366,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:611
+ts/qchat_def/public_def.ts:620
 
 ___
 
@@ -377,7 +378,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:613
+ts/qchat_def/public_def.ts:622
 
 ___
 
@@ -389,7 +390,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:615
+ts/qchat_def/public_def.ts:624
 
 ___
 
@@ -401,7 +402,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:617
+ts/qchat_def/public_def.ts:626
 
 ___
 
@@ -413,7 +414,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:619
+ts/qchat_def/public_def.ts:628
 
 ___
 
@@ -425,7 +426,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:621
+ts/qchat_def/public_def.ts:630
 
 ___
 
@@ -437,7 +438,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:623
+ts/qchat_def/public_def.ts:632
 
 ___
 
@@ -449,7 +450,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:625
+ts/qchat_def/public_def.ts:634
 
 ___
 
@@ -461,7 +462,19 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:627
+ts/qchat_def/public_def.ts:636
+
+___
+
+### kNIMQChatSystemNotificationTypeMyMemberInfoUpdated
+
+• **kNIMQChatSystemNotificationTypeMyMemberInfoUpdated** = ``35``
+
+当前用户服务器成员信息对IM资料的联动变更 msg_data: NIMQChatSystemNotificationDataMyMemberInfoUpdated
+
+#### Defined in
+
+ts/qchat_def/public_def.ts:638
 
 ___
 
@@ -473,4 +486,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:629
+ts/qchat_def/public_def.ts:640

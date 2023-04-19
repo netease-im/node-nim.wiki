@@ -8,6 +8,7 @@
 
 - [InitEventHandlers](../wiki/nim_def.team_def.NIMTeamAPI#initeventhandlers)
 - [CreateTeamAsync](../wiki/nim_def.team_def.NIMTeamAPI#createteamasync)
+- [CreateTeamAsyncEx](../wiki/nim_def.team_def.NIMTeamAPI#createteamasyncex)
 - [InviteAsync](../wiki/nim_def.team_def.NIMTeamAPI#inviteasync)
 - [KickAsync](../wiki/nim_def.team_def.NIMTeamAPI#kickasync)
 - [LeaveAsync](../wiki/nim_def.team_def.NIMTeamAPI#leaveasync)
@@ -81,6 +82,30 @@ ts/nim_def/team_def.ts:150
 
 ___
 
+### CreateTeamAsyncEx
+
+▸ **CreateTeamAsyncEx**(`info`, `ids`, `invitationPostscript`, `cb`, `jsonExtension`): `boolean`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `info` | [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo) |
+| `ids` | `string`[] |
+| `invitationPostscript` | `string` |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) |
+| `jsonExtension` | `string` |
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+ts/nim_def/team_def.ts:152
+
+___
+
 ### InviteAsync
 
 ▸ **InviteAsync**(`tid`, `ids`, `invitationPostscript`, `invitationAttachment`, `cb`, `jsonExtension`): `boolean`
@@ -102,7 +127,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:152
+ts/nim_def/team_def.ts:154
 
 ___
 
@@ -125,7 +150,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:161
+ts/nim_def/team_def.ts:163
 
 ___
 
@@ -147,7 +172,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:163
+ts/nim_def/team_def.ts:165
 
 ___
 
@@ -169,7 +194,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:165
+ts/nim_def/team_def.ts:167
 
 ___
 
@@ -192,7 +217,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:167
+ts/nim_def/team_def.ts:169
 
 ___
 
@@ -215,7 +240,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:169
+ts/nim_def/team_def.ts:171
 
 ___
 
@@ -238,7 +263,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:171
+ts/nim_def/team_def.ts:173
 
 ___
 
@@ -262,7 +287,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:173
+ts/nim_def/team_def.ts:175
 
 ___
 
@@ -285,7 +310,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:175
+ts/nim_def/team_def.ts:177
 
 ___
 
@@ -308,7 +333,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:177
+ts/nim_def/team_def.ts:179
 
 ___
 
@@ -332,7 +357,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:179
+ts/nim_def/team_def.ts:181
 
 ___
 
@@ -354,7 +379,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:181
+ts/nim_def/team_def.ts:183
 
 ___
 
@@ -376,7 +401,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:183
+ts/nim_def/team_def.ts:185
 
 ___
 
@@ -399,7 +424,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:185
+ts/nim_def/team_def.ts:187
 
 ___
 
@@ -423,7 +448,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:187
+ts/nim_def/team_def.ts:189
 
 ___
 
@@ -444,7 +469,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:189
+ts/nim_def/team_def.ts:191
 
 ___
 
@@ -465,7 +490,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:191
+ts/nim_def/team_def.ts:193
 
 ___
 
@@ -486,7 +511,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:193
+ts/nim_def/team_def.ts:195
 
 ___
 
@@ -508,7 +533,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:195
+ts/nim_def/team_def.ts:197
 
 ___
 
@@ -531,7 +556,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:197
+ts/nim_def/team_def.ts:199
 
 ___
 
@@ -553,7 +578,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:199
+ts/nim_def/team_def.ts:201
 
 ___
 
@@ -575,7 +600,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:201
+ts/nim_def/team_def.ts:203
 
 ___
 
@@ -599,7 +624,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:203
+ts/nim_def/team_def.ts:205
 
 ___
 
@@ -621,7 +646,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:205
+ts/nim_def/team_def.ts:207
 
 ___
 
@@ -644,7 +669,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:207
+ts/nim_def/team_def.ts:209
 
 ___
 
@@ -667,7 +692,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:209
+ts/nim_def/team_def.ts:211
 
 ___
 
@@ -691,7 +716,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:211
+ts/nim_def/team_def.ts:213
 
 ___
 
@@ -713,7 +738,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:213
+ts/nim_def/team_def.ts:215
 
 ___
 
@@ -735,7 +760,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:215
+ts/nim_def/team_def.ts:217
 
 ___
 
@@ -757,7 +782,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:217
+ts/nim_def/team_def.ts:219
 
 ___
 
@@ -779,7 +804,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:219
+ts/nim_def/team_def.ts:221
 
 ___
 
@@ -800,4 +825,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/team_def.ts:221
+ts/nim_def/team_def.ts:223

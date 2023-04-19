@@ -22,4 +22,4 @@ QChatRecvTypingEventResp
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:119
+ts/qchat_def/system_notification_def.ts:121

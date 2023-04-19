@@ -23,7 +23,7 @@ QChatSendTypingEventResp
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:125
+ts/qchat_def/system_notification_def.ts:127
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:127
+ts/qchat_def/system_notification_def.ts:129

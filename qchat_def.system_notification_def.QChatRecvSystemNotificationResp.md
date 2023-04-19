@@ -22,4 +22,4 @@ QChatRecvSystemNotificationResp
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:81
+ts/qchat_def/system_notification_def.ts:83

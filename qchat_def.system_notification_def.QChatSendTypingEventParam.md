@@ -22,4 +22,4 @@ QChatSendTypingEventParam
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:196
+ts/qchat_def/system_notification_def.ts:198

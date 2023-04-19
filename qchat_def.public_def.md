@@ -43,6 +43,7 @@
 - [NIMQChatServerSearchType](../wiki/qchat_def.public_def.NIMQChatServerSearchType)
 - [NIMQChatInviteApplyRecordType](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordType)
 - [NIMQChatInviteApplyRecordStatus](../wiki/qchat_def.public_def.NIMQChatInviteApplyRecordStatus)
+- [NIMQChatSystemNotificationToType](../wiki/qchat_def.public_def.NIMQChatSystemNotificationToType)
 - [NIMQChatSystemNotificationType](../wiki/qchat_def.public_def.NIMQChatSystemNotificationType)
 - [NIMQChatSystemNotificationStatus](../wiki/qchat_def.public_def.NIMQChatSystemNotificationStatus)
 
@@ -77,7 +78,7 @@
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:638
+ts/qchat_def/public_def.ts:649
 
 ___
 
@@ -101,4 +102,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/public_def.ts:639
+ts/qchat_def/public_def.ts:650

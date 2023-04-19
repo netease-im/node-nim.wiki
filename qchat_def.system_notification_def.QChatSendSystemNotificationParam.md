@@ -22,4 +22,4 @@ QChatSendSystemNotificationParam
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:150
+ts/qchat_def/system_notification_def.ts:152

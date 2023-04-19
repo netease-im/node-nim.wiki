@@ -24,6 +24,7 @@
 - [removeAllListeners](../wiki/nim.team.NIMTeam#removealllisteners)
 - [initEventHandlers](../wiki/nim.team.NIMTeam#initeventhandlers)
 - [createTeamAsync](../wiki/nim.team.NIMTeam#createteamasync)
+- [createTeamAsyncEx](../wiki/nim.team.NIMTeam#createteamasyncex)
 - [dismissAsync](../wiki/nim.team.NIMTeam#dismissasync)
 - [inviteAsync](../wiki/nim.team.NIMTeam#inviteasync)
 - [kickAsync](../wiki/nim.team.NIMTeam#kickasync)
@@ -395,6 +396,10 @@ ___
 
 创建群组
 
+**`Deprecated`**
+
+该接口已过时，请使用 createTeamAsyncEx 创建群组
+
 **`Note`**
 
 <pre>
@@ -423,7 +428,45 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:59
+ts/nim/team.ts:60
+
+___
+
+### createTeamAsyncEx
+
+▸ **createTeamAsyncEx**(`info`, `ids`, `invitationPostscript`, `cb`, `jsonExtension`): `Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
+
+创建群组
+
+**`Note`**
+
+<pre>
+200:成功
+810:如果创建的是高级群，返回810表示邀请成功并带上tinfo
+414:成员不足
+801:成员数超限制
+404:成员中有非法用户
+</pre>
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `info` | [`TeamInfo`](../wiki/nim_def.team_def.TeamInfo) | - |
+| `ids` | `string`[] | 邀请对象id |
+| `invitationPostscript` | `string` | - |
+| `cb` | ``null`` \| [`TeamEventCallback`](../wiki/nim_def.team_def#teameventcallback) | 群通知的回调函数 |
+| `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
+
+#### Returns
+
+`Promise`<``null`` \| [[`TeamEvent`](../wiki/nim_def.team_def.TeamEvent)]\>
+
+boolean 检查参数如果不符合要求则返回失败
+
+#### Defined in
+
+ts/nim/team.ts:103
 
 ___
 
@@ -457,7 +500,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:98
+ts/nim/team.ts:142
 
 ___
 
@@ -497,7 +540,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:135
+ts/nim/team.ts:179
 
 ___
 
@@ -535,7 +578,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:180
+ts/nim/team.ts:224
 
 ___
 
@@ -571,7 +614,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:214
+ts/nim/team.ts:258
 
 ___
 
@@ -606,7 +649,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:246
+ts/nim/team.ts:290
 
 ___
 
@@ -645,7 +688,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:283
+ts/nim/team.ts:327
 
 ___
 
@@ -684,7 +727,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:320
+ts/nim/team.ts:364
 
 ___
 
@@ -722,7 +765,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:356
+ts/nim/team.ts:400
 
 ___
 
@@ -758,7 +801,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:391
+ts/nim/team.ts:435
 
 ___
 
@@ -794,7 +837,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:425
+ts/nim/team.ts:469
 
 ___
 
@@ -832,7 +875,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:461
+ts/nim/team.ts:505
 
 ___
 
@@ -867,7 +910,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:495
+ts/nim/team.ts:539
 
 ___
 
@@ -903,7 +946,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:528
+ts/nim/team.ts:572
 
 ___
 
@@ -939,7 +982,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:561
+ts/nim/team.ts:605
 
 ___
 
@@ -976,7 +1019,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:596
+ts/nim/team.ts:640
 
 ___
 
@@ -1001,7 +1044,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:622
+ts/nim/team.ts:666
 
 ___
 
@@ -1026,7 +1069,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:638
+ts/nim/team.ts:682
 
 ___
 
@@ -1051,7 +1094,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:654
+ts/nim/team.ts:698
 
 ___
 
@@ -1085,7 +1128,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:677
+ts/nim/team.ts:721
 
 ___
 
@@ -1112,7 +1155,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:707
+ts/nim/team.ts:751
 
 ___
 
@@ -1138,7 +1181,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:729
+ts/nim/team.ts:773
 
 ___
 
@@ -1171,7 +1214,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:759
+ts/nim/team.ts:803
 
 ___
 
@@ -1209,7 +1252,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:794
+ts/nim/team.ts:838
 
 ___
 
@@ -1243,7 +1286,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:827
+ts/nim/team.ts:871
 
 ___
 
@@ -1277,7 +1320,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:859
+ts/nim/team.ts:903
 
 ___
 
@@ -1311,7 +1354,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:894
+ts/nim/team.ts:938
 
 ___
 
@@ -1351,7 +1394,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:928
+ts/nim/team.ts:972
 
 ___
 
@@ -1383,7 +1426,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:955
+ts/nim/team.ts:999
 
 ___
 
@@ -1409,7 +1452,7 @@ boolean 检查参数如果不符合要求则返回失败
 
 #### Defined in
 
-ts/nim/team.ts:976
+ts/nim/team.ts:1020
 
 ___
 
@@ -1435,7 +1478,7 @@ void
 
 #### Defined in
 
-ts/nim/team.ts:999
+ts/nim/team.ts:1043
 
 ___
 
@@ -1461,7 +1504,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:1020
+ts/nim/team.ts:1064
 
 ___
 
@@ -1494,7 +1537,7 @@ void 无返回值
 
 #### Defined in
 
-ts/nim/team.ts:1046
+ts/nim/team.ts:1090
 
 ## Properties
 

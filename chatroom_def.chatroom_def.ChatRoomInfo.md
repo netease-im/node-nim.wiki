@@ -27,7 +27,7 @@
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:424
+ts/chatroom_def/chatroom_def.ts:428
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:426
+ts/chatroom_def/chatroom_def.ts:430
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:428
+ts/chatroom_def/chatroom_def.ts:432
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:430
+ts/chatroom_def/chatroom_def.ts:434
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:432
+ts/chatroom_def/chatroom_def.ts:436
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:434
+ts/chatroom_def/chatroom_def.ts:438
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:436
+ts/chatroom_def/chatroom_def.ts:440
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:438
+ts/chatroom_def/chatroom_def.ts:442
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:440
+ts/chatroom_def/chatroom_def.ts:444
 
 ___
 
@@ -135,4 +135,4 @@ number, 队列管理权限：0:所有人都有权限变更队列，1:只有主�
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:442
+ts/chatroom_def/chatroom_def.ts:446

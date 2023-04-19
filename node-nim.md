@@ -32,6 +32,7 @@
 - [ChatRoomSetMemberAttributeParameters](../wiki/node-nim#chatroomsetmemberattributeparameters)
 - [ChatRoomMemberInfo](../wiki/node-nim#chatroommemberinfo)
 - [ChatRoomQueueElement](../wiki/node-nim#chatroomqueueelement)
+- [ChatRoomBatchMembers](../wiki/node-nim#chatroombatchmembers)
 - [ChatRoomQueueOfferOption](../wiki/node-nim#chatroomqueueofferoption)
 - [ChatRoomUpdateTagsInfo](../wiki/node-nim#chatroomupdatetagsinfo)
 - [ChatRoomInfo](../wiki/node-nim#chatroominfo)
@@ -124,6 +125,7 @@
 - [IMMessage](../wiki/node-nim#immessage)
 - [QueryMsgAsyncParam](../wiki/node-nim#querymsgasyncparam)
 - [QueryThreadHistoryMsgAsyncParam](../wiki/node-nim#querythreadhistorymsgasyncparam)
+- [NIMFullTextSearchRule](../wiki/node-nim#nimfulltextsearchrule)
 - [FullTextSearchOnlineAsyncParam](../wiki/node-nim#fulltextsearchonlineasyncparam)
 - [QueryMsglogResult](../wiki/node-nim#querymsglogresult)
 - [DeleteMsglogSelfNotifyParam](../wiki/node-nim#deletemsglogselfnotifyparam)
@@ -992,6 +994,12 @@ Re-exports [ChatRoomQueueElement](../wiki/chatroom_def.chatroom_def.ChatRoomQueu
 
 ___
 
+### ChatRoomBatchMembers
+
+Re-exports [ChatRoomBatchMembers](../wiki/chatroom_def.chatroom_def.ChatRoomBatchMembers)
+
+___
+
 ### ChatRoomQueueOfferOption
 
 Re-exports [ChatRoomQueueOfferOption](../wiki/chatroom_def.chatroom_def.ChatRoomQueueOfferOption)
@@ -1541,6 +1549,12 @@ ___
 ### QueryThreadHistoryMsgAsyncParam
 
 Re-exports [QueryThreadHistoryMsgAsyncParam](../wiki/nim_def.msglog_def.QueryThreadHistoryMsgAsyncParam)
+
+___
+
+### NIMFullTextSearchRule
+
+Re-exports [NIMFullTextSearchRule](../wiki/nim_def.msglog_def.NIMFullTextSearchRule)
 
 ___
 

@@ -21,7 +21,7 @@ QChatMarkSystemNotificationsReadParam
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:181
+ts/qchat_def/system_notification_def.ts:183
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:182
+ts/qchat_def/system_notification_def.ts:184

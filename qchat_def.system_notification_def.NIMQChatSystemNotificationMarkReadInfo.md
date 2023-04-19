@@ -23,7 +23,7 @@ NIMQChatSystemNotificationMarkReadInfo
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:174
+ts/qchat_def/system_notification_def.ts:176
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:176
+ts/qchat_def/system_notification_def.ts:178

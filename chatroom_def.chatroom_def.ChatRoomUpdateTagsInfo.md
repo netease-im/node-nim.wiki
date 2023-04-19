@@ -21,7 +21,7 @@
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:414
+ts/chatroom_def/chatroom_def.ts:418
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:416
+ts/chatroom_def/chatroom_def.ts:420
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:418
+ts/chatroom_def/chatroom_def.ts:422
 
 ___
 
@@ -57,4 +57,4 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:420
+ts/chatroom_def/chatroom_def.ts:424

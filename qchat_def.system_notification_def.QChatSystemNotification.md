@@ -10,6 +10,7 @@ QChatSystemNotification
 
 ### Properties
 
+- [to\_type](../wiki/qchat_def.system_notification_def.QChatSystemNotification#to_type)
 - [server\_id](../wiki/qchat_def.system_notification_def.QChatSystemNotification#server_id)
 - [channel\_id](../wiki/qchat_def.system_notification_def.QChatSystemNotification#channel_id)
 - [msg\_id](../wiki/qchat_def.system_notification_def.QChatSystemNotification#msg_id)
@@ -39,6 +40,18 @@ QChatSystemNotification
 
 ## Properties
 
+### to\_type
+
+• **to\_type**: [`NIMQChatSystemNotificationToType`](../wiki/qchat_def.public_def.NIMQChatSystemNotificationToType)
+
+消息通知目标
+
+#### Defined in
+
+ts/qchat_def/system_notification_def.ts:7
+
+___
+
 ### server\_id
 
 • `Optional` **server\_id**: `number`
@@ -47,7 +60,7 @@ QChatSystemNotification
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:7
+ts/qchat_def/system_notification_def.ts:9
 
 ___
 
@@ -59,7 +72,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:9
+ts/qchat_def/system_notification_def.ts:11
 
 ___
 
@@ -71,7 +84,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:11
+ts/qchat_def/system_notification_def.ts:13
 
 ___
 
@@ -83,7 +96,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:13
+ts/qchat_def/system_notification_def.ts:15
 
 ___
 
@@ -95,7 +108,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:15
+ts/qchat_def/system_notification_def.ts:17
 
 ___
 
@@ -107,7 +120,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:17
+ts/qchat_def/system_notification_def.ts:19
 
 ___
 
@@ -119,7 +132,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:19
+ts/qchat_def/system_notification_def.ts:21
 
 ___
 
@@ -131,7 +144,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:21
+ts/qchat_def/system_notification_def.ts:23
 
 ___
 
@@ -143,7 +156,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:23
+ts/qchat_def/system_notification_def.ts:25
 
 ___
 
@@ -155,7 +168,7 @@ false 或者 true, 是否存离线，只有 to_accids 不为空，才能设置�
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:25
+ts/qchat_def/system_notification_def.ts:27
 
 ___
 
@@ -167,7 +180,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:27
+ts/qchat_def/system_notification_def.ts:29
 
 ___
 
@@ -179,7 +192,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:29
+ts/qchat_def/system_notification_def.ts:31
 
 ___
 
@@ -191,7 +204,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:31
+ts/qchat_def/system_notification_def.ts:33
 
 ___
 
@@ -203,7 +216,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:33
+ts/qchat_def/system_notification_def.ts:35
 
 ___
 
@@ -215,7 +228,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:35
+ts/qchat_def/system_notification_def.ts:37
 
 ___
 
@@ -227,7 +240,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:37
+ts/qchat_def/system_notification_def.ts:39
 
 ___
 
@@ -239,7 +252,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:39
+ts/qchat_def/system_notification_def.ts:41
 
 ___
 
@@ -251,7 +264,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:42
+ts/qchat_def/system_notification_def.ts:44
 
 ___
 
@@ -263,7 +276,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:44
+ts/qchat_def/system_notification_def.ts:46
 
 ___
 
@@ -275,7 +288,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:46
+ts/qchat_def/system_notification_def.ts:48
 
 ___
 
@@ -287,7 +300,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:48
+ts/qchat_def/system_notification_def.ts:50
 
 ___
 
@@ -299,7 +312,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:50
+ts/qchat_def/system_notification_def.ts:52
 
 ___
 
@@ -311,7 +324,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:52
+ts/qchat_def/system_notification_def.ts:54
 
 ___
 
@@ -323,7 +336,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:54
+ts/qchat_def/system_notification_def.ts:56
 
 ___
 
@@ -335,7 +348,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:56
+ts/qchat_def/system_notification_def.ts:58
 
 ___
 
@@ -347,4 +360,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:58
+ts/qchat_def/system_notification_def.ts:60

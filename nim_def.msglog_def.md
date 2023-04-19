@@ -13,6 +13,7 @@
 - [NIMMsglogSearchDirection](../wiki/nim_def.msglog_def.NIMMsglogSearchDirection)
 - [NIMMsglogQuerySource](../wiki/nim_def.msglog_def.NIMMsglogQuerySource)
 - [BoolStatus](../wiki/nim_def.msglog_def.BoolStatus)
+- [NIMFullTextSearchRule](../wiki/nim_def.msglog_def.NIMFullTextSearchRule)
 
 ### Interfaces
 
@@ -80,7 +81,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:344
+ts/nim_def/msglog_def.ts:349
 
 ___
 
@@ -104,7 +105,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:345
+ts/nim_def/msglog_def.ts:350
 
 ___
 
@@ -130,7 +131,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:346
+ts/nim_def/msglog_def.ts:351
 
 ___
 
@@ -156,7 +157,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:347
+ts/nim_def/msglog_def.ts:352
 
 ___
 
@@ -181,7 +182,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:348
+ts/nim_def/msglog_def.ts:353
 
 ___
 
@@ -205,7 +206,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:349
+ts/nim_def/msglog_def.ts:354
 
 ___
 
@@ -229,7 +230,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:350
+ts/nim_def/msglog_def.ts:355
 
 ___
 
@@ -253,7 +254,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:351
+ts/nim_def/msglog_def.ts:356
 
 ___
 
@@ -277,7 +278,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:352
+ts/nim_def/msglog_def.ts:357
 
 ___
 
@@ -301,7 +302,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:353
+ts/nim_def/msglog_def.ts:358
 
 ___
 
@@ -326,7 +327,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:354
+ts/nim_def/msglog_def.ts:359
 
 ___
 
@@ -351,7 +352,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:355
+ts/nim_def/msglog_def.ts:360
 
 ___
 
@@ -379,7 +380,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:356
+ts/nim_def/msglog_def.ts:361
 
 ___
 
@@ -405,7 +406,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:357
+ts/nim_def/msglog_def.ts:362
 
 ___
 
@@ -431,7 +432,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:358
+ts/nim_def/msglog_def.ts:363
 
 ___
 
@@ -459,7 +460,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:359
+ts/nim_def/msglog_def.ts:364
 
 ___
 
@@ -484,4 +485,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:366
+ts/nim_def/msglog_def.ts:371

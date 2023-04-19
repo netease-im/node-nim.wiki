@@ -19,7 +19,7 @@ true 表示当提交这个新元素的用户从聊天室掉线或退出的时候
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:407
+ts/chatroom_def/chatroom_def.ts:411
 
 ___
 
@@ -31,4 +31,4 @@ ___
 
 #### Defined in
 
-ts/chatroom_def/chatroom_def.ts:409
+ts/chatroom_def/chatroom_def.ts:413

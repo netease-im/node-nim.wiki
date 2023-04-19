@@ -23,7 +23,7 @@ QChatSendSystemNotificationResp
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:97
+ts/qchat_def/system_notification_def.ts:99
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/system_notification_def.ts:99
+ts/qchat_def/system_notification_def.ts:101
