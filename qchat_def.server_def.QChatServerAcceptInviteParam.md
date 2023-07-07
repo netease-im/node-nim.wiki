@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerAcceptInviteParam
 
-**`Interface`**
-
 QChatServerAcceptInviteParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatServerAcceptInviteParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
@@ -42,7 +40,7 @@ ___
 
 ### request\_id
 
-• `Optional` **request\_id**: `number`
+• `Optional` **request\_id**: `string`
 
 请求ID
 

@@ -6,19 +6,33 @@
 
 - [QChatCreateServerRoleResp](../wiki/qchat_def.role_def.QChatCreateServerRoleResp)
 - [QChatUpdateServerRoleResp](../wiki/qchat_def.role_def.QChatUpdateServerRoleResp)
+- [QChatDeleteServerRoleResp](../wiki/qchat_def.role_def.QChatDeleteServerRoleResp)
 - [QChatGetServerRolesResp](../wiki/qchat_def.role_def.QChatGetServerRolesResp)
+- [QChatUpdateServerRolePrioritiesResp](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesResp)
 - [QChatGetMembersFromServerRoleResp](../wiki/qchat_def.role_def.QChatGetMembersFromServerRoleResp)
 - [QChatAddMembersToServerRoleResp](../wiki/qchat_def.role_def.QChatAddMembersToServerRoleResp)
+- [QChatRemoveMembersFromServerRoleResp](../wiki/qchat_def.role_def.QChatRemoveMembersFromServerRoleResp)
 - [QChatAddChannelRoleResp](../wiki/qchat_def.role_def.QChatAddChannelRoleResp)
+- [QChatUpdateChannelRoleResp](../wiki/qchat_def.role_def.QChatUpdateChannelRoleResp)
+- [QChatRemoveChannelRoleResp](../wiki/qchat_def.role_def.QChatRemoveChannelRoleResp)
 - [QChatAddChannelCategoryRoleResp](../wiki/qchat_def.role_def.QChatAddChannelCategoryRoleResp)
+- [QChatUpdateChannelCategoryRoleResp](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryRoleResp)
+- [QChatRemoveChannelCategoryRoleResp](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryRoleResp)
 - [QChatGetChannelRolesResp](../wiki/qchat_def.role_def.QChatGetChannelRolesResp)
 - [QChatGetChannelCategoryRolesPageResp](../wiki/qchat_def.role_def.QChatGetChannelCategoryRolesPageResp)
 - [QChatAddMemberRoleResp](../wiki/qchat_def.role_def.QChatAddMemberRoleResp)
+- [QChatUpdateMemberRoleResp](../wiki/qchat_def.role_def.QChatUpdateMemberRoleResp)
+- [QChatRemoveMemberRoleResp](../wiki/qchat_def.role_def.QChatRemoveMemberRoleResp)
 - [QChatAddChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def.QChatAddChannelCategoryMemberRoleResp)
+- [QChatUpdateChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleResp)
+- [QChatRemoveChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryMemberRoleResp)
 - [QChatGetMemberRolesResp](../wiki/qchat_def.role_def.QChatGetMemberRolesResp)
 - [QChatGetChannelCategoryMemberRolesPageResp](../wiki/qchat_def.role_def.QChatGetChannelCategoryMemberRolesPageResp)
+- [QChatGetRolesByAccidResp](../wiki/qchat_def.role_def.QChatGetRolesByAccidResp)
 - [QChatGetExistingServerRolesByAccidsResp](../wiki/qchat_def.role_def.QChatGetExistingServerRolesByAccidsResp)
+- [QChatGetExistingChannelRolesByServerRoleIdsResp](../wiki/qchat_def.role_def.QChatGetExistingChannelRolesByServerRoleIdsResp)
 - [QChatGetExistingAccidsOfMemberRolesResp](../wiki/qchat_def.role_def.QChatGetExistingAccidsOfMemberRolesResp)
+- [QChatGetExistingAccidsInServerRoleResp](../wiki/qchat_def.role_def.QChatGetExistingAccidsInServerRoleResp)
 - [QChatCheckPermissionResp](../wiki/qchat_def.role_def.QChatCheckPermissionResp)
 - [QChatCheckPermissionsResp](../wiki/qchat_def.role_def.QChatCheckPermissionsResp)
 - [QChatCreateServerRoleParam](../wiki/qchat_def.role_def.QChatCreateServerRoleParam)
@@ -55,20 +69,6 @@
 
 ### Type Aliases
 
-- [QChatDeleteServerRoleResp](../wiki/qchat_def.role_def#qchatdeleteserverroleresp)
-- [QChatUpdateServerRolePrioritiesResp](../wiki/qchat_def.role_def#qchatupdateserverroleprioritiesresp)
-- [QChatRemoveMembersFromServerRoleResp](../wiki/qchat_def.role_def#qchatremovemembersfromserverroleresp)
-- [QChatUpdateChannelRoleResp](../wiki/qchat_def.role_def#qchatupdatechannelroleresp)
-- [QChatRemoveChannelRoleResp](../wiki/qchat_def.role_def#qchatremovechannelroleresp)
-- [QChatUpdateChannelCategoryRoleResp](../wiki/qchat_def.role_def#qchatupdatechannelcategoryroleresp)
-- [QChatRemoveChannelCategoryRoleResp](../wiki/qchat_def.role_def#qchatremovechannelcategoryroleresp)
-- [QChatUpdateMemberRoleResp](../wiki/qchat_def.role_def#qchatupdatememberroleresp)
-- [QChatRemoveMemberRoleResp](../wiki/qchat_def.role_def#qchatremovememberroleresp)
-- [QChatUpdateChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def#qchatupdatechannelcategorymemberroleresp)
-- [QChatRemoveChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def#qchatremovechannelcategorymemberroleresp)
-- [QChatGetRolesByAccidResp](../wiki/qchat_def.role_def#qchatgetrolesbyaccidresp)
-- [QChatGetExistingChannelRolesByServerRoleIdsResp](../wiki/qchat_def.role_def#qchatgetexistingchannelrolesbyserverroleidsresp)
-- [QChatGetExistingAccidsInServerRoleResp](../wiki/qchat_def.role_def#qchatgetexistingaccidsinserverroleresp)
 - [QChatCreateServerRoleCallback](../wiki/qchat_def.role_def#qchatcreateserverrolecallback)
 - [QChatUpdateServerRoleCallback](../wiki/qchat_def.role_def#qchatupdateserverrolecallback)
 - [QChatBatchUpdateServerRolePrioritiesCallback](../wiki/qchat_def.role_def#qchatbatchupdateserverroleprioritiescallback)
@@ -102,202 +102,6 @@
 - [QChatGetChannelCategoryMemberRolesPageCallback](../wiki/qchat_def.role_def#qchatgetchannelcategorymemberrolespagecallback)
 
 ## Type Aliases
-
-### QChatDeleteServerRoleResp
-
-Ƭ **QChatDeleteServerRoleResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatDeleteServerRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:32
-
-___
-
-### QChatUpdateServerRolePrioritiesResp
-
-Ƭ **QChatUpdateServerRolePrioritiesResp**: [`QChatGetServerRolesResp`](../wiki/qchat_def.role_def.QChatGetServerRolesResp)
-
-**`Interface`**
-
-QChatUpdateServerRolePrioritiesResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:45
-
-___
-
-### QChatRemoveMembersFromServerRoleResp
-
-Ƭ **QChatRemoveMembersFromServerRoleResp**: [`QChatAddMembersToServerRoleResp`](../wiki/qchat_def.role_def.QChatAddMembersToServerRoleResp)
-
-**`Interface`**
-
-QChatRemoveMembersFromServerRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:65
-
-___
-
-### QChatUpdateChannelRoleResp
-
-Ƭ **QChatUpdateChannelRoleResp**: [`QChatAddChannelRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelRoleResp)
-
-**`Interface`**
-
-QChatUpdateChannelRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:75
-
-___
-
-### QChatRemoveChannelRoleResp
-
-Ƭ **QChatRemoveChannelRoleResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatRemoveChannelRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:77
-
-___
-
-### QChatUpdateChannelCategoryRoleResp
-
-Ƭ **QChatUpdateChannelCategoryRoleResp**: [`QChatAddChannelCategoryRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelCategoryRoleResp)
-
-**`Interface`**
-
-QChatUpdateChannelCategoryRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:87
-
-___
-
-### QChatRemoveChannelCategoryRoleResp
-
-Ƭ **QChatRemoveChannelCategoryRoleResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatRemoveChannelCategoryRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:89
-
-___
-
-### QChatUpdateMemberRoleResp
-
-Ƭ **QChatUpdateMemberRoleResp**: [`QChatAddMemberRoleResp`](../wiki/qchat_def.role_def.QChatAddMemberRoleResp)
-
-**`Interface`**
-
-QChatUpdateMemberRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:113
-
-___
-
-### QChatRemoveMemberRoleResp
-
-Ƭ **QChatRemoveMemberRoleResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatRemoveMemberRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:115
-
-___
-
-### QChatUpdateChannelCategoryMemberRoleResp
-
-Ƭ **QChatUpdateChannelCategoryMemberRoleResp**: [`QChatAddChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def.QChatAddChannelCategoryMemberRoleResp)
-
-**`Interface`**
-
-QChatUpdateChannelCategoryMemberRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:126
-
-___
-
-### QChatRemoveChannelCategoryMemberRoleResp
-
-Ƭ **QChatRemoveChannelCategoryMemberRoleResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatRemoveChannelCategoryMemberRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:128
-
-___
-
-### QChatGetRolesByAccidResp
-
-Ƭ **QChatGetRolesByAccidResp**: [`QChatGetServerRolesResp`](../wiki/qchat_def.role_def.QChatGetServerRolesResp)
-
-**`Interface`**
-
-QChatGetRolesByAccidResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:145
-
-___
-
-### QChatGetExistingChannelRolesByServerRoleIdsResp
-
-Ƭ **QChatGetExistingChannelRolesByServerRoleIdsResp**: [`QChatGetChannelRolesResp`](../wiki/qchat_def.role_def.QChatGetChannelRolesResp)
-
-**`Interface`**
-
-QChatGetExistingChannelRolesByServerRoleIdsResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:155
-
-___
-
-### QChatGetExistingAccidsInServerRoleResp
-
-Ƭ **QChatGetExistingAccidsInServerRoleResp**: [`QChatGetExistingAccidsOfMemberRolesResp`](../wiki/qchat_def.role_def.QChatGetExistingAccidsOfMemberRolesResp)
-
-**`Interface`**
-
-QChatGetExistingAccidsInServerRoleResp
-
-#### Defined in
-
-ts/qchat_def/role_def.ts:165
-
-___
 
 ### QChatCreateServerRoleCallback
 
@@ -349,7 +153,7 @@ ___
 
 ### QChatBatchUpdateServerRolePrioritiesCallback
 
-Ƭ **QChatBatchUpdateServerRolePrioritiesCallback**: (`resp`: [`QChatUpdateServerRolePrioritiesResp`](../wiki/qchat_def.role_def#qchatupdateserverroleprioritiesresp)) => `void`
+Ƭ **QChatBatchUpdateServerRolePrioritiesCallback**: (`resp`: [`QChatUpdateServerRolePrioritiesResp`](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesResp)) => `void`
 
 #### Type declaration
 
@@ -359,7 +163,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatUpdateServerRolePrioritiesResp`](../wiki/qchat_def.role_def#qchatupdateserverroleprioritiesresp) |
+| `resp` | [`QChatUpdateServerRolePrioritiesResp`](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesResp) |
 
 ##### Returns
 
@@ -431,7 +235,7 @@ ___
 
 ### QChatRemoveMembersFromServerRoleCallback
 
-Ƭ **QChatRemoveMembersFromServerRoleCallback**: (`resp`: [`QChatRemoveMembersFromServerRoleResp`](../wiki/qchat_def.role_def#qchatremovemembersfromserverroleresp)) => `void`
+Ƭ **QChatRemoveMembersFromServerRoleCallback**: (`resp`: [`QChatRemoveMembersFromServerRoleResp`](../wiki/qchat_def.role_def.QChatRemoveMembersFromServerRoleResp)) => `void`
 
 #### Type declaration
 
@@ -441,7 +245,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatRemoveMembersFromServerRoleResp`](../wiki/qchat_def.role_def#qchatremovemembersfromserverroleresp) |
+| `resp` | [`QChatRemoveMembersFromServerRoleResp`](../wiki/qchat_def.role_def.QChatRemoveMembersFromServerRoleResp) |
 
 ##### Returns
 
@@ -503,7 +307,7 @@ ___
 
 ### QChatUpdateChannelRoleCallback
 
-Ƭ **QChatUpdateChannelRoleCallback**: (`resp`: [`QChatUpdateChannelRoleResp`](../wiki/qchat_def.role_def#qchatupdatechannelroleresp)) => `void`
+Ƭ **QChatUpdateChannelRoleCallback**: (`resp`: [`QChatUpdateChannelRoleResp`](../wiki/qchat_def.role_def.QChatUpdateChannelRoleResp)) => `void`
 
 #### Type declaration
 
@@ -513,7 +317,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatUpdateChannelRoleResp`](../wiki/qchat_def.role_def#qchatupdatechannelroleresp) |
+| `resp` | [`QChatUpdateChannelRoleResp`](../wiki/qchat_def.role_def.QChatUpdateChannelRoleResp) |
 
 ##### Returns
 
@@ -585,7 +389,7 @@ ___
 
 ### QChatUpdateMemberRoleCallback
 
-Ƭ **QChatUpdateMemberRoleCallback**: (`resp`: [`QChatUpdateMemberRoleResp`](../wiki/qchat_def.role_def#qchatupdatememberroleresp)) => `void`
+Ƭ **QChatUpdateMemberRoleCallback**: (`resp`: [`QChatUpdateMemberRoleResp`](../wiki/qchat_def.role_def.QChatUpdateMemberRoleResp)) => `void`
 
 #### Type declaration
 
@@ -595,7 +399,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatUpdateMemberRoleResp`](../wiki/qchat_def.role_def#qchatupdatememberroleresp) |
+| `resp` | [`QChatUpdateMemberRoleResp`](../wiki/qchat_def.role_def.QChatUpdateMemberRoleResp) |
 
 ##### Returns
 
@@ -643,7 +447,7 @@ ___
 
 ### QChatGetRolesByMemberIdCallback
 
-Ƭ **QChatGetRolesByMemberIdCallback**: (`resp`: [`QChatGetRolesByAccidResp`](../wiki/qchat_def.role_def#qchatgetrolesbyaccidresp)) => `void`
+Ƭ **QChatGetRolesByMemberIdCallback**: (`resp`: [`QChatGetRolesByAccidResp`](../wiki/qchat_def.role_def.QChatGetRolesByAccidResp)) => `void`
 
 #### Type declaration
 
@@ -653,7 +457,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatGetRolesByAccidResp`](../wiki/qchat_def.role_def#qchatgetrolesbyaccidresp) |
+| `resp` | [`QChatGetRolesByAccidResp`](../wiki/qchat_def.role_def.QChatGetRolesByAccidResp) |
 
 ##### Returns
 
@@ -691,7 +495,7 @@ ___
 
 ### QChatGetExistingRolesInChannelCallback
 
-Ƭ **QChatGetExistingRolesInChannelCallback**: (`resp`: [`QChatGetExistingChannelRolesByServerRoleIdsResp`](../wiki/qchat_def.role_def#qchatgetexistingchannelrolesbyserverroleidsresp)) => `void`
+Ƭ **QChatGetExistingRolesInChannelCallback**: (`resp`: [`QChatGetExistingChannelRolesByServerRoleIdsResp`](../wiki/qchat_def.role_def.QChatGetExistingChannelRolesByServerRoleIdsResp)) => `void`
 
 #### Type declaration
 
@@ -701,7 +505,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatGetExistingChannelRolesByServerRoleIdsResp`](../wiki/qchat_def.role_def#qchatgetexistingchannelrolesbyserverroleidsresp) |
+| `resp` | [`QChatGetExistingChannelRolesByServerRoleIdsResp`](../wiki/qchat_def.role_def.QChatGetExistingChannelRolesByServerRoleIdsResp) |
 
 ##### Returns
 
@@ -739,7 +543,7 @@ ___
 
 ### QChatGetExistingAccidsInServerRoleCallback
 
-Ƭ **QChatGetExistingAccidsInServerRoleCallback**: (`resp`: [`QChatGetExistingAccidsInServerRoleResp`](../wiki/qchat_def.role_def#qchatgetexistingaccidsinserverroleresp)) => `void`
+Ƭ **QChatGetExistingAccidsInServerRoleCallback**: (`resp`: [`QChatGetExistingAccidsInServerRoleResp`](../wiki/qchat_def.role_def.QChatGetExistingAccidsInServerRoleResp)) => `void`
 
 #### Type declaration
 
@@ -749,7 +553,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatGetExistingAccidsInServerRoleResp`](../wiki/qchat_def.role_def#qchatgetexistingaccidsinserverroleresp) |
+| `resp` | [`QChatGetExistingAccidsInServerRoleResp`](../wiki/qchat_def.role_def.QChatGetExistingAccidsInServerRoleResp) |
 
 ##### Returns
 
@@ -835,7 +639,7 @@ ___
 
 ### QChatUpdateChannelCategoryRoleCallback
 
-Ƭ **QChatUpdateChannelCategoryRoleCallback**: (`resp`: [`QChatUpdateChannelCategoryRoleResp`](../wiki/qchat_def.role_def#qchatupdatechannelcategoryroleresp)) => `void`
+Ƭ **QChatUpdateChannelCategoryRoleCallback**: (`resp`: [`QChatUpdateChannelCategoryRoleResp`](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryRoleResp)) => `void`
 
 #### Type declaration
 
@@ -845,7 +649,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatUpdateChannelCategoryRoleResp`](../wiki/qchat_def.role_def#qchatupdatechannelcategoryroleresp) |
+| `resp` | [`QChatUpdateChannelCategoryRoleResp`](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryRoleResp) |
 
 ##### Returns
 
@@ -917,7 +721,7 @@ ___
 
 ### QChatUpdateChannelCategoryMemberRoleCallback
 
-Ƭ **QChatUpdateChannelCategoryMemberRoleCallback**: (`resp`: [`QChatUpdateChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def#qchatupdatechannelcategorymemberroleresp)) => `void`
+Ƭ **QChatUpdateChannelCategoryMemberRoleCallback**: (`resp`: [`QChatUpdateChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleResp)) => `void`
 
 #### Type declaration
 
@@ -927,7 +731,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatUpdateChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def#qchatupdatechannelcategorymemberroleresp) |
+| `resp` | [`QChatUpdateChannelCategoryMemberRoleResp`](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleResp) |
 
 ##### Returns
 

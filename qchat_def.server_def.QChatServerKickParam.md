@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerKickParam
 
-**`Interface`**
-
 QChatServerKickParam
 
 ## Table of contents
@@ -17,7 +15,7 @@ QChatServerKickParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 

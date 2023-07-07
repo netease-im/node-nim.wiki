@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatMultispotLoginResp
 
-**`Interface`**
-
 QChatMultispotLoginResp
 
 ## Table of contents

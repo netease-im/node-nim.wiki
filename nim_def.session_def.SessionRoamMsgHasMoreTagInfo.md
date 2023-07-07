@@ -34,7 +34,7 @@ ___
 
 ### message\_server\_id
 
-• `Optional` **message\_server\_id**: `number`
+• `Optional` **message\_server\_id**: `string`
 
 #### Defined in
 

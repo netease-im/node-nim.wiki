@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatAreMentionedMeMessagesParam
 
-**`Interface`**
-
 QChatAreMentionedMeMessagesParam
 
 ## Table of contents
@@ -23,7 +21,7 @@ QChatAreMentionedMeMessagesParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:585
+ts/qchat_def/message_def.ts:587
 
 ___
 
@@ -35,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:587
+ts/qchat_def/message_def.ts:589

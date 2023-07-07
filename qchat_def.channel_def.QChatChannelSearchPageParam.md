@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelSearchPageParam
 
-**`Interface`**
-
 QChatChannelSearchPageParam
 
 ## Table of contents
@@ -23,7 +21,7 @@ QChatChannelSearchPageParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 id, 若为空则表示在所有服务器下可见频道中搜索
 

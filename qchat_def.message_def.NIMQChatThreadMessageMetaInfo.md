@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).NIMQChatThreadMessageMetaInfo
 
-**`Interface`**
-
 NIMQChatThreadMessageMetaInfo
 
 ## Table of contents
@@ -43,7 +41,7 @@ ___
 
 ### thread\_msg\_server\_id
 
-• `Optional` **thread\_msg\_server\_id**: `number`
+• `Optional` **thread\_msg\_server\_id**: `string`
 
 thread 消息服务器 ID
 

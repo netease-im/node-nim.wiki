@@ -463,7 +463,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `msg_id` | `number` | 消息id |
+| `msg_id` | `string` | 消息id |
 | `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) | 消息状态 |
 | `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) | 设置消息状态的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
@@ -527,7 +527,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `msg_id` | `number` | 消息id |
+| `msg_id` | `string` | 消息id |
 | `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) | 删除消息的回调函数 |
 | `jsonExtension` | `string` | json扩展参数（备用，目前不需要） |
 

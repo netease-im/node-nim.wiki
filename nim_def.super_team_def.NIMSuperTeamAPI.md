@@ -44,7 +44,7 @@
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:124
+ts/nim_def/super_team_def.ts:128
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:126
+ts/nim_def/super_team_def.ts:130
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:135
+ts/nim_def/super_team_def.ts:139
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:137
+ts/nim_def/super_team_def.ts:141
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:139
+ts/nim_def/super_team_def.ts:143
 
 ___
 
@@ -160,7 +160,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:141
+ts/nim_def/super_team_def.ts:145
 
 ___
 
@@ -183,7 +183,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:143
+ts/nim_def/super_team_def.ts:147
 
 ___
 
@@ -207,7 +207,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:145
+ts/nim_def/super_team_def.ts:149
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:147
+ts/nim_def/super_team_def.ts:151
 
 ___
 
@@ -253,7 +253,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:149
+ts/nim_def/super_team_def.ts:153
 
 ___
 
@@ -277,7 +277,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:151
+ts/nim_def/super_team_def.ts:155
 
 ___
 
@@ -299,7 +299,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:153
+ts/nim_def/super_team_def.ts:157
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:155
+ts/nim_def/super_team_def.ts:159
 
 ___
 
@@ -344,7 +344,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:157
+ts/nim_def/super_team_def.ts:161
 
 ___
 
@@ -368,7 +368,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:159
+ts/nim_def/super_team_def.ts:163
 
 ___
 
@@ -389,7 +389,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:161
+ts/nim_def/super_team_def.ts:165
 
 ___
 
@@ -410,7 +410,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:163
+ts/nim_def/super_team_def.ts:167
 
 ___
 
@@ -431,7 +431,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:165
+ts/nim_def/super_team_def.ts:169
 
 ___
 
@@ -453,7 +453,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:167
+ts/nim_def/super_team_def.ts:171
 
 ___
 
@@ -476,7 +476,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:169
+ts/nim_def/super_team_def.ts:173
 
 ___
 
@@ -498,7 +498,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:171
+ts/nim_def/super_team_def.ts:175
 
 ___
 
@@ -520,7 +520,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:173
+ts/nim_def/super_team_def.ts:177
 
 ___
 
@@ -544,7 +544,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:175
+ts/nim_def/super_team_def.ts:179
 
 ___
 
@@ -567,7 +567,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:177
+ts/nim_def/super_team_def.ts:181
 
 ___
 
@@ -589,4 +589,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:179
+ts/nim_def/super_team_def.ts:183

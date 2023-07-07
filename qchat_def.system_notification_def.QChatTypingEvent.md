@@ -2,8 +2,6 @@
 
 [qchat_def/system_notification_def](../wiki/qchat_def.system_notification_def).QChatTypingEvent
 
-**`Interface`**
-
 QChatTypingEvent
 
 ## Table of contents
@@ -21,7 +19,7 @@ QChatTypingEvent
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 事件所属的server id
 
@@ -33,7 +31,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 事件所属的channel id
 

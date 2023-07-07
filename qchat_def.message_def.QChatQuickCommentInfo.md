@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatQuickCommentInfo
 
-**`Interface`**
-
 QChatQuickCommentInfo
 
 ## Table of contents
@@ -21,21 +19,9 @@ QChatQuickCommentInfo
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 评论所在服务器
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:345
-
-___
-
-### channel\_id
-
-• `Optional` **channel\_id**: `number`
-
-评论所在频道
 
 #### Defined in
 
@@ -43,15 +29,27 @@ ts/qchat_def/message_def.ts:347
 
 ___
 
+### channel\_id
+
+• `Optional` **channel\_id**: `string`
+
+评论所在频道
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:349
+
+___
+
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 评论所属的消息服务器 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:349
+ts/qchat_def/message_def.ts:351
 
 ___
 
@@ -63,7 +61,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:351
+ts/qchat_def/message_def.ts:353
 
 ___
 
@@ -75,7 +73,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:353
+ts/qchat_def/message_def.ts:355
 
 ___
 
@@ -87,4 +85,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:355
+ts/qchat_def/message_def.ts:357

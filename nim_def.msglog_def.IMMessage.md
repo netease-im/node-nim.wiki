@@ -25,6 +25,7 @@
 - [status\_](../wiki/nim_def.msglog_def.IMMessage#status_)
 - [sub\_status\_](../wiki/nim_def.msglog_def.IMMessage#sub_status_)
 - [thread\_info\_](../wiki/nim_def.msglog_def.IMMessage#thread_info_)
+- [robot\_info\_](../wiki/nim_def.msglog_def.IMMessage#robot_info_)
 - [readonly\_sender\_client\_type\_](../wiki/nim_def.msglog_def.IMMessage#readonly_sender_client_type_)
 - [readonly\_sender\_device\_id\_](../wiki/nim_def.msglog_def.IMMessage#readonly_sender_device_id_)
 - [readonly\_sender\_nickname\_](../wiki/nim_def.msglog_def.IMMessage#readonly_sender_nickname_)
@@ -38,7 +39,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:222
+ts/nim_def/msglog_def.ts:230
 
 ___
 
@@ -48,7 +49,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:223
+ts/nim_def/msglog_def.ts:231
 
 ___
 
@@ -58,7 +59,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:224
+ts/nim_def/msglog_def.ts:232
 
 ___
 
@@ -68,7 +69,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:225
+ts/nim_def/msglog_def.ts:233
 
 ___
 
@@ -78,7 +79,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:226
+ts/nim_def/msglog_def.ts:234
 
 ___
 
@@ -88,7 +89,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:227
+ts/nim_def/msglog_def.ts:235
 
 ___
 
@@ -98,7 +99,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:228
+ts/nim_def/msglog_def.ts:236
 
 ___
 
@@ -108,7 +109,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:229
+ts/nim_def/msglog_def.ts:237
 
 ___
 
@@ -118,7 +119,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:230
+ts/nim_def/msglog_def.ts:238
 
 ___
 
@@ -128,7 +129,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:231
+ts/nim_def/msglog_def.ts:239
 
 ___
 
@@ -138,7 +139,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:232
+ts/nim_def/msglog_def.ts:240
 
 ___
 
@@ -148,7 +149,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:233
+ts/nim_def/msglog_def.ts:241
 
 ___
 
@@ -158,7 +159,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:234
+ts/nim_def/msglog_def.ts:242
 
 ___
 
@@ -168,7 +169,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:235
+ts/nim_def/msglog_def.ts:243
 
 ___
 
@@ -178,7 +179,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:236
+ts/nim_def/msglog_def.ts:244
 
 ___
 
@@ -188,7 +189,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:237
+ts/nim_def/msglog_def.ts:245
 
 ___
 
@@ -198,7 +199,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:238
+ts/nim_def/msglog_def.ts:246
 
 ___
 
@@ -208,7 +209,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:239
+ts/nim_def/msglog_def.ts:247
 
 ___
 
@@ -218,7 +219,17 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:240
+ts/nim_def/msglog_def.ts:248
+
+___
+
+### robot\_info\_
+
+• `Optional` **robot\_info\_**: [`IMMessageRobotInfo`](../wiki/nim_def.msglog_def.IMMessageRobotInfo)
+
+#### Defined in
+
+ts/nim_def/msglog_def.ts:249
 
 ___
 
@@ -228,7 +239,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:241
+ts/nim_def/msglog_def.ts:250
 
 ___
 
@@ -238,7 +249,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:242
+ts/nim_def/msglog_def.ts:251
 
 ___
 
@@ -248,14 +259,14 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:243
+ts/nim_def/msglog_def.ts:252
 
 ___
 
 ### readonly\_server\_id\_
 
-• `Optional` **readonly\_server\_id\_**: `number`
+• `Optional` **readonly\_server\_id\_**: `string`
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:244
+ts/nim_def/msglog_def.ts:253

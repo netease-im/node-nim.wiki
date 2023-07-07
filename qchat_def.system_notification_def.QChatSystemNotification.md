@@ -2,8 +2,6 @@
 
 [qchat_def/system_notification_def](../wiki/qchat_def.system_notification_def).QChatSystemNotification
 
-**`Interface`**
-
 QChatSystemNotification
 
 ## Table of contents
@@ -54,7 +52,7 @@ ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 消息所属的server id
 
@@ -66,7 +64,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 消息所属的channel id
 
@@ -270,7 +268,7 @@ ___
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 消息服务器端id
 

@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerCreateParam
 
-**`Interface`**
-
 QChatServerCreateParam
 
 ## Table of contents

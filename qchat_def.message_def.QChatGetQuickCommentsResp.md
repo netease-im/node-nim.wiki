@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetQuickCommentsResp
 
-**`Interface`**
-
 QChatGetQuickCommentsResp
 
 ## Table of contents
@@ -23,7 +21,7 @@ QChatGetQuickCommentsResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:361
+ts/qchat_def/message_def.ts:363
 
 ___
 
@@ -35,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:363
+ts/qchat_def/message_def.ts:365

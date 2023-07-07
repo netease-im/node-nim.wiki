@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelGetCategoryChannelsPageParam
 
-**`Interface`**
-
 QChatChannelGetCategoryChannelsPageParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatChannelGetCategoryChannelsPageParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 id
 
@@ -31,7 +29,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 分组 id
 

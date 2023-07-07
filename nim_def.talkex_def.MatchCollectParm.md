@@ -23,7 +23,7 @@ ___
 
 ### id
 
-• `Optional` **id**: `number`
+• `Optional` **id**: `string`
 
 #### Defined in
 

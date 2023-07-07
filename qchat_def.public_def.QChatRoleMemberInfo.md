@@ -25,7 +25,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 所在身份组role id
 

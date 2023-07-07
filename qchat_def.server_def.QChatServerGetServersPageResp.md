@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerGetServersPageResp
 
-**`Interface`**
-
 QChatServerGetServersPageResp
 
 ## Table of contents

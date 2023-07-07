@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelUpdateParam
 
-**`Interface`**
-
 QChatChannelUpdateParam
 
 ## Table of contents
@@ -22,7 +20,7 @@ QChatChannelUpdateParam
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道ID
 

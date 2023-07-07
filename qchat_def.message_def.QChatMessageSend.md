@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageSend
 
-**`Interface`**
-
 QChatMessageSend 发送消息时指定的参数
 
 ## Table of contents
@@ -37,7 +35,7 @@ QChatMessageSend 发送消息时指定的参数
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 必填，消息所属的server id
 
@@ -49,7 +47,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 必填，消息所属的channel id
 
@@ -169,7 +167,7 @@ ___
 
 ### mention\_role\_ids
 
-• `Optional` **mention\_role\_ids**: `number`[]
+• `Optional` **mention\_role\_ids**: `string`[]
 
 可选，被艾特的人的身份组id列表
 

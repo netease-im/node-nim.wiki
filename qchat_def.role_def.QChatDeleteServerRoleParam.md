@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatDeleteServerRoleParam
 
-**`Interface`**
-
 QChatDeleteServerRoleParam
 
 ## Table of contents
@@ -17,7 +15,7 @@ QChatDeleteServerRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
@@ -29,7 +27,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 身份组 ID
 

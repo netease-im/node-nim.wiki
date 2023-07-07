@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelGetExistingWhiteBlackRolesParam
 
-**`Interface`**
-
 QChatChannelGetExistingWhiteBlackRolesParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatChannelGetExistingWhiteBlackRolesParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
@@ -31,7 +29,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道ID
 
@@ -55,7 +53,7 @@ ___
 
 ### role\_ids
 
-• `Optional` **role\_ids**: `number`[]
+• `Optional` **role\_ids**: `string`[]
 
 身份组id列表
 

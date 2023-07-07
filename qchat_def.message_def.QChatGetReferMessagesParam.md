@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetReferMessagesParam
 
-**`Interface`**
-
 QChatGetReferMessagesParam
 
 ## Table of contents
@@ -22,7 +20,7 @@ QChatGetReferMessagesParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:545
+ts/qchat_def/message_def.ts:547
 
 ___
 
@@ -32,7 +30,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:546
+ts/qchat_def/message_def.ts:548
 
 ___
 
@@ -42,4 +40,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:547
+ts/qchat_def/message_def.ts:549

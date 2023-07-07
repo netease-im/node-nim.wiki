@@ -122,6 +122,7 @@
 - [QueryMsgByKeywordOnlineParam](../wiki/node-nim#querymsgbykeywordonlineparam)
 - [MessageSetting](../wiki/node-nim#messagesetting)
 - [IMMessageThreadInfo](../wiki/node-nim#immessagethreadinfo)
+- [IMMessageRobotInfo](../wiki/node-nim#immessagerobotinfo)
 - [IMMessage](../wiki/node-nim#immessage)
 - [QueryMsgAsyncParam](../wiki/node-nim#querymsgasyncparam)
 - [QueryThreadHistoryMsgAsyncParam](../wiki/node-nim#querythreadhistorymsgasyncparam)
@@ -1531,6 +1532,12 @@ ___
 ### IMMessageThreadInfo
 
 Re-exports [IMMessageThreadInfo](../wiki/nim_def.msglog_def.IMMessageThreadInfo)
+
+___
+
+### IMMessageRobotInfo
+
+Re-exports [IMMessageRobotInfo](../wiki/nim_def.msglog_def.IMMessageRobotInfo)
 
 ___
 
@@ -4044,7 +4051,7 @@ ___
 
 ### QChatReplyMessageResp
 
-Re-exports [QChatReplyMessageResp](../wiki/qchat_def.message_def#qchatreplymessageresp)
+Re-exports [QChatReplyMessageResp](../wiki/qchat_def.message_def.QChatReplyMessageResp)
 
 ___
 
@@ -4068,19 +4075,19 @@ ___
 
 ### QChatGetMessagesCacheResp
 
-Re-exports [QChatGetMessagesCacheResp](../wiki/qchat_def.message_def#qchatgetmessagescacheresp)
+Re-exports [QChatGetMessagesCacheResp](../wiki/qchat_def.message_def.QChatGetMessagesCacheResp)
 
 ___
 
 ### QChatGetMessageHistoryByIdsResp
 
-Re-exports [QChatGetMessageHistoryByIdsResp](../wiki/qchat_def.message_def#qchatgetmessagehistorybyidsresp)
+Re-exports [QChatGetMessageHistoryByIdsResp](../wiki/qchat_def.message_def.QChatGetMessageHistoryByIdsResp)
 
 ___
 
 ### QChatGetReferMessagesResp
 
-Re-exports [QChatGetReferMessagesResp](../wiki/qchat_def.message_def#qchatgetrefermessagesresp)
+Re-exports [QChatGetReferMessagesResp](../wiki/qchat_def.message_def.QChatGetReferMessagesResp)
 
 ___
 
@@ -4110,13 +4117,13 @@ ___
 
 ### QChatAddQuickCommentResp
 
-Re-exports [QChatAddQuickCommentResp](../wiki/qchat_def.message_def#qchataddquickcommentresp)
+Re-exports [QChatAddQuickCommentResp](../wiki/qchat_def.message_def.QChatAddQuickCommentResp)
 
 ___
 
 ### QChatRemoveQuickCommentResp
 
-Re-exports [QChatRemoveQuickCommentResp](../wiki/qchat_def.message_def#qchatremovequickcommentresp)
+Re-exports [QChatRemoveQuickCommentResp](../wiki/qchat_def.message_def.QChatRemoveQuickCommentResp)
 
 ___
 
@@ -4146,7 +4153,7 @@ ___
 
 ### QChatGetMentionedMeMessagesResp
 
-Re-exports [QChatGetMentionedMeMessagesResp](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp)
+Re-exports [QChatGetMentionedMeMessagesResp](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesResp)
 
 ___
 
@@ -4398,7 +4405,7 @@ ___
 
 ### QChatDeleteServerRoleResp
 
-Re-exports [QChatDeleteServerRoleResp](../wiki/qchat_def.role_def#qchatdeleteserverroleresp)
+Re-exports [QChatDeleteServerRoleResp](../wiki/qchat_def.role_def.QChatDeleteServerRoleResp)
 
 ___
 
@@ -4410,7 +4417,7 @@ ___
 
 ### QChatUpdateServerRolePrioritiesResp
 
-Re-exports [QChatUpdateServerRolePrioritiesResp](../wiki/qchat_def.role_def#qchatupdateserverroleprioritiesresp)
+Re-exports [QChatUpdateServerRolePrioritiesResp](../wiki/qchat_def.role_def.QChatUpdateServerRolePrioritiesResp)
 
 ___
 
@@ -4428,7 +4435,7 @@ ___
 
 ### QChatRemoveMembersFromServerRoleResp
 
-Re-exports [QChatRemoveMembersFromServerRoleResp](../wiki/qchat_def.role_def#qchatremovemembersfromserverroleresp)
+Re-exports [QChatRemoveMembersFromServerRoleResp](../wiki/qchat_def.role_def.QChatRemoveMembersFromServerRoleResp)
 
 ___
 
@@ -4440,13 +4447,13 @@ ___
 
 ### QChatUpdateChannelRoleResp
 
-Re-exports [QChatUpdateChannelRoleResp](../wiki/qchat_def.role_def#qchatupdatechannelroleresp)
+Re-exports [QChatUpdateChannelRoleResp](../wiki/qchat_def.role_def.QChatUpdateChannelRoleResp)
 
 ___
 
 ### QChatRemoveChannelRoleResp
 
-Re-exports [QChatRemoveChannelRoleResp](../wiki/qchat_def.role_def#qchatremovechannelroleresp)
+Re-exports [QChatRemoveChannelRoleResp](../wiki/qchat_def.role_def.QChatRemoveChannelRoleResp)
 
 ___
 
@@ -4458,13 +4465,13 @@ ___
 
 ### QChatUpdateChannelCategoryRoleResp
 
-Re-exports [QChatUpdateChannelCategoryRoleResp](../wiki/qchat_def.role_def#qchatupdatechannelcategoryroleresp)
+Re-exports [QChatUpdateChannelCategoryRoleResp](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryRoleResp)
 
 ___
 
 ### QChatRemoveChannelCategoryRoleResp
 
-Re-exports [QChatRemoveChannelCategoryRoleResp](../wiki/qchat_def.role_def#qchatremovechannelcategoryroleresp)
+Re-exports [QChatRemoveChannelCategoryRoleResp](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryRoleResp)
 
 ___
 
@@ -4488,13 +4495,13 @@ ___
 
 ### QChatUpdateMemberRoleResp
 
-Re-exports [QChatUpdateMemberRoleResp](../wiki/qchat_def.role_def#qchatupdatememberroleresp)
+Re-exports [QChatUpdateMemberRoleResp](../wiki/qchat_def.role_def.QChatUpdateMemberRoleResp)
 
 ___
 
 ### QChatRemoveMemberRoleResp
 
-Re-exports [QChatRemoveMemberRoleResp](../wiki/qchat_def.role_def#qchatremovememberroleresp)
+Re-exports [QChatRemoveMemberRoleResp](../wiki/qchat_def.role_def.QChatRemoveMemberRoleResp)
 
 ___
 
@@ -4506,13 +4513,13 @@ ___
 
 ### QChatUpdateChannelCategoryMemberRoleResp
 
-Re-exports [QChatUpdateChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def#qchatupdatechannelcategorymemberroleresp)
+Re-exports [QChatUpdateChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def.QChatUpdateChannelCategoryMemberRoleResp)
 
 ___
 
 ### QChatRemoveChannelCategoryMemberRoleResp
 
-Re-exports [QChatRemoveChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def#qchatremovechannelcategorymemberroleresp)
+Re-exports [QChatRemoveChannelCategoryMemberRoleResp](../wiki/qchat_def.role_def.QChatRemoveChannelCategoryMemberRoleResp)
 
 ___
 
@@ -4530,7 +4537,7 @@ ___
 
 ### QChatGetRolesByAccidResp
 
-Re-exports [QChatGetRolesByAccidResp](../wiki/qchat_def.role_def#qchatgetrolesbyaccidresp)
+Re-exports [QChatGetRolesByAccidResp](../wiki/qchat_def.role_def.QChatGetRolesByAccidResp)
 
 ___
 
@@ -4542,7 +4549,7 @@ ___
 
 ### QChatGetExistingChannelRolesByServerRoleIdsResp
 
-Re-exports [QChatGetExistingChannelRolesByServerRoleIdsResp](../wiki/qchat_def.role_def#qchatgetexistingchannelrolesbyserverroleidsresp)
+Re-exports [QChatGetExistingChannelRolesByServerRoleIdsResp](../wiki/qchat_def.role_def.QChatGetExistingChannelRolesByServerRoleIdsResp)
 
 ___
 
@@ -4554,7 +4561,7 @@ ___
 
 ### QChatGetExistingAccidsInServerRoleResp
 
-Re-exports [QChatGetExistingAccidsInServerRoleResp](../wiki/qchat_def.role_def#qchatgetexistingaccidsinserverroleresp)
+Re-exports [QChatGetExistingAccidsInServerRoleResp](../wiki/qchat_def.role_def.QChatGetExistingAccidsInServerRoleResp)
 
 ___
 
@@ -4950,13 +4957,13 @@ ___
 
 ### QChatServerDeleteResp
 
-Re-exports [QChatServerDeleteResp](../wiki/qchat_def.server_def#qchatserverdeleteresp)
+Re-exports [QChatServerDeleteResp](../wiki/qchat_def.server_def.QChatServerDeleteResp)
 
 ___
 
 ### QChatServerUpdateResp
 
-Re-exports [QChatServerUpdateResp](../wiki/qchat_def.server_def#qchatserverupdateresp)
+Re-exports [QChatServerUpdateResp](../wiki/qchat_def.server_def.QChatServerUpdateResp)
 
 ___
 
@@ -4992,13 +4999,13 @@ ___
 
 ### QChatServerAcceptInviteResp
 
-Re-exports [QChatServerAcceptInviteResp](../wiki/qchat_def.server_def#qchatserveracceptinviteresp)
+Re-exports [QChatServerAcceptInviteResp](../wiki/qchat_def.server_def.QChatServerAcceptInviteResp)
 
 ___
 
 ### QChatServerRejectInviteResp
 
-Re-exports [QChatServerRejectInviteResp](../wiki/qchat_def.server_def#qchatserverrejectinviteresp)
+Re-exports [QChatServerRejectInviteResp](../wiki/qchat_def.server_def.QChatServerRejectInviteResp)
 
 ___
 
@@ -5010,31 +5017,31 @@ ___
 
 ### QChatServerAcceptApplyResp
 
-Re-exports [QChatServerAcceptApplyResp](../wiki/qchat_def.server_def#qchatserveracceptapplyresp)
+Re-exports [QChatServerAcceptApplyResp](../wiki/qchat_def.server_def.QChatServerAcceptApplyResp)
 
 ___
 
 ### QChatServerRejectApplyResp
 
-Re-exports [QChatServerRejectApplyResp](../wiki/qchat_def.server_def#qchatserverrejectapplyresp)
+Re-exports [QChatServerRejectApplyResp](../wiki/qchat_def.server_def.QChatServerRejectApplyResp)
 
 ___
 
 ### QChatServerKickResp
 
-Re-exports [QChatServerKickResp](../wiki/qchat_def.server_def#qchatserverkickresp)
+Re-exports [QChatServerKickResp](../wiki/qchat_def.server_def.QChatServerKickResp)
 
 ___
 
 ### QChatServerLeaveResp
 
-Re-exports [QChatServerLeaveResp](../wiki/qchat_def.server_def#qchatserverleaveresp)
+Re-exports [QChatServerLeaveResp](../wiki/qchat_def.server_def.QChatServerLeaveResp)
 
 ___
 
 ### QChatServerUpdateMemberInfoResp
 
-Re-exports [QChatServerUpdateMemberInfoResp](../wiki/qchat_def.server_def#qchatserverupdatememberinforesp)
+Re-exports [QChatServerUpdateMemberInfoResp](../wiki/qchat_def.server_def.QChatServerUpdateMemberInfoResp)
 
 ___
 
@@ -5076,13 +5083,13 @@ ___
 
 ### QChatServerBanMemberResp
 
-Re-exports [QChatServerBanMemberResp](../wiki/qchat_def.server_def#qchatserverbanmemberresp)
+Re-exports [QChatServerBanMemberResp](../wiki/qchat_def.server_def.QChatServerBanMemberResp)
 
 ___
 
 ### QChatServerUnbanMemberResp
 
-Re-exports [QChatServerUnbanMemberResp](../wiki/qchat_def.server_def#qchatserverunbanmemberresp)
+Re-exports [QChatServerUnbanMemberResp](../wiki/qchat_def.server_def.QChatServerUnbanMemberResp)
 
 ___
 
@@ -5100,13 +5107,13 @@ ___
 
 ### QChatServerSearchPageResp
 
-Re-exports [QChatServerSearchPageResp](../wiki/qchat_def.server_def#qchatserversearchpageresp)
+Re-exports [QChatServerSearchPageResp](../wiki/qchat_def.server_def.QChatServerSearchPageResp)
 
 ___
 
 ### QChatServerMemberSearchResp
 
-Re-exports [QChatServerMemberSearchResp](../wiki/qchat_def.server_def#qchatservermembersearchresp)
+Re-exports [QChatServerMemberSearchResp](../wiki/qchat_def.server_def.QChatServerMemberSearchResp)
 
 ___
 
@@ -5130,7 +5137,7 @@ ___
 
 ### QChatServerJoinByInviteCodeResp
 
-Re-exports [QChatServerJoinByInviteCodeResp](../wiki/qchat_def.server_def#qchatserverjoinbyinvitecoderesp)
+Re-exports [QChatServerJoinByInviteCodeResp](../wiki/qchat_def.server_def.QChatServerJoinByInviteCodeResp)
 
 ___
 
@@ -5142,7 +5149,7 @@ ___
 
 ### QChatServerGetInviteApplyRecordOfSelfResp
 
-Re-exports [QChatServerGetInviteApplyRecordOfSelfResp](../wiki/qchat_def.server_def#qchatservergetinviteapplyrecordofselfresp)
+Re-exports [QChatServerGetInviteApplyRecordOfSelfResp](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfSelfResp)
 
 ___
 
@@ -5568,13 +5575,13 @@ ___
 
 ### QChatMarkReadSystemNotificationResp
 
-Re-exports [QChatMarkReadSystemNotificationResp](../wiki/qchat_def.system_notification_def#qchatmarkreadsystemnotificationresp)
+Re-exports [QChatMarkReadSystemNotificationResp](../wiki/qchat_def.system_notification_def.QChatMarkReadSystemNotificationResp)
 
 ___
 
 ### QChatMarkSystemNotificationsReadResp
 
-Re-exports [QChatMarkSystemNotificationsReadResp](../wiki/qchat_def.system_notification_def#qchatmarksystemnotificationsreadresp)
+Re-exports [QChatMarkSystemNotificationsReadResp](../wiki/qchat_def.system_notification_def.QChatMarkSystemNotificationsReadResp)
 
 ___
 

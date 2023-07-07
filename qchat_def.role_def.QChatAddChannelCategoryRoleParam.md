@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatAddChannelCategoryRoleParam
 
-**`Interface`**
-
 QChatAddChannelCategoryRoleParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatAddChannelCategoryRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
@@ -30,7 +28,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 频道分组 ID
 
@@ -42,7 +40,7 @@ ___
 
 ### parent\_role\_id
 
-• `Optional` **parent\_role\_id**: `number`
+• `Optional` **parent\_role\_id**: `string`
 
 服务器身份组ID
 

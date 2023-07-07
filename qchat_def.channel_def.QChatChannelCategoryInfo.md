@@ -21,7 +21,7 @@
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 server id
 
@@ -33,7 +33,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 category id
 

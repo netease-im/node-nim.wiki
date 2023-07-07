@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMarkMessageReadResp
 
-**`Interface`**
-
 QChatMarkMessageReadResp
 
 ## Table of contents

@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelGetChannelsPageParam
 
-**`Interface`**
-
 QChatChannelGetChannelsPageParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatChannelGetChannelsPageParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 

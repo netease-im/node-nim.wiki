@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerGetInviteApplyRecordOfServerParam
 
-**`Interface`**
-
 QChatServerGetInviteApplyRecordOfServerParam
 
 ## Table of contents
@@ -21,7 +19,7 @@ QChatServerGetInviteApplyRecordOfServerParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 id
 
@@ -81,7 +79,7 @@ ___
 
 ### exclude\_record\_id
 
-• `Optional` **exclude\_record\_id**: `number`
+• `Optional` **exclude\_record\_id**: `string`
 
 要排除的记录id
 

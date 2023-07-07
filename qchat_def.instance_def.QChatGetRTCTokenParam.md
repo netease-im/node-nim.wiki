@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatGetRTCTokenParam
 
-**`Interface`**
-
 QChatGetRTCTokenParam
 
 ## Table of contents
@@ -22,4 +20,4 @@ device_id
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:247
+ts/qchat_def/instance_def.ts:249

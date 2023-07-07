@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelCreateParam
 
-**`Interface`**
-
 QChatChannelCreateParam
 
 ## Table of contents

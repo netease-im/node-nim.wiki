@@ -2,8 +2,6 @@
 
 [qchat_def/system_notification_def](../wiki/qchat_def.system_notification_def).QChatSystemNotificationUpdatedResp
 
-**`Interface`**
-
 QChatSystemNotificationUpdatedResp
 
 ## Table of contents

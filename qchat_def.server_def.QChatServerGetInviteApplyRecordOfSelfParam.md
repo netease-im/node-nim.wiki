@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerGetInviteApplyRecordOfSelfParam
 
-**`Interface`**
-
 QChatServerGetInviteApplyRecordOfSelfParam
 
 ## Table of contents
@@ -68,7 +66,7 @@ ___
 
 ### exclude\_record\_id
 
-• `Optional` **exclude\_record\_id**: `number`
+• `Optional` **exclude\_record\_id**: `string`
 
 要排除的记录id
 

@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageThreadInfo
 
-**`Interface`**
-
 QChatMessageThreadInfo thread 消息结构信息
 
 ## Table of contents
@@ -47,7 +45,7 @@ ___
 
 ### reply\_msg\_server\_id
 
-• `Optional` **reply\_msg\_server\_id**: `number`
+• `Optional` **reply\_msg\_server\_id**: `string`
 
 被回复消息得服务器消息 ID
 
@@ -95,7 +93,7 @@ ___
 
 ### thread\_root\_msg\_server\_id
 
-• `Optional` **thread\_root\_msg\_server\_id**: `number`
+• `Optional` **thread\_root\_msg\_server\_id**: `string`
 
 thread 根消息的服务器消息 ID
 

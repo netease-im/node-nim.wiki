@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatLoginParam
 
-**`Interface`**
-
 QChatLoginParam
 
 ## Table of contents
@@ -28,7 +26,7 @@ app唯一标识符
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:213
+ts/qchat_def/instance_def.ts:215
 
 ___
 
@@ -40,7 +38,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:215
+ts/qchat_def/instance_def.ts:217
 
 ___
 
@@ -52,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:217
+ts/qchat_def/instance_def.ts:219
 
 ___
 
@@ -64,7 +62,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:219
+ts/qchat_def/instance_def.ts:221
 
 ___
 
@@ -76,7 +74,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:221
+ts/qchat_def/instance_def.ts:223
 
 ___
 
@@ -88,7 +86,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:223
+ts/qchat_def/instance_def.ts:225
 
 ___
 
@@ -100,4 +98,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:225
+ts/qchat_def/instance_def.ts:227

@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatGetChannelCategoryMemberRolesPageParam
 
-**`Interface`**
-
 QChatGetChannelCategoryMemberRolesPageParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatGetChannelCategoryMemberRolesPageParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
@@ -29,7 +27,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 #### Defined in
 

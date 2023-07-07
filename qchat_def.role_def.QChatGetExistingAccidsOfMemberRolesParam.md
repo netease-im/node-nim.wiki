@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatGetExistingAccidsOfMemberRolesParam
 
-**`Interface`**
-
 QChatGetExistingAccidsOfMemberRolesParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatGetExistingAccidsOfMemberRolesParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
@@ -28,7 +26,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 #### Defined in
 

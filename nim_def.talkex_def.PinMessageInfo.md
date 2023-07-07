@@ -43,7 +43,7 @@ ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 

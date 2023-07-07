@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatKickParam
 
-**`Interface`**
-
 QChatKickParam
 
 ## Table of contents
@@ -22,4 +20,4 @@ QChatKickParam
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:239
+ts/qchat_def/instance_def.ts:241

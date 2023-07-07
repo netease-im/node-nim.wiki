@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatSendMessageParam
 
-**`Interface`**
-
 QChatSendMessageParam
 
 ## Table of contents
@@ -22,4 +20,4 @@ QChatSendMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:429
+ts/qchat_def/message_def.ts:431

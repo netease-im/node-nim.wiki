@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).NIMQChatGetMessageColumns
 
-**`Interface`**
-
 NIMQChatGetMessageColumns
 
 ## Table of contents
@@ -17,13 +15,13 @@ NIMQChatGetMessageColumns
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 消息服务器 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:530
+ts/qchat_def/message_def.ts:532
 
 ___
 
@@ -35,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:532
+ts/qchat_def/message_def.ts:534

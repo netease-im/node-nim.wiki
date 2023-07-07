@@ -16,7 +16,7 @@
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
@@ -52,7 +52,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道 ID, 如果非空，则只需要有该channel的管理权限即可，否则需要有server的管理权限
 
@@ -64,7 +64,7 @@ ___
 
 ### channel\_category\_id
 
-• `Optional` **channel\_category\_id**: `number`
+• `Optional` **channel\_category\_id**: `string`
 
 频道分组 ID, 如果非空，则只需要有该channel_category的管理权限即可，否则需要有server的管理权限
 

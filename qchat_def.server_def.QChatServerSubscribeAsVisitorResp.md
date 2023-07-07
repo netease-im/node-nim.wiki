@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerSubscribeAsVisitorResp
 
-**`Interface`**
-
 QChatServerSubscribeAsVisitorResp
 
 ## Table of contents
@@ -29,7 +27,7 @@ ___
 
 ### failed\_servers
 
-• `Optional` **failed\_servers**: `number`[]
+• `Optional` **failed\_servers**: `string`[]
 
 失败列表
 

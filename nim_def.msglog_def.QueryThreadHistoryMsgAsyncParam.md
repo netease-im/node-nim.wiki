@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:256
+ts/nim_def/msglog_def.ts:265
 
 ___
 
@@ -30,17 +30,17 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:257
+ts/nim_def/msglog_def.ts:266
 
 ___
 
 ### exclude\_msg\_id
 
-• `Optional` **exclude\_msg\_id**: `number`
+• `Optional` **exclude\_msg\_id**: `string`
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:258
+ts/nim_def/msglog_def.ts:267
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:259
+ts/nim_def/msglog_def.ts:268
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:260
+ts/nim_def/msglog_def.ts:269

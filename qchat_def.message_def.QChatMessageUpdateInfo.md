@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageUpdateInfo
 
-**`Interface`**
-
 QChatMessageUpdateInfo 更新消息时需要指定的参数
 
 ## Table of contents

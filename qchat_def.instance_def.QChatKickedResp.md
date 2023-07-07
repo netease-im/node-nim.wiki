@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatKickedResp
 
-**`Interface`**
-
 QChatKickedResp
 
 ## Table of contents

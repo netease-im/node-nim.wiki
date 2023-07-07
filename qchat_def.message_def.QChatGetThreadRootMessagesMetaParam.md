@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetThreadRootMessagesMetaParam
 
-**`Interface`**
-
 QChatGetThreadRootMessagesMetaParam
 
 ## Table of contents
@@ -18,21 +16,21 @@ QChatGetThreadRootMessagesMetaParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:612
+ts/qchat_def/message_def.ts:614
 
 ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:613
+ts/qchat_def/message_def.ts:615
 
 ___
 
@@ -42,4 +40,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:614
+ts/qchat_def/message_def.ts:616

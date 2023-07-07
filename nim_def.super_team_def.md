@@ -56,7 +56,7 @@
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:114
+ts/nim_def/super_team_def.ts:118
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:115
+ts/nim_def/super_team_def.ts:119
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:116
+ts/nim_def/super_team_def.ts:120
 
 ___
 
@@ -131,22 +131,23 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:117
+ts/nim_def/super_team_def.ts:121
 
 ___
 
 ### QuerySuperTeamMembersCallback
 
-Ƭ **QuerySuperTeamMembersCallback**: (`tid`: `string`, `count`: `number`, `result`: [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]) => `void`
+Ƭ **QuerySuperTeamMembersCallback**: (`rescode`: [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode), `tid`: `string`, `count`: `number`, `result`: [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]) => `void`
 
 #### Type declaration
 
-▸ (`tid`, `count`, `result`): `void`
+▸ (`rescode`, `tid`, `count`, `result`): `void`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `rescode` | [`NIMResCode`](../wiki/nim_def.client_def.NIMResCode) |
 | `tid` | `string` |
 | `count` | `number` |
 | `result` | [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[] |
@@ -157,7 +158,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:118
+ts/nim_def/super_team_def.ts:122
 
 ___
 
@@ -181,7 +182,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:119
+ts/nim_def/super_team_def.ts:123
 
 ___
 
@@ -206,7 +207,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:120
+ts/nim_def/super_team_def.ts:124
 
 ___
 
@@ -232,4 +233,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:121
+ts/nim_def/super_team_def.ts:125

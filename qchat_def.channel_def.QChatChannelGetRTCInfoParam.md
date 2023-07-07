@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelGetRTCInfoParam
 
-**`Interface`**
-
 QChatChannelGetRTCInfoParam
 
 ## Table of contents
@@ -30,7 +28,7 @@ ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
@@ -42,7 +40,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道 ID
 

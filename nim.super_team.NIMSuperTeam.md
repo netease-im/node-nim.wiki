@@ -975,7 +975,7 @@ ___
 
 ### querySuperTeamMembersAsync
 
-▸ **querySuperTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`string`, `number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
+▸ **querySuperTeamMembersAsync**(`tid`, `cb`, `jsonExtension`): `Promise`<``null`` \| [`number`, `string`, `number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
 
 查询群成员
 
@@ -997,7 +997,7 @@ ___
 
 #### Returns
 
-`Promise`<``null`` \| [`string`, `number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
+`Promise`<``null`` \| [`number`, `string`, `number`, [`SuperTeamMemberProperty`](../wiki/nim_def.super_team_def.SuperTeamMemberProperty)[]]\>
 
 boolean 检查参数如果不符合要求则返回失败
 

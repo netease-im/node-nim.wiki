@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerSearchPageParam
 
-**`Interface`**
-
 QChatServerSearchPageParam
 
 ## Table of contents
@@ -84,7 +82,7 @@ ___
 
 ### server\_types
 
-• `Optional` **server\_types**: `number`[]
+• `Optional` **server\_types**: `string`[]
 
 搜索的服务器类型, 为空表示搜索所有类型
 

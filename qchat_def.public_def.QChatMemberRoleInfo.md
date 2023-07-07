@@ -17,7 +17,7 @@
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 该定制权限所在的频道 ID
 
@@ -29,7 +29,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 该定制权限所在的身份组 ID
 

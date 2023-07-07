@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatMemberBanInfo
 
-**`Interface`**
-
 QChatMemberBanInfo 圈组服务器成员封禁信息
 
 ## Table of contents
@@ -22,7 +20,7 @@ QChatMemberBanInfo 圈组服务器成员封禁信息
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 server id
 

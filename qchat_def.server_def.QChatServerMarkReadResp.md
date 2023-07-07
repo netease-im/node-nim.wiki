@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerMarkReadResp
 
-**`Interface`**
-
 QChatServerMarkReadResp
 
 ## Table of contents
@@ -31,7 +29,7 @@ ___
 
 ### failed\_servers
 
-• `Optional` **failed\_servers**: `number`[]
+• `Optional` **failed\_servers**: `string`[]
 
 失败列表
 
@@ -43,7 +41,7 @@ ___
 
 ### succeeded\_servers
 
-• `Optional` **succeeded\_servers**: `number`[]
+• `Optional` **succeeded\_servers**: `string`[]
 
 成功列表
 

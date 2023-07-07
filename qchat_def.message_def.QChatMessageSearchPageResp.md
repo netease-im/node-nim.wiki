@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageSearchPageResp
 
-**`Interface`**
-
 QChatMessageSearchPageResp
 
 ## Table of contents
@@ -24,7 +22,7 @@ QChatMessageSearchPageResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:369
+ts/qchat_def/message_def.ts:371
 
 ___
 
@@ -36,7 +34,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:371
+ts/qchat_def/message_def.ts:373
 
 ___
 
@@ -48,4 +46,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:373
+ts/qchat_def/message_def.ts:375

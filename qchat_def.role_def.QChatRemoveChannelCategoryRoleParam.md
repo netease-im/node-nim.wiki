@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatRemoveChannelCategoryRoleParam
 
-**`Interface`**
-
 QChatRemoveChannelCategoryRoleParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatRemoveChannelCategoryRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
@@ -28,7 +26,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 #### Defined in
 
@@ -38,7 +36,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 #### Defined in
 

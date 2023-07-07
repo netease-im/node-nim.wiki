@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatDeleteMessageParam
 
-**`Interface`**
-
 QChatDeleteMessageParam
 
 ## Table of contents
@@ -23,17 +21,17 @@ QChatDeleteMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:461
+ts/qchat_def/message_def.ts:463
 
 ___
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:462
+ts/qchat_def/message_def.ts:464
 
 ___
 
@@ -43,7 +41,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:463
+ts/qchat_def/message_def.ts:465
 
 ___
 
@@ -53,4 +51,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:464
+ts/qchat_def/message_def.ts:466

@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetMentionedMeMessagesParam
 
-**`Interface`**
-
 QChatGetMentionedMeMessagesParam
 
 ## Table of contents
@@ -26,31 +24,31 @@ QChatGetMentionedMeMessagesParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:571
+ts/qchat_def/message_def.ts:573
 
 ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:573
+ts/qchat_def/message_def.ts:575
 
 ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:575
+ts/qchat_def/message_def.ts:577
 
 ___
 
@@ -62,7 +60,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:577
+ts/qchat_def/message_def.ts:579
 
 ___
 
@@ -74,4 +72,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:579
+ts/qchat_def/message_def.ts:581

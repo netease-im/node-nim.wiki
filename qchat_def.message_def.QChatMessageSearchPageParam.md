@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageSearchPageParam
 
-**`Interface`**
-
 QChatMessageSearchPageParam
 
 ## Table of contents
@@ -34,31 +32,31 @@ QChatMessageSearchPageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:633
+ts/qchat_def/message_def.ts:635
 
 ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:635
+ts/qchat_def/message_def.ts:637
 
 ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:637
+ts/qchat_def/message_def.ts:639
 
 ___
 
@@ -70,7 +68,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:639
+ts/qchat_def/message_def.ts:641
 
 ___
 
@@ -82,7 +80,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:641
+ts/qchat_def/message_def.ts:643
 
 ___
 
@@ -94,7 +92,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:643
+ts/qchat_def/message_def.ts:645
 
 ___
 
@@ -106,7 +104,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:645
+ts/qchat_def/message_def.ts:647
 
 ___
 
@@ -118,7 +116,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:647
+ts/qchat_def/message_def.ts:649
 
 ___
 
@@ -130,7 +128,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:649
+ts/qchat_def/message_def.ts:651
 
 ___
 
@@ -142,7 +140,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:651
+ts/qchat_def/message_def.ts:653
 
 ___
 
@@ -154,7 +152,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:653
+ts/qchat_def/message_def.ts:655
 
 ___
 
@@ -166,7 +164,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:655
+ts/qchat_def/message_def.ts:657
 
 ___
 
@@ -178,4 +176,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:657
+ts/qchat_def/message_def.ts:659

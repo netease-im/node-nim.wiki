@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatUpdateServerRoleResp
 
-**`Interface`**
-
 QChatUpdateServerRoleResp
 
 ## Table of contents

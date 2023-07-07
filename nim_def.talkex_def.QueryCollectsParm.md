@@ -37,7 +37,7 @@ ___
 
 ### exclude\_id
 
-• `Optional` **exclude\_id**: `number`
+• `Optional` **exclude\_id**: `string`
 
 #### Defined in
 

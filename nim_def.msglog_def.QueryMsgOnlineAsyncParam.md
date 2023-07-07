@@ -72,7 +72,7 @@ ___
 
 ### end\_msg\_id\_
 
-• `Optional` **end\_msg\_id\_**: `number`
+• `Optional` **end\_msg\_id\_**: `string`
 
 #### Defined in
 

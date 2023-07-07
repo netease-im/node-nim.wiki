@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMarkMessageReadParam
 
-**`Interface`**
-
 QChatMarkMessageReadParam
 
 ## Table of contents
@@ -23,7 +21,7 @@ QChatMarkMessageReadParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:512
+ts/qchat_def/message_def.ts:514
 
 ___
 
@@ -35,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:514
+ts/qchat_def/message_def.ts:516

@@ -30,7 +30,7 @@ ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 id
 
@@ -42,7 +42,7 @@ ___
 
 ### request\_id
 
-• `Optional` **request\_id**: `number`
+• `Optional` **request\_id**: `string`
 
 请求ID
 

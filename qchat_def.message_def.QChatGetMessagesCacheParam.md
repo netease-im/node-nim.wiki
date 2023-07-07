@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetMessagesCacheParam
 
-**`Interface`**
-
 QChatGetMessagesCacheParam
 
 ## Table of contents
@@ -17,22 +15,22 @@ QChatGetMessagesCacheParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:502
+ts/qchat_def/message_def.ts:504
 
 ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:504
+ts/qchat_def/message_def.ts:506

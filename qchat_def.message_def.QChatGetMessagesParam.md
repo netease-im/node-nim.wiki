@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetMessagesParam
 
-**`Interface`**
-
 QChatGetMessagesParam
 
 ## Table of contents
@@ -22,25 +20,25 @@ QChatGetMessagesParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:472
+ts/qchat_def/message_def.ts:474
 
 ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:474
+ts/qchat_def/message_def.ts:476
 
 ___
 
@@ -52,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:476
+ts/qchat_def/message_def.ts:478
 
 ___
 
@@ -64,19 +62,19 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:478
+ts/qchat_def/message_def.ts:480
 
 ___
 
 ### exclude\_msg\_server\_id
 
-• `Optional` **exclude\_msg\_server\_id**: `number`
+• `Optional` **exclude\_msg\_server\_id**: `string`
 
 排除某条消息
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:480
+ts/qchat_def/message_def.ts:482
 
 ___
 
@@ -88,7 +86,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:482
+ts/qchat_def/message_def.ts:484
 
 ___
 
@@ -100,4 +98,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:484
+ts/qchat_def/message_def.ts:486

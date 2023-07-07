@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelGetChannelsParam
 
-**`Interface`**
-
 QChatChannelGetChannelsParam
 
 ## Table of contents
@@ -16,7 +14,7 @@ QChatChannelGetChannelsParam
 
 ### channel\_ids
 
-• `Optional` **channel\_ids**: `number`[]
+• `Optional` **channel\_ids**: `string`[]
 
 频道id列表
 

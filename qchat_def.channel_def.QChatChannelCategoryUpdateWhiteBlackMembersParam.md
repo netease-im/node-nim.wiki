@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelCategoryUpdateWhiteBlackMembersParam
 
-**`Interface`**
-
 QChatChannelCategoryUpdateWhiteBlackMembersParam
 
 ## Table of contents
@@ -33,7 +31,7 @@ ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
@@ -45,7 +43,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 分组ID
 

@@ -105,7 +105,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `msg_id` | `number` |
+| `msg_id` | `string` |
 | `status` | [`NIMSysMsgStatus`](../wiki/nim_def.sysmsg_def.NIMSysMsgStatus) |
 | `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
 | `jsonExtension` | `string` |
@@ -149,7 +149,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `msg_id` | `number` |
+| `msg_id` | `string` |
 | `cb` | ``null`` \| [`NotifySingleSysmsgCallback`](../wiki/nim_def.sysmsg_def#notifysinglesysmsgcallback) |
 | `jsonExtension` | `string` |
 

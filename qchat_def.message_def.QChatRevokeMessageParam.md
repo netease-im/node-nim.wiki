@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatRevokeMessageParam
 
-**`Interface`**
-
 QChatRevokeMessageParam
 
 ## Table of contents
@@ -23,17 +21,17 @@ QChatRevokeMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:451
+ts/qchat_def/message_def.ts:453
 
 ___
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:452
+ts/qchat_def/message_def.ts:454
 
 ___
 
@@ -43,7 +41,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:453
+ts/qchat_def/message_def.ts:455
 
 ___
 
@@ -53,4 +51,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:454
+ts/qchat_def/message_def.ts:456

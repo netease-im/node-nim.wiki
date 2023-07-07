@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelCategoryUpdateParam
 
-**`Interface`**
-
 QChatChannelCategoryUpdateParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatChannelCategoryUpdateParam
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 分组 id
 

@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatRemoveChannelRoleParam
 
-**`Interface`**
-
 QChatRemoveChannelRoleParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatRemoveChannelRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 
@@ -30,7 +28,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 身份组 ID
 
@@ -42,7 +40,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道 ID
 

@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerSubscribeParam
 
-**`Interface`**
-
 QChatServerSubscribeParam
 
 ## Table of contents
@@ -42,7 +40,7 @@ ___
 
 ### server\_ids
 
-• `Optional` **server\_ids**: `number`[]
+• `Optional` **server\_ids**: `string`[]
 
 ID 列表
 

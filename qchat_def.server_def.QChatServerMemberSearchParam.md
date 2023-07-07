@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerMemberSearchParam
 
-**`Interface`**
-
 QChatServerMemberSearchParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatServerMemberSearchParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 id
 

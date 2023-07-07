@@ -2,8 +2,6 @@
 
 [qchat_def/system_notification_def](../wiki/qchat_def.system_notification_def).NIMQChatSystemNotificationMarkReadInfo
 
-**`Interface`**
-
 NIMQChatSystemNotificationMarkReadInfo
 
 ## Table of contents
@@ -17,7 +15,7 @@ NIMQChatSystemNotificationMarkReadInfo
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 消息服务器 id
 

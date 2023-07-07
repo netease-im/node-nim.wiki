@@ -1,0 +1,34 @@
+# Interface: QChatUpdateMemberRoleResp
+
+[qchat_def/role_def](../wiki/qchat_def.role_def).QChatUpdateMemberRoleResp
+
+QChatUpdateMemberRoleResp
+
+## Table of contents
+
+### Properties
+
+- [res\_code](../wiki/qchat_def.role_def.QChatUpdateMemberRoleResp#res_code)
+- [role\_info](../wiki/qchat_def.role_def.QChatUpdateMemberRoleResp#role_info)
+
+## Properties
+
+### res\_code
+
+• `Optional` **res\_code**: [`NIMResCode`](../wiki/qchat_def.public_def.NIMResCode)
+
+操作结果，@see NIMResCode
+
+#### Defined in
+
+ts/qchat_def/role_def.ts:108
+
+___
+
+### role\_info
+
+• `Optional` **role\_info**: [`QChatMemberRoleInfo`](../wiki/qchat_def.public_def.QChatMemberRoleInfo)
+
+#### Defined in
+
+ts/qchat_def/role_def.ts:109

@@ -2,8 +2,6 @@
 
 [qchat_def/system_notification_def](../wiki/qchat_def.system_notification_def).QChatSendTypingEventParam
 
-**`Interface`**
-
 QChatSendTypingEventParam
 
 ## Table of contents

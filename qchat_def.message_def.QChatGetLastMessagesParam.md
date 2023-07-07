@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetLastMessagesParam
 
-**`Interface`**
-
 QChatGetLastMessagesParam
 
 ## Table of contents
@@ -17,22 +15,22 @@ QChatGetLastMessagesParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:492
+ts/qchat_def/message_def.ts:494
 
 ___
 
 ### channel\_ids
 
-• `Optional` **channel\_ids**: `number`[]
+• `Optional` **channel\_ids**: `string`[]
 
 频道ID列表
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:494
+ts/qchat_def/message_def.ts:496

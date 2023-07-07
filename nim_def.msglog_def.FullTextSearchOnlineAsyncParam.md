@@ -28,7 +28,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:269
+ts/nim_def/msglog_def.ts:278
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:271
+ts/nim_def/msglog_def.ts:280
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:273
+ts/nim_def/msglog_def.ts:282
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:275
+ts/nim_def/msglog_def.ts:284
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:277
+ts/nim_def/msglog_def.ts:286
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:279
+ts/nim_def/msglog_def.ts:288
 
 ___
 
@@ -100,7 +100,7 @@ P2P 会话过滤列表
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:281
+ts/nim_def/msglog_def.ts:290
 
 ___
 
@@ -112,7 +112,7 @@ Team 群租会话过滤列表
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:283
+ts/nim_def/msglog_def.ts:292
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:285
+ts/nim_def/msglog_def.ts:294
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:287
+ts/nim_def/msglog_def.ts:296
 
 ___
 
@@ -148,4 +148,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:289
+ts/nim_def/msglog_def.ts:298

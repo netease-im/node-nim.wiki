@@ -35,7 +35,7 @@ ___
 
 ### id\_
 
-• `Optional` **id\_**: `number`
+• `Optional` **id\_**: `string`
 
 #### Defined in
 

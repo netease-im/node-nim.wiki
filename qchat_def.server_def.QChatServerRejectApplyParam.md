@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerRejectApplyParam
 
-**`Interface`**
-
 QChatServerRejectApplyParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatServerRejectApplyParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
@@ -55,7 +53,7 @@ ___
 
 ### request\_id
 
-• `Optional` **request\_id**: `number`
+• `Optional` **request\_id**: `string`
 
 请求ID
 

@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).NIMQChatServerUnreadInfo
 
-**`Interface`**
-
 NIMQChatServerUnreadInfo
 
 ## Table of contents
@@ -19,7 +17,7 @@ NIMQChatServerUnreadInfo
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 

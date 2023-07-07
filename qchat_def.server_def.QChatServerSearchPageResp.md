@@ -1,0 +1,49 @@
+# Interface: QChatServerSearchPageResp
+
+[qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerSearchPageResp
+
+QChatServerSearchPageResp
+
+## Table of contents
+
+### Properties
+
+- [res\_code](../wiki/qchat_def.server_def.QChatServerSearchPageResp#res_code)
+- [server\_list](../wiki/qchat_def.server_def.QChatServerSearchPageResp#server_list)
+- [page\_info](../wiki/qchat_def.server_def.QChatServerSearchPageResp#page_info)
+
+## Properties
+
+### res\_code
+
+• `Optional` **res\_code**: `number`
+
+操作结果, 参考NIMResCode
+
+#### Defined in
+
+ts/qchat_def/server_def.ts:40
+
+___
+
+### server\_list
+
+• `Optional` **server\_list**: [`QChatServerInfo`](../wiki/qchat_def.public_def.QChatServerInfo)[]
+
+服务器列表
+
+#### Defined in
+
+ts/qchat_def/server_def.ts:42
+
+___
+
+### page\_info
+
+• `Optional` **page\_info**: [`QChatPageInfo`](../wiki/qchat_def.public_def.QChatPageInfo)
+
+分页信息
+
+#### Defined in
+
+ts/qchat_def/server_def.ts:44

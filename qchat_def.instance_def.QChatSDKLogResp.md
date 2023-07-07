@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatSDKLogResp
 
-**`Interface`**
-
 QChatSDKLogResp
 
 ## Table of contents

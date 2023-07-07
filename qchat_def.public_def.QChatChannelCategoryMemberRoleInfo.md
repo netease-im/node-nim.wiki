@@ -17,7 +17,7 @@
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 频道分组 ID
 
@@ -29,7 +29,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 该定制权限所在的身份组 ID
 

@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessageUpdateContent
 
-**`Interface`**
-
 QChatMessageUpdateContent
 
 ## Table of contents

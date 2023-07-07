@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetQuickCommentsParam
 
-**`Interface`**
-
 QChatGetQuickCommentsParam
 
 ## Table of contents
@@ -18,21 +16,9 @@ QChatGetQuickCommentsParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:622
-
-___
-
-### channel\_id
-
-• `Optional` **channel\_id**: `number`
-
-频道 ID
 
 #### Defined in
 
@@ -40,12 +26,24 @@ ts/qchat_def/message_def.ts:624
 
 ___
 
+### channel\_id
+
+• `Optional` **channel\_id**: `string`
+
+频道 ID
+
+#### Defined in
+
+ts/qchat_def/message_def.ts:626
+
+___
+
 ### msg\_server\_id\_list
 
-• `Optional` **msg\_server\_id\_list**: `number`[]
+• `Optional` **msg\_server\_id\_list**: `string`[]
 
 要查询的服务器消息 ID 列表
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:626
+ts/qchat_def/message_def.ts:628

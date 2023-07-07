@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerBanMemberParam
 
-**`Interface`**
-
 QChatServerBanMemberParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatServerBanMemberParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 

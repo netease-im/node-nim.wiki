@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatMessage
 
-**`Interface`**
-
 QChatMessage 接收到的完整消息体
 
 ## Table of contents
@@ -51,7 +49,7 @@ QChatMessage 接收到的完整消息体
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 必填，消息所属的server id
 
@@ -63,7 +61,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 必填，消息所属的channel id
 
@@ -183,7 +181,7 @@ ___
 
 ### mention\_role\_ids
 
-• `Optional` **mention\_role\_ids**: `number`[]
+• `Optional` **mention\_role\_ids**: `string`[]
 
 可选，被艾特的人的身份组id列表
 
@@ -327,7 +325,7 @@ ___
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 更新消息时必填，消息服务器端id
 

@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatGetChannelCategoryMemberRolesPageResp
 
-**`Interface`**
-
 QChatGetChannelCategoryMemberRolesPageResp
 
 ## Table of contents

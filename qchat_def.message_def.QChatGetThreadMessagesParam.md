@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetThreadMessagesParam
 
-**`Interface`**
-
 QChatGetThreadMessagesParam
 
 ## Table of contents
@@ -27,7 +25,7 @@ QChatGetThreadMessagesParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:555
+ts/qchat_def/message_def.ts:557
 
 ___
 
@@ -39,7 +37,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:557
+ts/qchat_def/message_def.ts:559
 
 ___
 
@@ -51,19 +49,19 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:559
+ts/qchat_def/message_def.ts:561
 
 ___
 
 ### exclude\_msg\_server\_id
 
-• `Optional` **exclude\_msg\_server\_id**: `number`
+• `Optional` **exclude\_msg\_server\_id**: `string`
 
 排除的消息 ID
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:561
+ts/qchat_def/message_def.ts:563
 
 ___
 
@@ -75,7 +73,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:563
+ts/qchat_def/message_def.ts:565
 
 ___
 
@@ -87,4 +85,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:565
+ts/qchat_def/message_def.ts:567

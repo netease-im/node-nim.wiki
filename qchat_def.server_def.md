@@ -5,24 +5,39 @@
 ### Interfaces
 
 - [QChatServerCreateResp](../wiki/qchat_def.server_def.QChatServerCreateResp)
+- [QChatServerDeleteResp](../wiki/qchat_def.server_def.QChatServerDeleteResp)
+- [QChatServerUpdateResp](../wiki/qchat_def.server_def.QChatServerUpdateResp)
 - [QChatServerGetServersResp](../wiki/qchat_def.server_def.QChatServerGetServersResp)
 - [QChatServerGetServersPageResp](../wiki/qchat_def.server_def.QChatServerGetServersPageResp)
 - [QChatServerEnterAsVisitorResp](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorResp)
 - [QChatServerLeaveAsVisitorResp](../wiki/qchat_def.server_def.QChatServerLeaveAsVisitorResp)
 - [QChatServerInviteResp](../wiki/qchat_def.server_def.QChatServerInviteResp)
+- [QChatServerAcceptInviteResp](../wiki/qchat_def.server_def.QChatServerAcceptInviteResp)
+- [QChatServerRejectInviteResp](../wiki/qchat_def.server_def.QChatServerRejectInviteResp)
 - [QChatServerApplyResp](../wiki/qchat_def.server_def.QChatServerApplyResp)
+- [QChatServerAcceptApplyResp](../wiki/qchat_def.server_def.QChatServerAcceptApplyResp)
+- [QChatServerRejectApplyResp](../wiki/qchat_def.server_def.QChatServerRejectApplyResp)
+- [QChatServerKickResp](../wiki/qchat_def.server_def.QChatServerKickResp)
+- [QChatServerLeaveResp](../wiki/qchat_def.server_def.QChatServerLeaveResp)
+- [QChatServerUpdateMemberInfoResp](../wiki/qchat_def.server_def.QChatServerUpdateMemberInfoResp)
 - [QChatServerGetMembersResp](../wiki/qchat_def.server_def.QChatServerGetMembersResp)
 - [QChatServerGetMembersPageResp](../wiki/qchat_def.server_def.QChatServerGetMembersPageResp)
 - [QChatServerSubscribeResp](../wiki/qchat_def.server_def.QChatServerSubscribeResp)
 - [QChatServerSubscribeAsVisitorResp](../wiki/qchat_def.server_def.QChatServerSubscribeAsVisitorResp)
 - [QChatServerSubscribeAllChannelResp](../wiki/qchat_def.server_def.QChatServerSubscribeAllChannelResp)
 - [QChatServerMarkReadResp](../wiki/qchat_def.server_def.QChatServerMarkReadResp)
+- [QChatServerBanMemberResp](../wiki/qchat_def.server_def.QChatServerBanMemberResp)
+- [QChatServerUnbanMemberResp](../wiki/qchat_def.server_def.QChatServerUnbanMemberResp)
 - [QChatMemberBanInfo](../wiki/qchat_def.server_def.QChatMemberBanInfo)
 - [QChatServerGetBannedMembersPageResp](../wiki/qchat_def.server_def.QChatServerGetBannedMembersPageResp)
+- [QChatServerSearchPageResp](../wiki/qchat_def.server_def.QChatServerSearchPageResp)
+- [QChatServerMemberSearchResp](../wiki/qchat_def.server_def.QChatServerMemberSearchResp)
 - [NIMQChatServerUnreadInfo](../wiki/qchat_def.server_def.NIMQChatServerUnreadInfo)
 - [QChatServerUnreadResp](../wiki/qchat_def.server_def.QChatServerUnreadResp)
 - [QChatServerGenerateInviteCodeResp](../wiki/qchat_def.server_def.QChatServerGenerateInviteCodeResp)
+- [QChatServerJoinByInviteCodeResp](../wiki/qchat_def.server_def.QChatServerJoinByInviteCodeResp)
 - [QChatServerGetInviteApplyRecordOfServerResp](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfServerResp)
+- [QChatServerGetInviteApplyRecordOfSelfResp](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfSelfResp)
 - [QChatServerCreateParam](../wiki/qchat_def.server_def.QChatServerCreateParam)
 - [QChatServerDeleteParam](../wiki/qchat_def.server_def.QChatServerDeleteParam)
 - [QChatServerEnterAsVisitorParam](../wiki/qchat_def.server_def.QChatServerEnterAsVisitorParam)
@@ -58,21 +73,6 @@
 
 ### Type Aliases
 
-- [QChatServerDeleteResp](../wiki/qchat_def.server_def#qchatserverdeleteresp)
-- [QChatServerUpdateResp](../wiki/qchat_def.server_def#qchatserverupdateresp)
-- [QChatServerAcceptInviteResp](../wiki/qchat_def.server_def#qchatserveracceptinviteresp)
-- [QChatServerRejectInviteResp](../wiki/qchat_def.server_def#qchatserverrejectinviteresp)
-- [QChatServerAcceptApplyResp](../wiki/qchat_def.server_def#qchatserveracceptapplyresp)
-- [QChatServerRejectApplyResp](../wiki/qchat_def.server_def#qchatserverrejectapplyresp)
-- [QChatServerKickResp](../wiki/qchat_def.server_def#qchatserverkickresp)
-- [QChatServerLeaveResp](../wiki/qchat_def.server_def#qchatserverleaveresp)
-- [QChatServerUpdateMemberInfoResp](../wiki/qchat_def.server_def#qchatserverupdatememberinforesp)
-- [QChatServerBanMemberResp](../wiki/qchat_def.server_def#qchatserverbanmemberresp)
-- [QChatServerUnbanMemberResp](../wiki/qchat_def.server_def#qchatserverunbanmemberresp)
-- [QChatServerSearchPageResp](../wiki/qchat_def.server_def#qchatserversearchpageresp)
-- [QChatServerMemberSearchResp](../wiki/qchat_def.server_def#qchatservermembersearchresp)
-- [QChatServerJoinByInviteCodeResp](../wiki/qchat_def.server_def#qchatserverjoinbyinvitecoderesp)
-- [QChatServerGetInviteApplyRecordOfSelfResp](../wiki/qchat_def.server_def#qchatservergetinviteapplyrecordofselfresp)
 - [ServerUnreadCallback](../wiki/qchat_def.server_def#serverunreadcallback)
 - [ServerCreateCallback](../wiki/qchat_def.server_def#servercreatecallback)
 - [ServerRemoveCallback](../wiki/qchat_def.server_def#serverremovecallback)
@@ -107,216 +107,6 @@
 - [ServerSubscribeAllChannelCallback](../wiki/qchat_def.server_def#serversubscribeallchannelcallback)
 
 ## Type Aliases
-
-### QChatServerDeleteResp
-
-Ƭ **QChatServerDeleteResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerDeleteResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:24
-
-___
-
-### QChatServerUpdateResp
-
-Ƭ **QChatServerUpdateResp**: [`QChatServerCreateResp`](../wiki/qchat_def.server_def.QChatServerCreateResp)
-
-**`Interface`**
-
-QChatServerUpdateResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:27
-
-___
-
-### QChatServerAcceptInviteResp
-
-Ƭ **QChatServerAcceptInviteResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerAcceptInviteResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:76
-
-___
-
-### QChatServerRejectInviteResp
-
-Ƭ **QChatServerRejectInviteResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerRejectInviteResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:79
-
-___
-
-### QChatServerAcceptApplyResp
-
-Ƭ **QChatServerAcceptApplyResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerAcceptApplyResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:92
-
-___
-
-### QChatServerRejectApplyResp
-
-Ƭ **QChatServerRejectApplyResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerRejectApplyResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:95
-
-___
-
-### QChatServerKickResp
-
-Ƭ **QChatServerKickResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerKickResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:98
-
-___
-
-### QChatServerLeaveResp
-
-Ƭ **QChatServerLeaveResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerLeaveResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:101
-
-___
-
-### QChatServerUpdateMemberInfoResp
-
-Ƭ **QChatServerUpdateMemberInfoResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerUpdateMemberInfoResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:104
-
-___
-
-### QChatServerBanMemberResp
-
-Ƭ **QChatServerBanMemberResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerBanMemberResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:160
-
-___
-
-### QChatServerUnbanMemberResp
-
-Ƭ **QChatServerUnbanMemberResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerUnbanMemberResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:163
-
-___
-
-### QChatServerSearchPageResp
-
-Ƭ **QChatServerSearchPageResp**: [`QChatServerGetServersPageResp`](../wiki/qchat_def.server_def.QChatServerGetServersPageResp)
-
-**`Interface`**
-
-QChatServerSearchPageResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:194
-
-___
-
-### QChatServerMemberSearchResp
-
-Ƭ **QChatServerMemberSearchResp**: [`QChatServerGetMembersResp`](../wiki/qchat_def.server_def.QChatServerGetMembersResp)
-
-**`Interface`**
-
-QChatServerMemberSearchResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:197
-
-___
-
-### QChatServerJoinByInviteCodeResp
-
-Ƭ **QChatServerJoinByInviteCodeResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatServerJoinByInviteCodeResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:232
-
-___
-
-### QChatServerGetInviteApplyRecordOfSelfResp
-
-Ƭ **QChatServerGetInviteApplyRecordOfSelfResp**: [`QChatServerGetInviteApplyRecordOfServerResp`](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfServerResp)
-
-**`Interface`**
-
-QChatServerGetInviteApplyRecordOfSelfResp
-
-#### Defined in
-
-ts/qchat_def/server_def.ts:243
-
-___
 
 ### ServerUnreadCallback
 
@@ -372,7 +162,7 @@ ___
 
 ### ServerRemoveCallback
 
-Ƭ **ServerRemoveCallback**: (`resp`: [`QChatServerDeleteResp`](../wiki/qchat_def.server_def#qchatserverdeleteresp)) => `void`
+Ƭ **ServerRemoveCallback**: (`resp`: [`QChatServerDeleteResp`](../wiki/qchat_def.server_def.QChatServerDeleteResp)) => `void`
 
 #### Type declaration
 
@@ -384,7 +174,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerDeleteResp`](../wiki/qchat_def.server_def#qchatserverdeleteresp) |
+| `resp` | [`QChatServerDeleteResp`](../wiki/qchat_def.server_def.QChatServerDeleteResp) |
 
 ##### Returns
 
@@ -398,7 +188,7 @@ ___
 
 ### ServerUpdateCallback
 
-Ƭ **ServerUpdateCallback**: (`resp`: [`QChatServerUpdateResp`](../wiki/qchat_def.server_def#qchatserverupdateresp)) => `void`
+Ƭ **ServerUpdateCallback**: (`resp`: [`QChatServerUpdateResp`](../wiki/qchat_def.server_def.QChatServerUpdateResp)) => `void`
 
 #### Type declaration
 
@@ -410,7 +200,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerUpdateResp`](../wiki/qchat_def.server_def#qchatserverupdateresp) |
+| `resp` | [`QChatServerUpdateResp`](../wiki/qchat_def.server_def.QChatServerUpdateResp) |
 
 ##### Returns
 
@@ -554,7 +344,7 @@ ___
 
 ### ServerAcceptInviteCallback
 
-Ƭ **ServerAcceptInviteCallback**: (`resp`: [`QChatServerAcceptInviteResp`](../wiki/qchat_def.server_def#qchatserveracceptinviteresp)) => `void`
+Ƭ **ServerAcceptInviteCallback**: (`resp`: [`QChatServerAcceptInviteResp`](../wiki/qchat_def.server_def.QChatServerAcceptInviteResp)) => `void`
 
 #### Type declaration
 
@@ -566,7 +356,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerAcceptInviteResp`](../wiki/qchat_def.server_def#qchatserveracceptinviteresp) |
+| `resp` | [`QChatServerAcceptInviteResp`](../wiki/qchat_def.server_def.QChatServerAcceptInviteResp) |
 
 ##### Returns
 
@@ -580,7 +370,7 @@ ___
 
 ### ServerRejectInviteCallback
 
-Ƭ **ServerRejectInviteCallback**: (`resp`: [`QChatServerRejectInviteResp`](../wiki/qchat_def.server_def#qchatserverrejectinviteresp)) => `void`
+Ƭ **ServerRejectInviteCallback**: (`resp`: [`QChatServerRejectInviteResp`](../wiki/qchat_def.server_def.QChatServerRejectInviteResp)) => `void`
 
 #### Type declaration
 
@@ -592,7 +382,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerRejectInviteResp`](../wiki/qchat_def.server_def#qchatserverrejectinviteresp) |
+| `resp` | [`QChatServerRejectInviteResp`](../wiki/qchat_def.server_def.QChatServerRejectInviteResp) |
 
 ##### Returns
 
@@ -632,7 +422,7 @@ ___
 
 ### ServerAcceptApplyCallback
 
-Ƭ **ServerAcceptApplyCallback**: (`resp`: [`QChatServerAcceptApplyResp`](../wiki/qchat_def.server_def#qchatserveracceptapplyresp)) => `void`
+Ƭ **ServerAcceptApplyCallback**: (`resp`: [`QChatServerAcceptApplyResp`](../wiki/qchat_def.server_def.QChatServerAcceptApplyResp)) => `void`
 
 #### Type declaration
 
@@ -644,7 +434,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerAcceptApplyResp`](../wiki/qchat_def.server_def#qchatserveracceptapplyresp) |
+| `resp` | [`QChatServerAcceptApplyResp`](../wiki/qchat_def.server_def.QChatServerAcceptApplyResp) |
 
 ##### Returns
 
@@ -658,7 +448,7 @@ ___
 
 ### ServerRejectApplyCallback
 
-Ƭ **ServerRejectApplyCallback**: (`resp`: [`QChatServerRejectApplyResp`](../wiki/qchat_def.server_def#qchatserverrejectapplyresp)) => `void`
+Ƭ **ServerRejectApplyCallback**: (`resp`: [`QChatServerRejectApplyResp`](../wiki/qchat_def.server_def.QChatServerRejectApplyResp)) => `void`
 
 #### Type declaration
 
@@ -670,7 +460,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerRejectApplyResp`](../wiki/qchat_def.server_def#qchatserverrejectapplyresp) |
+| `resp` | [`QChatServerRejectApplyResp`](../wiki/qchat_def.server_def.QChatServerRejectApplyResp) |
 
 ##### Returns
 
@@ -684,7 +474,7 @@ ___
 
 ### ServerKickCallback
 
-Ƭ **ServerKickCallback**: (`resp`: [`QChatServerKickResp`](../wiki/qchat_def.server_def#qchatserverkickresp)) => `void`
+Ƭ **ServerKickCallback**: (`resp`: [`QChatServerKickResp`](../wiki/qchat_def.server_def.QChatServerKickResp)) => `void`
 
 #### Type declaration
 
@@ -696,7 +486,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerKickResp`](../wiki/qchat_def.server_def#qchatserverkickresp) |
+| `resp` | [`QChatServerKickResp`](../wiki/qchat_def.server_def.QChatServerKickResp) |
 
 ##### Returns
 
@@ -710,7 +500,7 @@ ___
 
 ### ServerLeaveCallback
 
-Ƭ **ServerLeaveCallback**: (`resp`: [`QChatServerLeaveResp`](../wiki/qchat_def.server_def#qchatserverleaveresp)) => `void`
+Ƭ **ServerLeaveCallback**: (`resp`: [`QChatServerLeaveResp`](../wiki/qchat_def.server_def.QChatServerLeaveResp)) => `void`
 
 #### Type declaration
 
@@ -722,7 +512,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerLeaveResp`](../wiki/qchat_def.server_def#qchatserverleaveresp) |
+| `resp` | [`QChatServerLeaveResp`](../wiki/qchat_def.server_def.QChatServerLeaveResp) |
 
 ##### Returns
 
@@ -736,7 +526,7 @@ ___
 
 ### ServerUpdateMemberInfoCallback
 
-Ƭ **ServerUpdateMemberInfoCallback**: (`resp`: [`QChatServerUpdateMemberInfoResp`](../wiki/qchat_def.server_def#qchatserverupdatememberinforesp)) => `void`
+Ƭ **ServerUpdateMemberInfoCallback**: (`resp`: [`QChatServerUpdateMemberInfoResp`](../wiki/qchat_def.server_def.QChatServerUpdateMemberInfoResp)) => `void`
 
 #### Type declaration
 
@@ -748,7 +538,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerUpdateMemberInfoResp`](../wiki/qchat_def.server_def#qchatserverupdatememberinforesp) |
+| `resp` | [`QChatServerUpdateMemberInfoResp`](../wiki/qchat_def.server_def.QChatServerUpdateMemberInfoResp) |
 
 ##### Returns
 
@@ -866,7 +656,7 @@ ___
 
 ### ServerBanMemberCallback
 
-Ƭ **ServerBanMemberCallback**: (`resp`: [`QChatServerBanMemberResp`](../wiki/qchat_def.server_def#qchatserverbanmemberresp)) => `void`
+Ƭ **ServerBanMemberCallback**: (`resp`: [`QChatServerBanMemberResp`](../wiki/qchat_def.server_def.QChatServerBanMemberResp)) => `void`
 
 #### Type declaration
 
@@ -878,7 +668,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerBanMemberResp`](../wiki/qchat_def.server_def#qchatserverbanmemberresp) |
+| `resp` | [`QChatServerBanMemberResp`](../wiki/qchat_def.server_def.QChatServerBanMemberResp) |
 
 ##### Returns
 
@@ -892,7 +682,7 @@ ___
 
 ### ServerUnbanMemberCallback
 
-Ƭ **ServerUnbanMemberCallback**: (`resp`: [`QChatServerUnbanMemberResp`](../wiki/qchat_def.server_def#qchatserverunbanmemberresp)) => `void`
+Ƭ **ServerUnbanMemberCallback**: (`resp`: [`QChatServerUnbanMemberResp`](../wiki/qchat_def.server_def.QChatServerUnbanMemberResp)) => `void`
 
 #### Type declaration
 
@@ -904,7 +694,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerUnbanMemberResp`](../wiki/qchat_def.server_def#qchatserverunbanmemberresp) |
+| `resp` | [`QChatServerUnbanMemberResp`](../wiki/qchat_def.server_def.QChatServerUnbanMemberResp) |
 
 ##### Returns
 
@@ -994,7 +784,7 @@ ___
 
 ### ServerJoinByInviteCodeCallback
 
-Ƭ **ServerJoinByInviteCodeCallback**: (`resp`: [`QChatServerJoinByInviteCodeResp`](../wiki/qchat_def.server_def#qchatserverjoinbyinvitecoderesp)) => `void`
+Ƭ **ServerJoinByInviteCodeCallback**: (`resp`: [`QChatServerJoinByInviteCodeResp`](../wiki/qchat_def.server_def.QChatServerJoinByInviteCodeResp)) => `void`
 
 #### Type declaration
 
@@ -1006,7 +796,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerJoinByInviteCodeResp`](../wiki/qchat_def.server_def#qchatserverjoinbyinvitecoderesp) |
+| `resp` | [`QChatServerJoinByInviteCodeResp`](../wiki/qchat_def.server_def.QChatServerJoinByInviteCodeResp) |
 
 ##### Returns
 
@@ -1046,7 +836,7 @@ ___
 
 ### ServerGetInviteApplyRecordOfSelfCallback
 
-Ƭ **ServerGetInviteApplyRecordOfSelfCallback**: (`resp`: [`QChatServerGetInviteApplyRecordOfSelfResp`](../wiki/qchat_def.server_def#qchatservergetinviteapplyrecordofselfresp)) => `void`
+Ƭ **ServerGetInviteApplyRecordOfSelfCallback**: (`resp`: [`QChatServerGetInviteApplyRecordOfSelfResp`](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfSelfResp)) => `void`
 
 #### Type declaration
 
@@ -1058,7 +848,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatServerGetInviteApplyRecordOfSelfResp`](../wiki/qchat_def.server_def#qchatservergetinviteapplyrecordofselfresp) |
+| `resp` | [`QChatServerGetInviteApplyRecordOfSelfResp`](../wiki/qchat_def.server_def.QChatServerGetInviteApplyRecordOfSelfResp) |
 
 ##### Returns
 

@@ -2,8 +2,6 @@
 
 [qchat_def/system_notification_def](../wiki/qchat_def.system_notification_def).QChatUpdateSystemNotificationParam
 
-**`Interface`**
-
 QChatUpdateSystemNotificationParam
 
 ## Table of contents
@@ -21,7 +19,7 @@ QChatUpdateSystemNotificationParam
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 系统通知服务器ID
 

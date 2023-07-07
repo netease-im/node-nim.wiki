@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelGetCategoriesByIDParam
 
-**`Interface`**
-
 QChatChannelGetCategoriesByIDParam
 
 ## Table of contents
@@ -16,7 +14,7 @@ QChatChannelGetCategoriesByIDParam
 
 ### category\_ids
 
-• `Optional` **category\_ids**: `number`[]
+• `Optional` **category\_ids**: `string`[]
 
 分组ID列表
 

@@ -22,7 +22,7 @@
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
@@ -34,7 +34,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 身份组id
 
@@ -130,7 +130,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道 ID
 
@@ -142,7 +142,7 @@ ___
 
 ### parent\_role\_id
 
-• `Optional` **parent\_role\_id**: `number`
+• `Optional` **parent\_role\_id**: `string`
 
 继承的服务器身份组 ID
 

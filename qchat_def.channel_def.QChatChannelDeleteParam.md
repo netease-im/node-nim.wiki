@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelDeleteParam
 
-**`Interface`**
-
 QChatChannelDeleteParam
 
 ## Table of contents
@@ -16,7 +14,7 @@ QChatChannelDeleteParam
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道ID
 

@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatAddChannelCategoryMemberRoleParam
 
-**`Interface`**
-
 QChatAddChannelCategoryMemberRoleParam
 
 ## Table of contents
@@ -18,7 +16,7 @@ QChatAddChannelCategoryMemberRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
@@ -28,7 +26,7 @@ ___
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 #### Defined in
 

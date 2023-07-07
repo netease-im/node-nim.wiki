@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatUpdateMemberRoleParam
 
-**`Interface`**
-
 QChatUpdateMemberRoleParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatUpdateMemberRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
@@ -29,7 +27,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 #### Defined in
 

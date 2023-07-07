@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatGetExistingServerRolesByAccidsResp
 
-**`Interface`**
-
 QChatGetExistingServerRolesByAccidsResp
 
 ## Table of contents

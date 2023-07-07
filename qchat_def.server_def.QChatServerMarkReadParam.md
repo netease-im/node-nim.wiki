@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerMarkReadParam
 
-**`Interface`**
-
 QChatServerMarkReadParam
 
 ## Table of contents
@@ -16,7 +14,7 @@ QChatServerMarkReadParam
 
 ### server\_ids
 
-• `Optional` **server\_ids**: `number`[]
+• `Optional` **server\_ids**: `string`[]
 
 服务器 id 列表
 

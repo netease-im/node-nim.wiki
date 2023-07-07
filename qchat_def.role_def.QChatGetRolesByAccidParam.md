@@ -2,8 +2,6 @@
 
 [qchat_def/role_def](../wiki/qchat_def.role_def).QChatGetRolesByAccidParam
 
-**`Interface`**
-
 QChatGetRolesByAccidParam
 
 ## Table of contents
@@ -19,7 +17,7 @@ QChatGetRolesByAccidParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器 ID
 

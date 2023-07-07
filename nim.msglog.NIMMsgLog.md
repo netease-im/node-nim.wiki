@@ -477,7 +477,7 @@ ___
 | `to_time` | `number` | 结束时间, 大于from_time, 0表示当前时间; 只有在direction为kForward且anchor_client_msg_id不为空时才包含 |
 | `limit_count` | `number` | 查询数量 |
 | `anchor_client_msg_id` | `string` | 查询起始的客户端消息id, 查询结果不包括这条消息 |
-| `anchor_server_msg_id` | `number` | 查询起始的服务器消息id, 查询结果不包括这条消息 |
+| `anchor_server_msg_id` | `string` | 查询起始的服务器消息id, 查询结果不包括这条消息 |
 | `direction` | [`NIMMsglogSearchDirection`](../wiki/nim_def.msglog_def.NIMMsglogSearchDirection) | 查询方向 |
 | `cb` | ``null`` \| [`GetMessagesDynamicallyCallback`](../wiki/nim_def.msglog_def#getmessagesdynamicallycallback) | 查询消息的回调函数 |
 | `jsonExtension` | `string` | - |

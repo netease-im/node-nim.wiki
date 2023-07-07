@@ -25,7 +25,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:329
+ts/nim_def/msglog_def.ts:338
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:330
+ts/nim_def/msglog_def.ts:339
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:331
+ts/nim_def/msglog_def.ts:340
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:332
+ts/nim_def/msglog_def.ts:341
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:333
+ts/nim_def/msglog_def.ts:342
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:334
+ts/nim_def/msglog_def.ts:343
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:335
+ts/nim_def/msglog_def.ts:344
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:336
+ts/nim_def/msglog_def.ts:345
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:337
+ts/nim_def/msglog_def.ts:346
 
 ___
 
@@ -115,4 +115,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:338
+ts/nim_def/msglog_def.ts:347

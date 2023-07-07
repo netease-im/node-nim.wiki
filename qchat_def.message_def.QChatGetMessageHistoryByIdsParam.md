@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatGetMessageHistoryByIdsParam
 
-**`Interface`**
-
 QChatGetMessageHistoryByIdsParam
 
 ## Table of contents
@@ -23,27 +21,27 @@ QChatGetMessageHistoryByIdsParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:537
+ts/qchat_def/message_def.ts:539
 
 ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:538
+ts/qchat_def/message_def.ts:540
 
 ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:539
+ts/qchat_def/message_def.ts:541
 
 ___
 
@@ -53,4 +51,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:540
+ts/qchat_def/message_def.ts:542

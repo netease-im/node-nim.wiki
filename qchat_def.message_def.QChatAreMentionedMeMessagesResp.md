@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatAreMentionedMeMessagesResp
 
-**`Interface`**
-
 QChatAreMentionedMeMessagesResp
 
 ## Table of contents
@@ -23,7 +21,7 @@ QChatAreMentionedMeMessagesResp
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:382
+ts/qchat_def/message_def.ts:384
 
 ___
 
@@ -35,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:384
+ts/qchat_def/message_def.ts:386

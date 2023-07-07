@@ -2,8 +2,6 @@
 
 [qchat_def/server_def](../wiki/qchat_def.server_def).QChatServerLeaveParam
 
-**`Interface`**
-
 QChatServerLeaveParam
 
 ## Table of contents
@@ -16,7 +14,7 @@ QChatServerLeaveParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 

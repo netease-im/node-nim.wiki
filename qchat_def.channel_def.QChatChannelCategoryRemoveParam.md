@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelCategoryRemoveParam
 
-**`Interface`**
-
 QChatChannelCategoryRemoveParam
 
 ## Table of contents
@@ -16,7 +14,7 @@ QChatChannelCategoryRemoveParam
 
 ### category\_id
 
-• `Optional` **category\_id**: `number`
+• `Optional` **category\_id**: `string`
 
 频道分组 ID
 

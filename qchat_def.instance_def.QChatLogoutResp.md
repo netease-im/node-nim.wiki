@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatLogoutResp
 
-**`Interface`**
-
 QChatLogoutResp
 
 ## Table of contents

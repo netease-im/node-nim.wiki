@@ -14,17 +14,24 @@
 - [QChatRecvMsgResp](../wiki/qchat_def.message_def.QChatRecvMsgResp)
 - [QChatMsgUpdatedResp](../wiki/qchat_def.message_def.QChatMsgUpdatedResp)
 - [QChatSendMessageResp](../wiki/qchat_def.message_def.QChatSendMessageResp)
+- [QChatReplyMessageResp](../wiki/qchat_def.message_def.QChatReplyMessageResp)
 - [QChatUpdateMessageResp](../wiki/qchat_def.message_def.QChatUpdateMessageResp)
 - [QChatGetMessagesResp](../wiki/qchat_def.message_def.QChatGetMessagesResp)
 - [QChatGetLastMessagesResp](../wiki/qchat_def.message_def.QChatGetLastMessagesResp)
+- [QChatGetMessagesCacheResp](../wiki/qchat_def.message_def.QChatGetMessagesCacheResp)
+- [QChatGetMessageHistoryByIdsResp](../wiki/qchat_def.message_def.QChatGetMessageHistoryByIdsResp)
+- [QChatGetReferMessagesResp](../wiki/qchat_def.message_def.QChatGetReferMessagesResp)
 - [QChatMarkMessageReadResp](../wiki/qchat_def.message_def.QChatMarkMessageReadResp)
 - [NIMQChatThreadMessageMetaInfo](../wiki/qchat_def.message_def.NIMQChatThreadMessageMetaInfo)
 - [QChatGetThreadMessagesResp](../wiki/qchat_def.message_def.QChatGetThreadMessagesResp)
 - [QChatGetThreadRootMessagesMetaResp](../wiki/qchat_def.message_def.QChatGetThreadRootMessagesMetaResp)
+- [QChatAddQuickCommentResp](../wiki/qchat_def.message_def.QChatAddQuickCommentResp)
+- [QChatRemoveQuickCommentResp](../wiki/qchat_def.message_def.QChatRemoveQuickCommentResp)
 - [QChatQuickCommentDetail](../wiki/qchat_def.message_def.QChatQuickCommentDetail)
 - [QChatQuickCommentInfo](../wiki/qchat_def.message_def.QChatQuickCommentInfo)
 - [QChatGetQuickCommentsResp](../wiki/qchat_def.message_def.QChatGetQuickCommentsResp)
 - [QChatMessageSearchPageResp](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)
+- [QChatGetMentionedMeMessagesResp](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesResp)
 - [QChatAreMentionedMeMessagesResp](../wiki/qchat_def.message_def.QChatAreMentionedMeMessagesResp)
 - [QChatSendMessageParam](../wiki/qchat_def.message_def.QChatSendMessageParam)
 - [QChatUpdateMessageParam](../wiki/qchat_def.message_def.QChatUpdateMessageParam)
@@ -49,13 +56,6 @@
 
 ### Type Aliases
 
-- [QChatReplyMessageResp](../wiki/qchat_def.message_def#qchatreplymessageresp)
-- [QChatGetMessagesCacheResp](../wiki/qchat_def.message_def#qchatgetmessagescacheresp)
-- [QChatGetMessageHistoryByIdsResp](../wiki/qchat_def.message_def#qchatgetmessagehistorybyidsresp)
-- [QChatGetReferMessagesResp](../wiki/qchat_def.message_def#qchatgetrefermessagesresp)
-- [QChatAddQuickCommentResp](../wiki/qchat_def.message_def#qchataddquickcommentresp)
-- [QChatRemoveQuickCommentResp](../wiki/qchat_def.message_def#qchatremovequickcommentresp)
-- [QChatGetMentionedMeMessagesResp](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp)
 - [RecvMsgCallback](../wiki/qchat_def.message_def#recvmsgcallback)
 - [SendMsgCallback](../wiki/qchat_def.message_def#sendmsgcallback)
 - [UpdateMsgCallback](../wiki/qchat_def.message_def#updatemsgcallback)
@@ -76,104 +76,6 @@
 - [AreMentionedMeMessagesCallback](../wiki/qchat_def.message_def#arementionedmemessagescallback)
 
 ## Type Aliases
-
-### QChatReplyMessageResp
-
-Ƭ **QChatReplyMessageResp**: [`QChatSendMessageResp`](../wiki/qchat_def.message_def.QChatSendMessageResp)
-
-**`Interface`**
-
-QChatReplyMessageResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:249
-
-___
-
-### QChatGetMessagesCacheResp
-
-Ƭ **QChatGetMessagesCacheResp**: [`QChatGetMessagesResp`](../wiki/qchat_def.message_def.QChatGetMessagesResp)
-
-**`Interface`**
-
-QChatGetMessagesCacheResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:276
-
-___
-
-### QChatGetMessageHistoryByIdsResp
-
-Ƭ **QChatGetMessageHistoryByIdsResp**: [`QChatGetMessagesResp`](../wiki/qchat_def.message_def.QChatGetMessagesResp)
-
-**`Interface`**
-
-QChatGetMessageHistoryByIdsResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:279
-
-___
-
-### QChatGetReferMessagesResp
-
-Ƭ **QChatGetReferMessagesResp**: [`QChatGetMessagesResp`](../wiki/qchat_def.message_def.QChatGetMessagesResp)
-
-**`Interface`**
-
-QChatGetReferMessagesResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:282
-
-___
-
-### QChatAddQuickCommentResp
-
-Ƭ **QChatAddQuickCommentResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatAddQuickCommentResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:325
-
-___
-
-### QChatRemoveQuickCommentResp
-
-Ƭ **QChatRemoveQuickCommentResp**: [`QChatBaseResp`](../wiki/qchat_def.public_def.QChatBaseResp)
-
-**`Interface`**
-
-QChatRemoveQuickCommentResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:328
-
-___
-
-### QChatGetMentionedMeMessagesResp
-
-Ƭ **QChatGetMentionedMeMessagesResp**: [`QChatMessageSearchPageResp`](../wiki/qchat_def.message_def.QChatMessageSearchPageResp)
-
-**`Interface`**
-
-QChatGetMentionedMeMessagesResp
-
-#### Defined in
-
-ts/qchat_def/message_def.ts:377
-
-___
 
 ### RecvMsgCallback
 
@@ -197,7 +99,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:388
+ts/qchat_def/message_def.ts:390
 
 ___
 
@@ -223,7 +125,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:390
+ts/qchat_def/message_def.ts:392
 
 ___
 
@@ -249,7 +151,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:392
+ts/qchat_def/message_def.ts:394
 
 ___
 
@@ -275,7 +177,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:394
+ts/qchat_def/message_def.ts:396
 
 ___
 
@@ -301,7 +203,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:396
+ts/qchat_def/message_def.ts:398
 
 ___
 
@@ -327,7 +229,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:398
+ts/qchat_def/message_def.ts:400
 
 ___
 
@@ -339,7 +241,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:400
+ts/qchat_def/message_def.ts:402
 
 ___
 
@@ -365,13 +267,13 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:402
+ts/qchat_def/message_def.ts:404
 
 ___
 
 ### ReplyMessageCallback
 
-Ƭ **ReplyMessageCallback**: (`resp`: [`QChatReplyMessageResp`](../wiki/qchat_def.message_def#qchatreplymessageresp)) => `void`
+Ƭ **ReplyMessageCallback**: (`resp`: [`QChatReplyMessageResp`](../wiki/qchat_def.message_def.QChatReplyMessageResp)) => `void`
 
 #### Type declaration
 
@@ -383,7 +285,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatReplyMessageResp`](../wiki/qchat_def.message_def#qchatreplymessageresp) |
+| `resp` | [`QChatReplyMessageResp`](../wiki/qchat_def.message_def.QChatReplyMessageResp) |
 
 ##### Returns
 
@@ -391,7 +293,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:404
+ts/qchat_def/message_def.ts:406
 
 ___
 
@@ -403,7 +305,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:406
+ts/qchat_def/message_def.ts:408
 
 ___
 
@@ -415,7 +317,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:408
+ts/qchat_def/message_def.ts:410
 
 ___
 
@@ -441,7 +343,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:410
+ts/qchat_def/message_def.ts:412
 
 ___
 
@@ -467,7 +369,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:412
+ts/qchat_def/message_def.ts:414
 
 ___
 
@@ -479,7 +381,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:414
+ts/qchat_def/message_def.ts:416
 
 ___
 
@@ -505,7 +407,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:416
+ts/qchat_def/message_def.ts:418
 
 ___
 
@@ -531,13 +433,13 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:418
+ts/qchat_def/message_def.ts:420
 
 ___
 
 ### GetMentionedMeMessagesCallback
 
-Ƭ **GetMentionedMeMessagesCallback**: (`resp`: [`QChatGetMentionedMeMessagesResp`](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp)) => `void`
+Ƭ **GetMentionedMeMessagesCallback**: (`resp`: [`QChatGetMentionedMeMessagesResp`](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesResp)) => `void`
 
 #### Type declaration
 
@@ -549,7 +451,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `resp` | [`QChatGetMentionedMeMessagesResp`](../wiki/qchat_def.message_def#qchatgetmentionedmemessagesresp) |
+| `resp` | [`QChatGetMentionedMeMessagesResp`](../wiki/qchat_def.message_def.QChatGetMentionedMeMessagesResp) |
 
 ##### Returns
 
@@ -557,7 +459,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:420
+ts/qchat_def/message_def.ts:422
 
 ___
 
@@ -583,4 +485,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:422
+ts/qchat_def/message_def.ts:424

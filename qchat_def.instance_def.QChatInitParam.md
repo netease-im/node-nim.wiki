@@ -2,8 +2,6 @@
 
 [qchat_def/instance_def](../wiki/qchat_def.instance_def).QChatInitParam
 
-**`Interface`**
-
 QChatInitParam
 
 ## Table of contents
@@ -15,6 +13,7 @@ QChatInitParam
 - [custom\_timeout](../wiki/qchat_def.instance_def.QChatInitParam#custom_timeout)
 - [auth\_timeout](../wiki/qchat_def.instance_def.QChatInitParam#auth_timeout)
 - [database\_encrypt\_key](../wiki/qchat_def.instance_def.QChatInitParam#database_encrypt_key)
+- [auto\_subscribe](../wiki/qchat_def.instance_def.QChatInitParam#auto_subscribe)
 - [encryption\_configuration](../wiki/qchat_def.instance_def.QChatInitParam#encryption_configuration)
 - [fcs\_configuration](../wiki/qchat_def.instance_def.QChatInitParam#fcs_configuration)
 - [message\_cache\_configuration](../wiki/qchat_def.instance_def.QChatInitParam#message_cache_configuration)
@@ -81,6 +80,18 @@ ts/qchat_def/instance_def.ts:196
 
 ___
 
+### auto\_subscribe
+
+• `Optional` **auto\_subscribe**: `boolean`
+
+自动订阅
+
+#### Defined in
+
+ts/qchat_def/instance_def.ts:198
+
+___
+
 ### encryption\_configuration
 
 • `Optional` **encryption\_configuration**: [`QChatEncryptionConfiguration`](../wiki/qchat_def.instance_def.QChatEncryptionConfiguration)
@@ -89,7 +100,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:198
+ts/qchat_def/instance_def.ts:200
 
 ___
 
@@ -101,7 +112,7 @@ FCS配置
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:200
+ts/qchat_def/instance_def.ts:202
 
 ___
 
@@ -113,4 +124,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/instance_def.ts:202
+ts/qchat_def/instance_def.ts:204

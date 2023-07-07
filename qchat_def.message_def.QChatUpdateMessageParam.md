@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatUpdateMessageParam
 
-**`Interface`**
-
 QChatUpdateMessageParam
 
 ## Table of contents
@@ -27,17 +25,17 @@ QChatUpdateMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:436
+ts/qchat_def/message_def.ts:438
 
 ___
 
 ### msg\_server\_id
 
-• `Optional` **msg\_server\_id**: `number`
+• `Optional` **msg\_server\_id**: `string`
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:437
+ts/qchat_def/message_def.ts:439
 
 ___
 
@@ -47,7 +45,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:438
+ts/qchat_def/message_def.ts:440
 
 ___
 
@@ -57,7 +55,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:439
+ts/qchat_def/message_def.ts:441
 
 ___
 
@@ -67,7 +65,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:440
+ts/qchat_def/message_def.ts:442
 
 ___
 
@@ -77,7 +75,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:442
+ts/qchat_def/message_def.ts:444
 
 ___
 
@@ -87,7 +85,7 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:443
+ts/qchat_def/message_def.ts:445
 
 ___
 
@@ -97,4 +95,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:444
+ts/qchat_def/message_def.ts:446

@@ -20,7 +20,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:342
+ts/nim_def/msglog_def.ts:351
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:343
+ts/nim_def/msglog_def.ts:352
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:344
+ts/nim_def/msglog_def.ts:353
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:345
+ts/nim_def/msglog_def.ts:354
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:346
+ts/nim_def/msglog_def.ts:355

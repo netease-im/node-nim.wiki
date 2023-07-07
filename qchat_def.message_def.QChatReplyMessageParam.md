@@ -2,8 +2,6 @@
 
 [qchat_def/message_def](../wiki/qchat_def.message_def).QChatReplyMessageParam
 
-**`Interface`**
-
 QChatReplyMessageParam
 
 ## Table of contents
@@ -23,7 +21,7 @@ QChatReplyMessageParam
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:522
+ts/qchat_def/message_def.ts:524
 
 ___
 
@@ -35,4 +33,4 @@ ___
 
 #### Defined in
 
-ts/qchat_def/message_def.ts:524
+ts/qchat_def/message_def.ts:526

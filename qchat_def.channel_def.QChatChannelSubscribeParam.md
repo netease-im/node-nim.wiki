@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelSubscribeParam
 
-**`Interface`**
-
 QChatChannelSubscribeParam
 
 ## Table of contents

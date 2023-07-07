@@ -2,8 +2,6 @@
 
 [qchat_def/channel_def](../wiki/qchat_def.channel_def).QChatChannelUpdateWhiteBlackRoleParam
 
-**`Interface`**
-
 QChatChannelUpdateWhiteBlackRoleParam
 
 ## Table of contents
@@ -20,7 +18,7 @@ QChatChannelUpdateWhiteBlackRoleParam
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 服务器ID
 
@@ -32,7 +30,7 @@ ___
 
 ### channel\_id
 
-• `Optional` **channel\_id**: `number`
+• `Optional` **channel\_id**: `string`
 
 频道ID
 
@@ -44,7 +42,7 @@ ___
 
 ### role\_id
 
-• `Optional` **role\_id**: `number`
+• `Optional` **role\_id**: `string`
 
 身份组id
 

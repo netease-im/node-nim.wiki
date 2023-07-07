@@ -21,7 +21,7 @@
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:248
+ts/nim_def/msglog_def.ts:257
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:249
+ts/nim_def/msglog_def.ts:258
 
 ___
 
@@ -41,17 +41,17 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:250
+ts/nim_def/msglog_def.ts:259
 
 ___
 
 ### server\_id
 
-• `Optional` **server\_id**: `number`
+• `Optional` **server\_id**: `string`
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:251
+ts/nim_def/msglog_def.ts:260
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:252
+ts/nim_def/msglog_def.ts:261
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-ts/nim_def/msglog_def.ts:253
+ts/nim_def/msglog_def.ts:262

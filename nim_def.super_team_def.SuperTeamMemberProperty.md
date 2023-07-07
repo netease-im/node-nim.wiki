@@ -16,4 +16,4 @@
 
 #### Defined in
 
-ts/nim_def/super_team_def.ts:111
+ts/nim_def/super_team_def.ts:115
